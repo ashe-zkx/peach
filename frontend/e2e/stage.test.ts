@@ -381,7 +381,7 @@ describe('舞台岛', () => {
       const { page } = opened;
       await page.locator(PLAYER).waitFor({ state: 'attached' });
       await markPlayer(page, '#stage');
-      const video = await page.locator('#stage .video-js video').elementHandle();
+      const video = await page.locator('#stage .video-js video.vjs-tech').elementHandle();
       assert.ok(video);
       // 无窗口的浏览器只模拟原生画中画状态和事件，详情退场、导航和播放器卸载走真实路径。
       await video.evaluate(node => {

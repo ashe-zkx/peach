@@ -6,6 +6,7 @@
   display: inline-grid;
   align-items: center;
   justify-items: start;
+  justify-content: start;
   flex: none;
   min-width: 24px;
   padding-inline: 2px 0;

@@ -2,7 +2,7 @@
 (function() {
 	try {
 		var e = typeof globalThis < "u" ? globalThis : typeof window < "u" ? window : typeof global < "u" ? global : typeof self < "u" ? self : {}, t = new e.Error().stack;
-		t && (e._sentryDebugIds = e._sentryDebugIds || {}, e._sentryDebugIds[t] = "39a466d7-e587-45c6-af51-3de9aaa2eca5", e._sentryDebugIdIdentifier = "sentry-dbid-39a466d7-e587-45c6-af51-3de9aaa2eca5");
+		t && (e._sentryDebugIds = e._sentryDebugIds || {}, e._sentryDebugIds[t] = "9399f21a-1e44-41d8-8498-2acd32440c8b", e._sentryDebugIdIdentifier = "sentry-dbid-9399f21a-1e44-41d8-8498-2acd32440c8b");
 	} catch {}
 })();
 var e = Object.create, t = Object.defineProperty, n = Object.getOwnPropertyDescriptor, r = Object.getOwnPropertyNames, i = Object.getPrototypeOf, a = Object.prototype.hasOwnProperty, o = (e, t, n) => () => {
@@ -2806,6 +2806,9 @@ var We = "peach.settings.v1", Ge = {
 		turnOn: "Turn on subtitles"
 	},
 	sortControls: {
+		reverse: "Reverse {{field}} sort order",
+		arrowHint: "Click to reverse {{field}}. Double-click to reset sorting and clear this field’s filter.",
+		resetField: "Reset sorting and clear this field’s filter",
 		customize: "Customize filters and sorting",
 		reset: "Restore default order",
 		syncFailed: "Saved on this device. Sync failed. {{error}}",
@@ -11578,6 +11581,9 @@ var We = "peach.settings.v1", Ge = {
 		turnOn: "开启字幕"
 	},
 	sortControls: {
+		reverse: "反转{{field}}排序",
+		arrowHint: "单击反转{{field}}排序，双击恢复默认排序并清除本字段筛选",
+		resetField: "恢复默认排序并清除本字段筛选",
 		customize: "自定义筛选与排序",
 		reset: "恢复默认顺序",
 		syncFailed: "已在本机保存，同步未完成。{{error}}",
@@ -61778,4 +61784,4 @@ Rt(), gI();
 var vI = document.getElementById("peach-page"), yI = vI ? _I[vI.dataset.page ?? ""] : void 0;
 vI && yI && (0, qt.createRoot)(vI).render(/* @__PURE__ */ (0, G.jsx)(u6, { children: /* @__PURE__ */ (0, G.jsx)(yI, { data: { ...vI.dataset } }) }));
 
-//# debugId=39a466d7-e587-45c6-af51-3de9aaa2eca5
+//# debugId=9399f21a-1e44-41d8-8498-2acd32440c8b

@@ -26,6 +26,7 @@ Entries are written for users to scan: one sentence each, saying where something
 
 ### Changed / 变更
 
+- **Interface**: Click the active sort arrow to reverse the order, or double-click it to restore the default order and clear that field’s filter. / **界面**：单击当前排序箭头可反转方向，双击可恢复默认排序并清除该字段的筛选。
 - **Interface**: Sorting menus mark the selected direction and separate adjacent options. / **界面**：排序菜单用勾标出当前方向，选项之间留出间距。
 - **Interface**: Open cached work details directly from the cover and show a skeleton while new details load. / **界面**：点封面时，已缓存的详情直接打开；首次读取详情时显示骨架。
 - **Interface**: Select another poster while wall details are open, with an enlarged cover and a disc that fits its dimensions (#967). / **界面**：海报墙展开详情时可点选另一张海报，放大封面随之切换，光盘直径随封面宽高调整（#967）。

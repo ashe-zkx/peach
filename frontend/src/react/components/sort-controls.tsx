@@ -54,7 +54,8 @@ function DirectionButton({ sort, reverse, reset }: { sort: EntitySortKey; revers
   useEffect(() => setPreviewDirection(null), [sort.key, sort.dir]);
   useEffect(() => () => { if (pending.current !== null) { clearTimeout(pending.current); pending.current = null } }, [sort.key, sort.dir]);
   const label = t('catalog:sortControls.reverse', { field: sort.label });
-  return <button type="button" data-sort-arrow={sort.key} data-direction={previewDirection ?? sort.dir} aria-label={label}
+  return <Button size="xs" variant="ghost" iconOnly leadingIcon={Up}
+    data-sort-arrow={sort.key} data-direction={previewDirection ?? sort.dir} aria-label={label}
     title={t('catalog:sortControls.arrowHint', { field: sort.label })} onClick={event => {
       if (pending.current !== null) {
         clearTimeout(pending.current);
@@ -66,9 +67,7 @@ function DirectionButton({ sort, reverse, reset }: { sort: EntitySortKey; revers
         setPreviewDirection(sort.dir === 'asc' ? 'desc' : 'asc');
         pending.current = setTimeout(() => { pending.current = null; reverse() }, 300);
       }
-    }}>
-    <Up className="size-(--icon-inline)" />
-  </button>;
+    }} />;
 }
 
 /** 筛选字段、排序项及自定义菜单共用侧栏拖拽。 */

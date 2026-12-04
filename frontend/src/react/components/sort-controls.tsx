@@ -163,7 +163,7 @@ export function SortKeys({ sorts, onSort, onReset, group = 'catalog', follow = f
           {fieldFilter.render(closeDirection)}
           <div data-sort-menu-divider="" className="mx-3 my-2 border-t border-separator-border" aria-hidden />
         </> : null}
-        <FilterChoiceList choices={(['asc', 'desc'] as const).map(id => ({
+        <FilterChoiceList single choices={(['asc', 'desc'] as const).map(id => ({
           id, label: t(id === 'asc' ? 'settings:shared.ascending' : 'settings:shared.descending'),
           selected: current.pressed && current.dir === id,
         }))} onSelect={id => {

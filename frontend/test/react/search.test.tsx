@@ -219,6 +219,11 @@ describe('输入框上的时序', () => {
     const first = s.input.placeholder;
     expect(words).toContain(first);
     expect(s.input.dataset.suggestion).toBe(first);
+    document.body.setAttribute('data-detail-open', '');
+    try {
+      await act(async () => { vi.advanceTimersByTime(10000) });
+      expect(s.input.placeholder).toBe(first);
+    } finally { document.body.removeAttribute('data-detail-open') }
     await act(async () => { vi.advanceTimersByTime(5000) });
     expect(words).toContain(s.input.placeholder);
     expect(s.input.placeholder).not.toBe(first);

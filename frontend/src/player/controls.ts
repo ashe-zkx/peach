@@ -5,6 +5,7 @@
 import { api, esc, fmtClock, icon, realDuration } from '@peach/legacy/core';
 
 import { playerHost } from './host';
+import { setDisplayText } from './display-text';
 import { detailPlayer, resizeSoon } from './registry';
 import { PLAYER_PANEL_EVENT } from './stats';
 import type { PlayerItem, SourceQuality, VjsPlayer } from './types';
@@ -30,9 +31,12 @@ export function playerControlTooltip(button: Element | null | undefined, label: 
   }
   const text = tip.querySelector('.vjs-peach-tooltip-text')!, key = tip.querySelector('kbd')!;
   if (shortcut) button.setAttribute('aria-keyshortcuts', shortcut);
+  setDisplayText(key, shortcut);
+  if (key.hidden !== !shortcut) key.hidden = !shortcut;
   const sync: TooltipSync = (nextLabel = label, aria = '') => {
-    text.textContent = nextLabel; key.textContent = shortcut; key.hidden = !shortcut;
-    button.setAttribute('aria-label', aria || nextLabel); button.removeAttribute('title');
+    setDisplayText(text, nextLabel);
+    if (button.getAttribute('aria-label') !== (aria || nextLabel)) button.setAttribute('aria-label', aria || nextLabel);
+    if (button.hasAttribute('title')) button.removeAttribute('title');
   };
   sync(); return sync;
 }
@@ -606,14 +610,14 @@ function mountPlayerChromeLayout(player: VjsPlayer): void {
   const syncTime = () => {
     const current = Math.max(0, Number(player.currentTime()) || 0), duration = Math.max(0, Number(player.duration()) || 0);
     const left = fmtClock(Math.max(0, duration - current));
-    timeText.textContent = `${remaining ? `-${left}` : fmtClock(current)} / ${fmtClock(duration)}`;
-    time.dataset.remaining = String(remaining);
+    setDisplayText(timeText, `${remaining ? `-${left}` : fmtClock(current)} / ${fmtClock(duration)}`);
+    if (time.dataset.remaining !== String(remaining)) time.dataset.remaining = String(remaining);
     syncTimeTooltip(remaining ? t('catalog:playerControls.showElapsed') : t('catalog:playerControls.showRemaining'), remaining
       ? t('catalog:playerControls.remainingTooltip', { remaining: left, duration: fmtClock(duration) })
       : t('catalog:playerControls.elapsedTooltip', { elapsed: fmtClock(current), duration: fmtClock(duration) }));
   };
   time.onclick = (event) => { event.stopPropagation(); remaining = !remaining; syncTime() };
-  player.on(['timeupdate', 'durationchange', 'loadedmetadata'], syncTime); syncTime();
+  player.on(['timeupdate', 'durationchange', 'loadedmetadata', 'seeked'], syncTime); syncTime();
   if (volume) volume.insertAdjacentElement('afterend', time); else controlBar.append(time);
   let pip = controlBar.querySelector<HTMLElement>(':scope>.vjs-picture-in-picture-control');
   playerControlTooltip(controlBar.querySelector('.vjs-subtitles-control>button'), t('catalog:playerControls.subtitles'));

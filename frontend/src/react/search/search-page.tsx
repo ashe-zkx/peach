@@ -312,6 +312,8 @@ function createOps(props: () => SearchProps, s: Store, menu: () => HTMLElement |
     // 聚焦过就用按当前筛选核过命中的词池；还没聚焦时用推荐栏一起带回的那份词。
     const words = s.pool.length ? s.pool : s.words;
     if (!recommending() || document.hidden || focused() || field.value || words.length < 2) return;
+    // 详情浮窗遮住搜索框时保留当前推荐，关闭后沿用下一次轮换。
+    if (document.body.hasAttribute('data-detail-open')) return;
     const choices = words.filter(name => name !== field.dataset.suggestion);
     suggest(choices[Math.floor(Math.random() * choices.length)]!);
   };

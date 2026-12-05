@@ -302,7 +302,7 @@ function createOps(props: () => SearchProps, s: Store, menu: () => HTMLElement |
     s.cancelRoll();
     const next = pick || tr('catalog:searchSuggest.placeholder');
     const roll = props().helpers.rollPlaceholder;
-    if (roll) s.cancelRoll = roll(field, next);
+    if (roll && !document.body.hasAttribute('data-detail-open')) s.cancelRoll = roll(field, next);
     else { field.placeholder = next; s.cancelRoll = () => {} }
   };
   /** 隔几秒换一句：框空着、没聚焦、页面看得见、池里不止一个词时才换。聚焦时人正对着这一句，

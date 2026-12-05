@@ -72,7 +72,7 @@ export function applyTheaterMode(enabled: boolean, save = true): void {
   resizeSoon(detailPlayer());
 }
 
-/** 氛围光：按画面平均色给舞台写 `--video-glow`。
+/** 氛围画布显示视频采样，队列和卡片用同一帧的平均色着色。
  *
  *  取样有两条入口：播放中跟着帧回调走，`start` 则立刻取一帧。暂停的画面同样是一帧可画的图，
  *  只跟着帧回调走的话，暂停时关掉氛围模式就再也开不回来——关掉抹掉了光，而帧回调只在有新
@@ -83,9 +83,14 @@ export function mountPlayerAmbient(video: HTMLVideoElement): () => void {
   if (!stage || !canvas) return () => {};
   const ctx = canvas.getContext('2d', { alpha: false });
   if (!ctx) return () => {};
+  // 规则也覆盖暂停后新挂上的队列与卡片，只让用色表面继承平均色。
+  const tint = document.createElement('style');
+  tint.textContent = '[data-stage][data-ambient] :is([data-mix-queue],[data-media-stack],[data-mix-stack],[data-follow-detail-media="image"]) {}';
+  stage.ownerDocument.head.append(tint);
+  const colors = (tint.sheet?.cssRules[0] as CSSStyleRule | undefined)?.style;
   let stopped = false, last = 0, run = 0;
   let glow: number[] | null = null;
-  const clear = () => { glow = null; ctx.clearRect(0, 0, canvas.width, canvas.height); stage.style.removeProperty('--video-glow') };
+  const clear = () => { glow = null; ctx.clearRect(0, 0, canvas.width, canvas.height); colors?.removeProperty('--video-glow') };
   const sample = () => {
     if (video.readyState < 2) return;
     try {
@@ -94,9 +99,9 @@ export function mountPlayerAmbient(video: HTMLVideoElement): () => void {
       for (let i = 0; i < px.length; i += 16) { r += px[i]!; g += px[i + 1]!; b += px[i + 2]!; n++ }
       if (n) {
         const next = [Math.round(r / n), Math.round(g / n), Math.round(b / n)];
-        // 平均色的微小抖动保持稳定，继承色只在可见变化时刷新整座详情。
+        // 平均色的微小抖动保持稳定，颜色明显变化时才更新队列和卡片。
         if (!glow || next.some((value, index) => Math.abs(value - glow![index]!) >= 6)) {
-          glow = next; stage.style.setProperty('--video-glow', `rgb(${next.join(' ')})`);
+          glow = next; colors?.setProperty('--video-glow', `rgb(${next.join(' ')})`);
         }
       }
     } catch { /* 跨源画面取不到像素 */ }
@@ -122,7 +127,7 @@ export function mountPlayerAmbient(video: HTMLVideoElement): () => void {
   video.addEventListener('play', start); video.addEventListener('loadeddata', start); start();
   return () => {
     stopped = true; run++; document.removeEventListener('peachambientchange', onChange);
-    video.removeEventListener('play', start); video.removeEventListener('loadeddata', start); clear();
+    video.removeEventListener('play', start); video.removeEventListener('loadeddata', start); clear(); tint.remove();
   };
 }
 

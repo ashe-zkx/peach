@@ -252,7 +252,7 @@ export async function mountDetailPlayer(
   const showNet = () => {
     const netBadge = session.chrome?.netBadge;
     if (!netBadge || !netBadge.isConnected) return;
-    if (netBadge.hidden) netBadge.hidden = false;
+    netBadge.toggleAttribute('data-player-net-visible', true);
     updateNet();
     if (netTimer) clearInterval(netTimer);
     netTimer = setInterval(updateNet, 500);
@@ -261,7 +261,7 @@ export async function mountDetailPlayer(
     const netBadge = session.chrome?.netBadge;
     if (!netBadge) return;
     if (netHideTimer) clearTimeout(netHideTimer);
-    netHideTimer = setTimeout(() => { if (!netBadge.hidden) netBadge.hidden = true; if (netTimer) { clearInterval(netTimer); netTimer = null } }, 1400);
+    netHideTimer = setTimeout(() => { netBadge.toggleAttribute('data-player-net-visible', false); if (netTimer) { clearInterval(netTimer); netTimer = null } }, 1400);
   };
   player.on(['loadstart', 'progress', 'waiting', 'stalled'], showNet);
   player.on(['canplay', 'playing'], () => { updateNet(); hideNet() });

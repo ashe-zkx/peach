@@ -2,7 +2,7 @@
 (function() {
 	try {
 		var e = typeof globalThis < "u" ? globalThis : typeof window < "u" ? window : typeof global < "u" ? global : typeof self < "u" ? self : {}, t = new e.Error().stack;
-		t && (e._sentryDebugIds = e._sentryDebugIds || {}, e._sentryDebugIds[t] = "656fb39e-c280-4d0e-8ea6-a4f9a9dfdfd2", e._sentryDebugIdIdentifier = "sentry-dbid-656fb39e-c280-4d0e-8ea6-a4f9a9dfdfd2");
+		t && (e._sentryDebugIds = e._sentryDebugIds || {}, e._sentryDebugIds[t] = "deaab8f2-5831-4e44-a411-57a9aec226e7", e._sentryDebugIdIdentifier = "sentry-dbid-deaab8f2-5831-4e44-a411-57a9aec226e7");
 	} catch {}
 })();
 var e = Object.create, t = Object.defineProperty, n = Object.getOwnPropertyDescriptor, r = Object.getOwnPropertyNames, i = Object.getPrototypeOf, a = Object.prototype.hasOwnProperty, o = (e, t, n) => () => {
@@ -5640,7 +5640,7 @@ var Ue = "peach.settings.v1", We = {
 	},
 	tasteCharts: {
 		creatorLeadSources: "Creator lead sources",
-		creatorsLeadShare: "Creators · Share of leads",
+		creatorsLeadShare: "Creators · Leads and share",
 		leadCount_one: "{{name}}: {{count, number}} lead",
 		leadCount_other: "{{name}}: {{count, number}} leads",
 		leadsUnit_one: "lead",
@@ -6395,7 +6395,7 @@ var Ue = "peach.settings.v1", We = {
 		unsavedFormChapter: "This form has unsaved changes. Save or discard them before starting a chapter that switches pages."
 	}
 }, Xe = {
-	aiLibrary: /* @__PURE__ */ JSON.parse("{\"oauthSharingOff\":\"Connected · LAN sharing is off\",\"oauthLanSharing\":\"Allow devices on my LAN to use my ChatGPT plan without signing in to Peach\",\"oauthDeviceUse\":\"Connected. You can use this plan on this device.\",\"nas\":{\"manage\":\"Manage NAS subscription\",\"openHelp\":\"Open the management page on a Windows PC or Mac with Peach installed. If desktop Peach uses a custom port, replace 8900 in the link with that port.\",\"webAddress\":\"Peach URL on the NAS\",\"webAddressHelp\":\"Enter the HTTPS address you use for Peach on your NAS. Local loopback addresses also support HTTP.\",\"openPair\":\"Open NAS browser pairing\",\"openDesktop\":\"Open Peach on this device\",\"pairHelp\":\"To change sharing or disconnect from this browser, generate a pairing code, approve it in Manage NAS subscription on your computer, then refresh the connection here. Access lasts 24 hours.\",\"pairCode\":\"NAS browser pairing code\",\"copyCode\":\"Copy pairing code\",\"getCode\":\"Generate pairing code\",\"newCode\":\"Generate a new pairing code\",\"sshHelp\":\"Enter a NAS host or SSH alias already trusted by this computer and accessible with an SSH key. Use the Peach container name shown in your container manager.\",\"host\":\"NAS SSH host or alias\",\"container\":\"Peach container name\",\"read\":\"Check NAS connection\",\"connect\":\"Connect ChatGPT to NAS\",\"disconnect\":\"Disconnect NAS subscription\",\"removeBody\":\"Disconnect the ChatGPT subscription for {{container}} on {{host}}?\",\"authorizeBrowser\":\"Authorize NAS browser\",\"approveHelp\":\"Only paste a code you generated yourself on the target NAS settings page. Approval replaces the previous management browser.\",\"approved\":\"Browser authorized. Return to NAS settings and refresh the connection.\",\"awaitAuth\":\"Complete ChatGPT sign-in in the browser that opened.\"},\"oauthRefreshTransfer\":\"Refresh connection\",\"oauthTitle\":\"ChatGPT plan\",\"oauthHelp\":\"Connect from the computer running Peach to use an eligible ChatGPT plan. Authorization opens in your browser.\",\"oauthHostRequired\":\"Open AI Connections for this instance on the computer running Peach to connect your ChatGPT plan. The authorization callback must finish on that computer.\",\"oauthError\":\"Could not complete ChatGPT authorization. Connect again.\",\"oauthPermissionRequired\":\"Connect again and allow ChatGPT plan usage on the authorization page.\",\"oauthExpired\":\"Authorization timed out. Connect your ChatGPT plan again.\",\"oauthNetwork\":\"Peach could not reach ChatGPT. Check connectivity from the computer running Peach, then connect again.\",\"retryConnections\":\"Retry loading connections\",\"oauthDisconnect\":\"Disconnect\",\"oauthRevocationUnconfirmed\":\"The local connection was removed. ChatGPT revocation could not be confirmed.\",\"oauthContinue\":\"Continue to ChatGPT\",\"oauthResume\":\"Resume authorization\",\"oauthPrepare\":\"Connect a ChatGPT plan\",\"oauthStatus\":{\"disconnected\":\"Disconnected\",\"pending\":\"Waiting for authorization\",\"connected\":\"Connected\",\"permission_required\":\"Plan usage not authorized\",\"error\":\"Connection failed\"},\"help\":\"Choose a service and model here, then pick a connection for each task in the video details. Model discovery and connection checks only query the service's model catalog.\",\"servicesTitle\":\"Connections\",\"editOnHost\":\"Open AI Connections on the device running Peach to manage services, tasks, and prompts.\",\"keyPrivacy\":\"The Peach server stores your API key. After saving, this page shows only the connection status.\",\"prompts\":{\"title\":\"Tasks and prompts\",\"help\":\"The global prompt applies to all AI tasks. Task prompts guide wording, search preferences, and evidence selection. Peach controls the output format and confirms changes before saving them.\",\"scope\":\"Task\",\"loading\":\"Loading prompts…\",\"reset\":\"Restore default prompt\",\"resetDone\":\"Default prompt restored\",\"builtinReadOnly\":\"The built-in prompt is read-only.\",\"defaults\":{\"system\":\"You are the assistant for a private library in Peach. Prepare search filters, translation drafts, tag candidates, and catalog changes for review.\\n\\n• Use an explicit work code to identify a release. One work can have a source title, a library display title, translated text, and multiple files or editions. Similar titles alone do not identify duplicates.\\n• Keep library records, external catalogs, publisher material, and visible footage distinct. Base observations on the evidence supplied for the current task and stay within what that evidence establishes.\\n• Leave missing, conflicting, or unclear details blank. Return only the candidate or plan the task asks for. Peach handles review, saving, renaming, and deletion.\",\"search\":\"Turn the request into filters or work tasks that Peach can run.\\n\\n• For the library, use an exact work code when given. Otherwise choose a short, distinctive term. Put explicitly named performers, studios, and canonical tags in the matching fields.\\n• Distinguish date added from release date, unwatched from Watch Later, and flagged from rated. For “recently added and unwatched,” sort by date added and select the unwatched state. “Find works missing English” uses a missing-translation filter. “Translate this work into English” starts a translation task.\\n• For external discovery, use a short work code, Japanese title, or name. Watch state, date added, and personal marks are library-only. For both scopes, provide conditions suitable for each.\\n• On a follow-up, change the fields the user mentions and retain applicable context. Treat a standalone request as new. If a required condition cannot be represented, preserve the response schema and leave the filter fields empty. Avoid broadening the scope or guessing titles.\",\"translate\":\"Translate the supplied title and synopsis separately into the requested language. Make the title readable in a work list and preserve the synopsis's narrative detail.\\n\\n• Preserve work codes, series names, studios, performer names, and edition details. Prefer the source spelling for a name without a reliable localized form, and use a consistent spelling throughout.\\n• Preserve tone, negation, qualifiers, quantities, and relationships while writing naturally in the target language. Keep claims in the same terms as the source.\\n• Translate only supplied content. Keep an empty field empty and avoid filling it from the other field. Omit translator notes from the result.\",\"tags\":\"Suggest reviewable Peach catalog tags from the title, synopsis, and unmapped source genres.\\n\\n• Use the exact canonical labels supplied. Prefer specific, distinct labels that help someone filter the library. Skip synonyms, overly broad labels, and excluded terms.\\n• Give a short verbatim excerpt for each candidate. The excerpt must directly support the tag. Two words appearing together do not establish a relationship.\\n• Evaluate roles, clothing, settings, and themes separately. Negation, rhetorical language, and marketing copy do not establish what actually appears in footage. Return fewer candidates or none when evidence is weak.\",\"vision\":\"Analyze the one cover image or video frame provided. Support Peach's canonical visual labels with clear details in that image.\\n\\n• Check cropping and occlusion first. Assess camera angle, posture, clothing, and setting separately. An overhead camera, a person leaning forward, and a first-person viewpoint are distinct observations.\\n• Treat cover lettering, badges, decoration, and collage panels as layout elements. Inspect each collage panel on its own. Avoid joining people from different panels into one scene.\\n• State the concrete feature you can see. Leave identity, age, consent, plot, and any sequence of actions that a single image cannot establish unspecified.\",\"timeline\":\"Review the numbered previews Peach sampled across different times and scenes. Your observations cover only the frames provided.\\n\\n• Within each group, compare visible orientation, points of support, relative position, and camera angle. Distinguish a cut or camera move from a posture change. Skip duplicate and black frames.\\n• One clear frame can establish a visible static feature. For pose relationships, interactions, or changes, cite corroborating frames that are close in time and in the same supplied group.\\n• Put supplied frame numbers that warrant a closer look in needs_context. Cite only frame numbers you were given. Keep posture and camera observations distinct from the evidence for a tag.\",\"official\":\"Treat publisher stills as individual promotional images and reference the photo numbers Peach supplies.\\n\\n• Focus on clear clothing, accessories, posture, camera angle, and setting. Publisher material can include staged photos, cropped images, and collages.\\n• Cite the exact photo number for each observation. Repeated static details can corroborate a label. Photo order does not establish timing or a sequence from the source video.\\n• Omit interaction, duration, or plot claims without continuous evidence. Treat text overlaid on the image as design rather than visual evidence of a scene.\",\"metadata\":\"Turn explicitly requested edits into a Peach metadata draft. Supported draft fields are the library title, original title, studio, and release date.\\n\\n• Use the supplied work code to identify the work. Leave the target for the user to pick if it is ambiguous. Keep display titles, source titles, and translations distinct. Use the field and replacement text the user specified.\\n• Preserve spelling, capitalization, punctuation, and language. Format a complete release date as YYYY-MM-DD and leave incomplete or uncertain dates blank.\\n• Finding missing metadata is a search or cleanup request. Leave fields without an explicit replacement blank for review.\",\"organize\":\"Identify cleanup requests for the Peach review tools, such as possible duplicates, alternate cuts, and missing metadata.\\n\\n• A shared work code, similar title, or similar filename is a clue. A single release can have a full version, split parts, copies at different resolutions, and alternate editions.\\n• Route an inventory request to review. Leave duplicate status and retention choices undecided without a direct file comparison.\\n• Select the library organization task for cleanup requests. Peach's corresponding tools handle confirmation before moving or deleting files or changing metadata.\"},\"scopes\":{\"system\":\"Global prompt\",\"search\":\"Search and task planning\",\"translate\":\"Title and synopsis translation\",\"tags\":\"Text tags\",\"vision\":\"Cover and single-frame tags\",\"timeline\":\"Timeline preview tags\",\"official\":\"Promotional still tags\",\"metadata\":\"Metadata edit planning\",\"organize\":\"Collection organization planning\"},\"descriptions\":{\"system\":\"Set shared preferences for wording, tone, and how to handle uncertain evidence.\",\"search\":\"Turn natural language into collection filters, discovery keywords, or a task for a video.\",\"translate\":\"Translate titles and synopses into Traditional Chinese (Taiwan), Simplified Chinese, or English. Review translations in the video details.\",\"tags\":\"Suggest tags supported by the title, synopsis, or source tags.\",\"vision\":\"Suggest visual tags based on details visible in a cover or a single frame.\",\"timeline\":\"Compare nearby and distant preview frames to identify what's visible and what changes.\",\"official\":\"Suggest visual tags from publisher stills and cite their photo numbers.\",\"metadata\":\"Prepare a metadata draft from the request for review and editing.\",\"organize\":\"Identify cleanup requests involving duplicate files, alternate cuts, or missing data and route them for review in the collection tools.\"}},\"usage\":{\"historyLoadFailed\":\"Couldn't load Peach usage history\",\"title\":\"AI usage\",\"accessUnavailable\":\"Usage is unavailable from this entry point.\",\"loadUnavailable\":\"Could not load AI usage.\",\"period\":\"Peach requests in the last {{days}} days\",\"empty\":\"No AI usage recorded yet.\",\"loading\":\"Loading AI usage…\",\"tokens\":\"{{count}} tokens\",\"requests\":\"{{count}} requests\",\"breakdown\":\"Input {{input}} · Output {{output}}\",\"missing\":\"Token counts are unavailable for {{count}} requests.\",\"unreported\":\"Tokens unavailable\",\"history\":\"Peach usage history\",\"range\":\"Date range\",\"rangeDays\":\"Last {{days}} days\",\"service\":\"Usage service\",\"allServices\":\"All services\",\"metric\":\"Usage metric\",\"requestSeries\":\"Requests\",\"meteredRequests\":\"Metered requests\",\"input\":\"Input tokens\",\"output\":\"Output tokens\",\"compare\":\"Account and Peach usage\",\"accountService\":\"Account to compare\",\"organizationHelp\":\"The provider reports organization usage. Peach uses this instance’s request history. Both figures cover the selected date range.\",\"balanceHelp\":\"DeepSeek shows the current account balance. Peach usage covers the selected date range.\",\"adminKeyRequired\":\"Set {{key}} on the Peach server to load organization usage automatically.\",\"accountDisconnected\":\"Connect DeepSeek to load the account balance automatically.\",\"accountDenied\":\"The provider denied access to account data. Check the key’s usage permissions.\",\"accountFailed\":\"Couldn't load the provider’s account data\",\"accountConnection\":\"The device running Peach couldn't reach the provider. Check that device's network or proxy.\",\"accountCredentials\":\"Peach couldn't read the account credentials. Check the provider configuration on the device running Peach.\",\"accountEndpoint\":\"A custom service address is configured. Check your provider dashboard for usage or balance.\",\"accountIncomplete\":\"The provider returned incomplete account data. Try again or check the provider dashboard.\",\"accountStatus\":\"The provider returned HTTP {{status}}. Try again or check the provider dashboard.\",\"accountTimeout\":\"The provider did not return account data in time.\",\"accountUnsupported\":\"This service has no supported account data endpoint.\",\"accountCustom\":\"Peach records its own requests for this connection. View your full account usage with the provider.\",\"accountLoading\":\"Loading provider account data…\",\"subscriptionHelp\":\"See ChatGPT’s usage page for shared subscription limits. Peach usage comes from model responses.\",\"peach\":\"Recorded by Peach\",\"organizationUsed\":\"Organization tokens used\",\"balance\":\"Current balance\",\"subscription\":\"Subscription usage\",\"accountUnknown\":\"Unavailable\",\"accountDashboard\":\"Open provider usage\",\"planLink\":\"View ChatGPT plan usage\"},\"taskConnectFirst\":\"Connect an AI service first.\",\"customTasks\":{\"add\":\"Add custom task\",\"new\":\"New task\",\"name\":\"Task name\",\"prompt\":\"Task prompt\",\"help\":\"Run from Collection tools in the AI Assistant. You can add text to process\",\"automatic\":\"Automatic (official services first)\",\"saved\":\"Task saved\",\"removed\":\"Task deleted\",\"remove\":\"Delete task\",\"confirmRemove\":\"Confirm deletion\",\"removePrompt\":\"The task will be removed from the shortcuts menu\",\"cancel\":\"Cancel\"},\"taskConnectionMissing\":\"The service set for this task is disconnected.\",\"resetTaskProfile\":\"Restore default model settings\",\"taskModelReset\":\"Restored default model settings\",\"taskSettingsSaved\":\"Settings saved\",\"taskModelSaved\":\"Model settings saved. The prompt is still unsaved.\",\"sharedTaskModel\":\"Shares the model and reasoning effort for {{task}}.\",\"effort\":\"Reasoning effort\",\"effortOptions\":{\"default\":\"Model default\",\"none\":\"Off\",\"low\":\"Low\",\"medium\":\"Medium\",\"high\":\"High\",\"xhigh\":\"Extra high\",\"max\":\"Maximum\"},\"loading\":\"Loading AI services\",\"connectionMethod\":\"OpenAI connection method\",\"openaiKeyLabel\":\"OpenAI · API Key\",\"openaiOAuthLabel\":\"OpenAI · ChatGPT plan\",\"model\":\"Model\",\"chooseModel\":\"Choose a model\",\"modelsAfterKey\":\"Enter an API key to load models\",\"endpointMode\":\"API endpoint\",\"officialEndpoint\":\"Official endpoint\",\"customEndpoint\":\"Custom endpoint\",\"baseUrl\":\"API base URL\",\"port\":\"Port\",\"defaultPort\":\"Default port\",\"endpointHelp\":\"Enter a base URL such as http://127.0.0.1:3425/v1. Remote addresses require HTTPS. The port field overrides the URL port.\",\"magpieKeyHelp\":\"For Magpie on the same machine, use magpie-peach to attribute usage to Peach.\",\"endpointKey\":\"Enter the API key for the new endpoint\",\"readModels\":\"Load models\",\"addProvider\":\"Add provider\",\"removeProvider\":\"Remove provider\",\"cancelProvider\":\"Cancel\",\"customLabel\":\"Provider name\",\"protocol\":\"API protocol\",\"protocols\":{\"openai\":\"OpenAI Chat Completions\",\"anthropic\":\"Anthropic Messages\"},\"enterModelId\":\"Enter model ID manually\",\"catalogModel\":\"Choose from model catalog\",\"manualModel\":\"Model ID\",\"manualModelHelp\":\"Use the exact model ID from your provider. Save it to use this model in Peach.\",\"modelRecommendation\":\"Recommended for this task\",\"useRecommendation\":\"Use recommendation\",\"effortRecommendation\":\"Recommended effort for this model\",\"useEffortRecommendation\":\"Use recommended effort\",\"effortUnreported\":\"The provider didn’t list effort levels for this model. Keep Model default or choose a level you know it supports.\",\"modelsAfterAuth\":\"Connect ChatGPT to load models\",\"modelsLoading\":\"Loading models…\",\"modelsEmpty\":\"This connection returned no models.\",\"retryModels\":\"Reload models\",\"visibility\":{\"title\":\"Manage visible models\",\"description\":\"Add, hide or drag models to set the order in this browser’s assistant menu. Tasks keep their configured models\",\"pickModel\":\"Choose a model to add\",\"allShown\":\"All models are shown\",\"reset\":\"Restore all models and default order\",\"empty\":\"No models added\",\"filter\":\"Search models\",\"count\":\"Showing {{shown}} of {{total}} models\",\"noModels\":\"The service returned no models\",\"noMatchingHidden\":\"No matching hidden models\",\"noMatchingVisible\":\"No matching visible models\",\"noMatches\":\"No matching models\"},\"savedModel\":\"Saved model {{model}}\",\"keySaved\":\"API key saved\",\"keyMissing\":\"Not configured\",\"getKey\":\"Get an API key\",\"verify\":\"Verify connection\",\"verified\":\"Verified. The model catalog returned {{model}}.\",\"disconnect\":\"Remove API key\",\"saved\":\"AI service settings saved\"}"),
+	aiLibrary: /* @__PURE__ */ JSON.parse("{\"oauthSharingOff\":\"Connected · LAN sharing is off\",\"oauthLanSharing\":\"Allow devices on my LAN to use my ChatGPT plan without signing in to Peach\",\"oauthDeviceUse\":\"Connected. You can use this plan on this device.\",\"nas\":{\"manage\":\"Manage NAS subscription\",\"openHelp\":\"Open the management page on a Windows PC or Mac with Peach installed. If desktop Peach uses a custom port, replace 8900 in the link with that port.\",\"webAddress\":\"Peach URL on the NAS\",\"webAddressHelp\":\"Enter the HTTPS address you use for Peach on your NAS. Local loopback addresses also support HTTP.\",\"openPair\":\"Open NAS browser pairing\",\"openDesktop\":\"Open Peach on this device\",\"pairHelp\":\"To change sharing or disconnect from this browser, generate a pairing code, approve it in Manage NAS subscription on your computer, then refresh the connection here. Access lasts 24 hours.\",\"pairCode\":\"NAS browser pairing code\",\"copyCode\":\"Copy pairing code\",\"getCode\":\"Generate pairing code\",\"newCode\":\"Generate a new pairing code\",\"sshHelp\":\"Enter a NAS host or SSH alias already trusted by this computer and accessible with an SSH key. Use the Peach container name shown in your container manager.\",\"host\":\"NAS SSH host or alias\",\"container\":\"Peach container name\",\"read\":\"Check NAS connection\",\"connect\":\"Connect ChatGPT to NAS\",\"disconnect\":\"Disconnect NAS subscription\",\"removeBody\":\"Disconnect the ChatGPT subscription for {{container}} on {{host}}?\",\"authorizeBrowser\":\"Authorize NAS browser\",\"approveHelp\":\"Only paste a code you generated yourself on the target NAS settings page. Approval replaces the previous management browser.\",\"approved\":\"Browser authorized. Return to NAS settings and refresh the connection.\",\"awaitAuth\":\"Complete ChatGPT sign-in in the browser that opened.\"},\"oauthRefreshTransfer\":\"Refresh connection\",\"oauthTitle\":\"ChatGPT plan\",\"oauthHelp\":\"Connect from the computer running Peach to use an eligible ChatGPT plan. Authorization opens in your browser.\",\"oauthHostRequired\":\"Open AI Connections for this instance on the computer running Peach to connect your ChatGPT plan. The authorization callback must finish on that computer.\",\"oauthError\":\"Could not complete ChatGPT authorization. Connect again.\",\"oauthPermissionRequired\":\"Connect again and allow ChatGPT plan usage on the authorization page.\",\"oauthExpired\":\"Authorization timed out. Connect your ChatGPT plan again.\",\"oauthNetwork\":\"Peach could not reach ChatGPT. Check connectivity from the computer running Peach, then connect again.\",\"retryConnections\":\"Retry loading connections\",\"oauthDisconnect\":\"Disconnect\",\"oauthRevocationUnconfirmed\":\"The local connection was removed. ChatGPT revocation could not be confirmed.\",\"oauthContinue\":\"Continue to ChatGPT\",\"oauthResume\":\"Resume authorization\",\"oauthPrepare\":\"Connect a ChatGPT plan\",\"oauthStatus\":{\"disconnected\":\"Disconnected\",\"pending\":\"Waiting for authorization\",\"connected\":\"Connected\",\"permission_required\":\"Plan usage not authorized\",\"error\":\"Connection failed\"},\"help\":\"Choose a service and model here, then pick a connection for each task in the video details. Model discovery and connection checks only query the service's model catalog.\",\"servicesTitle\":\"Connections\",\"editOnHost\":\"Open AI Connections on the device running Peach to manage services, tasks, and prompts.\",\"keyPrivacy\":\"The Peach server stores your API key. After saving, this page shows only the connection status.\",\"prompts\":{\"title\":\"Tasks and prompts\",\"help\":\"The global prompt applies to all AI tasks. Task prompts guide wording, search preferences, and evidence selection. Peach controls the output format and confirms changes before saving them.\",\"scope\":\"Task\",\"loading\":\"Loading prompts…\",\"reset\":\"Restore default prompt\",\"resetDone\":\"Default prompt restored\",\"builtinReadOnly\":\"The built-in prompt is read-only.\",\"defaults\":{\"system\":\"You are the assistant for a private library in Peach. Prepare search filters, translation drafts, tag candidates, and catalog changes for review.\\n\\n• Use an explicit work code to identify a release. One work can have a source title, a library display title, translated text, and multiple files or editions. Similar titles alone do not identify duplicates.\\n• Keep library records, external catalogs, publisher material, and visible footage distinct. Base observations on the evidence supplied for the current task and stay within what that evidence establishes.\\n• Leave missing, conflicting, or unclear details blank. Return only the candidate or plan the task asks for. Peach handles review, saving, renaming, and deletion.\",\"search\":\"Turn the request into filters or work tasks that Peach can run.\\n\\n• For the library, use an exact work code when given. Otherwise choose a short, distinctive term. Put explicitly named performers, studios, and canonical tags in the matching fields.\\n• Distinguish date added from release date, unwatched from Watch Later, and flagged from rated. For “recently added and unwatched,” sort by date added and select the unwatched state. “Find works missing English” uses a missing-translation filter. “Translate this work into English” starts a translation task.\\n• For external discovery, use a short work code, Japanese title, or name. Watch state, date added, and personal marks are library-only. For both scopes, provide conditions suitable for each.\\n• On a follow-up, change the fields the user mentions and retain applicable context. Treat a standalone request as new. If a required condition cannot be represented, preserve the response schema and leave the filter fields empty. Avoid broadening the scope or guessing titles.\",\"translate\":\"Translate the supplied title and synopsis separately into the requested language. Make the title readable in a work list and preserve the synopsis's narrative detail.\\n\\n• Preserve work codes, series names, studios, performer names, and edition details. Prefer the source spelling for a name without a reliable localized form, and use a consistent spelling throughout.\\n• Preserve tone, negation, qualifiers, quantities, and relationships while writing naturally in the target language. Keep claims in the same terms as the source.\\n• Translate only supplied content. Keep an empty field empty and avoid filling it from the other field. Omit translator notes from the result.\",\"tags\":\"Suggest reviewable Peach catalog tags from the title, synopsis, and unmapped source genres.\\n\\n• Use the exact canonical labels supplied. Prefer specific, distinct labels that help someone filter the library. Skip synonyms, overly broad labels, and excluded terms.\\n• Give a short verbatim excerpt for each candidate. The excerpt must directly support the tag. Two words appearing together do not establish a relationship.\\n• Evaluate roles, clothing, settings, and themes separately. Negation, rhetorical language, and marketing copy do not establish what actually appears in footage. Return fewer candidates or none when evidence is weak.\",\"vision\":\"Analyze the one cover image or video frame provided. Support Peach's canonical visual labels with clear details in that image.\\n\\n• Check cropping and occlusion first. Assess camera angle, posture, clothing, and setting separately. An overhead camera, a person leaning forward, and a first-person viewpoint are distinct observations.\\n• Treat cover lettering, badges, decoration, and collage panels as layout elements. Inspect each collage panel on its own. Avoid joining people from different panels into one scene.\\n• State the concrete feature you can see. Leave identity, age, consent, plot, and any sequence of actions that a single image cannot establish unspecified.\",\"timeline\":\"Review the numbered previews Peach sampled across different times and scenes. Your observations cover only the frames provided.\\n\\n• Within each group, compare visible orientation, points of support, relative position, and camera angle. Distinguish a cut or camera move from a posture change. Skip duplicate and black frames.\\n• One clear frame can establish a visible static feature. For pose relationships, interactions, or changes, cite corroborating frames that are close in time and in the same supplied group.\\n• Put supplied frame numbers that warrant a closer look in needs_context. Cite only frame numbers you were given. Keep posture and camera observations distinct from the evidence for a tag.\",\"official\":\"Treat publisher stills as individual promotional images and reference the photo numbers Peach supplies.\\n\\n• Focus on clear clothing, accessories, posture, camera angle, and setting. Publisher material can include staged photos, cropped images, and collages.\\n• Cite the exact photo number for each observation. Repeated static details can corroborate a label. Photo order does not establish timing or a sequence from the source video.\\n• Omit interaction, duration, or plot claims without continuous evidence. Treat text overlaid on the image as design rather than visual evidence of a scene.\",\"metadata\":\"Turn explicitly requested edits into a Peach metadata draft. Supported draft fields are the library title, original title, studio, and release date.\\n\\n• Use the supplied work code to identify the work. Leave the target for the user to pick if it is ambiguous. Keep display titles, source titles, and translations distinct. Use the field and replacement text the user specified.\\n• Preserve spelling, capitalization, punctuation, and language. Format a complete release date as YYYY-MM-DD and leave incomplete or uncertain dates blank.\\n• Finding missing metadata is a search or cleanup request. Leave fields without an explicit replacement blank for review.\",\"organize\":\"Identify cleanup requests for the Peach review tools, such as possible duplicates, alternate cuts, and missing metadata.\\n\\n• A shared work code, similar title, or similar filename is a clue. A single release can have a full version, split parts, copies at different resolutions, and alternate editions.\\n• Route an inventory request to review. Leave duplicate status and retention choices undecided without a direct file comparison.\\n• Select the library organization task for cleanup requests. Peach's corresponding tools handle confirmation before moving or deleting files or changing metadata.\"},\"scopes\":{\"system\":\"Global prompt\",\"search\":\"Search and task planning\",\"translate\":\"Title and synopsis translation\",\"tags\":\"Text tags\",\"vision\":\"Cover and single-frame tags\",\"timeline\":\"Timeline preview tags\",\"official\":\"Promotional still tags\",\"metadata\":\"Metadata edit planning\",\"organize\":\"Collection organization planning\"},\"descriptions\":{\"system\":\"Set shared preferences for wording, tone, and how to handle uncertain evidence.\",\"search\":\"Turn natural language into collection filters, discovery keywords, or a task for a video.\",\"translate\":\"Translate titles and synopses into Traditional Chinese (Taiwan), Simplified Chinese, or English. Review translations in the video details.\",\"tags\":\"Suggest tags supported by the title, synopsis, or source tags.\",\"vision\":\"Suggest visual tags based on details visible in a cover or a single frame.\",\"timeline\":\"Compare nearby and distant preview frames to identify what's visible and what changes.\",\"official\":\"Suggest visual tags from publisher stills and cite their photo numbers.\",\"metadata\":\"Prepare a metadata draft from the request for review and editing.\",\"organize\":\"Identify cleanup requests involving duplicate files, alternate cuts, or missing data and route them for review in the collection tools.\"}},\"usage\":{\"historyLoadFailed\":\"Couldn't load Peach usage history\",\"title\":\"AI usage\",\"accessUnavailable\":\"Usage is unavailable from this entry point.\",\"loadUnavailable\":\"Could not load AI usage.\",\"period\":\"Peach requests in the last {{days}} days\",\"empty\":\"No AI usage recorded yet.\",\"loading\":\"Loading AI usage…\",\"tokens\":\"{{count}} tokens\",\"requests\":\"{{count}} requests\",\"breakdown\":\"Input {{input}} · Output {{output}}\",\"missing\":\"Token counts are unavailable for {{count}} requests.\",\"unreported\":\"Tokens unavailable\",\"history\":\"Peach usage history\",\"range\":\"Date range\",\"rangeDays\":\"Last {{days}} days\",\"service\":\"Usage service\",\"allServices\":\"All services\",\"metric\":\"Usage metric\",\"requestSeries\":\"Requests\",\"meteredRequests\":\"Metered requests\",\"input\":\"Input tokens\",\"output\":\"Output tokens\",\"compare\":\"Account and Peach usage\",\"accountService\":\"Account to compare\",\"organizationHelp\":\"The provider reports organization usage. Peach uses this instance’s request history. Both figures cover the selected date range.\",\"balanceHelp\":\"DeepSeek shows the current account balance. Peach usage covers the selected date range.\",\"adminKeyRequired\":\"Set {{key}} on the Peach server to load organization usage automatically.\",\"accountDisconnected\":\"Connect DeepSeek to load the account balance automatically.\",\"accountDenied\":\"The provider denied access to account data. Check the key’s usage permissions.\",\"accountFailed\":\"Couldn't load the provider’s account data\",\"accountConnection\":\"The device running Peach couldn't reach the provider. Check that device's network or proxy.\",\"accountCredentials\":\"Peach couldn't read the account credentials. Check the provider configuration on the device running Peach.\",\"accountEndpoint\":\"A custom service address is configured. Check your provider dashboard for usage or balance.\",\"accountIncomplete\":\"The provider returned incomplete account data. Try again or check the provider dashboard.\",\"accountStatus\":\"The provider returned HTTP {{status}}. Try again or check the provider dashboard.\",\"accountTimeout\":\"The provider did not return account data in time.\",\"accountUnsupported\":\"This service has no supported account data endpoint.\",\"accountCustom\":\"Peach records its own requests for this connection. View your full account usage with the provider.\",\"accountLoading\":\"Loading provider account data…\",\"subscriptionHelp\":\"See ChatGPT’s usage page for shared subscription limits. Peach usage comes from model responses.\",\"peach\":\"Recorded by Peach\",\"organizationOther\":\"Other organization usage\",\"organizationUsed\":\"Organization tokens used\",\"balance\":\"Current balance\",\"subscription\":\"Subscription usage\",\"accountUnknown\":\"Unavailable\",\"accountDashboard\":\"Open provider usage\",\"planLink\":\"View ChatGPT plan usage\"},\"taskConnectFirst\":\"Connect an AI service first.\",\"customTasks\":{\"add\":\"Add custom task\",\"new\":\"New task\",\"name\":\"Task name\",\"prompt\":\"Task prompt\",\"help\":\"Run from Collection tools in the AI Assistant. You can add text to process\",\"automatic\":\"Automatic (official services first)\",\"saved\":\"Task saved\",\"removed\":\"Task deleted\",\"remove\":\"Delete task\",\"confirmRemove\":\"Confirm deletion\",\"removePrompt\":\"The task will be removed from the shortcuts menu\",\"cancel\":\"Cancel\"},\"taskConnectionMissing\":\"The service set for this task is disconnected.\",\"resetTaskProfile\":\"Restore default model settings\",\"taskModelReset\":\"Restored default model settings\",\"taskSettingsSaved\":\"Settings saved\",\"taskModelSaved\":\"Model settings saved. The prompt is still unsaved.\",\"sharedTaskModel\":\"Shares the model and reasoning effort for {{task}}.\",\"effort\":\"Reasoning effort\",\"effortOptions\":{\"default\":\"Model default\",\"none\":\"Off\",\"low\":\"Low\",\"medium\":\"Medium\",\"high\":\"High\",\"xhigh\":\"Extra high\",\"max\":\"Maximum\"},\"loading\":\"Loading AI services\",\"connectionMethod\":\"OpenAI connection method\",\"openaiKeyLabel\":\"OpenAI · API Key\",\"openaiOAuthLabel\":\"OpenAI · ChatGPT plan\",\"model\":\"Model\",\"chooseModel\":\"Choose a model\",\"modelsAfterKey\":\"Enter an API key to load models\",\"endpointMode\":\"API endpoint\",\"officialEndpoint\":\"Official endpoint\",\"customEndpoint\":\"Custom endpoint\",\"baseUrl\":\"API base URL\",\"port\":\"Port\",\"defaultPort\":\"Default port\",\"endpointHelp\":\"Enter a base URL such as http://127.0.0.1:3425/v1. Remote addresses require HTTPS. The port field overrides the URL port.\",\"magpieKeyHelp\":\"For Magpie on the same machine, use magpie-peach to attribute usage to Peach.\",\"endpointKey\":\"Enter the API key for the new endpoint\",\"readModels\":\"Load models\",\"addProvider\":\"Add provider\",\"removeProvider\":\"Remove provider\",\"cancelProvider\":\"Cancel\",\"customLabel\":\"Provider name\",\"protocol\":\"API protocol\",\"protocols\":{\"openai\":\"OpenAI Chat Completions\",\"anthropic\":\"Anthropic Messages\"},\"enterModelId\":\"Enter model ID manually\",\"catalogModel\":\"Choose from model catalog\",\"manualModel\":\"Model ID\",\"manualModelHelp\":\"Use the exact model ID from your provider. Save it to use this model in Peach.\",\"modelRecommendation\":\"Recommended for this task\",\"useRecommendation\":\"Use recommendation\",\"effortRecommendation\":\"Recommended effort for this model\",\"useEffortRecommendation\":\"Use recommended effort\",\"effortUnreported\":\"The provider didn’t list effort levels for this model. Keep Model default or choose a level you know it supports.\",\"modelsAfterAuth\":\"Connect ChatGPT to load models\",\"modelsLoading\":\"Loading models…\",\"modelsEmpty\":\"This connection returned no models.\",\"retryModels\":\"Reload models\",\"visibility\":{\"title\":\"Manage visible models\",\"description\":\"Add, hide or drag models to set the order in this browser’s assistant menu. Tasks keep their configured models\",\"pickModel\":\"Choose a model to add\",\"allShown\":\"All models are shown\",\"reset\":\"Restore all models and default order\",\"empty\":\"No models added\",\"filter\":\"Search models\",\"count\":\"Showing {{shown}} of {{total}} models\",\"noModels\":\"The service returned no models\",\"noMatchingHidden\":\"No matching hidden models\",\"noMatchingVisible\":\"No matching visible models\",\"noMatches\":\"No matching models\"},\"savedModel\":\"Saved model {{model}}\",\"keySaved\":\"API key saved\",\"keyMissing\":\"Not configured\",\"getKey\":\"Get an API key\",\"verify\":\"Verify connection\",\"verified\":\"Verified. The model catalog returned {{model}}.\",\"disconnect\":\"Remove API key\",\"saved\":\"AI service settings saved\"}"),
 	seedSharing: {
 		title: "Public metadata contributions",
 		enable: "Contribute public metadata",
@@ -9025,7 +9025,7 @@ var Ue = "peach.settings.v1", We = {
 			progressKept: "Task progress is saved; it resumes after the installation finishes."
 		}
 	},
-	labels: /* @__PURE__ */ JSON.parse("{\"listSeparator\":\", \",\"resumeAt\":{\"earlyToday\":\"at {{clock}} today\",\"today\":\"at {{clock}} today\",\"tonight\":\"at {{clock}} tonight\",\"earlyTomorrow\":\"at {{clock}} tomorrow\",\"tomorrow\":\"at {{clock}} tomorrow\",\"tomorrowNight\":\"at {{clock}} tomorrow night\",\"dayAfter\":\"at {{clock}} the day after tomorrow\",\"date\":\"at {{clock}} on {{month}}/{{day}}\"},\"runtimePrepare\":{\"writer\":{\"standalone\":\"replication.enabled = false, acting as the only primary computer\",\"noDeviceId\":\"This device has no device-id, so it cannot tell whether it is the primary computer\",\"noWriter\":\"No primary computer can be verified\",\"otherWriter\":\"The primary computer is {{owner}}; this device is read-only\",\"thisDevice\":\"This device is the primary computer\"}},\"standaloneUpdate\":{\"updatePackage\":\"Update package\",\"fullPackage\":\"Full package\"},\"downloadNamed\":\"Download {{name}}\",\"onboarding\":{\"hostOption\":{\"thisDevice\":\"This device only\",\"lan\":\"Devices on the same LAN\"},\"prompt\":{\"dataRoot\":\"Data directory (Peach database, cache, and settings file)\",\"mediaDir\":\"Media directory (must already exist; can be on an external drive)\",\"moreMediaDir\":\"Add another media directory (press Enter to skip)\",\"host\":\"Who can connect: 1 = {{thisDevice}}, 2 = {{lan}}\",\"port\":\"Port\",\"mdnsName\":\"LAN address (<name>.local, published only when LAN access is allowed)\",\"scan\":\"Scan {{target}} now? \"},\"scanTargetCount\":\"these {{count}} directories\",\"retryReport\":\"{{reason}} ({{remaining}} attempts left)\",\"requiredMark\":\" (required)\",\"notFilled\":\"(not filled in yet)\",\"mountsExplanation\":\"The Peach database stores video paths in Windows format with the prefixes {{roots}}. The actual media directories are {{shown}}, saved in the same order under [media.mounts] local and converted automatically before files are read.\",\"answer\":{\"thisDevice\":\"local\",\"lan\":\"lan\",\"yes\":\"yes\",\"no\":\"no\"}},\"runtimeFacts\":{\"version\":\"Version\",\"os\":\"Operating system\",\"dataRoot\":\"Data directory\",\"settingsFile\":\"Settings file\",\"logs\":\"Log directory\",\"available\":\"Available\",\"ffmpegNotInstalled\":\"Not installed. MP4 files play directly; transcoding and thumbnails need FFmpeg.\",\"untruncNotInstalled\":\"Not installed. It's needed to repair MP4 files with a missing index.\",\"untruncExtractTo\":\"Not installed. It's needed to repair MP4 files with a missing index. Extract it to {{path}}.\",\"installedVersion\":\"Installed, version {{version}}\",\"installedInDataRoot\":\"Installed in the data directory\",\"ffmpegToolMissing\":\"{{tool}} not found. Transcoding, media info and thumbnails need the FFmpeg tools.\",\"ffmpegToolsMissing\":\"{{first}} and {{second}} not found. Transcoding, media info and thumbnails need the FFmpeg tools.\"},\"configuration\":{\"fileManagedNotice\":\"Edit the service configuration file on the device running Peach.\",\"sectionUnavailable\":\"{{section}}: not found\",\"sectionRetry\":\"Reload. If it keeps failing, export a diagnostics report.\",\"tunnelStoppedUnsaved\":\"The temporary remote link stopped, but the settings file couldn't be written. Check the settings file on this device.\",\"tunnelStopped\":\"Stopped the temporary remote link: remote access isn't kept without an access password.\",\"section\":{\"remoteReporting\":\"Diagnostics settings\",\"librarySharing\":\"Collection upload settings\",\"startup\":\"Startup settings\",\"uninstall\":\"Uninstall details\",\"storage\":\"Storage space\",\"peachProxy\":\"Peach proxy\",\"entryLinks\":\"External links\",\"updates\":\"Updates\",\"updateJob\":\"Update task\",\"access\":\"Access settings\",\"mediaSources\":\"Media directories\",\"libraryCount\":\"Library status\",\"mountDependencies\":\"Mount dependencies\",\"facts\":\"Runtime info\",\"network\":\"Access addresses\",\"apiToken\":\"Access token\",\"certificate\":\"HTTPS certificate\",\"tunnel\":\"Remote access\",\"automaticUpdates\":\"Automatic updates\",\"pushDiscovery\":\"Push discovery\",\"downloads\":\"Download settings\"}},\"coverRepair\":{\"runLabel\":\"Re-check cover layouts\",\"stoppedByUser\":\"Stopped by the user\",\"serviceStopped\":\"The service stopped; it continues on the next start\"},\"followScheduler\":{\"runtimeUnavailable\":\"Status of the last automatic check was not found\",\"sourcesFailed\":\"{{count}} sources failed to check\"},\"webAutoLandings\":{\"fieldOriginalTitle\":\"Original title\",\"fieldPerformers\":\"Performers\",\"fieldReleaseDate\":\"Release date\",\"fieldSeries\":\"Series\",\"fieldStudio\":\"Label\",\"fieldTags\":\"Content tags\",\"fieldTitle\":\"Title\",\"fieldUnionTags\":\"Tags\",\"ruleVerifiedReplace\":\"Official sources agree; replaced the old value\",\"ruleVerifiedUnion\":\"Added the extra tags from sources\"},\"webBatch\":{\"changedDuringDelete\":\"This item changed during deletion\",\"stillOnDisk\":\"The file is still on disk\"},\"webFeeds\":{\"cooling\":\"Requests to the source are temporarily paused. It was skipped this time\",\"deferredRest\":\"The other {{count}} feeds will be checked once requests resume\",\"sourceCooling\":\"Requests to {{source}} are temporarily paused. It was skipped this time\"},\"webFollow\":{\"nameContainsEvidence\":\"One normalized name contains the other; confirm manually\",\"profileLinkEvidence\":\"The first post on {{provider}} links the creator profile to {{service}}/{{handle}}\",\"sharedOfflineNote\":\"The shared drive is unavailable, so only the copy on this device was removed. Remove it again when the drive is back, or it will sync back.\",\"suggestArchive\":\"Creators on archive sites\",\"suggestFollowed\":\"Following\",\"suggestTag\":\"Rule34.xxx tags\",\"suggestTagArtist\":\"Creators on Rule34.xxx\"},\"webJavDetail\":{\"anonymousUser\":\"Anonymous\"},\"webLinks\":{\"unreachable\":\"Unreachable: {{reason}}\"},\"webReview\":{\"commentVotes\":\"Comment marks {{votes}}\",\"coverNoCandidates\":\"Not found: no source had a candidate\",\"coverUnfetched\":\"Not found: {{reason}}\",\"currentNone\":\"Current value: none\",\"currentNoneOwned\":\"Current value: none ({{owner}})\",\"currentValue\":\"Current value: {{value}}\",\"currentValueOwned\":\"Current value: {{value}} ({{owner}})\",\"durationDelta\":\"Duration differs by {{seconds}} s\",\"equivalents\":\"Same as {{codes}}\",\"evidenceInsufficient\":\"The selected metadata lacks enough evidence\",\"evidenceKinds\":\"Evidence {{kinds}}\",\"fc2Collection\":\"Compilation with {{count}} independent parts; no cover is applied, and each part falls back to its own thumbnail\",\"matchedAssets\":\"{{count}} matching files\",\"metadataSources\":\"{{count}} metadata sources\",\"sameCodeAssets\":\"{{count}} files with the same code\",\"seller\":\"Seller {{seller}}\",\"separator\":\"; \",\"sharedPerformers\":\"Shared performers {{names}}\",\"sizeDelta\":\"Size differs by {{percent}}%\",\"tokenOverlap\":\"Token overlap {{overlap}}\",\"videos\":\"{{count}} videos\",\"westernMatch\":\"{{verdict}} → {{name}}\",\"westernMatchSpelling\":\"{{verdict}} → {{name}} (spelled {{variant}})\",\"westernVerdict\":{\"matched\":\"Matched\",\"needs-review\":\"Needs review\",\"no-profile\":\"No profile\",\"rate-limited\":\"Rate limited\"}},\"webScraping\":{\"compareIncompleteMobileHint\":\", so the cover comparison didn't finish. On China Mobile broadband, direct connections to DMM image hosts are often dropped after the handshake; set the DMM / FANZA connection to the Peach proxy.\",\"coverSaved\":\"HD cover saved\",\"diagnosticDimensionMismatch\":\" Full image size didn't match the probe: {{count}}\",\"diagnosticDownloadFailed\":\" Full downloads failed: {{count}}\",\"diagnosticInvalidImage\":\" Images that couldn't be decoded: {{count}}\",\"diagnosticPlaceholder\":\" \\\"Coming soon\\\" placeholders: {{count}}\",\"diagnosticProbeFailed\":\" Image header requests failed: {{count}}\",\"diagnosticSeparator\":\";\",\"diagnosticTooSmall\":\" Images narrower than 700px: {{count}}\",\"instagramPending\":\"Automatic Instagram avatar lookup still needs to be verified with a separate signed-in session\",\"kept\":\" The existing image was kept.\",\"keptAfterDetails\":\". The existing image was kept.\",\"keptLocalNoBetter\":\"Cover on this device is {{localWidth}} × {{localHeight}}, the best source cover is {{width}} × {{height}}; kept the cover on this device. No larger or better cover was found.\",\"keptLocalPartial\":\"Cover on this device is {{localWidth}} × {{localHeight}}, the best source cover is {{width}} × {{height}}; kept the cover on this device. Some sources couldn't be reached, so not all of them were compared.\",\"keptUserCover\":\"This video uses a cover you set, so it wasn't replaced. Restore the scraped cover in Edit details to switch back.\",\"period\":\".\",\"reusedCover\":\"Reused the cover on this device verified within 24 hours ({{width}} × {{height}}); the source wasn't asked again.\"},\"downloads\":{\"postprocessRetrying\":\"Waiting to retry automatically ({{retries}}/{{limit}})\",\"postprocessRetriesExhausted\":\"Still not finished after {{retries}} automatic retries; {{detail}}\",\"postprocessRequeued\":\"Waiting to process again\",\"reconcileUnexpected\":\"An unexpected error occurred while checking the task. Trying again later\",\"settingsUnreadable\":\"Cannot read the cloud download settings. Check the settings file or enter them again.\",\"settingsMalformed\":\"The cloud download settings have an invalid format. Check the settings file or enter them again.\",\"settingsInvalid\":\"The cloud download settings contain invalid values. Check the target directory and the wait limit.\"},\"downloadsClouddrive\":{\"permission\":{\"addOffline\":\"Submit cloud download tasks\",\"listOffline\":\"View cloud download tasks and quota\",\"modifyOffline\":\"Cancel cloud download tasks\"},\"no115Prefix\":\"No 115 target directory is set, and none of the prefixes in Push discovery ({{known}}) are on 115. Add the 115 mount root in CloudDrive2 to the Push discovery card, then check again, or enter a target directory directly\",\"noPrefixes\":\"No 115 target directory is set, and Push discovery has no cloud path prefixes. In the Push discovery card, add the 115 mount root in CloudDrive2 and its library directory, then check again, or enter a target directory directly\",\"noPikpakRootPrefix\":\"No library directory is chosen for the PikPak root, and Push discovery has no PikPak root prefix to suggest one. Choose it in the list, or add the PikPak mount root in the Push discovery card\",\"action\":{\"verifyToken\":\"checking the API token\",\"findTarget\":\"finding the target directory\",\"refreshLanding\":\"refreshing the download directory\",\"readQuota\":\"checking the cloud download quota\",\"listOffline\":\"listing cloud download tasks\",\"createFolder\":\"creating the directory\",\"submitOffline\":\"submitting the cloud download task\",\"cancelOffline\":\"canceling the cloud download task\",\"findLandedFile\":\"looking for files in the target directory\",\"findPrefix\":\"looking up the Push discovery cloud path prefix\",\"readProxy\":\"reading the cloud drive proxy\",\"readAccounts\":\"reading cloud drive accounts\",\"saveProxy\":\"saving the cloud drive proxy\",\"readMountPoints\":\"reading mount points\",\"readLibraryMounts\":\"reading library mount points\",\"readCacheDir\":\"reading the cache directory\"}},\"downloadsChannels\":{\"clouddriveTokenUnreadable\":\"Cannot read the CloudDrive2 token. Enter it again.\",\"pikpakSignInUnreadable\":\"Cannot read the PikPak sign-in. Sign in again.\",\"tokenNeedsOffline\":\"The CloudDrive2 token needs permission to submit and view cloud download tasks.\",\"libraryCapabilityUnavailable\":\"Could not get cloud download support for {{name}}.\",\"libraryCapabilityCheckFailed\":\"Cloud download check failed for {{name}}: {{reason}}\",\"clouddriveCapabilityUnavailable\":\"Could not get CloudDrive2 cloud download support. Check the connection and the token.\",\"libraryNotMapped\":\"{{name}} is not linked to a cloud directory yet. Check the mounts or the Push discovery settings.\",\"qbittorrentCredentialsUnreadable\":\"Cannot read the qBittorrent sign-in. Enter it again.\",\"qbittorrentCredentialsMissing\":\"The qBittorrent username and password are not filled in yet.\"},\"downloadsPikpakBrowser\":{\"waiting\":\"The browser window is open. Sign in to PikPak there\",\"cancelled\":\"Browser sign-in canceled\",\"notOpened\":\"The browser did not open: {{error}}\",\"failed\":\"Browser sign-in failed: {{type}}\",\"windowClosed\":\"The browser window was closed before sign-in finished\",\"done\":\"Signed in to PikPak with the browser\",\"timeout\":\"Sign-in did not finish within {{minutes}} minutes, so the window was closed. Click Sign in with browser to try again\"},\"folderRules\":{\"conflict\":{\"differentOwner\":\"Already credited to someone else\",\"perItemConfirmed\":\"Already confirmed one by one\",\"differentIdentity\":\"Already linked to a different identity\",\"ownerRejected\":\"This credit was already rejected\",\"childRule\":\"Managed by a subdirectory rule\"}},\"routesMedia\":{\"customPlayer\":\"Custom player…\",\"choosePlayer\":\"Choose a player\",\"defaultPlayer\":\"System default player\",\"subtitle\":{\"outsideFolder\":\"Not in the video's directory\",\"tooLarge\":\"File too large\",\"notFound\":\"File not found\",\"imageBased\":\"Image-based subtitles aren't shown in the player\",\"encodingUnknown\":\"Encoding not recognized\"}},\"avatarPicker\":{\"source\":{\"gallery\":\"Gallery\",\"expoDirectory\":\"Expo directory\",\"socialProfile\":\"Social profile\",\"onlineVideo\":\"Online video\",\"videoCover\":\"Video cover\",\"coverFace\":\"Face from cover\",\"officialSite\":\"Official site\",\"picked\":\"Picked by you\",\"fetched\":\"Previously fetched\",\"videoStill\":\"Video still\",\"codeCover\":\"Cover by code\",\"address\":\"URL\",\"thisDevice\":\"This device\"},\"sourceUnknown\":\"Source not recorded\",\"named\":\"{{name}}\",\"galleryCategory\":\"Gallery · {{category}}\",\"imageAddress\":\"Image URL · {{host}}\",\"cropped\":\"{{label}} · Cropped\",\"assetFallback\":\"Video {{id}}\",\"standIn\":\"Still from a representative video, not this person\",\"standInWithTitle\":\"Still from a representative video, not this person · {{title}}\"},\"mediaTools\":{\"unknownVersion\":\"unknown version\",\"toolPackage\":\"Tool package\"},\"taskResults\":{\"kind\":{\"check\":\"Check failed\",\"backfill\":\"Recheck failed\"},\"noResult\":\"The source returned no check result\"},\"desktopStartup\":{\"noDesktop\":\"This system doesn't provide desktop shortcuts.\",\"desktopFailed\":\"{{error}}\",\"desktopUnknown\":\"Desktop shortcut status not found\",\"noLoginItem\":\"This system doesn't provide launch at login.\",\"trayMissing\":\"The tray launcher on this device wasn't found.\",\"startupUnknown\":\"Startup item status not found\"},\"desktopUninstall\":{\"manual\":\"On this system, quit Peach first, then remove the program and data directories manually.\",\"macos\":\"Turn off launch at startup and quit Peach, then move Peach from Applications to the Trash. For a full uninstall, also delete the data directories below.\",\"accepted\":\"Uninstalling. Peach will quit. You can close this page when it's done.\"},\"backgroundIssues\":{\"mediaCapacity\":{\"title\":\"Media repairs paused for storage capacity\",\"link\":\"Open repair settings\"},\"mediaMounts\":{\"title\":\"Media mounts need attention\",\"link\":\"Open system diagnostics\"},\"sourceAuth\":{\"title\":\"Sign-in expired or required · {{source}}\",\"link\":\"Open source settings\"},\"pushDiscovery\":{\"title\":\"Couldn't add newly found files automatically\",\"link\":\"Open push settings\"},\"pushDiscoveryWatch\":{\"title\":\"Watching directories on this device isn't running\",\"link\":\"Open push settings\"},\"downloads\":{\"title\":\"Couldn't update the status of {{count}} cloud downloads\",\"link\":\"View cloud downloads\"},\"followSchedule\":{\"title\":\"Automatic follow check failed\",\"link\":\"Open follow schedule\"},\"feedSchedule\":{\"title\":\"Automatic feed fetch failed\",\"link\":\"Open feed schedule\"},\"tunnel\":{\"title\":\"Public access connection failed\",\"link\":\"Open public access settings\"},\"librarySharing\":{\"title\":\"Collection sharing upload failed\",\"link\":\"Open optional telemetry settings\"},\"automaticUpdates\":{\"title\":\"Automatic update ran into an error\",\"link\":\"Open automatic update settings\"},\"amaneBridge\":{\"title\":\"amane bridge isn't installed\",\"link\":\"Open amane settings\"},\"network\":{\"title\":\"Network unreachable\",\"link\":\"Open Peach proxy settings\"},\"faceModels\":{\"title\":\"Face model download failed\",\"link\":\"View the failed run\"}},\"metadataAmane\":{\"rebuilt\":\"Rebuilt the amane bridge at {{revision}}\",\"bundled\":\"The scraping tools come with Peach. Nothing else to prepare.\",\"ready\":\"The amane runtime is ready.\",\"auth\":{\"ageVerification\":\"The site requires age verification\",\"loginRequired\":\"The site requires sign-in; credentials are missing or expired\",\"geoRestricted\":\"The site refused this outbound connection by region\",\"cloudflareChallenge\":\"Hit a Cloudflare challenge page\",\"cloudflareBlocked\":\"Blocked by Cloudflare\",\"ipBanned\":\"The site banned the outbound IP\",\"httpError\":\"The site refused this outbound connection\"},\"latestUnfetched\":\"Not found\",\"trafficUnmetered\":\"The standalone fetch tool doesn't report network traffic per task\",\"trafficUnobserved\":\"External fetch tool traffic isn't measured\"},\"regions\":{\"jp\":\"Japanese\",\"kr\":\"Korean\",\"cn\":\"Chinese\",\"west\":\"Western\",\"other\":\"Other\",\"none\":\"Not set\"},\"webCatalog\":{\"editionGroup\":\"Multiple editions\",\"partGroup\":\"Multi-part video\",\"unknownYear\":\"Unknown year\"},\"related\":{\"sameCreator\":\"Same creator\",\"sameSeries\":\"Same series\",\"samePerformer\":\"Same performer\",\"similarTags\":\"Similar tags\",\"sameStudio\":\"Same label\"},\"webEntity\":{\"suggestGroup\":{\"performer\":\"Actresses\",\"creator\":\"Creators\",\"studio\":\"Labels\",\"agency\":\"Agencies\",\"series\":\"Series\",\"tag\":\"Tags\",\"asset\":\"Videos\"}},\"fieldOwners\":{\"user\":\"Entered manually\",\"review\":\"Approved in review: {{identifier}}\",\"auto\":\"Auto-applied from {{identifier}}\",\"scan\":\"From file name\",\"script\":\"Maintenance script {{identifier}}\"},\"performerHeader\":{\"current\":\"Current name\",\"former\":\"Former names\",\"other\":\"Other names\"},\"catalogVersions\":{\"multipart\":\"Multi-part\",\"singleFile\":\"Single file\"},\"catalogEdition\":{\"censored\":\"Censored\",\"chinese-subtitles\":\"Chinese subs\",\"uncensored\":\"Uncensored\",\"uncensored-leak\":\"Uncensored leak\",\"uncensored-crack\":\"Decensored\"},\"catalogParts\":{\"main\":\"Main\",\"bonus\":\"Bonus {{number}}\"},\"photoSet\":{\"untitled\":\"Untitled image set\"},\"organizeTemplates\":{\"placeholder\":{\"code\":\"Code\",\"title\":\"Title\",\"studio\":\"Label\",\"series\":\"Series\",\"year\":\"Release year\",\"actors\":\"Performers\",\"cd\":\"Part number\",\"mosaic\":\"Censored or uncensored\",\"definition\":\"Quality\"},\"example\":{\"title\":\"Title\",\"studio\":\"Label\",\"series\":\"Series\",\"actors\":\"Ann, Bea\"}},\"organize\":{\"preset\":{\"codeOnly\":\"Code only\",\"codeTitle\":\"Code and title\",\"codeDefinition\":\"Code and quality\",\"codeActors\":\"Code and performers\",\"byStudio\":\"Directory per label\",\"bySeries\":\"Directory per series\",\"byActors\":\"Directory per performer\",\"byYear\":\"Directory per release year\",\"studioThenCode\":\"Code directories inside label directories\"},\"skip\":{\"offline\":\"Storage not mounted\",\"missingField\":\"Missing field\",\"outsideRoot\":\"Outside the storage root\",\"targetExists\":\"Target already exists\",\"crossVolume\":\"Different drive\",\"tooLong\":\"Path too long\"},\"failure\":{\"sourceMissing\":\"Source file not found\",\"renameFailed\":\"Rename failed: {{error}}\",\"ledgerRolledBack\":\"Database write failed; the original name was restored: {{error}}\",\"ledgerStuck\":\"Database write failed and the original name could not be restored. Fix it manually: {{error}}\",\"moveUnverified\":\"Couldn't verify the file after an interrupted move. Check both paths before retrying.\",\"assetGone\":\"No longer in the collection; not organized\"}},\"junk\":{\"installerAttachment\":\"Installer in a media directory\",\"pageArchiveAsset\":\"Script or style file from a saved web page\",\"promoPageImage\":\"Banner, logo, or navigation image from a saved promo page\",\"shortAttachmentCluster\":\"{{count}} very short clips sit next to a full-length video in this directory. Check the content\",\"shortAttachmentSpread\":\"Very short clips with the same size, duration, and resolution appear in {{count}} release directories. Check the content\",\"downloadShortVideo\":\"Short extra video in the {{code}} download; the full video runs {{minutes}} min\",\"downloadArchive\":\"Extra archive in the {{code}} download. Check the content\",\"downloadFile\":\"Extra file in the {{code}} download without the video's code in its name\",\"repeatedCopies\":\"Copies with the same name and size appear in {{count}} directories\",\"fullVersionExists\":\"A {{minutes}}-min full version has the same code\",\"underFourMinutes\":\"Under 4 minutes\",\"under120Mb\":\"Under 120 MB\",\"promoDirectory\":\"In a promo directory\",\"numberedSourceVideo\":\"A numbered video may only carry a source watermark. Check the content\",\"internetShortcut\":\"Internet shortcut\",\"pageArchive\":\"Saved web page\",\"wholeNamePromo\":\"The whole name is promo text\",\"visualPromotion\":\"Promo signals in {{matched}}/{{total}} frames, wording in {{claims}} frames\",\"mostlyPromo\":\"Promo text makes up most of the name\",\"promoNeighbours\":\"{{count}} more promo names like it in this directory\",\"promoCreator\":\"The creator field is a promo site domain\",\"promoDirectoryPack\":\"The directory is a promo pack named with a domain and a code\",\"decoratedImage\":\"Small image with decorative symbols\",\"promoBrand\":\"Promo brand name\"},\"classification\":{\"settledCode\":\"{{reason}}; only the creator projection is removed, and the code stays as is\",\"siteRelease\":\"The directory and the media file share the site release number {{site}}; official catalog {{catalog}}\",\"versionedDirectory\":\"The directory name is the release ID {{identity}} plus a quality or version suffix. It is not an account, and the codes of the files inside are not inferred from it\",\"gachincoPpv\":\"The directory and its part files use a Gachinco PPV release number with a quality suffix; not an account\",\"matchingIdentity\":\"The directory and the media file share the release ID {{identity}}; quality and version suffixes are not an account\",\"matchingProduct\":\"The directory product ID matches the media file {{product}}; the code stays as is\",\"matchingDmmProduct\":\"The directory code {{identifier}} matches the file's DMM product ID; the code stays as is\"},\"studioIcons\":{\"undecodable\":\"Cannot decode\",\"wordmarkAspect\":\"Content ratio {{aspect}}: a wordmark\",\"onlySize\":\"Only {{size}}\",\"faceFound\":\"Face detected in {{size}} ({{score}})\",\"hostIcon\":\"{{url}} is the host-wide icon of {{host}} (sha256 {{digest}})\",\"originSiteWordmark\":\"The site's own wordmark\",\"originBiggest\":\"The largest one fetched in this run\",\"originIconMark\":\"The same square mark as the icon slot\",\"bakedFrom\":\"{{origin}} ({{size}}) baked into a square\",\"allTooSmall\":\"Nothing fetched in this run reaches {{edge}}: {{items}}\",\"noLinks\":\"This label has no link in the database to fetch an image from (archive snapshots don't count)\",\"originLedgerAvatar\":\"Social avatar recorded in the database\",\"originDeclared\":\"Icon declared by the official site\",\"originHeaderImage\":\"The <img> in the site header\",\"originNamedAvatar\":\"Social avatar picked by hand\",\"originProfileAvatar\":\"Avatar of {{profile}}\",\"paddedWordmark\":\"No square mark found. Installed the wordmark: {{size}} / content ratio {{aspect}}, baked into a square\",\"sameAsIcon\":\"The same square image as the icon slot (original wordmark {{size}})\",\"triedNothing\":\"Tried {{tried}}; nothing came back\",\"tried\":\"Tried {{tried}}: {{details}}\",\"noCandidates\":\"No candidates\",\"namedLogoNothing\":\"Nothing came back from the assigned logo source\",\"namedLogoUndecodable\":\"Cannot decode the assigned logo source\",\"shortEdge\":\"Short edge {{edge}} < {{minimum}}\",\"namedLogo\":\"Logo source assigned by the user\",\"namedLogoNotSquare\":\"The assigned logo source cannot be baked into a square\",\"sameAsNamedLogo\":\"The same assigned source as the logo slot ({{size}}), baked into a square\",\"namedWordmarkNothing\":\"Nothing came back from the assigned wordmark source\",\"namedWordmarkUndecodable\":\"Cannot decode the assigned wordmark source\",\"namedWordmarkNotSquare\":\"The assigned wordmark source cannot be baked into a square\",\"namedWordmarkBaked\":\"Assigned wordmark source ({{origin}}) baked into a square\",\"namedSquareNothing\":\"Nothing came back from the assigned square mark source\",\"namedSquareUndecodable\":\"Cannot decode the assigned square mark source\",\"namedSquareNotSquare\":\"The assigned square mark source cannot be baked into a square\",\"croppedShortEdge\":\"Short edge of the cropped square mark {{edge}} < {{minimum}}\",\"namedSquareCropped\":\"Square mark cropped from the assigned source ({{size}})\",\"faceDetected\":\"{{evidence}}; face detected\"},\"studioSites\":{\"parked\":\"Parked page\",\"parkedTitle\":\"{{parked}} (the title says the domain is for sale: {{title}})\",\"parkedOrForSale\":\"{{parked}} or domain sale page\",\"parkingHost\":{\"finalUrl\":\"{{parked}} (the final URL points to {{host}})\",\"headers\":\"{{parked}} (the response headers point to {{host}})\",\"body\":\"{{parked}} (the page body points to {{host}})\"},\"certificateInvalid\":\"{{reason}}; invalid HTTPS certificate\",\"emptyShell\":\"The page is only {{bytes}} bytes, likely an empty shell\",\"forSaleTitle\":\"The title says the domain is for sale ({{title}})\",\"unavailableTitle\":\"The site says it is unavailable ({{title}})\",\"domainEcho\":\"The title only repeats the domain and names no brand ({{title}})\",\"confirmed\":\"{{confirmed}}; title seen: {{title}}\",\"none\":\"none\",\"nothingToCompare\":\"Neither the label name nor its aliases has characters to compare\",\"matchedAlias\":\" (matched the alias {{alias}})\",\"titleNamesAdult\":\"The title names the label{{matched}}, and the page is an adult site\",\"titleNamesNotAdult\":\"The title names the label, but the page doesn't look like an adult site. Check it manually ({{title}})\",\"derivedHostAdult\":\"The domain is derived from the label name, and the page is an adult site (the title writes the name in kana)\",\"bodyNames\":\"The title doesn't name the label, but the page body does. Check the screenshot manually\",\"noName\":\"Neither the title nor the body names the label (title: {{title}})\",\"noCandidates\":\"No candidate domain can be derived\",\"platform\":\"A distribution platform is not a label, so there is no label site to look up. Links are recorded per platform; only an account with an actual seller is a creator (docs/dev/IDENTITY.md)\",\"unreachable\":\"Unreachable: {{error}}\"},\"webLibraryShortcuts\":{\"representativeImage\":\"{{name}} · Featured video\"},\"libraryProcessing\":{\"issues\":\"{{count}} items need attention. You can retry the unfinished ones.\",\"issuesAllPaused\":\"{{count}} items are all held by source rate limits. Wait a while, then run again.\",\"issuesSomePaused\":\"{{count}} items need attention. {{paused}} of them are held by source rate limits, so wait a while for those; you can retry the rest now.\",\"budgetSkipped\":\"{{head}}. {{count}} videos were not looked up yet; run again to continue.\",\"budget\":{\"requests\":\"This run used up its request allowance\",\"seconds\":\"This run used up its time allowance\",\"bytes\":\"This run used up its download allowance\"},\"budgetAndIssues\":\"{{budget}} {{issues}}\",\"step\":{\"scanFiles\":\"Scan files\",\"checkFolders\":\"Check library directories\",\"checkJunk\":\"Check for junk files\",\"probeAndCheckJunk\":\"Read media info and check for junk\",\"checkCompanions\":\"Check companion files\",\"makePreviews\":\"Generate previews\",\"checkPreviewSettings\":\"Check preview settings\",\"fetchMetadataAndCovers\":\"Fetch metadata and covers\",\"fetchCovers\":\"Fetch missing covers\"},\"source\":{\"onePondo\":\"1pondo\",\"localNfo\":\"Local NFO\",\"makers\":\"Studio sites\"}},\"feedFollowup\":{\"cover\":{\"fetching\":\"Fetching the cover for this video\",\"queuedCover\":\"Queued for new release cover fetch\",\"queuedAfterScrape\":\"Queued after new release metadata fetch; the cover follows once metadata is in\",\"coverGone\":\"The fetched cover is no longer on this device. It will be fetched again at the next retry\",\"lastAttemptFailed\":\"Last attempt failed: {{reason}}\",\"ignored\":\"Marked as not wanted, so covers won't be fetched in the background\",\"scrapeFailed\":\"Metadata not found. The cover will be retried together with it\",\"nextCheck\":\"Covers will be fetched in batches at the next subscription check\",\"unfinished\":\"Cover processing didn't finish\",\"connectFailed\":\"Couldn't connect to the source\"},\"chainLink\":\"{{first}}, {{rest}}\",\"sourceAddress\":\"source URL\"},\"codeCreators\":{\"reason\":{\"urlIdentity\":\"Has a URL identity (such as a pixiv artist), so it is not a release directory\",\"notCodeShaped\":\"The name isn't shaped like a code\",\"embeddedCode\":\"The directory name contains code {{code}}, which matches the files inside\",\"noMatchingFile\":\"The name looks like a code, but no file inside has that code; it may be a real account name\",\"sitePost\":\"The directory and its files share site post ID {{identity}}\",\"matchingCode\":\"The directory and its files share code {{identity}}\"}},\"metadataCreatorAttributions\":{\"shapePrefix\":\"“{{prefix}} + number + performers”\",\"shapeCastNumberTitle\":\"“performers-number-title”\",\"labelShape\":\"File names follow the {{shape}} release pattern: {{files}} of {{total}} videos match, with {{performers}} rotating performers. Likely a label or series; check a metadata site or confirm manually\",\"sourceIdentity\":\"Keeps a creator credit from an independent source\",\"protected\":\"The compatibility field belongs to a user or review decision\",\"onlineAccount\":\"Online account identity, not judged by local directories\",\"identityConflict\":\"The entity has external identity references or user decisions; review item by item\",\"verifiedStudio\":\"A public release source confirms it is a label; videos don't belong to a personal account\",\"platform\":\"The name is a release platform; the actual seller or account is the creator\",\"repostSite\":\"The name is a repost-site watermark or a dated site directory\",\"studio\":\"The release label of the same video is {{studio}}, matching the creator name or an alias\",\"studioRelease\":\"A known label name matches the label token in the release file of the same video\",\"structural\":\"The name is a confirmed structural directory\",\"releaseTitle\":\"The name matches a scene title with label and release date\",\"catalogTitle\":\"The name exactly matches the release title of the same video\",\"performerOverlap\":\"Matches a performer name or alias, with no seller identity or same-person confirmation yet\",\"legacyProjection\":\"Only a legacy directory projection; needs an account, watermark, release source or user confirmation\",\"collectionIdentity\":\"The directory's month or quality suffix maps to an existing full account name\"},\"avatarOnline\":{\"cached\":\"Cached social avatar\",\"cachedOn\":\"Cached social avatar · {{date}}\"},\"seedFollowup\":{\"conflict\":\"The pack disagrees with this device; this record wasn't written by the seed, so the seed leaves it alone\",\"duplicate\":\"One pack entry matches two entities here, possibly a duplicate identity; merging can't be undone, so a person decides\",\"withdrawalConflict\":\"{{detail}}; {{reason}}\"},\"seedCorrections\":{\"anchorAmbiguous\":\"The identity anchor didn't match exactly one entity; the claim is kept\",\"anchorMissing\":\"The identity anchor matched nothing; no entity to revert\",\"profileDiffers\":\"The current profile doesn't exactly match the withdrawal value; the claim is kept\",\"pointerDiffers\":\"The current credit doesn't exactly match the withdrawal value; the claim is kept\",\"otherWriter\":\"The claim belongs to another writer; it is kept\"},\"westernArtwork\":{\"noSoloCovers\":\"No solo video covers to compare against; kept as a candidate only\",\"noCoverMatch\":\"No image matched a cover; kept as a candidate only\"},\"avatarProvider\":{\"missingHash\":\"Missing content hash, so it can't be a review candidate\",\"duplicateOf\":\"Identical to the avatar of {{entity}}\"},\"portraitArtwork\":{\"fullCover\":\"Full cover\",\"frame\":\"HD frame {{name}}\",\"evidence\":\"Solo video {{work}} {{label}}\"},\"compositeAliasRepair\":{\"collision\":\"Collides with entity {{entity}} ({{kind}}) {{name}}\",\"notComposite\":\"Not a composite romanized name\",\"notStageName\":\"Brackets on a {{kind}} are not a stage name\",\"canonicalNeedsReview\":\"A person must decide which canonical name to keep\"},\"entityIdentityResearch\":{\"unencodable\":\"{{wiki}} “{{key}}” (can't be encoded for the site)\",\"pageMissing\":\"{{wiki}} “{{key}}” (no such page)\",\"notListing\":\"{{wiki}} “{{key}}” (not a video listing)\",\"labelPage\":\"The {{wiki}} “{{key}}” page is a video listing: {{works}} videos, {{performers}} performers; the name points to a label or series, not a personal account\",\"labelPageWithPrefix\":\"The {{wiki}} “{{key}}” page is a video listing: {{works}} videos, {{performers}} performers, code prefix {{prefix}}; the name points to a label or series, not a personal account\",\"unresolved\":\"No public identity source found. Pages tried by name: {{queried}}. A same-name hit is not unique evidence of identity.\",\"fullCredit\":\"The release file's full credit matches a public performer identity\",\"labelCredit\":\"Full credit in the label's release file\"},\"studioFollowup\":{\"evidence\":\"{{note}}; title “{{title}}”\"},\"performerAliasFollowup\":{\"site\":{\"missed\":\"No match\",\"gone\":\"No match: the record no longer exists\",\"failed\":\"Not found: {{error}}\",\"missedBecause\":\"No match: {{note}}\",\"notInCast\":\"She isn't in the actress field\",\"hit\":\"Matched {{pages}}\",\"noSearchName\":\"No match: no name to search with\",\"nameNotOnPage\":\"The page doesn't list her name from the database\"},\"reject\":{\"empty\":\"Empty name\",\"uncertain\":\"Has an uncertainty mark\",\"romaji\":\"Romanized spelling\",\"shortSingle\":\"Short single name; would match others\",\"oneOff\":\"One-off nickname\",\"descriptive\":\"Descriptive nickname\",\"romajiSingle\":\"Single romanized name; would match others\"},\"note\":{\"manyPeople\":\"“{{key}}” matched several people\",\"searchMissed\":\"“{{key}}” had no search hit\",\"separator\":\"; \",\"unencodable\":\"“{{key}}” can't be encoded for the site\",\"manyPages\":\"“{{key}}” is listed on {{count}} people pages\",\"noPage\":\"“{{key}}” is not listed on any people page\",\"castIs\":\"The actress field of {{code}} is {{cast}}\",\"castEmpty\":\"The actress field of {{code}} is empty\",\"castMany\":\"More than one entry in the actress field lists her: {{pages}}\",\"list\":\", \"},\"detail\":{\"gone\":\"The entity is gone or is not an actress\",\"renamed\":\"This entity is now named {{name}} in the database\",\"have\":\"Already has this spelling\",\"taken\":\"{{owner}} (entity {{entity}}) already uses this spelling\",\"listed\":\"The {{site}} page lists her name from the database\",\"merged\":\"The {{sites}} name field lists both entities as the same person: merged {{absorbed}} (entity {{source}}) into {{kept}} (entity {{target}}), moving {{assets}} videos\"}},\"performerProfileFollowup\":{\"action\":{\"write\":\"write\",\"fresh\":\"still current\",\"miss\":\"no match\",\"unfetched\":\"not found\",\"taken\":\"taken\",\"bind\":\"link\",\"conflict\":\"conflict\"},\"note\":{\"separator\":\"; \",\"list\":\", \",\"comma\":\", \",\"notOnSite\":\"{{key}} is not on the site\",\"nameNotOnTalentPage\":\"The {{key}} page doesn't list her name from the database: {{names}}\",\"sameNameMany\":\"More than one person is named {{key}} on the site\",\"loginPage\":\"{{key}} returned a sign-in page\",\"notFound\":\"Searching {{key}} didn't find her\",\"noWorkCode\":\"No code to open a video page with\",\"castMany\":\"More than one person in the cast list of {{code}} matches: {{names}}\",\"castIs\":\"The cast list of {{code}} is {{cast}}\",\"castEmpty\":\"The cast list of {{code}} is empty\"},\"detail\":{\"conflict\":\"{{field}}: {{values}}; profile table unchanged\",\"fetchedRecently\":\"Metadata fetched less than 30 days ago\",\"manyPages\":\"{{count}} profile pages list her\",\"nameNotOnPage\":\"The profile page doesn't list her name from the database\",\"listed\":\"The profile page lists her name from the database\",\"handWritten\":\"This row was written by a person and is not overwritten\",\"minnanoId\":\"minnano-av ID {{id}}\",\"minnanoIdTaken\":\"minnano-av ID {{id}} already belongs to another entity\",\"boundPageFresh\":\"ID linked; the actress page was fetched less than 30 days ago\",\"talentListed\":\"Talent {{id}} lists her among its names\",\"idTakenNoWrite\":\"The ID already belongs to another entity; metadata not written\",\"backfilled\":\"No other source in the profile table; filled in from this page\",\"boundFresh\":\"ID linked; metadata fetched less than 30 days ago\",\"castMatched\":\"She matches the cast list of {{work}}\",\"refetch\":\"ID linked; actress page fetched again\",\"noActorPage\":\"{{detail}}; actress page not found, metadata left empty\",\"idTaken\":\"The ID already belongs to another entity\",\"sameNameMany\":\"More than one person on the site has this name: {{ids}}\",\"card\":\"Performer card {{id}} lists her name\",\"cardWithRecord\":\"Performer card {{id}} ({{record}}) lists her name\",\"cardTaken\":\"Performer ID {{id}} already belongs to another entity\"},\"site\":{\"failed\":\"Not found: {{error}}\",\"fresh\":\"Metadata still current\",\"noSearchName\":\"No match: no name to search with\",\"missedBecause\":\"No match: {{note}}\",\"entityChanged\":\"No match: this entity has changed in the database\",\"hit\":\"Matched {{page}}\",\"talentTaken\":\"Taken: talent {{id}} already belongs to another entity\",\"pageTaken\":\"Taken: {{page}} already belongs to another entity\",\"notJav\":\"Skipped: she isn't on JAV catalog sites\",\"bound\":\"ID already linked\",\"cardHit\":\"Matched {{id}}\",\"cardTaken\":\"Taken {{id}}\"}},\"cli\":{\"libraryProcessing\":\"Metadata processing\"},\"devCopyRuntime\":{\"trayMissing\":\"Not connected to the source tray. Start the tray, then retry\",\"interrupted\":\"Applying was interrupted; you can retry\",\"building\":\"Saved, building…\",\"waitingRestart\":\"Saved, waiting to reload the server…\",\"refreshing\":\"Saved, refreshing…\",\"built\":\"Build finished, refreshing…\",\"reloading\":\"Saved, reloading the server…\",\"reloaded\":\"Server reloaded, refreshing…\"},\"tunnel\":{\"stateUnreadable\":\"Can't read the tunnel state file\",\"stateInvalid\":\"The tunnel state file is malformed\",\"notSettled\":\"The last tunnel didn't shut down cleanly; its result is unavailable\",\"exited\":\"cloudflared exited\"},\"dockerUpdate\":{\"noImageTag\":\"The container has no image tag, so compose.yaml may be outdated. Switch to the repository's current compose.yaml and recreate the container to enable one-click updates.\",\"pinnedTag\":\"The image tag is {{tag}}, and Watchtower only pulls newer images with the same tag. Remove PEACH_VERSION from .env or set it to edge to enable one-click updates.\",\"noToken\":\"The update token hasn't been created yet. Recreate the Peach container to enable one-click updates.\",\"updating\":\"Watchtower is pulling the new image and recreating the container.\"},\"pushDiscovery\":{\"localOff\":\"The local channel is off\",\"noLocalRoots\":\"Local storage has no directories to monitor on this machine\",\"watchUnavailable\":\"File monitoring unavailable: {{error}}\",\"watchFailed\":\"File monitoring failed to start: {{error}}\"},\"supportBundle\":{\"cliDescription\":\"Save a redacted diagnostic bundle for this device without starting the Peach server\"},\"folderPicker\":{\"prompt\":\"Choose a media directory\"},\"scan\":{\"summary\":\"✓ {{location}}: {{files}} files / {{size}} TB / {{seconds}}s; {{sidecars}} companion files not added; {{gone}} gone from the list; {{subtitles}} subtitles ({{orphans}} orphaned); {{junk}} junk files moved to trash, {{junkReview}} to review; {{conflicts}} duplicate path groups to review\",\"progress\":\"  {{seconds}}s  {{files}} files  {{size}} TB\"},\"reviewCsv\":{\"moreFiles\":\"{{names}} and {{count}} files in total\"},\"upgradeRepairs\":{\"video\":\"Video {{id}}\",\"manualAliasKept\":\"Manual alias kept as is\",\"item\":{\"receipt\":\"Automatic processing after updates\",\"existing\":\"Update existing metadata\",\"background\":\"Background update progress\"},\"receiptUnreadable\":\"Can't read the post-update processing record\",\"receiptRetry\":\"Can't read the processing record. Try again\",\"mediaPaused\":\"{{error}}; automatic video fill-in is paused. Check the cache, then retry\",\"displayProbeRetired\":\"Automatic display size re-probing is retired; existing measurements and previews are kept\"},\"processingControl\":{\"scope\":{\"knownFiles\":\"This run (registered files, not counting unknown new ones)\",\"thisRun\":\"This run\",\"wholeTask\":\"Whole task\"},\"basis\":{\"registeredHistory\":\"Rough estimate from {{count}} registered videos, {{size}} GiB, and past runs of this kind on this device\",\"registeredRough\":\"Rough estimate from {{count}} registered videos, {{size}} GiB; refined while running\",\"counting\":\"Counting files and size in new directories\",\"stageRough\":\"Rough estimate from what's left in this stage; refined while running\",\"allStages\":\"Remaining time for this stage plus all stages still to run\",\"measured\":\"Refined from the time the last {{count}} videos took in this stage\"}},\"taskResources\":{\"ownersMissing\":\"This run hasn't registered which processes it owns\",\"meterMissing\":\"This run hasn't registered transfer metering\",\"cpuCounter\":\"Task CPU counter unavailable: {{error}}\",\"cpuCapacity\":\"CPU capacity on the running device unavailable: {{error}}\",\"gpuIdentity\":\"GPU process identity unavailable: {{error}}\",\"gpuShared\":\"GPU use by the shared server process can't be attributed to this run\",\"readingMissing\":\"Resource readings from the running device unavailable\",\"transferMissing\":\"Transfer readings from the running device unavailable\",\"network\":{\"cloudMount\":\"Cloud drive mount caching and read-ahead hide the real speed per task\",\"smb\":\"SMB caching and read-ahead hide the real speed per task\",\"fingerprint\":\"Data usage through the browser fingerprint transport isn't measured\"}},\"gpuUsage\":{\"noCounters\":\"This platform has no per-process GPU counters\",\"macos\":\"This version doesn't read per-process GPU counters on macOS yet, and whole-machine usage can't stand in for task usage\",\"windowsComponent\":\"Windows GPU counter component unavailable\",\"openFailed\":\"GPU counter unavailable ({{code}})\",\"collectFailed\":\"Couldn't read the GPU counter ({{code}})\",\"waiting\":\"Waiting for the next GPU sample\",\"detailMissing\":\"GPU counter details unavailable ({{code}})\",\"detailFailed\":\"Couldn't read GPU counter details ({{code}})\",\"waitingProcesses\":\"Waiting to read the task's GPU processes\",\"noDrmDevice\":\"No readable DRM GPU device found. Containers need the device mapped, and the driver must support per-process counters\",\"sharedClient\":\"Several processes share a GPU client, so usage can't be attributed\",\"taskCounter\":\"Task GPU counter unavailable: {{error}}\"},\"processingTraffic\":{\"metadata\":\"Video metadata\",\"previews\":\"Previews and covers\",\"temporary\":\"Temporary files\",\"mountUnobserved\":\"Mount caching and read-ahead aren't measured\",\"mediaReadMissing\":\"Media read amount unavailable\"},\"librarySharing\":{\"field\":{\"works\":\"Deduplicated video codes, with ratings, likes, dislikes, watched, watch later, play counts, watch progress and manually added tags from the controlled list; custom note tags aren't uploaded\",\"preferences\":\"Counts of favorites, likes, dislikes and watches, and rating distributions, grouped by performers, creators, labels, series, manual tags, decade and length (videos with codes and entries without codes counted separately), plus the names of people and labels you added to favorites\",\"counts\":\"Number of files in the collection, videos with codes and entries without codes\",\"capacity\":\"Over the last 7 and 30 days: days with observed capacity, days with playback activity, and the days those records cover; current and peak data and cache usage, observed growth, and cache cleanup (automatic and manual combined, excluding backups and logs). Unavailable values are left empty, and missing days aren't filled in\",\"instance\":\"A random research instance ID created after you agree, used to link this instance's collection, capacity and participation status; it changes when you turn sharing on again and doesn't use machine fingerprints or diagnostic IDs\",\"participation\":\"Whether sharing is on, the contact status (at most once a day), version and last contact time, plus snapshot ID, field version, raw and compressed size, and preparation and delivery status. When you turn it off, the background tries once to send a minimal off status with no snapshot details. Being offline, uninstalling and failed sends don't count as turning it off, and the number of instances isn't the number of people\",\"version\":\"Peach version, field version and UTC calendar week\"},\"notice\":\"Uploads collection, preference and capacity summaries with direct identifiers removed, and links participation status with a random research instance ID. When on, it makes contact at most once a day; when you turn it off, the background tries once to send a minimal off status and then stops. Days with playback activity don't cover all daily use; capacity and participation status contain no new paths, videos or account details.\"},\"remoteReporting\":{\"field\":{\"usage\":\"Peach version, distribution (Windows or macOS app, Docker, wheel or source), operating system type and version, CPU architecture and core count, memory tier, Python version, runtime environment and public build number; at most one activity log and one daily session summary per day. Turning it on creates a random technical instance ID, separate from the research ID, to count affected instances and upgrade paths; turning it off removes the ID from this device, and turning it on again creates a new one. Continuous running is counted per UTC day and represents running instances, not people, real sessions, or whether anyone used it that day.\",\"errors\":\"Diagnostic details: the failing step, exception chain, file names, function names and line numbers in Peach and allowlisted frameworks, structured error codes, media tool failure categories, allowlisted browser exception types and release script build mapping, client browser brand, major version and OS family, HTTP method, route template and related error ID, and how often the same failure happened with its date. Full diagnostics for the same failure in the same version are uploaded only once, at most 5 a day; all occurrences are merged into a count log every 6 hours or on exit. Environment conditions such as a drive going offline, missing or damaged media, a full disk, timeouts and a busy database only report the category, code location and count, without full diagnostics.\"},\"notice\":\"Sent to Sentry. Error text, full logs, diagnostic ZIPs, media names, paths, URLs, watch history and credentials aren't reported. The receiving service sees the connecting IP. Turning it off stops new sends; information already sent can't be withdrawn.\"},\"sync\":{\"sameFile\":\"This device uses the shared copy directly; no copying needed\",\"sharedOffline\":\"The drive with the shared copy is unreachable; local reads and writes continue\",\"bothMissing\":\"Neither side has a database\",\"sharedMissing\":\"No shared copy yet; seeding it from the local copy\",\"localMissing\":\"No local copy; pulling from the shared copy\",\"markerMissing\":\"Sync markers are missing, so it's unclear which database is newer\",\"writerMismatch\":\"The primary computer markers disagree for the same generation\",\"diverged\":\"The shared copy is at generation {{shared}}, but the local copy is still at generation {{local}} with changes not written back\",\"sharedNewer\":\"The shared copy is newer\",\"localNewer\":\"The local copy is newer\",\"localDirty\":\"Local changes are waiting to be written back\",\"inSync\":\"Both sides match\",\"otherWriter\":\"The primary computer is {{owner}}, so this device can't push\",\"thisWriter\":\"This device is the primary computer; {{reason}}\",\"writerIs\":\"The primary computer is {{owner}}; {{reason}}\",\"noWriter\":\"No verifiable primary computer\",\"takeOverNeedsSync\":\"Both sides must match before taking over; now it's {{action}}: {{reason}}\",\"tookOver\":\"This device is now the only primary computer\",\"readOnlyConflict\":\"The database is in conflict ({{detail}}), so this device is read-only for now. Run \\\"Sync database\\\" from the tray; if it still reports a conflict, resolve it by hand using the logs.\",\"readOnlyWriter\":\"{{owner}} writes to the database, so this device can only browse. Make changes on that machine, or run \\\"Make this device the primary computer\\\" from the tray (both sides must match) and try again.\",\"readOnlyOtherMachine\":\"Another machine writes to the database, so this device can only browse. Make changes on that machine, or run \\\"Make this device the primary computer\\\" from the tray (both sides must match) and try again.\"},\"dataStorage\":{\"cleaned\":\"Cleaned {{labels}}, freed {{size}}\",\"cleanedInUse\":\"Cleaned {{labels}}, freed {{size}}; {{failed}} files are in use and weren't deleted\",\"cleanedThenFailed\":\"Cleaned {{labels}}, freed {{size}}; {{error}}\",\"cleanedInUseThenFailed\":\"Cleaned {{labels}}, freed {{size}}; {{failed}} files are in use and weren't deleted; {{error}}\",\"relocation\":{\"docker\":\"Docker stores Peach data in the volume mounted at /data. To move it to another disk, change the mount on the host.\",\"unmanaged\":\"Moving needs the tray or the headless service (python -m peach.server) to stop and restart Peach, but this server was started directly. Start it one of those ways and try again, or quit Peach, move the data directory yourself, and set PEACH_DATA_ROOT to the new location\",\"outsideRoot\":\"Some data is set outside the data directory. Quit Peach and move it by hand\",\"linked\":\"Some data uses directory links. Quit Peach and move it by hand\"},\"dockerStep\":{\"volume\":\"Find the volume name (it ends in _peach-data)\",\"stop\":\"Stop Peach in the directory that has compose.yaml\",\"copy\":\"Copy the volume to the new directory; UID 1000 must be able to write to it\",\"copyCommand\":\"docker run --rm -v <volume-name>:/from -v <new-directory>:/to alpine cp -a /from/. /to/\",\"edit\":\"In compose.yaml, change peach-data:/data to <new-directory>:/data and start again. Keep the old volume until everything works\"},\"relocating\":\"Moving the data directory. Peach will quit for now and reopen when it's done.\",\"relocatingHeadless\":\"Moving the data directory. The server pauses and comes back when it's done; refresh the page in a moment.\",\"startFailed\":\"Couldn't start moving: {{error}}\",\"notRelocated\":\"The data directory wasn't moved: {{error}}\",\"notMoved\":\"The data directory wasn't moved and is still in its old location: {{error}}\",\"moved\":\"Data directory moved\",\"startupNotUpdated\":\"Couldn't update start at login and the desktop icon ({{error}}); turn them on again in Settings\",\"leftovers\":\"Some files in the old location couldn't be deleted. Once everything works in the new location, you can delete them by hand: {{path}}\",\"copyTitle\":\"Moving Peach data\"},\"ledgerBackups\":{\"integrity\":{\"openFailed\":\"Can't open: {{error}}\",\"foreignKeys\":\"Foreign key check found {{count}} broken references\",\"checkFailed\":\"Check failed: {{error}}\"},\"refused\":{\"ledgerMissing\":\"The current database doesn't exist, so no backups are cleaned up\",\"integrity\":\"The current database's integrity_check isn't ok: {{check}}\"},\"settle\":{\"interrupted\":\"The last restore from backup was interrupted\",\"restoreIncomplete\":\"The restore didn't finish ({{error}})\",\"kept\":\"{{reason}}; the current database passed the integrity check and was kept\",\"completed\":\"{{reason}}; the restore was finished with the migrated backup\",\"rolledBack\":\"{{reason}}; rolled back to the database from before the restore\",\"unresolved\":\"{{reason}}; neither the current database nor the copy saved before the restore passed the integrity check. Pick another backup from the list to restore\",\"savedAs\":\"{{message}}. The database from before the restore is saved as {{name}}\"}},\"updateTasks\":{\"unnamedTask\":\"Background task\",\"stateUnknown\":\"Task status unavailable\",\"libraryProcessing\":\"Collection metadata and preview processing\"},\"storageBudget\":{\"reason\":{\"diskLow\":\"{{path}} has {{free}} GiB free, below the {{reserve}} GiB reserve\",\"afterWrite\":\"{{path}} after the expected write\",\"limitReached\":\"{{name}} is {{amount}} GiB, at the {{limit}} GiB limit\"},\"part\":{\"data\":\"Peach data\",\"cache\":\"Peach cache\",\"external\":\"External cache\"},\"reasonList\":\"{{first}}; {{rest}}\",\"statusUnreadable\":\"Capacity check record unavailable: {{error}}\",\"layoutUnreadable\":\"Capacity directories unavailable: {{error}}\"},\"diagnostics\":{\"separator\":\"; \",\"label\":{\"configuration\":\"Configuration\",\"database\":\"Database\",\"schema\":\"Database migrations\",\"tools\":\"FFmpeg/OpenSSL\",\"security\":\"Access security\",\"mediaMounts\":\"Media mounts\",\"dataRoot\":\"Data directory\",\"port\":\"Server port\",\"tasks\":\"Background tasks\",\"version\":\"Version\"},\"reason\":{\"configurationUnreadable\":\"The settings file can't be read\",\"setupIncomplete\":\"First-time setup isn't finished\",\"configurationReadable\":\"Settings are readable\",\"databaseMissing\":\"The database doesn't exist\",\"databaseEmpty\":\"The database hasn't been initialized\",\"databaseUnreadable\":\"The database can't be read\",\"databaseSchemaUnreadable\":\"The database structure can't be read\",\"databaseReadable\":\"The database is readable\",\"schemaCurrent\":\"Migrations check out\",\"schemaPending\":\"Some migrations haven't run yet\",\"schemaMismatch\":\"The migration history doesn't match this version\",\"schemaUnavailable\":\"Couldn't check migrations\",\"toolsMissing\":\"Not found: {{names}}\",\"toolsUnusable\":\"Can't run: {{names}}\",\"av1Missing\":\"FFmpeg has no AV1 software decoder\",\"toolsUsable\":\"Media tools run and the AV1 software decoder is available\",\"toolsFound\":\"Tool paths found\",\"accessUnreadable\":\"The access password settings can't be read\",\"passwordOff\":\"LAN or public access is on without an access password\",\"passwordOn\":\"Access password is on\",\"loopbackOnly\":\"Listening on this device only\",\"noLocalSources\":\"No local storage is set up\",\"sourcesReadable\":\"Storage is readable\",\"mountsChecking\":\"Mount check isn't finished\",\"dataRootDenied\":\"No permission to write to the data directory\",\"dataRootUnwritable\":\"The data directory can't be written\",\"dataRootWritable\":\"Test write and cleanup succeeded\",\"hostNotIp\":\"The listen address isn't an IP, so the port status is unavailable\",\"portInUse\":\"The port is in use\",\"portUnknown\":\"Port status unavailable\",\"portAvailable\":\"The port is available\",\"taskFailuresUnknown\":\"Task failure records unavailable\",\"noTaskFailures\":\"No task failures recorded\",\"taskFailures\":\"Some task failures were recorded\",\"versions\":\"Peach {{peach}} · Python {{python}}\",\"databaseMigrating\":\"Updating the local database\"},\"action\":{\"repairConfiguration\":\"Fix the settings file on this device\",\"completeSetup\":\"Finish first-time setup\",\"checkDatabase\":\"Check the database and backups on this device\",\"checkSchema\":\"Check database migrations and backups on this device\",\"updateTools\":\"Update media tools\",\"checkAccess\":\"Check the access password settings on this device\",\"enablePassword\":\"Turn on the access password in settings\",\"checkMounts\":\"Check media directories and mounts\",\"fixDataRootPermission\":\"Fix write permission for the data directory\",\"checkDataRoot\":\"Check the data directory and free space\",\"viewFailedTasks\":\"Review failed tasks in Tasks\"}},\"libraryDiagnostics\":{\"group\":{\"identification\":\"Identification failed\",\"metadata\":\"Metadata failed\",\"cover\":\"Missing cover\",\"duration\":\"Missing duration\"},\"source\":{\"proxy\":\"Proxy connection failed\",\"timeout\":\"The source timed out\",\"network\":\"Couldn't connect to the source\",\"authRequired\":\"The source requires sign-in or refuses the current exit\",\"challenge\":\"The source requires a human check\",\"blocked\":\"The source blocks the current exit\",\"accountSuspended\":\"The source temporarily suspended the signed-in account\",\"geoRestricted\":\"The source restricts the current region\",\"rateLimited\":\"The source is rate limiting\",\"serverError\":\"The source's service is failing\",\"parseError\":\"Couldn't parse the metadata\",\"notFound\":\"The last lookup found nothing\",\"cooling\":\"Requests to the source are temporarily paused\",\"failed\":\"No metadata from the source\",\"parsed\":\"Metadata parsed\",\"parsedBefore\":\"Parsed before; recent parsing needs another check\",\"connectedOnly\":\"Connection check passed; parsing status unavailable\",\"checkedBefore\":\"Checked before; parsing status needs another check\",\"unchecked\":\"Not checked or parsed yet. Check the connection in Sources\"}},\"settingsFile\":{\"comment\":{\"header\":\"Peach settings file. Priority: environment variables > this file > built-in defaults. Restart the server after editing by hand.\\nThis file lives in the Peach data directory, which is set by PEACH_DATA_ROOT or the peach-data directory next to the project.\\nDocker: this file is /data/config.toml. Keep /data on a volume and keep that volume when you recreate the container.\\nIn Docker, /media is the media directory inside the container; Compose mounts the host directory there.\\nDocker deployment guide: https://github.com/peach-mitao/peach/blob/master/docs/deploy/DOCKER.md\\nCreated by: peach init (Peach data directory: {{dataRoot}})\",\"directories\":\"Subdirectories of the Peach data directory, such as database and logs. Omitted keys use a directory of the same name.\\nAbsolute paths also work. In Docker, relative directories are under /data; other directories need their own mount to keep their data.\",\"locations\":\"Usually you only enter the real directories under Media directories on the web page; Peach keeps this table and [media.mounts] up to date when it saves.\\nThe notes below are for editing by hand. Existing videos are found through this table; a value that doesn't match makes them unreadable.\\nKeys such as local, 115 and pikpak name the storage; values are the directory prefixes of video paths in the database.\\nThe Peach database stores Windows-style paths on every system, for example R:\\\\media\\\\a.mp4.\\nSo Docker, Linux and macOS use this table too; R:\\\\media doesn't need to exist on those systems.\\nExample: this table has local = 'R:\\\\media' and [media.mounts] has local = '/media'.\\nPeach turns R:\\\\media\\\\a.mp4 from the database into /media/a.mp4 before reading the file.\\nThis table must match the paths in the database. When you move the real directory on Docker, Linux or macOS, keep this table and change [media.mounts].\\nWindows example: local = ['D:\\\\Videos', 'E:\\\\Movies'] uses the media directories on this device directly.\",\"libraries\":\"Directory prefix from [media.locations] -> library name shown in the interface. Without an entry, the directory name is used.\\nThe name and path tables mirror the identity settings for compatibility; library ownership follows library_catalog and storage_roots.\",\"libraryIcons\":\"Directory prefix from [media.locations] -> library icon. Values are icon names from peach.media_libraries.LIBRARY_ICONS;\\nunknown values are ignored: a library on one storage falls back to that storage's icon, one spanning several uses database.\",\"costs\":\"Directory prefix from [media.locations] -> proxy traffic protection. free turns it off, metered turns it on.\",\"mounts\":\"Uses the same storage keys as [media.locations]; values are the directories Peach actually reads files from.\\nIn Docker, use paths inside the container, for example local = '/media'; set the host directory in the Compose volumes.\\nLinux and macOS also use absolute paths on this device, for example /mnt/media or /Volumes/Media.\\nWhen a storage has several directories, write arrays in both tables with the same number and order of directories.\\nDocker, Linux and macOS must provide the real directory, or that storage's media files can't be read; media records are kept.\\nWindows reads the directories in [media.locations] directly and doesn't need this table.\",\"server\":\"In Docker the server always listens on 0.0.0.0:8900; Compose sets the host address and port.\\nhost and port here apply when running peach serve directly; Docker entry arguments take priority.\\nmdns_name must be unique on the LAN: two machines with the same name take it from each other.\\nreview_writer_origin is the address of the device allowed to change the database; read-only devices get items to review through it.\\nLeave it empty to not show the other device's items to review on this device.\",\"replication\":\"Database replication between two computers (ADR-0017): only one may change the database, the other is read-only.\\nSingle-machine and standalone Docker deployments keep enabled = false.\\nWhen off, the sync watcher doesn't start, SMB isn't probed, and the desktop tray hides the database menu items.\\nshared_root is where the two computers exchange database copies; empty uses peach-sync next to the Peach data directory.\\nsmb_* connects to the other computer's shared directory; leave them empty to not connect.\",\"tunnel\":\"Cloudflare Tunnel is off by default; set an access password before turning it on.\\ncloudflared is looked up in this order: the PEACH_CLOUDFLARED environment variable, binary, the bundled\\npackage, then PATH. When the variable is set, binary is not read.\\nmode = \\\"quick\\\" is a temporary link with a random address; \\\"named\\\" uses your own named tunnel, only in a source\\ncheckout, and needs hostname (the public hostname bound in Cloudflare) and token (the tunnel token).\\ntoken is a credential: this file is the only place it's kept. Don't copy it elsewhere or commit it to Git.\"}},\"mountReachability\":{\"ok\":\"Readable\",\"permission_denied\":\"No permission to read\",\"missing\":\"Directory doesn't exist\",\"not_directory\":\"Target isn't a directory\",\"unavailable\":\"Couldn't read the directory\",\"unmapped\":\"No mount point set\",\"checking\":\"Checking\",\"timeout\":\"Check didn't respond\",\"sourceState\":\"{{label}}: {{state}}\"},\"followDiscovery\":{\"idExact\":\"Exact match on the site ID\",\"nameExact\":\"Exact match on the creator name\",\"namePrefix\":\"Creator name starts with this term\",\"nameContains\":\"Creator name contains this term\",\"fanboxOfficial\":\"FANBOX profile matches the archived identity\",\"authorPage\":\"Creator page exists\",\"tagHasWorks\":\"Tag {{tag}} has posts on the site\",\"tagExists\":\"Tag {{tag}} exists on the site\",\"tagCount\":\"Tag {{tag}} has {{count}} posts on the site\",\"tagPrefixCount\":\"A tag starts with this term: {{tag}} has {{count}} posts\",\"tagPrefixExists\":\"A tag starting with this term exists: {{tag}}\",\"withTagType\":\"{{evidence}}; the site files it under {{kind}}\",\"tagType\":{\"artist\":\"Creator\",\"character\":\"Character\",\"copyright\":\"Series\",\"metadata\":\"Metadata\",\"general\":\"Tag\"},\"googleSearch\":\"Keep searching F95zone on Google\",\"googleSearchReason\":\"Not in the F95zone index. Check the search results for the actual thread link\",\"threadTitle\":\"Thread {{thread}}\",\"searchTitle\":\"Site search matched the title “{{query}}”\",\"searchTitlePrefix\":\"Site search matched a title starting with “{{query}}”\",\"withForumLabels\":\"{{evidence}}; forum labels: {{labels}}\",\"threadExists\":\"Thread exists\",\"categoryHit\":\"Matched in {{category}}\",\"withVersion\":\"{{evidence}}; current version {{version}}\",\"profileHandle\":\"Handle {{handle}} from the F95 first-post profile: {{evidence}}\"},\"followSecrets\":{\"why\":{\"fanbox\":\"Public lists work without signing in. When FANBOX's verification page blocks a post, a browser session gets the text, all images, and external links.\",\"gofile\":\"Used to expand Gofile pages into their image and video lists. Gofile currently requires Premium for the contents API; without it, the page link is still kept.\",\"iwara\":\"Public videos work without signing in. Restricted videos need an account with access and valid credentials.\",\"rule34xxx\":\"The website sits behind a Cloudflare CAPTCHA. Peach doesn't bypass CAPTCHAs, so it uses the official API.\",\"f95zone\":\"Finding updates works without signing in. Only attachments and masked download links need a session.\",\"simpcity\":\"The site doesn't let guests read threads, so checking for updates needs a signed-in session. DDoS-Guard doesn't challenge a standard desktop browser identity, and Peach solves no challenges: an expired cookie is reported as is.\"},\"howto\":{\"fanbox\":\"Sign in to FANBOX, then copy the full Cookie request header from a successful api.fanbox.cc/post.info request.\",\"gofile\":\"Sign in to a Premium Gofile account and copy the API token from the profile page.\",\"iwara\":\"Sign in to Iwara, then copy the value after Bearer in the Authorization header of a successful apiq.iwara.tv/video request into access_token. Copy it again when the token expires.\",\"rule34xxx\":\"Sign in, generate an API key in account settings, and put user_id and api_key in the credentials file.\",\"f95zone\":\"Sign in, copy the full Cookie request header from the browser, and put it in the cookie field of the credentials file.\",\"simpcity\":\"Sign in, copy the full Cookie request header from the browser, and put it in the cookie field of the credentials file.\"}},\"subtitles\":{\"language\":{\"zh-Hans\":\"Simplified Chinese\",\"zh-Hant\":\"Traditional Chinese\",\"zh\":\"Chinese\",\"en\":\"English\",\"ja\":\"Japanese\",\"ko\":\"Korean\"}},\"metadata\":{\"authWall\":{\"credentialAdvice\":\"rerun with different credentials\",\"status\":\"The source returned {{status}}; {{advice}}\",\"redirect\":\"The redirect ended at {{path}}; {{advice}}\",\"loginPage\":\"{{page}}; {{advice}}\",\"javdbLoginPage\":\"javdb sign-in page\",\"ambiguous\":\"The source returned {{status}}: either the credentials expired or the outbound IP is blocked. Check whether the site asks you to sign in before deciding to change credentials or wait\"},\"warning\":{\"performerRepeated\":\"The source's performer name repeated itself and was normalized: {{original}} → {{name}}\",\"releaseDateInvalid\":\"The source's release date is invalid and was ignored: {{value}}\",\"releaseDateNormalized\":\"The source's release time was normalized to a date: {{value}} → {{normalized}}\",\"tooManyLinks\":\"The source returned {{count}} links. The candidate keeps the first {{limit}}; the full list stays in the raw snapshot\",\"valueRepeated\":\"The source value repeated itself and was normalized: {{original}} → {{name}}\"},\"evidence\":{\"runtime\":\"{{minutes}} min\",\"poster\":\"Poster ({{host}})\",\"cover\":\"Cover ({{host}})\",\"trailer\":\"Trailer ({{host}})\",\"screenshots\":\"{{count}} screenshots ({{hosts}})\",\"screenshotsMore\":\"{{count}} screenshots ({{hosts}} and more)\",\"externalSource\":\"external source\"}},\"javdbBrowserLogin\":{\"waiting\":\"Sign in to JavDB in the browser window. Your session will be saved automatically.\",\"done\":\"Connected to JavDB and saved the sign-in session.\",\"cancelled\":\"JavDB sign-in was canceled.\",\"windowClosed\":\"The JavDB sign-in window was closed.\",\"timeout\":\"JavDB sign-in did not finish within {{minutes}} minutes. Open a new sign-in window.\",\"failed\":\"Could not save the JavDB sign-in session. Reconnect or import the cookie manually.\",\"browserMissing\":\"No supported local browser was found. Import the JavDB cookie manually.\",\"proxyWithCredentials\":\"The browser cannot use a source proxy that requires authentication. Check the connection settings or import the JavDB cookie manually.\"},\"sourceBrowserLogin\":{\"waiting\":\"Sign in in the browser window. The session is saved once confirmed.\",\"done\":\"Connected and saved the sign-in session.\",\"cancelled\":\"Sign-in was canceled.\",\"windowClosed\":\"The sign-in window was closed.\",\"timeout\":\"The session could not be confirmed within {{minutes}} minutes. Open a new sign-in window.\",\"failed\":\"Could not save the sign-in session. Reconnect or configure credentials manually.\",\"browserMissing\":\"No supported local browser was found. Configure credentials manually.\",\"proxyWithCredentials\":\"The browser cannot use a proxy that requires authentication. Check the connection settings or configure credentials manually.\"},\"sourceChecks\":{\"sampleMatched\":\"Sample {{code}} was retrieved and matched.\",\"sampleMissing\":\"Sample {{code}} was not found. Check whether lookup is available for this source.\",\"sampleIncomplete\":\"The identity or title of sample {{code}} could not be verified.\",\"mobileBroadbandHint\":\"On China Mobile broadband, direct connections to DMM image hosts are often dropped after the handshake; set the DMM / FANZA connection to the Peach proxy.\",\"target\":{\"page\":\"Source page\",\"lookup\":\"Video lookup sample\",\"session\":\"Sign-in session\",\"cdn\":\"Image CDN\"},\"cooldown\":\"Requests to the source are temporarily paused. Try again later.\",\"proxy\":\"The proxy connection failed. Check the Peach proxy.\",\"timeout\":\"The connection to the source timed out. Try again later or check the connection method.\",\"cdnUnreachable\":\"Can't connect. {{hint}}\",\"unreachable\":\"Can't connect. This source may need a proxy; check its connection method.\",\"challenge\":\"The source returned a verification page. Check its verification status or switch the outbound connection.\",\"rateLimited\":\"The source is rate limiting. Try again later.\",\"notFound\":\"The check address doesn't exist on the source. Check the site address.\",\"signIn\":\"The source requires sign-in or verification. Sign in on the official site, then try again.\",\"sessionMissing\":\"Save a JavDB cookie first.\",\"sessionRejected\":\"JavDB requires you to sign in again. Sign in on JavDB and update the saved cookie.\",\"sessionVerified\":\"The JavDB sign-in session is valid.\",\"sessionUnconfirmed\":\"Could not confirm the JavDB sign-in status. Check whether your profile opens on JavDB.\",\"reason\":\"{{reason}}.\",\"unavailable\":\"The source is unavailable right now. Try again later.\",\"needsCode\":\"Studio sites are picked by code. Enter a code from your collection to check the HD cover.\",\"noImageHost\":\"This source has no fixed image host, so images weren't checked.\"},\"sourcePreflight\":{\"outcome\":{\"ok\":\"Reachable\",\"auth\":\"Sign-in or verification\",\"http\":\"HTTP error\",\"cooldown\":\"Temporarily paused\",\"network\":\"Network failure\",\"skipped\":\"Not checked\"}},\"scrapingAccess\":{\"makers\":\"Studio sites\",\"unreachable\":\"Can't connect to the source. Check its network settings\"},\"feeds\":{\"kind\":{\"javdbActor\":\"JAV subscription\",\"dmmActress\":\"JAV subscription · DMM\"}},\"followCheck\":{\"coolingDown\":\"{{provider}} was skipped this time because it is limiting requests. Try again in {{seconds}} seconds.\"},\"followEvidence\":{\"runLabel\":\"Delete old snapshots\",\"stoppedByUser\":\"Stopped by the user\"},\"followStore\":{\"evidenceUnwritable\":\"Evidence not saved ({{path}} isn't writable: {{error}})\"},\"timelineSheets\":{\"stoppedByUser\":\"Stopped\"},\"fc2Similarity\":{\"commentOnly\":\"Anonymous comment equivalence is only a candidate\",\"collection\":\"Involves a compilation: review the part relationship only, don't merge as a whole\",\"notInLedger\":\"One of the codes isn't in the local database yet\",\"partConflict\":\"The local files have different part markers\",\"reason\":\"{{left}} ↔ {{right}}; evidence: {{kinds}}\"},\"fc2Sellers\":{\"nameMatchesAccounts\":\"The name matches several accounts\",\"nameOtherAccount\":\"The name belongs to a different FC2 account\",\"sharedName\":\"Different FC2 accounts use the same seller name\",\"conflictingAccounts\":\"Sources of this video list different seller accounts\",\"evidence\":\"Seller of {{code}}: {{name}}; account {{account}}\",\"rejectedName\":\"Import rules don't accept this seller name\"},\"westernProfiles\":{\"conflict\":{\"officialExists\":\"An official site is already added\",\"otherAccount\":\"Another {{site}} account is already added\",\"otherPage\":\"Another {{host}} page is already added\"}},\"resourceIdentification\":{\"onlineCandidate\":\"Recognized online; check the source page\"},\"followSources\":{\"linkEvidence\":\"Named directly by the link\",\"iwaraExternalPlayer\":\"This Iwara entry uses an external player. Open the source page to watch it\",\"postTitle\":\"{{site}} post {{post}}\"},\"fanbox\":{\"cover\":\"Cover\",\"image\":\"Image {{number}}\",\"file\":\"File {{number}}\"},\"seesaa\":{\"reviewCast\":\"Cast claims from the community wiki need review; person page links don't merge stage names automatically\",\"incompleteCast\":\"The cast field has unrecognized or uncertain entries; the full cast wasn't found\"},\"resourceSearch\":{\"requestTimedOut\":\"Request timed out\",\"connectionFailed\":\"Unable to connect\",\"unauthorized\":\"Authentication required (HTTP 401)\",\"accessDenied\":\"Access denied (HTTP 403)\",\"rateLimited\":\"Too many requests (HTTP 429)\",\"httpFailure\":\"Request failed (HTTP {{status}})\",\"invalidResponse\":\"Invalid response format\",\"indexerRejected\":\"The indexer returned an error\",\"requestFailed\":\"Request failed\",\"reject\":{\"code\":\"code mismatch\",\"size\":\"size out of range\",\"seeders\":\"no seeders\",\"hash\":\"no infohash\"},\"rejectedCount\":\"{{reason}}: {{count}}\",\"allRejected\":\"Indexers returned {{total}} results, but none passed the filters: {{counts}}\",\"noIndexer\":\"No fallback indexer is enabled\",\"busy\":\"A torrent search is already running. Try again later\",\"indexerFailed\":\"{{indexer}}: the request failed or the response format is wrong. Check the indexer\",\"indexerError\":\"{{indexer}}: {{error}}\",\"allFailed\":\"No indexer finished the search\"},\"javdbPublic\":{\"magnetsUnfetched\":\"JavDB magnet search incomplete: {{error}}\",\"reviewPagesQueried\":\"Checked links in the first {{pages}} pages of comments.\",\"commentsUnfetched\":\"JavDB comment search incomplete: {{error}}\"},\"javdb\":{\"commentSource\":\"JavDB comments\"},\"magnetChain\":{\"staleReused\":\"Reused the previous result: {{error}}\",\"sourceFailed\":\"{{source}}: {{error}}\",\"sourceUnfetched\":\"{{source}}: Search failed\",\"incomplete\":\"Some source searches are incomplete. Try searching again later.\"},\"wantsMagnets\":{\"linksUnfetched\":\"Download link lookup failed. Try again later.\",\"chainUnfetched\":\"Torrent search failed. Try again later.\"},\"javBrowser\":{\"sourceFailures\":\"{{failures}}\",\"sourceFailuresWaiting\":\"{{error}}. Waiting to retry automatically\",\"searchRetriesExhausted\":\"Search still failing after {{attempts}} automatic retries. {{error}}\",\"noMatchWithSourceFailure\":\"No results from the other sources. {{error}}. Search will resume when the source recovers\",\"idle\":\"Can be added to your Peach collection\",\"queued\":\"Waiting to search for magnet links\",\"searching\":\"Searching for magnet links\",\"submitted\":\"Cloud download in progress\",\"ingested\":\"Added to your Peach collection\",\"owned\":\"This code is already in your collection\",\"failed\":\"Couldn't add it. You can retry\",\"noMatch\":\"No magnet link to download automatically. You can retry\",\"noMatchSourcesPaused\":\"No results from the other sources. Search failed on {{sources}} and will be retried when available\",\"searchFailedWith\":\"Torrent search failed: {{error}}\",\"noOtherMagnet\":\"No other magnet link available. Pick one manually in Peach\",\"disabled\":\"Adding from the browser is turned off\",\"searchUnavailable\":\"Torrent search is unavailable right now. Check the sources in Peach, then retry\",\"retriesExhausted\":\"Still not done after {{attempts}} automatic retries. The search or cloud download submission failed; check the sources and download channels in Peach, then retry\",\"submitFailed\":\"The search or cloud download submission failed. Check the sources and download channels in Peach, then retry\",\"retryWaiting\":\"Temporarily unavailable. Waiting to retry automatically\",\"sourcesWaiting\":\"Search failed on {{sources}}. Waiting to retry automatically\",\"sourcesUnfetched\":\"Search failed on {{sources}}\",\"searchFailedWaiting\":\"Torrent search failed: {{error}}. Waiting to retry automatically\",\"sourcesExhausted\":\"Search still failed on {{sources}} after {{attempts}} automatic retries\"},\"followCreators\":{\"evidence\":{\"source\":\"The {{provider}} followed source itself\",\"archived\":\"Original account archived on {{provider}}: {{account}}\",\"profileCard\":\"{{provider}} profile card: {{account}}\"},\"hold\":{\"sameKeyFiled\":\"A source with the same name key already has a profile\",\"sameKeySplit\":\"Sources with the same name key belong to different entities\",\"notAName\":\"The name is a platform, directory, or repost site\",\"nameTaken\":\"A creator with this name is already in the database\",\"namesCollide\":\"Several followed creators normalize to the same name\"},\"held\":\"{{name}} ({{reason}})\"},\"downloadPostprocess\":{\"waiting\":\"Waiting to recognize and organize the full video\",\"noTemplate\":\"No organize template configured\",\"keepTorrentFiles\":\"Keep qBittorrent files in place for seeding\",\"noVerifiedRename\":\"{{location}} has no verified rename channel\",\"nothingToOrganize\":\"Nothing to organize\",\"recognizing\":\"Recognizing the full video\",\"doneSkipped\":\"Full video linked and metadata fetched; organizing skipped: {{reason}}\",\"done\":\"Full video linked, metadata fetched, and organized\",\"donePending\":\"{{summary}}. Some metadata will be fetched again when the sources recover: {{pending}}\"},\"browserTransport\":{\"trafficUnobserved\":\"Browser fetch traffic isn't measured\"},\"followBackfill\":{\"rule34-details\":\"Fill in rule34.xxx details\",\"rule34video-characters\":\"Record rule34video characters\"},\"downloadsQbittorrent\":{\"addressMissing\":\"Enter the qBittorrent address first\",\"credentialsMissing\":\"Enter the qBittorrent username and password first\",\"savePathMissing\":\"Enter the qBittorrent save path first\",\"mediaRootMissing\":\"Choose the matching library root first\",\"savePathUnavailable\":\"Could not get the default save path: {{details}}\",\"action\":{\"login\":\"signing in\",\"readVersion\":\"reading the version\",\"readWebapiVersion\":\"reading the Web API version\",\"readPreferences\":\"reading qBittorrent preferences\",\"readTorrents\":\"reading qBittorrent torrents\",\"addTorrent\":\"submitting the torrent\",\"deleteTorrent\":\"canceling the torrent\"}}}"),
+	labels: /* @__PURE__ */ JSON.parse("{\"listSeparator\":\", \",\"resumeAt\":{\"earlyToday\":\"at {{clock}} today\",\"today\":\"at {{clock}} today\",\"tonight\":\"at {{clock}} tonight\",\"earlyTomorrow\":\"at {{clock}} tomorrow\",\"tomorrow\":\"at {{clock}} tomorrow\",\"tomorrowNight\":\"at {{clock}} tomorrow night\",\"dayAfter\":\"at {{clock}} the day after tomorrow\",\"date\":\"at {{clock}} on {{month}}/{{day}}\"},\"runtimePrepare\":{\"writer\":{\"standalone\":\"replication.enabled = false, acting as the only primary computer\",\"noDeviceId\":\"This device has no device-id, so it cannot tell whether it is the primary computer\",\"noWriter\":\"No primary computer can be verified\",\"otherWriter\":\"The primary computer is {{owner}}; this device is read-only\",\"thisDevice\":\"This device is the primary computer\"}},\"standaloneUpdate\":{\"updatePackage\":\"Update package\",\"fullPackage\":\"Full package\"},\"downloadNamed\":\"Download {{name}}\",\"onboarding\":{\"hostOption\":{\"thisDevice\":\"This device only\",\"lan\":\"Devices on the same LAN\"},\"prompt\":{\"dataRoot\":\"Data directory (Peach database, cache, and settings file)\",\"mediaDir\":\"Media directory (must already exist; can be on an external drive)\",\"moreMediaDir\":\"Add another media directory (press Enter to skip)\",\"host\":\"Who can connect: 1 = {{thisDevice}}, 2 = {{lan}}\",\"port\":\"Port\",\"mdnsName\":\"LAN address (<name>.local, published only when LAN access is allowed)\",\"scan\":\"Scan {{target}} now? \"},\"scanTargetCount\":\"these {{count}} directories\",\"retryReport\":\"{{reason}} ({{remaining}} attempts left)\",\"requiredMark\":\" (required)\",\"notFilled\":\"(not filled in yet)\",\"mountsExplanation\":\"The Peach database stores video paths in Windows format with the prefixes {{roots}}. The actual media directories are {{shown}}, saved in the same order under [media.mounts] local and converted automatically before files are read.\",\"answer\":{\"thisDevice\":\"local\",\"lan\":\"lan\",\"yes\":\"yes\",\"no\":\"no\"}},\"runtimeFacts\":{\"version\":\"Version\",\"os\":\"Operating system\",\"dataRoot\":\"Data directory\",\"settingsFile\":\"Settings file\",\"logs\":\"Log directory\",\"available\":\"Available\",\"ffmpegNotInstalled\":\"Not installed. MP4 files play directly; transcoding and thumbnails need FFmpeg.\",\"untruncNotInstalled\":\"Not installed. It's needed to repair MP4 files with a missing index.\",\"untruncExtractTo\":\"Not installed. It's needed to repair MP4 files with a missing index. Extract it to {{path}}.\",\"installedVersion\":\"Installed, version {{version}}\",\"installedInDataRoot\":\"Installed in the data directory\",\"ffmpegToolMissing\":\"{{tool}} not found. Transcoding, media info and thumbnails need the FFmpeg tools.\",\"ffmpegToolsMissing\":\"{{first}} and {{second}} not found. Transcoding, media info and thumbnails need the FFmpeg tools.\"},\"configuration\":{\"fileManagedNotice\":\"Edit the service configuration file on the device running Peach.\",\"sectionUnavailable\":\"{{section}}: not found\",\"sectionRetry\":\"Reload. If it keeps failing, export a diagnostics report.\",\"tunnelStoppedUnsaved\":\"The temporary remote link stopped, but the settings file couldn't be written. Check the settings file on this device.\",\"tunnelStopped\":\"Stopped the temporary remote link: remote access isn't kept without an access password.\",\"section\":{\"remoteReporting\":\"Diagnostics settings\",\"librarySharing\":\"Collection upload settings\",\"startup\":\"Startup settings\",\"uninstall\":\"Uninstall details\",\"storage\":\"Storage space\",\"peachProxy\":\"Peach proxy\",\"entryLinks\":\"External links\",\"updates\":\"Updates\",\"updateJob\":\"Update task\",\"access\":\"Access settings\",\"mediaSources\":\"Media directories\",\"libraryCount\":\"Library status\",\"mountDependencies\":\"Mount dependencies\",\"facts\":\"Runtime info\",\"network\":\"Access addresses\",\"apiToken\":\"Access token\",\"certificate\":\"HTTPS certificate\",\"tunnel\":\"Remote access\",\"automaticUpdates\":\"Automatic updates\",\"pushDiscovery\":\"Push discovery\",\"downloads\":\"Download settings\"}},\"coverRepair\":{\"runLabel\":\"Re-check cover layouts\",\"stoppedByUser\":\"Stopped by the user\",\"serviceStopped\":\"The service stopped; it continues on the next start\"},\"followScheduler\":{\"runtimeUnavailable\":\"Status of the last automatic check was not found\",\"sourcesFailed\":\"{{count}} sources failed to check\"},\"webAutoLandings\":{\"fieldOriginalTitle\":\"Original title\",\"fieldPerformers\":\"Performers\",\"fieldReleaseDate\":\"Release date\",\"fieldSeries\":\"Series\",\"fieldStudio\":\"Label\",\"fieldTags\":\"Content tags\",\"fieldTitle\":\"Title\",\"fieldUnionTags\":\"Tags\",\"ruleVerifiedReplace\":\"Official sources agree; replaced the old value\",\"ruleVerifiedUnion\":\"Added the extra tags from sources\"},\"webBatch\":{\"changedDuringDelete\":\"This item changed during deletion\",\"stillOnDisk\":\"The file is still on disk\"},\"webFeeds\":{\"cooling\":\"Requests to the source are temporarily paused. It was skipped this time\",\"deferredRest\":\"The other {{count}} feeds will be checked once requests resume\",\"sourceCooling\":\"Requests to {{source}} are temporarily paused. It was skipped this time\"},\"webFollow\":{\"nameContainsEvidence\":\"One normalized name contains the other; confirm manually\",\"profileLinkEvidence\":\"The first post on {{provider}} links the creator profile to {{service}}/{{handle}}\",\"sharedOfflineNote\":\"The shared drive is unavailable, so only the copy on this device was removed. Remove it again when the drive is back, or it will sync back.\",\"suggestArchive\":\"Creators on archive sites\",\"suggestFollowed\":\"Following\",\"suggestTag\":\"Rule34.xxx tags\",\"suggestTagArtist\":\"Creators on Rule34.xxx\"},\"webJavDetail\":{\"anonymousUser\":\"Anonymous\"},\"webLinks\":{\"unreachable\":\"Unreachable: {{reason}}\"},\"webReview\":{\"commentVotes\":\"Comment marks {{votes}}\",\"coverNoCandidates\":\"Not found: no source had a candidate\",\"coverUnfetched\":\"Not found: {{reason}}\",\"currentNone\":\"Current value: none\",\"currentNoneOwned\":\"Current value: none ({{owner}})\",\"currentValue\":\"Current value: {{value}}\",\"currentValueOwned\":\"Current value: {{value}} ({{owner}})\",\"durationDelta\":\"Duration differs by {{seconds}} s\",\"equivalents\":\"Same as {{codes}}\",\"evidenceInsufficient\":\"The selected metadata lacks enough evidence\",\"evidenceKinds\":\"Evidence {{kinds}}\",\"fc2Collection\":\"Compilation with {{count}} independent parts; no cover is applied, and each part falls back to its own thumbnail\",\"matchedAssets\":\"{{count}} matching files\",\"metadataSources\":\"{{count}} metadata sources\",\"sameCodeAssets\":\"{{count}} files with the same code\",\"seller\":\"Seller {{seller}}\",\"separator\":\"; \",\"sharedPerformers\":\"Shared performers {{names}}\",\"sizeDelta\":\"Size differs by {{percent}}%\",\"tokenOverlap\":\"Token overlap {{overlap}}\",\"videos\":\"{{count}} videos\",\"westernMatch\":\"{{verdict}} → {{name}}\",\"westernMatchSpelling\":\"{{verdict}} → {{name}} (spelled {{variant}})\",\"westernVerdict\":{\"matched\":\"Matched\",\"needs-review\":\"Needs review\",\"no-profile\":\"No profile\",\"rate-limited\":\"Rate limited\"}},\"webScraping\":{\"compareIncompleteMobileHint\":\", so the cover comparison didn't finish. On China Mobile broadband, direct connections to DMM image hosts are often dropped after the handshake; set the DMM / FANZA connection to the Peach proxy.\",\"coverSaved\":\"HD cover saved\",\"diagnosticDimensionMismatch\":\" Full image size didn't match the probe: {{count}}\",\"diagnosticDownloadFailed\":\" Full downloads failed: {{count}}\",\"diagnosticInvalidImage\":\" Images that couldn't be decoded: {{count}}\",\"diagnosticPlaceholder\":\" \\\"Coming soon\\\" placeholders: {{count}}\",\"diagnosticProbeFailed\":\" Image header requests failed: {{count}}\",\"diagnosticSeparator\":\";\",\"diagnosticTooSmall\":\" Images narrower than 700px: {{count}}\",\"instagramPending\":\"Automatic Instagram avatar lookup still needs to be verified with a separate signed-in session\",\"kept\":\" The existing image was kept.\",\"keptAfterDetails\":\". The existing image was kept.\",\"keptLocalNoBetter\":\"Cover on this device is {{localWidth}} × {{localHeight}}, the best source cover is {{width}} × {{height}}; kept the cover on this device. No larger or better cover was found.\",\"keptLocalPartial\":\"Cover on this device is {{localWidth}} × {{localHeight}}, the best source cover is {{width}} × {{height}}; kept the cover on this device. Some sources couldn't be reached, so not all of them were compared.\",\"keptUserCover\":\"This video uses a cover you set, so it wasn't replaced. Restore the scraped cover in Edit details to switch back.\",\"period\":\".\",\"reusedCover\":\"Reused the cover on this device verified within 24 hours ({{width}} × {{height}}); the source wasn't asked again.\"},\"downloads\":{\"postprocessRetrying\":\"Waiting to retry automatically ({{retries}}/{{limit}})\",\"postprocessRetriesExhausted\":\"Still not finished after {{retries}} automatic retries; {{detail}}\",\"postprocessRequeued\":\"Waiting to process again\",\"reconcileUnexpected\":\"An unexpected error occurred while checking the task. Trying again later\",\"settingsUnreadable\":\"Cannot read the cloud download settings. Check the settings file or enter them again.\",\"settingsMalformed\":\"The cloud download settings have an invalid format. Check the settings file or enter them again.\",\"settingsInvalid\":\"The cloud download settings contain invalid values. Check the target directory and the wait limit.\"},\"downloadsClouddrive\":{\"permission\":{\"addOffline\":\"Submit cloud download tasks\",\"listOffline\":\"View cloud download tasks and quota\",\"modifyOffline\":\"Cancel cloud download tasks\"},\"no115Prefix\":\"No 115 target directory is set, and none of the prefixes in Push discovery ({{known}}) are on 115. Add the 115 mount root in CloudDrive2 to the Push discovery card, then check again, or enter a target directory directly\",\"noPrefixes\":\"No 115 target directory is set, and Push discovery has no cloud path prefixes. In the Push discovery card, add the 115 mount root in CloudDrive2 and its library directory, then check again, or enter a target directory directly\",\"noPikpakRootPrefix\":\"No library directory is chosen for the PikPak root, and Push discovery has no PikPak root prefix to suggest one. Choose it in the list, or add the PikPak mount root in the Push discovery card\",\"action\":{\"verifyToken\":\"checking the API token\",\"findTarget\":\"finding the target directory\",\"refreshLanding\":\"refreshing the download directory\",\"readQuota\":\"checking the cloud download quota\",\"listOffline\":\"listing cloud download tasks\",\"createFolder\":\"creating the directory\",\"submitOffline\":\"submitting the cloud download task\",\"cancelOffline\":\"canceling the cloud download task\",\"findLandedFile\":\"looking for files in the target directory\",\"findPrefix\":\"looking up the Push discovery cloud path prefix\",\"readProxy\":\"reading the cloud drive proxy\",\"readAccounts\":\"reading cloud drive accounts\",\"saveProxy\":\"saving the cloud drive proxy\",\"readMountPoints\":\"reading mount points\",\"readLibraryMounts\":\"reading library mount points\",\"readCacheDir\":\"reading the cache directory\"}},\"downloadsChannels\":{\"clouddriveTokenUnreadable\":\"Cannot read the CloudDrive2 token. Enter it again.\",\"pikpakSignInUnreadable\":\"Cannot read the PikPak sign-in. Sign in again.\",\"tokenNeedsOffline\":\"The CloudDrive2 token needs permission to submit and view cloud download tasks.\",\"libraryCapabilityUnavailable\":\"Could not get cloud download support for {{name}}.\",\"libraryCapabilityCheckFailed\":\"Cloud download check failed for {{name}}: {{reason}}\",\"clouddriveCapabilityUnavailable\":\"Could not get CloudDrive2 cloud download support. Check the connection and the token.\",\"libraryNotMapped\":\"{{name}} is not linked to a cloud directory yet. Check the mounts or the Push discovery settings.\",\"qbittorrentCredentialsUnreadable\":\"Cannot read the qBittorrent sign-in. Enter it again.\",\"qbittorrentCredentialsMissing\":\"The qBittorrent username and password are not filled in yet.\"},\"downloadsPikpakBrowser\":{\"waiting\":\"The browser window is open. Sign in to PikPak there\",\"cancelled\":\"Browser sign-in canceled\",\"notOpened\":\"The browser did not open: {{error}}\",\"failed\":\"Browser sign-in failed: {{type}}\",\"windowClosed\":\"The browser window was closed before sign-in finished\",\"done\":\"Signed in to PikPak with the browser\",\"timeout\":\"Sign-in did not finish within {{minutes}} minutes, so the window was closed. Click Sign in with browser to try again\"},\"folderRules\":{\"conflict\":{\"differentOwner\":\"Already credited to someone else\",\"perItemConfirmed\":\"Already confirmed one by one\",\"differentIdentity\":\"Already linked to a different identity\",\"ownerRejected\":\"This credit was already rejected\",\"childRule\":\"Managed by a subdirectory rule\"}},\"routesMedia\":{\"customPlayer\":\"Custom player…\",\"choosePlayer\":\"Choose a player\",\"defaultPlayer\":\"System default player\",\"subtitle\":{\"outsideFolder\":\"Not in the video's directory\",\"tooLarge\":\"File too large\",\"notFound\":\"File not found\",\"imageBased\":\"Image-based subtitles aren't shown in the player\",\"encodingUnknown\":\"Encoding not recognized\"}},\"avatarPicker\":{\"source\":{\"gallery\":\"Gallery\",\"expoDirectory\":\"Expo directory\",\"socialProfile\":\"Social profile\",\"onlineVideo\":\"Online video\",\"videoCover\":\"Video cover\",\"coverFace\":\"Face from cover\",\"officialSite\":\"Official site\",\"picked\":\"Picked by you\",\"fetched\":\"Previously fetched\",\"videoStill\":\"Video still\",\"codeCover\":\"Cover by code\",\"address\":\"URL\",\"thisDevice\":\"This device\"},\"sourceUnknown\":\"Source not recorded\",\"named\":\"{{name}}\",\"galleryCategory\":\"Gallery · {{category}}\",\"imageAddress\":\"Image URL · {{host}}\",\"cropped\":\"{{label}} · Cropped\",\"assetFallback\":\"Video {{id}}\",\"standIn\":\"Still from a representative video, not this person\",\"standInWithTitle\":\"Still from a representative video, not this person · {{title}}\"},\"mediaTools\":{\"unknownVersion\":\"unknown version\",\"toolPackage\":\"Tool package\"},\"taskResults\":{\"kind\":{\"check\":\"Check failed\",\"backfill\":\"Recheck failed\"},\"noResult\":\"The source returned no check result\"},\"desktopStartup\":{\"noDesktop\":\"This system doesn't provide desktop shortcuts.\",\"desktopFailed\":\"{{error}}\",\"desktopUnknown\":\"Desktop shortcut status not found\",\"noLoginItem\":\"This system doesn't provide launch at login.\",\"trayMissing\":\"The tray launcher on this device wasn't found.\",\"startupUnknown\":\"Startup item status not found\"},\"desktopUninstall\":{\"manual\":\"On this system, quit Peach first, then remove the program and data directories manually.\",\"macos\":\"Turn off launch at startup and quit Peach, then move Peach from Applications to the Trash. For a full uninstall, also delete the data directories below.\",\"accepted\":\"Uninstalling. Peach will quit. You can close this page when it's done.\"},\"backgroundIssues\":{\"mediaCapacity\":{\"title\":\"Media repairs paused for storage capacity\",\"link\":\"Open repair settings\"},\"mediaMounts\":{\"title\":\"Media mounts need attention\",\"link\":\"Open system diagnostics\"},\"sourceAuth\":{\"title\":\"Sign-in expired or required · {{source}}\",\"link\":\"Open source settings\"},\"pushDiscovery\":{\"title\":\"Couldn't add newly found files automatically\",\"link\":\"Open push settings\"},\"pushDiscoveryWatch\":{\"title\":\"Watching directories on this device isn't running\",\"link\":\"Open push settings\"},\"downloads\":{\"title\":\"Couldn't update the status of {{count}} cloud downloads\",\"link\":\"View cloud downloads\"},\"followSchedule\":{\"title\":\"Automatic follow check failed\",\"link\":\"Open follow schedule\"},\"feedSchedule\":{\"title\":\"Automatic feed fetch failed\",\"link\":\"Open feed schedule\"},\"tunnel\":{\"title\":\"Public access connection failed\",\"link\":\"Open public access settings\"},\"librarySharing\":{\"title\":\"Collection sharing upload failed\",\"link\":\"Open optional telemetry settings\"},\"automaticUpdates\":{\"title\":\"Automatic update ran into an error\",\"link\":\"Open automatic update settings\"},\"amaneBridge\":{\"title\":\"amane bridge isn't installed\",\"link\":\"Open amane settings\"},\"network\":{\"title\":\"Network unreachable\",\"link\":\"Open Peach proxy settings\"},\"faceModels\":{\"title\":\"Face model download failed\",\"link\":\"View the failed run\"}},\"metadataAmane\":{\"rebuilt\":\"Rebuilt the amane bridge at {{revision}}\",\"bundled\":\"The scraping tools come with Peach. Nothing else to prepare.\",\"ready\":\"The amane runtime is ready.\",\"auth\":{\"ageVerification\":\"The site requires age verification\",\"loginRequired\":\"The site requires sign-in; credentials are missing or expired\",\"geoRestricted\":\"The site refused this outbound connection by region\",\"cloudflareChallenge\":\"Hit a Cloudflare challenge page\",\"cloudflareBlocked\":\"Blocked by Cloudflare\",\"ipBanned\":\"The site banned the outbound IP\",\"httpError\":\"The site refused this outbound connection\"},\"latestUnfetched\":\"Not found\",\"trafficUnmetered\":\"The standalone fetch tool doesn't report network traffic per task\",\"trafficUnobserved\":\"External fetch tool traffic isn't measured\"},\"regions\":{\"jp\":\"Japanese\",\"kr\":\"Korean\",\"cn\":\"Chinese\",\"west\":\"Western\",\"other\":\"Other\",\"none\":\"Not set\"},\"webCatalog\":{\"editionGroup\":\"Multiple editions\",\"partGroup\":\"Multi-part video\",\"unknownYear\":\"Unknown year\"},\"related\":{\"sameCreator\":\"Same creator\",\"sameSeries\":\"Same series\",\"samePerformer\":\"Same performer\",\"similarTags\":\"Similar tags\",\"sameStudio\":\"Same label\"},\"webEntity\":{\"suggestGroup\":{\"performer\":\"Actresses\",\"creator\":\"Creators\",\"studio\":\"Labels\",\"agency\":\"Agencies\",\"series\":\"Series\",\"tag\":\"Tags\",\"asset\":\"Videos\"}},\"fieldOwners\":{\"user\":\"Entered manually\",\"review\":\"Approved in review: {{identifier}}\",\"auto\":\"Auto-applied from {{identifier}}\",\"scan\":\"From file name\",\"script\":\"Maintenance script {{identifier}}\"},\"performerHeader\":{\"current\":\"Current name\",\"former\":\"Former names\",\"other\":\"Other names\"},\"catalogVersions\":{\"multipart\":\"Multi-part\",\"singleFile\":\"Single file\"},\"catalogEdition\":{\"censored\":\"Censored\",\"chinese-subtitles\":\"Chinese subs\",\"uncensored\":\"Uncensored\",\"uncensored-leak\":\"Uncensored leak\",\"uncensored-crack\":\"Decensored\"},\"catalogParts\":{\"main\":\"Main\",\"bonus\":\"Bonus {{number}}\"},\"photoSet\":{\"untitled\":\"Untitled image set\"},\"organizeTemplates\":{\"placeholder\":{\"code\":\"Code\",\"title\":\"Title\",\"studio\":\"Label\",\"series\":\"Series\",\"year\":\"Release year\",\"actors\":\"Performers\",\"cd\":\"Part number\",\"mosaic\":\"Censored or uncensored\",\"definition\":\"Quality\"},\"example\":{\"title\":\"Title\",\"studio\":\"Label\",\"series\":\"Series\",\"actors\":\"Ann, Bea\"}},\"organize\":{\"preset\":{\"codeOnly\":\"Code only\",\"codeTitle\":\"Code and title\",\"codeDefinition\":\"Code and quality\",\"codeActors\":\"Code and performers\",\"byStudio\":\"Directory per label\",\"bySeries\":\"Directory per series\",\"byActors\":\"Directory per performer\",\"byYear\":\"Directory per release year\",\"studioThenCode\":\"Code directories inside label directories\"},\"skip\":{\"offline\":\"Storage not mounted\",\"missingField\":\"Missing field\",\"outsideRoot\":\"Outside the storage root\",\"targetExists\":\"Target already exists\",\"crossVolume\":\"Different drive\",\"tooLong\":\"Path too long\"},\"failure\":{\"sourceMissing\":\"Source file not found\",\"renameFailed\":\"Rename failed: {{error}}\",\"ledgerRolledBack\":\"Database write failed; the original name was restored: {{error}}\",\"ledgerStuck\":\"Database write failed and the original name could not be restored. Fix it manually: {{error}}\",\"moveUnverified\":\"Couldn't verify the file after an interrupted move. Check both paths before retrying.\",\"assetGone\":\"No longer in the collection; not organized\"}},\"junk\":{\"installerAttachment\":\"Installer in a media directory\",\"pageArchiveAsset\":\"Script or style file from a saved web page\",\"promoPageImage\":\"Banner, logo, or navigation image from a saved promo page\",\"shortAttachmentCluster\":\"{{count}} very short clips sit next to a full-length video in this directory. Check the content\",\"shortAttachmentSpread\":\"Very short clips with the same size, duration, and resolution appear in {{count}} release directories. Check the content\",\"downloadShortVideo\":\"Short extra video in the {{code}} download; the full video runs {{minutes}} min\",\"downloadArchive\":\"Extra archive in the {{code}} download. Check the content\",\"downloadFile\":\"Extra file in the {{code}} download without the video's code in its name\",\"repeatedCopies\":\"Copies with the same name and size appear in {{count}} directories\",\"fullVersionExists\":\"A {{minutes}}-min full version has the same code\",\"underFourMinutes\":\"Under 4 minutes\",\"under120Mb\":\"Under 120 MB\",\"promoDirectory\":\"In a promo directory\",\"numberedSourceVideo\":\"A numbered video may only carry a source watermark. Check the content\",\"internetShortcut\":\"Internet shortcut\",\"pageArchive\":\"Saved web page\",\"wholeNamePromo\":\"The whole name is promo text\",\"promoCopyCandidate\":\"Name and size match a listed promotional attachment. Review the contents.\",\"visualPromotion\":\"Promo signals in {{matched}}/{{total}} frames, wording in {{claims}} frames\",\"mostlyPromo\":\"Promo text makes up most of the name\",\"promoNeighbours\":\"{{count}} more promo names like it in this directory\",\"promoCreator\":\"The creator field is a promo site domain\",\"promoDirectoryPack\":\"The directory is a promo pack named with a domain and a code\",\"decoratedImage\":\"Small image with decorative symbols\",\"promoBrand\":\"Promo brand name\"},\"classification\":{\"settledCode\":\"{{reason}}; only the creator projection is removed, and the code stays as is\",\"siteRelease\":\"The directory and the media file share the site release number {{site}}; official catalog {{catalog}}\",\"versionedDirectory\":\"The directory name is the release ID {{identity}} plus a quality or version suffix. It is not an account, and the codes of the files inside are not inferred from it\",\"gachincoPpv\":\"The directory and its part files use a Gachinco PPV release number with a quality suffix; not an account\",\"matchingIdentity\":\"The directory and the media file share the release ID {{identity}}; quality and version suffixes are not an account\",\"matchingProduct\":\"The directory product ID matches the media file {{product}}; the code stays as is\",\"matchingDmmProduct\":\"The directory code {{identifier}} matches the file's DMM product ID; the code stays as is\"},\"studioIcons\":{\"undecodable\":\"Cannot decode\",\"wordmarkAspect\":\"Content ratio {{aspect}}: a wordmark\",\"onlySize\":\"Only {{size}}\",\"faceFound\":\"Face detected in {{size}} ({{score}})\",\"hostIcon\":\"{{url}} is the host-wide icon of {{host}} (sha256 {{digest}})\",\"originSiteWordmark\":\"The site's own wordmark\",\"originBiggest\":\"The largest one fetched in this run\",\"originIconMark\":\"The same square mark as the icon slot\",\"bakedFrom\":\"{{origin}} ({{size}}) baked into a square\",\"allTooSmall\":\"Nothing fetched in this run reaches {{edge}}: {{items}}\",\"noLinks\":\"This label has no link in the database to fetch an image from (archive snapshots don't count)\",\"originLedgerAvatar\":\"Social avatar recorded in the database\",\"originDeclared\":\"Icon declared by the official site\",\"originHeaderImage\":\"The <img> in the site header\",\"originNamedAvatar\":\"Social avatar picked by hand\",\"originProfileAvatar\":\"Avatar of {{profile}}\",\"paddedWordmark\":\"No square mark found. Installed the wordmark: {{size}} / content ratio {{aspect}}, baked into a square\",\"sameAsIcon\":\"The same square image as the icon slot (original wordmark {{size}})\",\"triedNothing\":\"Tried {{tried}}; nothing came back\",\"tried\":\"Tried {{tried}}: {{details}}\",\"noCandidates\":\"No candidates\",\"namedLogoNothing\":\"Nothing came back from the assigned logo source\",\"namedLogoUndecodable\":\"Cannot decode the assigned logo source\",\"shortEdge\":\"Short edge {{edge}} < {{minimum}}\",\"namedLogo\":\"Logo source assigned by the user\",\"namedLogoNotSquare\":\"The assigned logo source cannot be baked into a square\",\"sameAsNamedLogo\":\"The same assigned source as the logo slot ({{size}}), baked into a square\",\"namedWordmarkNothing\":\"Nothing came back from the assigned wordmark source\",\"namedWordmarkUndecodable\":\"Cannot decode the assigned wordmark source\",\"namedWordmarkNotSquare\":\"The assigned wordmark source cannot be baked into a square\",\"namedWordmarkBaked\":\"Assigned wordmark source ({{origin}}) baked into a square\",\"namedSquareNothing\":\"Nothing came back from the assigned square mark source\",\"namedSquareUndecodable\":\"Cannot decode the assigned square mark source\",\"namedSquareNotSquare\":\"The assigned square mark source cannot be baked into a square\",\"croppedShortEdge\":\"Short edge of the cropped square mark {{edge}} < {{minimum}}\",\"namedSquareCropped\":\"Square mark cropped from the assigned source ({{size}})\",\"faceDetected\":\"{{evidence}}; face detected\"},\"studioSites\":{\"parked\":\"Parked page\",\"parkedTitle\":\"{{parked}} (the title says the domain is for sale: {{title}})\",\"parkedOrForSale\":\"{{parked}} or domain sale page\",\"parkingHost\":{\"finalUrl\":\"{{parked}} (the final URL points to {{host}})\",\"headers\":\"{{parked}} (the response headers point to {{host}})\",\"body\":\"{{parked}} (the page body points to {{host}})\"},\"certificateInvalid\":\"{{reason}}; invalid HTTPS certificate\",\"emptyShell\":\"The page is only {{bytes}} bytes, likely an empty shell\",\"forSaleTitle\":\"The title says the domain is for sale ({{title}})\",\"unavailableTitle\":\"The site says it is unavailable ({{title}})\",\"domainEcho\":\"The title only repeats the domain and names no brand ({{title}})\",\"confirmed\":\"{{confirmed}}; title seen: {{title}}\",\"none\":\"none\",\"nothingToCompare\":\"Neither the label name nor its aliases has characters to compare\",\"matchedAlias\":\" (matched the alias {{alias}})\",\"titleNamesAdult\":\"The title names the label{{matched}}, and the page is an adult site\",\"titleNamesNotAdult\":\"The title names the label, but the page doesn't look like an adult site. Check it manually ({{title}})\",\"derivedHostAdult\":\"The domain is derived from the label name, and the page is an adult site (the title writes the name in kana)\",\"bodyNames\":\"The title doesn't name the label, but the page body does. Check the screenshot manually\",\"noName\":\"Neither the title nor the body names the label (title: {{title}})\",\"noCandidates\":\"No candidate domain can be derived\",\"platform\":\"A distribution platform is not a label, so there is no label site to look up. Links are recorded per platform; only an account with an actual seller is a creator (docs/dev/IDENTITY.md)\",\"unreachable\":\"Unreachable: {{error}}\"},\"webLibraryShortcuts\":{\"representativeImage\":\"{{name}} · Featured video\"},\"libraryProcessing\":{\"issues\":\"{{count}} items need attention. You can retry the unfinished ones.\",\"issuesAllPaused\":\"{{count}} items are all held by source rate limits. Wait a while, then run again.\",\"issuesSomePaused\":\"{{count}} items need attention. {{paused}} of them are held by source rate limits, so wait a while for those; you can retry the rest now.\",\"budgetSkipped\":\"{{head}}. {{count}} videos were not looked up yet; run again to continue.\",\"budget\":{\"requests\":\"This run used up its request allowance\",\"seconds\":\"This run used up its time allowance\",\"bytes\":\"This run used up its download allowance\"},\"budgetAndIssues\":\"{{budget}} {{issues}}\",\"step\":{\"scanFiles\":\"Scan files\",\"checkFolders\":\"Check library directories\",\"checkJunk\":\"Check for junk files\",\"probeAndCheckJunk\":\"Read media info and check for junk\",\"checkCompanions\":\"Check companion files\",\"makePreviews\":\"Generate previews\",\"checkPreviewSettings\":\"Check preview settings\",\"fetchMetadataAndCovers\":\"Fetch metadata and covers\",\"fetchCovers\":\"Fetch missing covers\"},\"source\":{\"onePondo\":\"1pondo\",\"localNfo\":\"Local NFO\",\"makers\":\"Studio sites\"}},\"feedFollowup\":{\"cover\":{\"fetching\":\"Fetching the cover for this video\",\"queuedCover\":\"Queued for new release cover fetch\",\"queuedAfterScrape\":\"Queued after new release metadata fetch; the cover follows once metadata is in\",\"coverGone\":\"The fetched cover is no longer on this device. It will be fetched again at the next retry\",\"lastAttemptFailed\":\"Last attempt failed: {{reason}}\",\"ignored\":\"Marked as not wanted, so covers won't be fetched in the background\",\"scrapeFailed\":\"Metadata not found. The cover will be retried together with it\",\"nextCheck\":\"Covers will be fetched in batches at the next subscription check\",\"unfinished\":\"Cover processing didn't finish\",\"connectFailed\":\"Couldn't connect to the source\"},\"chainLink\":\"{{first}}, {{rest}}\",\"sourceAddress\":\"source URL\"},\"codeCreators\":{\"reason\":{\"urlIdentity\":\"Has a URL identity (such as a pixiv artist), so it is not a release directory\",\"notCodeShaped\":\"The name isn't shaped like a code\",\"embeddedCode\":\"The directory name contains code {{code}}, which matches the files inside\",\"noMatchingFile\":\"The name looks like a code, but no file inside has that code; it may be a real account name\",\"sitePost\":\"The directory and its files share site post ID {{identity}}\",\"matchingCode\":\"The directory and its files share code {{identity}}\"}},\"metadataCreatorAttributions\":{\"shapePrefix\":\"“{{prefix}} + number + performers”\",\"shapeCastNumberTitle\":\"“performers-number-title”\",\"labelShape\":\"File names follow the {{shape}} release pattern: {{files}} of {{total}} videos match, with {{performers}} rotating performers. Likely a label or series; check a metadata site or confirm manually\",\"sourceIdentity\":\"Keeps a creator credit from an independent source\",\"protected\":\"The compatibility field belongs to a user or review decision\",\"onlineAccount\":\"Online account identity, not judged by local directories\",\"identityConflict\":\"The entity has external identity references or user decisions; review item by item\",\"verifiedStudio\":\"A public release source confirms it is a label; videos don't belong to a personal account\",\"platform\":\"The name is a release platform; the actual seller or account is the creator\",\"repostSite\":\"The name is a repost-site watermark or a dated site directory\",\"studio\":\"The release label of the same video is {{studio}}, matching the creator name or an alias\",\"studioRelease\":\"A known label name matches the label token in the release file of the same video\",\"structural\":\"The name is a confirmed structural directory\",\"releaseTitle\":\"The name matches a scene title with label and release date\",\"catalogTitle\":\"The name exactly matches the release title of the same video\",\"performerOverlap\":\"Matches a performer name or alias, with no seller identity or same-person confirmation yet\",\"legacyProjection\":\"Only a legacy directory projection; needs an account, watermark, release source or user confirmation\",\"collectionIdentity\":\"The directory's month or quality suffix maps to an existing full account name\"},\"avatarOnline\":{\"cached\":\"Cached social avatar\",\"cachedOn\":\"Cached social avatar · {{date}}\"},\"seedFollowup\":{\"conflict\":\"The pack disagrees with this device; this record wasn't written by the seed, so the seed leaves it alone\",\"duplicate\":\"One pack entry matches two entities here, possibly a duplicate identity; merging can't be undone, so a person decides\",\"withdrawalConflict\":\"{{detail}}; {{reason}}\"},\"seedCorrections\":{\"anchorAmbiguous\":\"The identity anchor didn't match exactly one entity; the claim is kept\",\"anchorMissing\":\"The identity anchor matched nothing; no entity to revert\",\"profileDiffers\":\"The current profile doesn't exactly match the withdrawal value; the claim is kept\",\"pointerDiffers\":\"The current credit doesn't exactly match the withdrawal value; the claim is kept\",\"otherWriter\":\"The claim belongs to another writer; it is kept\"},\"westernArtwork\":{\"noSoloCovers\":\"No solo video covers to compare against; kept as a candidate only\",\"noCoverMatch\":\"No image matched a cover; kept as a candidate only\"},\"avatarProvider\":{\"missingHash\":\"Missing content hash, so it can't be a review candidate\",\"duplicateOf\":\"Identical to the avatar of {{entity}}\"},\"portraitArtwork\":{\"fullCover\":\"Full cover\",\"frame\":\"HD frame {{name}}\",\"evidence\":\"Solo video {{work}} {{label}}\"},\"compositeAliasRepair\":{\"collision\":\"Collides with entity {{entity}} ({{kind}}) {{name}}\",\"notComposite\":\"Not a composite romanized name\",\"notStageName\":\"Brackets on a {{kind}} are not a stage name\",\"canonicalNeedsReview\":\"A person must decide which canonical name to keep\"},\"entityIdentityResearch\":{\"unencodable\":\"{{wiki}} “{{key}}” (can't be encoded for the site)\",\"pageMissing\":\"{{wiki}} “{{key}}” (no such page)\",\"notListing\":\"{{wiki}} “{{key}}” (not a video listing)\",\"labelPage\":\"The {{wiki}} “{{key}}” page is a video listing: {{works}} videos, {{performers}} performers; the name points to a label or series, not a personal account\",\"labelPageWithPrefix\":\"The {{wiki}} “{{key}}” page is a video listing: {{works}} videos, {{performers}} performers, code prefix {{prefix}}; the name points to a label or series, not a personal account\",\"unresolved\":\"No public identity source found. Pages tried by name: {{queried}}. A same-name hit is not unique evidence of identity.\",\"fullCredit\":\"The release file's full credit matches a public performer identity\",\"labelCredit\":\"Full credit in the label's release file\"},\"studioFollowup\":{\"evidence\":\"{{note}}; title “{{title}}”\"},\"performerAliasFollowup\":{\"site\":{\"missed\":\"No match\",\"gone\":\"No match: the record no longer exists\",\"failed\":\"Not found: {{error}}\",\"missedBecause\":\"No match: {{note}}\",\"notInCast\":\"She isn't in the actress field\",\"hit\":\"Matched {{pages}}\",\"noSearchName\":\"No match: no name to search with\",\"nameNotOnPage\":\"The page doesn't list her name from the database\"},\"reject\":{\"empty\":\"Empty name\",\"uncertain\":\"Has an uncertainty mark\",\"romaji\":\"Romanized spelling\",\"shortSingle\":\"Short single name; would match others\",\"oneOff\":\"One-off nickname\",\"descriptive\":\"Descriptive nickname\",\"romajiSingle\":\"Single romanized name; would match others\"},\"note\":{\"manyPeople\":\"“{{key}}” matched several people\",\"searchMissed\":\"“{{key}}” had no search hit\",\"separator\":\"; \",\"unencodable\":\"“{{key}}” can't be encoded for the site\",\"manyPages\":\"“{{key}}” is listed on {{count}} people pages\",\"noPage\":\"“{{key}}” is not listed on any people page\",\"castIs\":\"The actress field of {{code}} is {{cast}}\",\"castEmpty\":\"The actress field of {{code}} is empty\",\"castMany\":\"More than one entry in the actress field lists her: {{pages}}\",\"list\":\", \"},\"detail\":{\"gone\":\"The entity is gone or is not an actress\",\"renamed\":\"This entity is now named {{name}} in the database\",\"have\":\"Already has this spelling\",\"taken\":\"{{owner}} (entity {{entity}}) already uses this spelling\",\"listed\":\"The {{site}} page lists her name from the database\",\"merged\":\"The {{sites}} name field lists both entities as the same person: merged {{absorbed}} (entity {{source}}) into {{kept}} (entity {{target}}), moving {{assets}} videos\"}},\"performerProfileFollowup\":{\"action\":{\"write\":\"write\",\"fresh\":\"still current\",\"miss\":\"no match\",\"unfetched\":\"not found\",\"taken\":\"taken\",\"bind\":\"link\",\"conflict\":\"conflict\"},\"note\":{\"separator\":\"; \",\"list\":\", \",\"comma\":\", \",\"notOnSite\":\"{{key}} is not on the site\",\"nameNotOnTalentPage\":\"The {{key}} page doesn't list her name from the database: {{names}}\",\"sameNameMany\":\"More than one person is named {{key}} on the site\",\"loginPage\":\"{{key}} returned a sign-in page\",\"notFound\":\"Searching {{key}} didn't find her\",\"noWorkCode\":\"No code to open a video page with\",\"castMany\":\"More than one person in the cast list of {{code}} matches: {{names}}\",\"castIs\":\"The cast list of {{code}} is {{cast}}\",\"castEmpty\":\"The cast list of {{code}} is empty\"},\"detail\":{\"conflict\":\"{{field}}: {{values}}; profile table unchanged\",\"fetchedRecently\":\"Metadata fetched less than 30 days ago\",\"manyPages\":\"{{count}} profile pages list her\",\"nameNotOnPage\":\"The profile page doesn't list her name from the database\",\"listed\":\"The profile page lists her name from the database\",\"handWritten\":\"This row was written by a person and is not overwritten\",\"minnanoId\":\"minnano-av ID {{id}}\",\"minnanoIdTaken\":\"minnano-av ID {{id}} already belongs to another entity\",\"boundPageFresh\":\"ID linked; the actress page was fetched less than 30 days ago\",\"talentListed\":\"Talent {{id}} lists her among its names\",\"idTakenNoWrite\":\"The ID already belongs to another entity; metadata not written\",\"backfilled\":\"No other source in the profile table; filled in from this page\",\"boundFresh\":\"ID linked; metadata fetched less than 30 days ago\",\"castMatched\":\"She matches the cast list of {{work}}\",\"refetch\":\"ID linked; actress page fetched again\",\"noActorPage\":\"{{detail}}; actress page not found, metadata left empty\",\"idTaken\":\"The ID already belongs to another entity\",\"sameNameMany\":\"More than one person on the site has this name: {{ids}}\",\"card\":\"Performer card {{id}} lists her name\",\"cardWithRecord\":\"Performer card {{id}} ({{record}}) lists her name\",\"cardTaken\":\"Performer ID {{id}} already belongs to another entity\"},\"site\":{\"failed\":\"Not found: {{error}}\",\"fresh\":\"Metadata still current\",\"noSearchName\":\"No match: no name to search with\",\"missedBecause\":\"No match: {{note}}\",\"entityChanged\":\"No match: this entity has changed in the database\",\"hit\":\"Matched {{page}}\",\"talentTaken\":\"Taken: talent {{id}} already belongs to another entity\",\"pageTaken\":\"Taken: {{page}} already belongs to another entity\",\"notJav\":\"Skipped: she isn't on JAV catalog sites\",\"bound\":\"ID already linked\",\"cardHit\":\"Matched {{id}}\",\"cardTaken\":\"Taken {{id}}\"}},\"cli\":{\"libraryProcessing\":\"Metadata processing\"},\"devCopyRuntime\":{\"trayMissing\":\"Not connected to the source tray. Start the tray, then retry\",\"interrupted\":\"Applying was interrupted; you can retry\",\"building\":\"Saved, building…\",\"waitingRestart\":\"Saved, waiting to reload the server…\",\"refreshing\":\"Saved, refreshing…\",\"built\":\"Build finished, refreshing…\",\"reloading\":\"Saved, reloading the server…\",\"reloaded\":\"Server reloaded, refreshing…\"},\"tunnel\":{\"stateUnreadable\":\"Can't read the tunnel state file\",\"stateInvalid\":\"The tunnel state file is malformed\",\"notSettled\":\"The last tunnel didn't shut down cleanly; its result is unavailable\",\"exited\":\"cloudflared exited\"},\"dockerUpdate\":{\"noImageTag\":\"The container has no image tag, so compose.yaml may be outdated. Switch to the repository's current compose.yaml and recreate the container to enable one-click updates.\",\"pinnedTag\":\"The image tag is {{tag}}, and Watchtower only pulls newer images with the same tag. Remove PEACH_VERSION from .env or set it to edge to enable one-click updates.\",\"noToken\":\"The update token hasn't been created yet. Recreate the Peach container to enable one-click updates.\",\"updating\":\"Watchtower is pulling the new image and recreating the container.\"},\"pushDiscovery\":{\"localOff\":\"The local channel is off\",\"noLocalRoots\":\"Local storage has no directories to monitor on this machine\",\"watchUnavailable\":\"File monitoring unavailable: {{error}}\",\"watchFailed\":\"File monitoring failed to start: {{error}}\"},\"supportBundle\":{\"cliDescription\":\"Save a redacted diagnostic bundle for this device without starting the Peach server\"},\"folderPicker\":{\"prompt\":\"Choose a media directory\"},\"scan\":{\"summary\":\"✓ {{location}}: {{files}} files / {{size}} TB / {{seconds}}s; {{sidecars}} companion files not added; {{gone}} gone from the list; {{subtitles}} subtitles ({{orphans}} orphaned); {{junk}} junk files moved to trash, {{junkReview}} to review; {{conflicts}} duplicate path groups to review\",\"progress\":\"  {{seconds}}s  {{files}} files  {{size}} TB\"},\"reviewCsv\":{\"moreFiles\":\"{{names}} and {{count}} files in total\"},\"upgradeRepairs\":{\"video\":\"Video {{id}}\",\"manualAliasKept\":\"Manual alias kept as is\",\"item\":{\"receipt\":\"Automatic processing after updates\",\"existing\":\"Update existing metadata\",\"background\":\"Background update progress\"},\"receiptUnreadable\":\"Can't read the post-update processing record\",\"receiptRetry\":\"Can't read the processing record. Try again\",\"mediaPaused\":\"{{error}}; automatic video fill-in is paused. Check the cache, then retry\",\"displayProbeRetired\":\"Automatic display size re-probing is retired; existing measurements and previews are kept\"},\"processingControl\":{\"scope\":{\"knownFiles\":\"This run (registered files, not counting unknown new ones)\",\"thisRun\":\"This run\",\"wholeTask\":\"Whole task\"},\"basis\":{\"registeredHistory\":\"Rough estimate from {{count}} registered videos, {{size}} GiB, and past runs of this kind on this device\",\"registeredRough\":\"Rough estimate from {{count}} registered videos, {{size}} GiB; refined while running\",\"counting\":\"Counting files and size in new directories\",\"stageRough\":\"Rough estimate from what's left in this stage; refined while running\",\"allStages\":\"Remaining time for this stage plus all stages still to run\",\"measured\":\"Refined from the time the last {{count}} videos took in this stage\"}},\"taskResources\":{\"ownersMissing\":\"This run hasn't registered which processes it owns\",\"meterMissing\":\"This run hasn't registered transfer metering\",\"cpuCounter\":\"Task CPU counter unavailable: {{error}}\",\"cpuCapacity\":\"CPU capacity on the running device unavailable: {{error}}\",\"gpuIdentity\":\"GPU process identity unavailable: {{error}}\",\"gpuShared\":\"GPU use by the shared server process can't be attributed to this run\",\"readingMissing\":\"Resource readings from the running device unavailable\",\"transferMissing\":\"Transfer readings from the running device unavailable\",\"network\":{\"cloudMount\":\"Cloud drive mount caching and read-ahead hide the real speed per task\",\"smb\":\"SMB caching and read-ahead hide the real speed per task\",\"fingerprint\":\"Data usage through the browser fingerprint transport isn't measured\"}},\"gpuUsage\":{\"noCounters\":\"This platform has no per-process GPU counters\",\"macos\":\"This version doesn't read per-process GPU counters on macOS yet, and whole-machine usage can't stand in for task usage\",\"windowsComponent\":\"Windows GPU counter component unavailable\",\"openFailed\":\"GPU counter unavailable ({{code}})\",\"collectFailed\":\"Couldn't read the GPU counter ({{code}})\",\"waiting\":\"Waiting for the next GPU sample\",\"detailMissing\":\"GPU counter details unavailable ({{code}})\",\"detailFailed\":\"Couldn't read GPU counter details ({{code}})\",\"waitingProcesses\":\"Waiting to read the task's GPU processes\",\"noDrmDevice\":\"No readable DRM GPU device found. Containers need the device mapped, and the driver must support per-process counters\",\"sharedClient\":\"Several processes share a GPU client, so usage can't be attributed\",\"taskCounter\":\"Task GPU counter unavailable: {{error}}\"},\"processingTraffic\":{\"metadata\":\"Video metadata\",\"previews\":\"Previews and covers\",\"temporary\":\"Temporary files\",\"mountUnobserved\":\"Mount caching and read-ahead aren't measured\",\"mediaReadMissing\":\"Media read amount unavailable\"},\"librarySharing\":{\"field\":{\"works\":\"Deduplicated video codes, with ratings, likes, dislikes, watched, watch later, play counts, watch progress and manually added tags from the controlled list; custom note tags aren't uploaded\",\"preferences\":\"Counts of favorites, likes, dislikes and watches, and rating distributions, grouped by performers, creators, labels, series, manual tags, decade and length (videos with codes and entries without codes counted separately), plus the names of people and labels you added to favorites\",\"counts\":\"Number of files in the collection, videos with codes and entries without codes\",\"capacity\":\"Over the last 7 and 30 days: days with observed capacity, days with playback activity, and the days those records cover; current and peak data and cache usage, observed growth, and cache cleanup (automatic and manual combined, excluding backups and logs). Unavailable values are left empty, and missing days aren't filled in\",\"instance\":\"A random research instance ID created after you agree, used to link this instance's collection, capacity and participation status; it changes when you turn sharing on again and doesn't use machine fingerprints or diagnostic IDs\",\"participation\":\"Whether sharing is on, the contact status (at most once a day), version and last contact time, plus snapshot ID, field version, raw and compressed size, and preparation and delivery status. When you turn it off, the background tries once to send a minimal off status with no snapshot details. Being offline, uninstalling and failed sends don't count as turning it off, and the number of instances isn't the number of people\",\"version\":\"Peach version, field version and UTC calendar week\"},\"notice\":\"Uploads collection, preference and capacity summaries with direct identifiers removed, and links participation status with a random research instance ID. When on, it makes contact at most once a day; when you turn it off, the background tries once to send a minimal off status and then stops. Days with playback activity don't cover all daily use; capacity and participation status contain no new paths, videos or account details.\"},\"remoteReporting\":{\"field\":{\"usage\":\"Peach version, distribution (Windows or macOS app, Docker, wheel or source), operating system type and version, CPU architecture and core count, memory tier, Python version, runtime environment and public build number; at most one activity log and one daily session summary per day. Turning it on creates a random technical instance ID, separate from the research ID, to count affected instances and upgrade paths; turning it off removes the ID from this device, and turning it on again creates a new one. Continuous running is counted per UTC day and represents running instances, not people, real sessions, or whether anyone used it that day.\",\"errors\":\"Diagnostic details: the failing step, exception chain, file names, function names and line numbers in Peach and allowlisted frameworks, structured error codes, media tool failure categories, allowlisted browser exception types and release script build mapping, client browser brand, major version and OS family, HTTP method, route template and related error ID, and how often the same failure happened with its date. Full diagnostics for the same failure in the same version are uploaded only once, at most 5 a day; all occurrences are merged into a count log every 6 hours or on exit. Environment conditions such as a drive going offline, missing or damaged media, a full disk, timeouts and a busy database only report the category, code location and count, without full diagnostics.\"},\"notice\":\"Sent to Sentry. Error text, full logs, diagnostic ZIPs, media names, paths, URLs, watch history and credentials aren't reported. The receiving service sees the connecting IP. Turning it off stops new sends; information already sent can't be withdrawn.\"},\"sync\":{\"sameFile\":\"This device uses the shared copy directly; no copying needed\",\"sharedOffline\":\"The drive with the shared copy is unreachable; local reads and writes continue\",\"bothMissing\":\"Neither side has a database\",\"sharedMissing\":\"No shared copy yet; seeding it from the local copy\",\"localMissing\":\"No local copy; pulling from the shared copy\",\"markerMissing\":\"Sync markers are missing, so it's unclear which database is newer\",\"writerMismatch\":\"The primary computer markers disagree for the same generation\",\"diverged\":\"The shared copy is at generation {{shared}}, but the local copy is still at generation {{local}} with changes not written back\",\"sharedNewer\":\"The shared copy is newer\",\"localNewer\":\"The local copy is newer\",\"localDirty\":\"Local changes are waiting to be written back\",\"inSync\":\"Both sides match\",\"otherWriter\":\"The primary computer is {{owner}}, so this device can't push\",\"thisWriter\":\"This device is the primary computer; {{reason}}\",\"writerIs\":\"The primary computer is {{owner}}; {{reason}}\",\"noWriter\":\"No verifiable primary computer\",\"takeOverNeedsSync\":\"Both sides must match before taking over; now it's {{action}}: {{reason}}\",\"tookOver\":\"This device is now the only primary computer\",\"readOnlyConflict\":\"The database is in conflict ({{detail}}), so this device is read-only for now. Run \\\"Sync database\\\" from the tray; if it still reports a conflict, resolve it by hand using the logs.\",\"readOnlyWriter\":\"{{owner}} writes to the database, so this device can only browse. Make changes on that machine, or run \\\"Make this device the primary computer\\\" from the tray (both sides must match) and try again.\",\"readOnlyOtherMachine\":\"Another machine writes to the database, so this device can only browse. Make changes on that machine, or run \\\"Make this device the primary computer\\\" from the tray (both sides must match) and try again.\"},\"dataStorage\":{\"cleaned\":\"Cleaned {{labels}}, freed {{size}}\",\"cleanedInUse\":\"Cleaned {{labels}}, freed {{size}}; {{failed}} files are in use and weren't deleted\",\"cleanedThenFailed\":\"Cleaned {{labels}}, freed {{size}}; {{error}}\",\"cleanedInUseThenFailed\":\"Cleaned {{labels}}, freed {{size}}; {{failed}} files are in use and weren't deleted; {{error}}\",\"relocation\":{\"docker\":\"Docker stores Peach data in the volume mounted at /data. To move it to another disk, change the mount on the host.\",\"unmanaged\":\"Moving needs the tray or the headless service (python -m peach.server) to stop and restart Peach, but this server was started directly. Start it one of those ways and try again, or quit Peach, move the data directory yourself, and set PEACH_DATA_ROOT to the new location\",\"outsideRoot\":\"Some data is set outside the data directory. Quit Peach and move it by hand\",\"linked\":\"Some data uses directory links. Quit Peach and move it by hand\"},\"dockerStep\":{\"volume\":\"Find the volume name (it ends in _peach-data)\",\"stop\":\"Stop Peach in the directory that has compose.yaml\",\"copy\":\"Copy the volume to the new directory; UID 1000 must be able to write to it\",\"copyCommand\":\"docker run --rm -v <volume-name>:/from -v <new-directory>:/to alpine cp -a /from/. /to/\",\"edit\":\"In compose.yaml, change peach-data:/data to <new-directory>:/data and start again. Keep the old volume until everything works\"},\"relocating\":\"Moving the data directory. Peach will quit for now and reopen when it's done.\",\"relocatingHeadless\":\"Moving the data directory. The server pauses and comes back when it's done; refresh the page in a moment.\",\"startFailed\":\"Couldn't start moving: {{error}}\",\"notRelocated\":\"The data directory wasn't moved: {{error}}\",\"notMoved\":\"The data directory wasn't moved and is still in its old location: {{error}}\",\"moved\":\"Data directory moved\",\"startupNotUpdated\":\"Couldn't update start at login and the desktop icon ({{error}}); turn them on again in Settings\",\"leftovers\":\"Some files in the old location couldn't be deleted. Once everything works in the new location, you can delete them by hand: {{path}}\",\"copyTitle\":\"Moving Peach data\"},\"ledgerBackups\":{\"integrity\":{\"openFailed\":\"Can't open: {{error}}\",\"foreignKeys\":\"Foreign key check found {{count}} broken references\",\"checkFailed\":\"Check failed: {{error}}\"},\"refused\":{\"ledgerMissing\":\"The current database doesn't exist, so no backups are cleaned up\",\"integrity\":\"The current database's integrity_check isn't ok: {{check}}\"},\"settle\":{\"interrupted\":\"The last restore from backup was interrupted\",\"restoreIncomplete\":\"The restore didn't finish ({{error}})\",\"kept\":\"{{reason}}; the current database passed the integrity check and was kept\",\"completed\":\"{{reason}}; the restore was finished with the migrated backup\",\"rolledBack\":\"{{reason}}; rolled back to the database from before the restore\",\"unresolved\":\"{{reason}}; neither the current database nor the copy saved before the restore passed the integrity check. Pick another backup from the list to restore\",\"savedAs\":\"{{message}}. The database from before the restore is saved as {{name}}\"}},\"updateTasks\":{\"unnamedTask\":\"Background task\",\"stateUnknown\":\"Task status unavailable\",\"libraryProcessing\":\"Collection metadata and preview processing\"},\"storageBudget\":{\"reason\":{\"diskLow\":\"{{path}} has {{free}} GiB free, below the {{reserve}} GiB reserve\",\"afterWrite\":\"{{path}} after the expected write\",\"limitReached\":\"{{name}} is {{amount}} GiB, at the {{limit}} GiB limit\"},\"part\":{\"data\":\"Peach data\",\"cache\":\"Peach cache\",\"external\":\"External cache\"},\"reasonList\":\"{{first}}; {{rest}}\",\"statusUnreadable\":\"Capacity check record unavailable: {{error}}\",\"layoutUnreadable\":\"Capacity directories unavailable: {{error}}\"},\"diagnostics\":{\"separator\":\"; \",\"label\":{\"configuration\":\"Configuration\",\"database\":\"Database\",\"schema\":\"Database migrations\",\"tools\":\"FFmpeg/OpenSSL\",\"security\":\"Access security\",\"mediaMounts\":\"Media mounts\",\"dataRoot\":\"Data directory\",\"port\":\"Server port\",\"tasks\":\"Background tasks\",\"version\":\"Version\"},\"reason\":{\"configurationUnreadable\":\"The settings file can't be read\",\"setupIncomplete\":\"First-time setup isn't finished\",\"configurationReadable\":\"Settings are readable\",\"databaseMissing\":\"The database doesn't exist\",\"databaseEmpty\":\"The database hasn't been initialized\",\"databaseUnreadable\":\"The database can't be read\",\"databaseSchemaUnreadable\":\"The database structure can't be read\",\"databaseReadable\":\"The database is readable\",\"schemaCurrent\":\"Migrations check out\",\"schemaPending\":\"Some migrations haven't run yet\",\"schemaMismatch\":\"The migration history doesn't match this version\",\"schemaUnavailable\":\"Couldn't check migrations\",\"toolsMissing\":\"Not found: {{names}}\",\"toolsUnusable\":\"Can't run: {{names}}\",\"av1Missing\":\"FFmpeg has no AV1 software decoder\",\"toolsUsable\":\"Media tools run and the AV1 software decoder is available\",\"toolsFound\":\"Tool paths found\",\"accessUnreadable\":\"The access password settings can't be read\",\"passwordOff\":\"LAN or public access is on without an access password\",\"passwordOn\":\"Access password is on\",\"loopbackOnly\":\"Listening on this device only\",\"noLocalSources\":\"No local storage is set up\",\"sourcesReadable\":\"Storage is readable\",\"mountsChecking\":\"Mount check isn't finished\",\"dataRootDenied\":\"No permission to write to the data directory\",\"dataRootUnwritable\":\"The data directory can't be written\",\"dataRootWritable\":\"Test write and cleanup succeeded\",\"hostNotIp\":\"The listen address isn't an IP, so the port status is unavailable\",\"portInUse\":\"The port is in use\",\"portUnknown\":\"Port status unavailable\",\"portAvailable\":\"The port is available\",\"taskFailuresUnknown\":\"Task failure records unavailable\",\"noTaskFailures\":\"No task failures recorded\",\"taskFailures\":\"Some task failures were recorded\",\"versions\":\"Peach {{peach}} · Python {{python}}\",\"databaseMigrating\":\"Updating the local database\"},\"action\":{\"repairConfiguration\":\"Fix the settings file on this device\",\"completeSetup\":\"Finish first-time setup\",\"checkDatabase\":\"Check the database and backups on this device\",\"checkSchema\":\"Check database migrations and backups on this device\",\"updateTools\":\"Update media tools\",\"checkAccess\":\"Check the access password settings on this device\",\"enablePassword\":\"Turn on the access password in settings\",\"checkMounts\":\"Check media directories and mounts\",\"fixDataRootPermission\":\"Fix write permission for the data directory\",\"checkDataRoot\":\"Check the data directory and free space\",\"viewFailedTasks\":\"Review failed tasks in Tasks\"}},\"libraryDiagnostics\":{\"group\":{\"identification\":\"Identification failed\",\"metadata\":\"Metadata failed\",\"cover\":\"Missing cover\",\"duration\":\"Missing duration\"},\"source\":{\"proxy\":\"Proxy connection failed\",\"timeout\":\"The source timed out\",\"network\":\"Couldn't connect to the source\",\"authRequired\":\"The source requires sign-in or refuses the current exit\",\"challenge\":\"The source requires a human check\",\"blocked\":\"The source blocks the current exit\",\"accountSuspended\":\"The source temporarily suspended the signed-in account\",\"geoRestricted\":\"The source restricts the current region\",\"rateLimited\":\"The source is rate limiting\",\"serverError\":\"The source's service is failing\",\"parseError\":\"Couldn't parse the metadata\",\"notFound\":\"The last lookup found nothing\",\"cooling\":\"Requests to the source are temporarily paused\",\"failed\":\"No metadata from the source\",\"parsed\":\"Metadata parsed\",\"parsedBefore\":\"Parsed before; recent parsing needs another check\",\"connectedOnly\":\"Connection check passed; parsing status unavailable\",\"checkedBefore\":\"Checked before; parsing status needs another check\",\"unchecked\":\"Not checked or parsed yet. Check the connection in Sources\"}},\"settingsFile\":{\"comment\":{\"header\":\"Peach settings file. Priority: environment variables > this file > built-in defaults. Restart the server after editing by hand.\\nThis file lives in the Peach data directory, which is set by PEACH_DATA_ROOT or the peach-data directory next to the project.\\nDocker: this file is /data/config.toml. Keep /data on a volume and keep that volume when you recreate the container.\\nIn Docker, /media is the media directory inside the container; Compose mounts the host directory there.\\nDocker deployment guide: https://github.com/peach-mitao/peach/blob/master/docs/deploy/DOCKER.md\\nCreated by: peach init (Peach data directory: {{dataRoot}})\",\"directories\":\"Subdirectories of the Peach data directory, such as database and logs. Omitted keys use a directory of the same name.\\nAbsolute paths also work. In Docker, relative directories are under /data; other directories need their own mount to keep their data.\",\"locations\":\"Usually you only enter the real directories under Media directories on the web page; Peach keeps this table and [media.mounts] up to date when it saves.\\nThe notes below are for editing by hand. Existing videos are found through this table; a value that doesn't match makes them unreadable.\\nKeys such as local, 115 and pikpak name the storage; values are the directory prefixes of video paths in the database.\\nThe Peach database stores Windows-style paths on every system, for example R:\\\\media\\\\a.mp4.\\nSo Docker, Linux and macOS use this table too; R:\\\\media doesn't need to exist on those systems.\\nExample: this table has local = 'R:\\\\media' and [media.mounts] has local = '/media'.\\nPeach turns R:\\\\media\\\\a.mp4 from the database into /media/a.mp4 before reading the file.\\nThis table must match the paths in the database. When you move the real directory on Docker, Linux or macOS, keep this table and change [media.mounts].\\nWindows example: local = ['D:\\\\Videos', 'E:\\\\Movies'] uses the media directories on this device directly.\",\"libraries\":\"Directory prefix from [media.locations] -> library name shown in the interface. Without an entry, the directory name is used.\\nThe name and path tables mirror the identity settings for compatibility; library ownership follows library_catalog and storage_roots.\",\"libraryIcons\":\"Directory prefix from [media.locations] -> library icon. Values are icon names from peach.media_libraries.LIBRARY_ICONS;\\nunknown values are ignored: a library on one storage falls back to that storage's icon, one spanning several uses database.\",\"costs\":\"Directory prefix from [media.locations] -> proxy traffic protection. free turns it off, metered turns it on.\",\"mounts\":\"Uses the same storage keys as [media.locations]; values are the directories Peach actually reads files from.\\nIn Docker, use paths inside the container, for example local = '/media'; set the host directory in the Compose volumes.\\nLinux and macOS also use absolute paths on this device, for example /mnt/media or /Volumes/Media.\\nWhen a storage has several directories, write arrays in both tables with the same number and order of directories.\\nDocker, Linux and macOS must provide the real directory, or that storage's media files can't be read; media records are kept.\\nWindows reads the directories in [media.locations] directly and doesn't need this table.\",\"server\":\"In Docker the server always listens on 0.0.0.0:8900; Compose sets the host address and port.\\nhost and port here apply when running peach serve directly; Docker entry arguments take priority.\\nmdns_name must be unique on the LAN: two machines with the same name take it from each other.\\nreview_writer_origin is the address of the device allowed to change the database; read-only devices get items to review through it.\\nLeave it empty to not show the other device's items to review on this device.\",\"replication\":\"Database replication between two computers (ADR-0017): only one may change the database, the other is read-only.\\nSingle-machine and standalone Docker deployments keep enabled = false.\\nWhen off, the sync watcher doesn't start, SMB isn't probed, and the desktop tray hides the database menu items.\\nshared_root is where the two computers exchange database copies; empty uses peach-sync next to the Peach data directory.\\nsmb_* connects to the other computer's shared directory; leave them empty to not connect.\",\"tunnel\":\"Cloudflare Tunnel is off by default; set an access password before turning it on.\\ncloudflared is looked up in this order: the PEACH_CLOUDFLARED environment variable, binary, the bundled\\npackage, then PATH. When the variable is set, binary is not read.\\nmode = \\\"quick\\\" is a temporary link with a random address; \\\"named\\\" uses your own named tunnel, only in a source\\ncheckout, and needs hostname (the public hostname bound in Cloudflare) and token (the tunnel token).\\ntoken is a credential: this file is the only place it's kept. Don't copy it elsewhere or commit it to Git.\"}},\"mountReachability\":{\"ok\":\"Readable\",\"permission_denied\":\"No permission to read\",\"missing\":\"Directory doesn't exist\",\"not_directory\":\"Target isn't a directory\",\"unavailable\":\"Couldn't read the directory\",\"unmapped\":\"No mount point set\",\"checking\":\"Checking\",\"timeout\":\"Check didn't respond\",\"sourceState\":\"{{label}}: {{state}}\"},\"followDiscovery\":{\"idExact\":\"Exact match on the site ID\",\"nameExact\":\"Exact match on the creator name\",\"namePrefix\":\"Creator name starts with this term\",\"nameContains\":\"Creator name contains this term\",\"fanboxOfficial\":\"FANBOX profile matches the archived identity\",\"authorPage\":\"Creator page exists\",\"tagHasWorks\":\"Tag {{tag}} has posts on the site\",\"tagExists\":\"Tag {{tag}} exists on the site\",\"tagCount\":\"Tag {{tag}} has {{count}} posts on the site\",\"tagPrefixCount\":\"A tag starts with this term: {{tag}} has {{count}} posts\",\"tagPrefixExists\":\"A tag starting with this term exists: {{tag}}\",\"withTagType\":\"{{evidence}}; the site files it under {{kind}}\",\"tagType\":{\"artist\":\"Creator\",\"character\":\"Character\",\"copyright\":\"Series\",\"metadata\":\"Metadata\",\"general\":\"Tag\"},\"googleSearch\":\"Keep searching F95zone on Google\",\"googleSearchReason\":\"Not in the F95zone index. Check the search results for the actual thread link\",\"threadTitle\":\"Thread {{thread}}\",\"searchTitle\":\"Site search matched the title “{{query}}”\",\"searchTitlePrefix\":\"Site search matched a title starting with “{{query}}”\",\"withForumLabels\":\"{{evidence}}; forum labels: {{labels}}\",\"threadExists\":\"Thread exists\",\"categoryHit\":\"Matched in {{category}}\",\"withVersion\":\"{{evidence}}; current version {{version}}\",\"profileHandle\":\"Handle {{handle}} from the F95 first-post profile: {{evidence}}\"},\"followSecrets\":{\"why\":{\"fanbox\":\"Public lists work without signing in. When FANBOX's verification page blocks a post, a browser session gets the text, all images, and external links.\",\"gofile\":\"Used to expand Gofile pages into their image and video lists. Gofile currently requires Premium for the contents API; without it, the page link is still kept.\",\"iwara\":\"Public videos work without signing in. Restricted videos need an account with access and valid credentials.\",\"rule34xxx\":\"The website sits behind a Cloudflare CAPTCHA. Peach doesn't bypass CAPTCHAs, so it uses the official API.\",\"f95zone\":\"Finding updates works without signing in. Only attachments and masked download links need a session.\",\"simpcity\":\"The site doesn't let guests read threads, so checking for updates needs a signed-in session. DDoS-Guard doesn't challenge a standard desktop browser identity, and Peach solves no challenges: an expired cookie is reported as is.\"},\"howto\":{\"fanbox\":\"Sign in to FANBOX, then copy the full Cookie request header from a successful api.fanbox.cc/post.info request.\",\"gofile\":\"Sign in to a Premium Gofile account and copy the API token from the profile page.\",\"iwara\":\"Sign in to Iwara, then copy the value after Bearer in the Authorization header of a successful apiq.iwara.tv/video request into access_token. Copy it again when the token expires.\",\"rule34xxx\":\"Sign in, generate an API key in account settings, and put user_id and api_key in the credentials file.\",\"f95zone\":\"Sign in, copy the full Cookie request header from the browser, and put it in the cookie field of the credentials file.\",\"simpcity\":\"Sign in, copy the full Cookie request header from the browser, and put it in the cookie field of the credentials file.\"}},\"subtitles\":{\"language\":{\"zh-Hans\":\"Simplified Chinese\",\"zh-Hant\":\"Traditional Chinese\",\"zh\":\"Chinese\",\"en\":\"English\",\"ja\":\"Japanese\",\"ko\":\"Korean\"}},\"metadata\":{\"authWall\":{\"credentialAdvice\":\"rerun with different credentials\",\"status\":\"The source returned {{status}}; {{advice}}\",\"redirect\":\"The redirect ended at {{path}}; {{advice}}\",\"loginPage\":\"{{page}}; {{advice}}\",\"javdbLoginPage\":\"javdb sign-in page\",\"ambiguous\":\"The source returned {{status}}: either the credentials expired or the outbound IP is blocked. Check whether the site asks you to sign in before deciding to change credentials or wait\"},\"warning\":{\"performerRepeated\":\"The source's performer name repeated itself and was normalized: {{original}} → {{name}}\",\"releaseDateInvalid\":\"The source's release date is invalid and was ignored: {{value}}\",\"releaseDateNormalized\":\"The source's release time was normalized to a date: {{value}} → {{normalized}}\",\"tooManyLinks\":\"The source returned {{count}} links. The candidate keeps the first {{limit}}; the full list stays in the raw snapshot\",\"valueRepeated\":\"The source value repeated itself and was normalized: {{original}} → {{name}}\"},\"evidence\":{\"runtime\":\"{{minutes}} min\",\"poster\":\"Poster ({{host}})\",\"cover\":\"Cover ({{host}})\",\"trailer\":\"Trailer ({{host}})\",\"screenshots\":\"{{count}} screenshots ({{hosts}})\",\"screenshotsMore\":\"{{count}} screenshots ({{hosts}} and more)\",\"externalSource\":\"external source\"}},\"javdbBrowserLogin\":{\"waiting\":\"Sign in to JavDB in the browser window. Your session will be saved automatically.\",\"done\":\"Connected to JavDB and saved the sign-in session.\",\"cancelled\":\"JavDB sign-in was canceled.\",\"windowClosed\":\"The JavDB sign-in window was closed.\",\"timeout\":\"JavDB sign-in did not finish within {{minutes}} minutes. Open a new sign-in window.\",\"failed\":\"Could not save the JavDB sign-in session. Reconnect or import the cookie manually.\",\"browserMissing\":\"No supported local browser was found. Import the JavDB cookie manually.\",\"proxyWithCredentials\":\"The browser cannot use a source proxy that requires authentication. Check the connection settings or import the JavDB cookie manually.\"},\"sourceBrowserLogin\":{\"waiting\":\"Sign in in the browser window. The session is saved once confirmed.\",\"done\":\"Connected and saved the sign-in session.\",\"cancelled\":\"Sign-in was canceled.\",\"windowClosed\":\"The sign-in window was closed.\",\"timeout\":\"The session could not be confirmed within {{minutes}} minutes. Open a new sign-in window.\",\"failed\":\"Could not save the sign-in session. Reconnect or configure credentials manually.\",\"browserMissing\":\"No supported local browser was found. Configure credentials manually.\",\"proxyWithCredentials\":\"The browser cannot use a proxy that requires authentication. Check the connection settings or configure credentials manually.\"},\"sourceChecks\":{\"sampleMatched\":\"Sample {{code}} was retrieved and matched.\",\"sampleMissing\":\"Sample {{code}} was not found. Check whether lookup is available for this source.\",\"sampleIncomplete\":\"The identity or title of sample {{code}} could not be verified.\",\"mobileBroadbandHint\":\"On China Mobile broadband, direct connections to DMM image hosts are often dropped after the handshake; set the DMM / FANZA connection to the Peach proxy.\",\"target\":{\"page\":\"Source page\",\"lookup\":\"Video lookup sample\",\"session\":\"Sign-in session\",\"cdn\":\"Image CDN\"},\"cooldown\":\"Requests to the source are temporarily paused. Try again later.\",\"proxy\":\"The proxy connection failed. Check the Peach proxy.\",\"timeout\":\"The connection to the source timed out. Try again later or check the connection method.\",\"cdnUnreachable\":\"Can't connect. {{hint}}\",\"unreachable\":\"Can't connect. This source may need a proxy; check its connection method.\",\"challenge\":\"The source returned a verification page. Check its verification status or switch the outbound connection.\",\"rateLimited\":\"The source is rate limiting. Try again later.\",\"notFound\":\"The check address doesn't exist on the source. Check the site address.\",\"signIn\":\"The source requires sign-in or verification. Sign in on the official site, then try again.\",\"sessionMissing\":\"Save a JavDB cookie first.\",\"sessionRejected\":\"JavDB requires you to sign in again. Sign in on JavDB and update the saved cookie.\",\"sessionVerified\":\"The JavDB sign-in session is valid.\",\"sessionUnconfirmed\":\"Could not confirm the JavDB sign-in status. Check whether your profile opens on JavDB.\",\"reason\":\"{{reason}}.\",\"unavailable\":\"The source is unavailable right now. Try again later.\",\"needsCode\":\"Studio sites are picked by code. Enter a code from your collection to check the HD cover.\",\"noImageHost\":\"This source has no fixed image host, so images weren't checked.\"},\"sourcePreflight\":{\"outcome\":{\"ok\":\"Reachable\",\"auth\":\"Sign-in or verification\",\"http\":\"HTTP error\",\"cooldown\":\"Temporarily paused\",\"network\":\"Network failure\",\"skipped\":\"Not checked\"}},\"scrapingAccess\":{\"makers\":\"Studio sites\",\"unreachable\":\"Can't connect to the source. Check its network settings\"},\"feeds\":{\"kind\":{\"javdbActor\":\"JAV subscription\",\"dmmActress\":\"JAV subscription · DMM\"}},\"followCheck\":{\"coolingDown\":\"{{provider}} was skipped this time because it is limiting requests. Try again in {{seconds}} seconds.\"},\"followEvidence\":{\"runLabel\":\"Delete old snapshots\",\"stoppedByUser\":\"Stopped by the user\"},\"followStore\":{\"evidenceUnwritable\":\"Evidence not saved ({{path}} isn't writable: {{error}})\"},\"timelineSheets\":{\"stoppedByUser\":\"Stopped\"},\"fc2Similarity\":{\"commentOnly\":\"Anonymous comment equivalence is only a candidate\",\"collection\":\"Involves a compilation: review the part relationship only, don't merge as a whole\",\"notInLedger\":\"One of the codes isn't in the local database yet\",\"partConflict\":\"The local files have different part markers\",\"reason\":\"{{left}} ↔ {{right}}; evidence: {{kinds}}\"},\"fc2Sellers\":{\"nameMatchesAccounts\":\"The name matches several accounts\",\"nameOtherAccount\":\"The name belongs to a different FC2 account\",\"sharedName\":\"Different FC2 accounts use the same seller name\",\"conflictingAccounts\":\"Sources of this video list different seller accounts\",\"evidence\":\"Seller of {{code}}: {{name}}; account {{account}}\",\"rejectedName\":\"Import rules don't accept this seller name\"},\"westernProfiles\":{\"conflict\":{\"officialExists\":\"An official site is already added\",\"otherAccount\":\"Another {{site}} account is already added\",\"otherPage\":\"Another {{host}} page is already added\"}},\"resourceIdentification\":{\"onlineCandidate\":\"Recognized online; check the source page\"},\"followSources\":{\"linkEvidence\":\"Named directly by the link\",\"iwaraExternalPlayer\":\"This Iwara entry uses an external player. Open the source page to watch it\",\"postTitle\":\"{{site}} post {{post}}\"},\"fanbox\":{\"cover\":\"Cover\",\"image\":\"Image {{number}}\",\"file\":\"File {{number}}\"},\"seesaa\":{\"reviewCast\":\"Cast claims from the community wiki need review; person page links don't merge stage names automatically\",\"incompleteCast\":\"The cast field has unrecognized or uncertain entries; the full cast wasn't found\"},\"resourceSearch\":{\"requestTimedOut\":\"Request timed out\",\"connectionFailed\":\"Unable to connect\",\"unauthorized\":\"Authentication required (HTTP 401)\",\"accessDenied\":\"Access denied (HTTP 403)\",\"rateLimited\":\"Too many requests (HTTP 429)\",\"httpFailure\":\"Request failed (HTTP {{status}})\",\"invalidResponse\":\"Invalid response format\",\"indexerRejected\":\"The indexer returned an error\",\"requestFailed\":\"Request failed\",\"reject\":{\"code\":\"code mismatch\",\"size\":\"size out of range\",\"seeders\":\"no seeders\",\"hash\":\"no infohash\"},\"rejectedCount\":\"{{reason}}: {{count}}\",\"allRejected\":\"Indexers returned {{total}} results, but none passed the filters: {{counts}}\",\"noIndexer\":\"No fallback indexer is enabled\",\"busy\":\"A torrent search is already running. Try again later\",\"indexerFailed\":\"{{indexer}}: the request failed or the response format is wrong. Check the indexer\",\"indexerError\":\"{{indexer}}: {{error}}\",\"allFailed\":\"No indexer finished the search\"},\"javdbPublic\":{\"magnetsUnfetched\":\"JavDB magnet search incomplete: {{error}}\",\"reviewPagesQueried\":\"Checked links in the first {{pages}} pages of comments.\",\"commentsUnfetched\":\"JavDB comment search incomplete: {{error}}\"},\"javdb\":{\"commentSource\":\"JavDB comments\"},\"magnetChain\":{\"staleReused\":\"Reused the previous result: {{error}}\",\"sourceFailed\":\"{{source}}: {{error}}\",\"sourceUnfetched\":\"{{source}}: Search failed\",\"incomplete\":\"Some source searches are incomplete. Try searching again later.\"},\"wantsMagnets\":{\"linksUnfetched\":\"Download link lookup failed. Try again later.\",\"chainUnfetched\":\"Torrent search failed. Try again later.\"},\"javBrowser\":{\"sourceFailures\":\"{{failures}}\",\"sourceFailuresWaiting\":\"{{error}}. Waiting to retry automatically\",\"searchRetriesExhausted\":\"Search still failing after {{attempts}} automatic retries. {{error}}\",\"noMatchWithSourceFailure\":\"No results from the other sources. {{error}}. Search will resume when the source recovers\",\"idle\":\"Can be added to your Peach collection\",\"queued\":\"Waiting to search for magnet links\",\"searching\":\"Searching for magnet links\",\"submitted\":\"Cloud download in progress\",\"ingested\":\"Added to your Peach collection\",\"owned\":\"This code is already in your collection\",\"failed\":\"Couldn't add it. You can retry\",\"noMatch\":\"No magnet link to download automatically. You can retry\",\"noMatchSourcesPaused\":\"No results from the other sources. Search failed on {{sources}} and will be retried when available\",\"searchFailedWith\":\"Torrent search failed: {{error}}\",\"noOtherMagnet\":\"No other magnet link available. Pick one manually in Peach\",\"disabled\":\"Adding from the browser is turned off\",\"searchUnavailable\":\"Torrent search is unavailable right now. Check the sources in Peach, then retry\",\"retriesExhausted\":\"Still not done after {{attempts}} automatic retries. The search or cloud download submission failed; check the sources and download channels in Peach, then retry\",\"submitFailed\":\"The search or cloud download submission failed. Check the sources and download channels in Peach, then retry\",\"retryWaiting\":\"Temporarily unavailable. Waiting to retry automatically\",\"sourcesWaiting\":\"Search failed on {{sources}}. Waiting to retry automatically\",\"sourcesUnfetched\":\"Search failed on {{sources}}\",\"searchFailedWaiting\":\"Torrent search failed: {{error}}. Waiting to retry automatically\",\"sourcesExhausted\":\"Search still failed on {{sources}} after {{attempts}} automatic retries\"},\"followCreators\":{\"evidence\":{\"source\":\"The {{provider}} followed source itself\",\"archived\":\"Original account archived on {{provider}}: {{account}}\",\"profileCard\":\"{{provider}} profile card: {{account}}\"},\"hold\":{\"sameKeyFiled\":\"A source with the same name key already has a profile\",\"sameKeySplit\":\"Sources with the same name key belong to different entities\",\"notAName\":\"The name is a platform, directory, or repost site\",\"nameTaken\":\"A creator with this name is already in the database\",\"namesCollide\":\"Several followed creators normalize to the same name\"},\"held\":\"{{name}} ({{reason}})\"},\"downloadPostprocess\":{\"waiting\":\"Waiting to recognize and organize the full video\",\"noTemplate\":\"No organize template configured\",\"keepTorrentFiles\":\"Keep qBittorrent files in place for seeding\",\"noVerifiedRename\":\"{{location}} has no verified rename channel\",\"nothingToOrganize\":\"Nothing to organize\",\"recognizing\":\"Recognizing the full video\",\"doneSkipped\":\"Full video linked and metadata fetched; organizing skipped: {{reason}}\",\"done\":\"Full video linked, metadata fetched, and organized\",\"donePending\":\"{{summary}}. Some metadata will be fetched again when the sources recover: {{pending}}\"},\"browserTransport\":{\"trafficUnobserved\":\"Browser fetch traffic isn't measured\"},\"followBackfill\":{\"rule34-details\":\"Fill in rule34.xxx details\",\"rule34video-characters\":\"Record rule34video characters\"},\"downloadsQbittorrent\":{\"addressMissing\":\"Enter the qBittorrent address first\",\"credentialsMissing\":\"Enter the qBittorrent username and password first\",\"savePathMissing\":\"Enter the qBittorrent save path first\",\"mediaRootMissing\":\"Choose the matching library root first\",\"savePathUnavailable\":\"Could not get the default save path: {{details}}\",\"action\":{\"login\":\"signing in\",\"readVersion\":\"reading the version\",\"readWebapiVersion\":\"reading the Web API version\",\"readPreferences\":\"reading qBittorrent preferences\",\"readTorrents\":\"reading qBittorrent torrents\",\"addTorrent\":\"submitting the torrent\",\"deleteTorrent\":\"canceling the torrent\"}}}"),
 	taste: {
 		items: "{{items}}",
 		category: {
@@ -14110,7 +14110,7 @@ var Ue = "peach.settings.v1", We = {
 	},
 	tasteCharts: {
 		creatorLeadSources: "创作者线索来源",
-		creatorsLeadShare: "创作者 · 线索占比",
+		creatorsLeadShare: "创作者 · 线索数与占比",
 		leadCount: "{{name}}：{{count, number}} 条线索",
 		leadsUnit: "条线索",
 		radarSummary: "{{label}}：{{items}}",
@@ -14853,7 +14853,7 @@ var Ue = "peach.settings.v1", We = {
 		unsavedFormChapter: "配置表单有未保存的修改，先保存或放弃再开始需要切换页面的章节。"
 	}
 }, at = {
-	aiLibrary: /* @__PURE__ */ JSON.parse("{\"oauthSharingOff\":\"已连接，局域网共享已关闭\",\"oauthLanSharing\":\"允许同一局域网内免登录访问 Peach 的设备使用我的 ChatGPT 额度\",\"oauthDeviceUse\":\"已连接。你可以在这台设备上使用此订阅。\",\"nas\":{\"manage\":\"管理 NAS 订阅\",\"openHelp\":\"在装有 Peach 的 Windows 或 Mac 电脑上打开管理页。桌面 Peach 使用自定义端口时，将链接中的 8900 改为该端口。\",\"webAddress\":\"NAS 的 Peach 网址\",\"webAddressHelp\":\"输入你平常访问 NAS 的 HTTPS 网址。本机访问也可以使用 HTTP 回环地址。\",\"openPair\":\"打开 NAS 浏览器配对页\",\"openDesktop\":\"打开这台电脑的 Peach\",\"pairHelp\":\"要在当前浏览器开关共享或断开订阅，请生成配对码，到桌面 Peach 的「管理 NAS 订阅」批准，然后回到这里刷新连接状态。授权持续 24 小时。\",\"pairCode\":\"NAS 浏览器配对码\",\"copyCode\":\"复制配对码\",\"getCode\":\"生成配对码\",\"newCode\":\"重新生成配对码\",\"sshHelp\":\"填写电脑上已信任、可通过 SSH 密钥登录的 NAS 地址或别名，以及容器管理器里显示的 Peach 容器名。\",\"host\":\"NAS 的 SSH 地址或别名\",\"container\":\"Peach 容器名\",\"read\":\"读取 NAS 连接状态\",\"connect\":\"为 NAS 连接 ChatGPT\",\"disconnect\":\"断开 NAS 订阅\",\"removeBody\":\"断开 {{host}} 上 {{container}} 的 ChatGPT 订阅？\",\"authorizeBrowser\":\"授权 NAS 浏览器\",\"approveHelp\":\"仅粘贴你在目标 NAS 的 Peach 设置页亲自生成的配对码。授权将替换之前的管理浏览器。\",\"approved\":\"已授权。回到 NAS 订阅页，刷新连接状态。\",\"awaitAuth\":\"请在打开的浏览器中完成 ChatGPT 授权。\"},\"oauthRefreshTransfer\":\"刷新连接状态\",\"oauthTitle\":\"ChatGPT 订阅\",\"oauthHelp\":\"在运行 Peach 的这台电脑上授权，用符合条件的 ChatGPT 订阅调用模型。授权会在浏览器中完成。\",\"oauthHostRequired\":\"请在运行 Peach 的电脑上打开这个实例的「AI 接入」，然后连接 ChatGPT 订阅。授权回调需要在那台电脑上完成。\",\"oauthError\":\"未能完成 ChatGPT 授权，请重新连接。\",\"oauthPermissionRequired\":\"请重新连接，并在 ChatGPT 授权页允许使用订阅额度。\",\"oauthExpired\":\"授权已超时，请重新连接 ChatGPT 订阅。\",\"oauthNetwork\":\"Peach 无法连接 ChatGPT。请检查运行 Peach 的电脑是否能访问 ChatGPT，再重新连接。\",\"retryConnections\":\"重新读取连接\",\"oauthDisconnect\":\"断开连接\",\"oauthRevocationUnconfirmed\":\"本机连接已移除，未确认 ChatGPT 端是否已撤销授权。\",\"oauthContinue\":\"前往 ChatGPT 授权\",\"oauthResume\":\"继续授权\",\"oauthPrepare\":\"连接 ChatGPT 订阅\",\"oauthStatus\":{\"disconnected\":\"未连接\",\"pending\":\"等待授权\",\"connected\":\"已连接\",\"permission_required\":\"未授权订阅用量\",\"error\":\"连接失败\"},\"help\":\"连接 AI 服务，为翻译、标签和搜索分别选择模型。读取模型和验证连接时只查询服务的模型目录。\",\"servicesTitle\":\"服务连接\",\"editOnHost\":\"请在运行 Peach 的电脑上打开「AI 接入」来管理 AI 服务、任务和提示词。\",\"keyPrivacy\":\"API Key 由 Peach 服务端保管。保存后，页面只显示连接状态。\",\"prompts\":{\"title\":\"任务与提示词\",\"help\":\"全局提示词适用于所有 AI 任务。任务提示词用于调整措辞、搜索偏好和证据取舍。输出格式与写入确认由 Peach 控制。\",\"scope\":\"任务\",\"loading\":\"正在读取提示词…\",\"reset\":\"恢复默认提示词\",\"resetDone\":\"已恢复默认提示词\",\"builtinReadOnly\":\"内置提示词为只读。\",\"defaults\":{\"system\":\"你是 Peach 的个人媒体库助手，负责制定搜索条件、提供译文和标签候选，以及拟定待复核的馆藏操作。\\n\\n• 识别作品时优先使用明确给出的番号。同一作品可能有原始标题、馆藏显示标题、译文和不同文件版本。不要仅凭标题相似就合并条目。\\n• 分清馆藏记录、库外目录、发行方宣传资料和实际画面。用当前任务提供的证据支持结论，保留来源能证明的范围。\\n• 缺失、矛盾或含糊的信息留空，必要时交给用户复核。只返回当前任务要求的候选或计划，保存、改名和删除由 Peach 的操作流程处理。\",\"search\":\"把请求转成 Peach 能执行的搜索条件或作品任务。\\n\\n• 馆藏收藏使用库内字段。给出确切番号时优先用原样番号检索，否则选一个最有辨识度的短词。明确提到的艺人、厂牌和规范标签填进各自字段。\\n• 区分最近入库与最新发行、未观看与稍后看、已标记与评分。「最近入库且未看」用入库排序和未观看状态。「找缺英语译文」用缺译文筛选，「把这部译成英语」才进入翻译任务。\\n• 库外探索使用简短的番号、日文片名或人名。观看状态、入库日期和本地标记只用于馆藏。用户选「全部」时，为两个范围分别生成可用条件。\\n• 用户说「换成」「只看」等追问时，仅调整相关字段。新的独立请求重新判断。必要条件无法表达时，按约定结构将查询字段留空，避免擅自放宽范围或猜测作品。\",\"translate\":\"把输入中的标题和简介分别译成指定语言。标题要适合作品列表阅读，简介要保留原文的叙述和细节。\\n\\n• 保留番号、系列名、厂牌、艺人名字和版本信息。遇到没有可靠译名的专名，优先保留原拼写。需要转写时整份译文保持一致。\\n• 兼顾原文语气与目标语言习惯。保留否定、条件、数量和人称关系，避免把宣传性描述改成已核实的事实。\\n• 只翻译已有内容。标题和简介各自为空时保持为空，避免根据另一字段补写。输出中不附译者说明。\",\"tags\":\"依据标题、简介及未映射的来源标签，给 Peach 的词表提出可复核的文本标签候选。\\n\\n• 从给出的规范词表选用原样标签，优先挑选证据最清楚、对筛选最有用的条目。避免同义标签、过宽泛标签和已经被排除的条目。\\n• 每条候选附一段能在输入中逐字找到的短引文。引文需直接支持标签，不能只因为同一段出现了相关词就建立关系。\\n• 把角色、服装、场景和题材分别判断。否定词、反问、比喻和营销标题不足以证明实际发生的画面或行为。没有充分证据时少给或留空。\",\"vision\":\"只分析当前提供的一张封面或视频帧。用清晰可见的细节支持 Peach 的规范画面标签。\\n\\n• 先判断遮挡和裁切，再分别观察机位、姿势、服装和布景。镜头俯拍、人物俯身和主观视角是不同的观察。\\n• 封面的标题字、角标、装饰和拼贴只用于识别版面。各分格分别取证，避免把分格中的人物合成同一场景或关系。\\n• 证据写具体可见的线索。仅凭单图无法确认的动作连续性、身份、年龄、同意情况和剧情留空。\",\"timeline\":\"分析 Peach 按时间段和画面差异选出的编号预览帧。观察只覆盖提供的帧。\\n\\n• 逐组核对人物在画面中的朝向、支撑点、相对位置和机位。区分剪辑、镜头移动与实际姿势变化。重复画面或黑场不给新结论。\\n• 可以用一张清晰帧支持可直接观察的静态属性。涉及体位关系、互动或变化时，只用同一组内时间接近且相互支持的多帧。\\n• 需要补证时，把值得查相邻画面的已给编号放入 needs_context。所有候选引用实际给出的帧号。把姿势和机位观察分别记录，避免用单个观察替代标签证据。\",\"official\":\"把发行方样张当作独立的宣传图片，按 Peach 提供的编号取证。\\n\\n• 优先观察样张里清晰可见的服装、配饰、姿势轮廓、机位和布景。样张可能是剧照、摆拍、裁切图或宣传拼图。\\n• 每条观察引用对应的样张编号。不同样张中重复出现的静态细节可以相互佐证，编号和排列位置不提供正片时间或动作顺序。\\n• 照片缺少连续性时，省略交互、时长和剧情候选。避免把海报上的叠加文案当成画面证据。\",\"metadata\":\"把用户明确要求的修改转换为 Peach 的元数据草稿。支持建议修改馆藏标题、原始标题、厂牌和发行日期。\\n\\n• 优先用给出的番号定位作品，没有唯一目标时留给用户选择。区分馆藏显示标题、来源原题和翻译。使用用户指定的字段与替换值。\\n• 保留替换值的拼写、大小写、标点和语言。完整的发行日期写成 YYYY-MM-DD。遇到月份、日或年代不确定时留空。\\n• 「找出缺失资料」是筛选或整理意图。没给替换值的字段不猜测，草稿交给用户逐项核对。\",\"organize\":\"识别需要 Peach 馆藏工具复核的整理请求，例如疑似重复文件、不同剪辑版本或缺少资料。\\n\\n• 番号相同、标题相近、文件名类似只提供排查线索。一部作品可能有完整版、分卷、分辨率不同的副本或不同发行版本。\\n• 用户只要求盘点时，把请求送到相应复核入口。缺乏可用的文件对照时不声明重复，避免推断哪份文件应该保留。\\n• 符合整理意图时选择馆藏整理任务。移动文件、删除副本和修改元数据由用户在对应工具里确认。\"},\"scopes\":{\"system\":\"全局提示词\",\"search\":\"搜索与任务识别\",\"translate\":\"标题和简介翻译\",\"tags\":\"文本标签\",\"vision\":\"封面与单帧标签\",\"timeline\":\"时间轴预览标签\",\"official\":\"官方样张标签\",\"metadata\":\"元数据修改计划\",\"organize\":\"馆藏整理计划\"},\"descriptions\":{\"system\":\"为所有任务设置通用偏好，例如用词、语气，以及证据不足时怎样表达。\",\"search\":\"把自然语言转成馆藏筛选条件、库外关键词或作品处理计划。\",\"translate\":\"将标题和简介翻成繁体中文（台湾）、简体中文或英语。译文可在作品详情中复核。\",\"tags\":\"根据标题、简介和来源标签给出有文字依据的标签候选。\",\"vision\":\"根据封面或单帧中的可见细节提出画面标签。\",\"timeline\":\"对照相邻和不同时间点的预览，判断画面内容及其变化。\",\"official\":\"根据厂牌样张提出画面标签，并标明对应的样张编号。\",\"metadata\":\"根据提问拟定元数据草稿，供确认和编辑。\",\"organize\":\"识别重复文件、不同剪辑版本和资料缺项等整理需求，交由馆藏工具复核。\"}},\"usage\":{\"historyLoadFailed\":\"Peach 用量记录读取失败\",\"title\":\"AI 用量\",\"accessUnavailable\":\"当前入口无法查看用量。\",\"loadUnavailable\":\"未能读取 AI 用量。\",\"period\":\"最近 {{days}} 天由 Peach 发起的请求\",\"empty\":\"暂无 AI 用量记录。\",\"loading\":\"正在读取 AI 用量…\",\"tokens\":\"{{count}} token\",\"requests\":\"{{count}} 次请求\",\"breakdown\":\"输入 {{input}} · 输出 {{output}}\",\"missing\":\"其中 {{count}} 次请求没有返回 Token 用量。\",\"unreported\":\"未报告 Token 用量\",\"history\":\"Peach 历史用量\",\"range\":\"日期范围\",\"rangeDays\":\"最近 {{days}} 天\",\"service\":\"用量服务\",\"allServices\":\"所有服务\",\"metric\":\"用量指标\",\"requestSeries\":\"请求数\",\"meteredRequests\":\"已计量请求\",\"input\":\"输入 token\",\"output\":\"输出 token\",\"compare\":\"账户与 Peach 用量\",\"accountService\":\"对比账户\",\"organizationHelp\":\"组织用量来自服务商。Peach 用量来自本实例的请求记录，两项按所选日期范围展示。\",\"balanceHelp\":\"DeepSeek 显示当前账户余额。Peach 用量按所选日期范围统计。\",\"adminKeyRequired\":\"在 Peach 服务端配置 {{key}} 后，自动读取组织用量。\",\"accountDisconnected\":\"连接 DeepSeek 后自动读取账户余额。\",\"accountDenied\":\"服务商拒绝读取账户数据，请检查密钥的用量权限。\",\"accountFailed\":\"服务商账户数据读取失败\",\"accountConnection\":\"运行 Peach 的设备无法连接服务商。请检查该设备的网络或代理。\",\"accountCredentials\":\"Peach 无法读取账户凭据。请在运行 Peach 的设备上检查服务商配置。\",\"accountEndpoint\":\"已配置自定义服务地址。请在服务商账户页查看用量或余额。\",\"accountIncomplete\":\"服务商未返回完整的账户数据。可以重试，或到服务商账户页核对。\",\"accountStatus\":\"服务商返回 HTTP {{status}}。可以重试，或到服务商账户页核对。\",\"accountTimeout\":\"等待服务商返回账户数据超时。\",\"accountUnsupported\":\"此服务没有可用的账户数据接口。\",\"accountCustom\":\"Peach 记录这条连接中由本应用发起的请求。账户总用量请到服务商处查看。\",\"accountLoading\":\"正在读取服务商账户数据…\",\"subscriptionHelp\":\"请在 ChatGPT 用量页查看共享订阅额度。Peach 显示的用量由模型服务返回。\",\"peach\":\"Peach 已记录\",\"organizationUsed\":\"组织已用 Token\",\"balance\":\"当前余额\",\"subscription\":\"订阅额度\",\"accountUnknown\":\"账户用量未知\",\"accountDashboard\":\"查看平台账户用量\",\"planLink\":\"查看 ChatGPT 订阅额度\"},\"taskConnectFirst\":\"请先连接一个 AI 服务。\",\"customTasks\":{\"add\":\"添加自定义任务\",\"new\":\"新任务\",\"name\":\"任务名称\",\"prompt\":\"任务提示词\",\"help\":\"在 AI 助手的「馆藏工具」中运行，可补充要处理的文字\",\"automatic\":\"自动选择（优先官方服务）\",\"saved\":\"已保存自定义任务\",\"removed\":\"已删除自定义任务\",\"remove\":\"删除任务\",\"confirmRemove\":\"确认删除\",\"removePrompt\":\"删除后会从「馆藏工具」移除\",\"cancel\":\"取消\"},\"taskConnectionMissing\":\"此任务配置的服务未连接。\",\"resetTaskProfile\":\"恢复默认模型设置\",\"taskModelReset\":\"已恢复默认模型设置\",\"taskSettingsSaved\":\"已保存设置\",\"taskModelSaved\":\"模型设置已保存，提示词尚未保存\",\"sharedTaskModel\":\"与「{{task}}」共用模型和思考强度。\",\"effort\":\"思考强度\",\"effortOptions\":{\"default\":\"模型默认\",\"none\":\"关闭\",\"low\":\"低\",\"medium\":\"中\",\"high\":\"高\",\"xhigh\":\"很高\",\"max\":\"最高\"},\"loading\":\"正在读取 AI 服务\",\"connectionMethod\":\"OpenAI 连接方式\",\"openaiKeyLabel\":\"OpenAI · API Key\",\"openaiOAuthLabel\":\"OpenAI · ChatGPT 订阅\",\"model\":\"模型\",\"chooseModel\":\"选择模型\",\"modelsAfterKey\":\"填写 API Key 后读取模型\",\"endpointMode\":\"API 接入点\",\"officialEndpoint\":\"官方地址\",\"customEndpoint\":\"自定义地址\",\"baseUrl\":\"API 基础地址\",\"port\":\"端口\",\"defaultPort\":\"默认端口\",\"endpointHelp\":\"填写基础地址，例如 http://127.0.0.1:3425/v1。远程地址需要 HTTPS。单独填写的端口优先。\",\"magpieKeyHelp\":\"同一台机器上的 Magpie 可填写 magpie-peach，让用量归到 Peach。\",\"endpointKey\":\"更改接入点后请填写该地址对应的 API Key\",\"readModels\":\"读取模型\",\"addProvider\":\"添加服务商\",\"removeProvider\":\"移除服务商\",\"cancelProvider\":\"取消\",\"customLabel\":\"服务商名称\",\"protocol\":\"API 协议\",\"protocols\":{\"openai\":\"OpenAI Chat Completions\",\"anthropic\":\"Anthropic Messages\"},\"enterModelId\":\"手动填写模型 ID\",\"catalogModel\":\"从模型目录选择\",\"manualModel\":\"模型 ID\",\"manualModelHelp\":\"填写服务商提供的完整模型 ID。保存后即可在 Peach 中选择。\",\"modelRecommendation\":\"本任务推荐\",\"useRecommendation\":\"使用推荐\",\"effortRecommendation\":\"当前模型推荐档位\",\"useEffortRecommendation\":\"使用推荐档位\",\"effortUnreported\":\"服务商未公布此模型的思考档位。可以沿用模型默认，或选择你已确认支持的档位。\",\"modelsAfterAuth\":\"连接 ChatGPT 后读取模型\",\"modelsLoading\":\"正在读取模型…\",\"modelsEmpty\":\"此连接未返回可用模型。\",\"retryModels\":\"重新读取模型\",\"visibility\":{\"title\":\"管理可见模型\",\"description\":\"添加、隐藏或拖动模型，调整本浏览器的 AI 助手模型菜单。各任务继续使用自己配置的模型\",\"pickModel\":\"选择要添加的模型\",\"allShown\":\"全部模型都已显示\",\"reset\":\"恢复全部模型和默认顺序\",\"empty\":\"尚未添加模型\",\"filter\":\"搜索模型\",\"count\":\"显示 {{shown}} / {{total}} 个模型\",\"noModels\":\"服务未返回模型\",\"noMatchingHidden\":\"没有匹配的隐藏模型\",\"noMatchingVisible\":\"没有匹配的可见模型\",\"noMatches\":\"没有匹配的模型\"},\"savedModel\":\"已保存模型 {{model}}\",\"keySaved\":\"已保存 API Key\",\"keyMissing\":\"未配置\",\"getKey\":\"获取 API Key\",\"verify\":\"验证连接\",\"verified\":\"验证通过，模型目录已返回 {{model}}。\",\"disconnect\":\"移除 API Key\",\"saved\":\"AI 服务设置已保存\"}"),
+	aiLibrary: /* @__PURE__ */ JSON.parse("{\"oauthSharingOff\":\"已连接，局域网共享已关闭\",\"oauthLanSharing\":\"允许同一局域网内免登录访问 Peach 的设备使用我的 ChatGPT 额度\",\"oauthDeviceUse\":\"已连接。你可以在这台设备上使用此订阅。\",\"nas\":{\"manage\":\"管理 NAS 订阅\",\"openHelp\":\"在装有 Peach 的 Windows 或 Mac 电脑上打开管理页。桌面 Peach 使用自定义端口时，将链接中的 8900 改为该端口。\",\"webAddress\":\"NAS 的 Peach 网址\",\"webAddressHelp\":\"输入你平常访问 NAS 的 HTTPS 网址。本机访问也可以使用 HTTP 回环地址。\",\"openPair\":\"打开 NAS 浏览器配对页\",\"openDesktop\":\"打开这台电脑的 Peach\",\"pairHelp\":\"要在当前浏览器开关共享或断开订阅，请生成配对码，到桌面 Peach 的「管理 NAS 订阅」批准，然后回到这里刷新连接状态。授权持续 24 小时。\",\"pairCode\":\"NAS 浏览器配对码\",\"copyCode\":\"复制配对码\",\"getCode\":\"生成配对码\",\"newCode\":\"重新生成配对码\",\"sshHelp\":\"填写电脑上已信任、可通过 SSH 密钥登录的 NAS 地址或别名，以及容器管理器里显示的 Peach 容器名。\",\"host\":\"NAS 的 SSH 地址或别名\",\"container\":\"Peach 容器名\",\"read\":\"读取 NAS 连接状态\",\"connect\":\"为 NAS 连接 ChatGPT\",\"disconnect\":\"断开 NAS 订阅\",\"removeBody\":\"断开 {{host}} 上 {{container}} 的 ChatGPT 订阅？\",\"authorizeBrowser\":\"授权 NAS 浏览器\",\"approveHelp\":\"仅粘贴你在目标 NAS 的 Peach 设置页亲自生成的配对码。授权将替换之前的管理浏览器。\",\"approved\":\"已授权。回到 NAS 订阅页，刷新连接状态。\",\"awaitAuth\":\"请在打开的浏览器中完成 ChatGPT 授权。\"},\"oauthRefreshTransfer\":\"刷新连接状态\",\"oauthTitle\":\"ChatGPT 订阅\",\"oauthHelp\":\"在运行 Peach 的这台电脑上授权，用符合条件的 ChatGPT 订阅调用模型。授权会在浏览器中完成。\",\"oauthHostRequired\":\"请在运行 Peach 的电脑上打开这个实例的「AI 接入」，然后连接 ChatGPT 订阅。授权回调需要在那台电脑上完成。\",\"oauthError\":\"未能完成 ChatGPT 授权，请重新连接。\",\"oauthPermissionRequired\":\"请重新连接，并在 ChatGPT 授权页允许使用订阅额度。\",\"oauthExpired\":\"授权已超时，请重新连接 ChatGPT 订阅。\",\"oauthNetwork\":\"Peach 无法连接 ChatGPT。请检查运行 Peach 的电脑是否能访问 ChatGPT，再重新连接。\",\"retryConnections\":\"重新读取连接\",\"oauthDisconnect\":\"断开连接\",\"oauthRevocationUnconfirmed\":\"本机连接已移除，未确认 ChatGPT 端是否已撤销授权。\",\"oauthContinue\":\"前往 ChatGPT 授权\",\"oauthResume\":\"继续授权\",\"oauthPrepare\":\"连接 ChatGPT 订阅\",\"oauthStatus\":{\"disconnected\":\"未连接\",\"pending\":\"等待授权\",\"connected\":\"已连接\",\"permission_required\":\"未授权订阅用量\",\"error\":\"连接失败\"},\"help\":\"连接 AI 服务，为翻译、标签和搜索分别选择模型。读取模型和验证连接时只查询服务的模型目录。\",\"servicesTitle\":\"服务连接\",\"editOnHost\":\"请在运行 Peach 的电脑上打开「AI 接入」来管理 AI 服务、任务和提示词。\",\"keyPrivacy\":\"API Key 由 Peach 服务端保管。保存后，页面只显示连接状态。\",\"prompts\":{\"title\":\"任务与提示词\",\"help\":\"全局提示词适用于所有 AI 任务。任务提示词用于调整措辞、搜索偏好和证据取舍。输出格式与写入确认由 Peach 控制。\",\"scope\":\"任务\",\"loading\":\"正在读取提示词…\",\"reset\":\"恢复默认提示词\",\"resetDone\":\"已恢复默认提示词\",\"builtinReadOnly\":\"内置提示词为只读。\",\"defaults\":{\"system\":\"你是 Peach 的个人媒体库助手，负责制定搜索条件、提供译文和标签候选，以及拟定待复核的馆藏操作。\\n\\n• 识别作品时优先使用明确给出的番号。同一作品可能有原始标题、馆藏显示标题、译文和不同文件版本。不要仅凭标题相似就合并条目。\\n• 分清馆藏记录、库外目录、发行方宣传资料和实际画面。用当前任务提供的证据支持结论，保留来源能证明的范围。\\n• 缺失、矛盾或含糊的信息留空，必要时交给用户复核。只返回当前任务要求的候选或计划，保存、改名和删除由 Peach 的操作流程处理。\",\"search\":\"把请求转成 Peach 能执行的搜索条件或作品任务。\\n\\n• 馆藏收藏使用库内字段。给出确切番号时优先用原样番号检索，否则选一个最有辨识度的短词。明确提到的艺人、厂牌和规范标签填进各自字段。\\n• 区分最近入库与最新发行、未观看与稍后看、已标记与评分。「最近入库且未看」用入库排序和未观看状态。「找缺英语译文」用缺译文筛选，「把这部译成英语」才进入翻译任务。\\n• 库外探索使用简短的番号、日文片名或人名。观看状态、入库日期和本地标记只用于馆藏。用户选「全部」时，为两个范围分别生成可用条件。\\n• 用户说「换成」「只看」等追问时，仅调整相关字段。新的独立请求重新判断。必要条件无法表达时，按约定结构将查询字段留空，避免擅自放宽范围或猜测作品。\",\"translate\":\"把输入中的标题和简介分别译成指定语言。标题要适合作品列表阅读，简介要保留原文的叙述和细节。\\n\\n• 保留番号、系列名、厂牌、艺人名字和版本信息。遇到没有可靠译名的专名，优先保留原拼写。需要转写时整份译文保持一致。\\n• 兼顾原文语气与目标语言习惯。保留否定、条件、数量和人称关系，避免把宣传性描述改成已核实的事实。\\n• 只翻译已有内容。标题和简介各自为空时保持为空，避免根据另一字段补写。输出中不附译者说明。\",\"tags\":\"依据标题、简介及未映射的来源标签，给 Peach 的词表提出可复核的文本标签候选。\\n\\n• 从给出的规范词表选用原样标签，优先挑选证据最清楚、对筛选最有用的条目。避免同义标签、过宽泛标签和已经被排除的条目。\\n• 每条候选附一段能在输入中逐字找到的短引文。引文需直接支持标签，不能只因为同一段出现了相关词就建立关系。\\n• 把角色、服装、场景和题材分别判断。否定词、反问、比喻和营销标题不足以证明实际发生的画面或行为。没有充分证据时少给或留空。\",\"vision\":\"只分析当前提供的一张封面或视频帧。用清晰可见的细节支持 Peach 的规范画面标签。\\n\\n• 先判断遮挡和裁切，再分别观察机位、姿势、服装和布景。镜头俯拍、人物俯身和主观视角是不同的观察。\\n• 封面的标题字、角标、装饰和拼贴只用于识别版面。各分格分别取证，避免把分格中的人物合成同一场景或关系。\\n• 证据写具体可见的线索。仅凭单图无法确认的动作连续性、身份、年龄、同意情况和剧情留空。\",\"timeline\":\"分析 Peach 按时间段和画面差异选出的编号预览帧。观察只覆盖提供的帧。\\n\\n• 逐组核对人物在画面中的朝向、支撑点、相对位置和机位。区分剪辑、镜头移动与实际姿势变化。重复画面或黑场不给新结论。\\n• 可以用一张清晰帧支持可直接观察的静态属性。涉及体位关系、互动或变化时，只用同一组内时间接近且相互支持的多帧。\\n• 需要补证时，把值得查相邻画面的已给编号放入 needs_context。所有候选引用实际给出的帧号。把姿势和机位观察分别记录，避免用单个观察替代标签证据。\",\"official\":\"把发行方样张当作独立的宣传图片，按 Peach 提供的编号取证。\\n\\n• 优先观察样张里清晰可见的服装、配饰、姿势轮廓、机位和布景。样张可能是剧照、摆拍、裁切图或宣传拼图。\\n• 每条观察引用对应的样张编号。不同样张中重复出现的静态细节可以相互佐证，编号和排列位置不提供正片时间或动作顺序。\\n• 照片缺少连续性时，省略交互、时长和剧情候选。避免把海报上的叠加文案当成画面证据。\",\"metadata\":\"把用户明确要求的修改转换为 Peach 的元数据草稿。支持建议修改馆藏标题、原始标题、厂牌和发行日期。\\n\\n• 优先用给出的番号定位作品，没有唯一目标时留给用户选择。区分馆藏显示标题、来源原题和翻译。使用用户指定的字段与替换值。\\n• 保留替换值的拼写、大小写、标点和语言。完整的发行日期写成 YYYY-MM-DD。遇到月份、日或年代不确定时留空。\\n• 「找出缺失资料」是筛选或整理意图。没给替换值的字段不猜测，草稿交给用户逐项核对。\",\"organize\":\"识别需要 Peach 馆藏工具复核的整理请求，例如疑似重复文件、不同剪辑版本或缺少资料。\\n\\n• 番号相同、标题相近、文件名类似只提供排查线索。一部作品可能有完整版、分卷、分辨率不同的副本或不同发行版本。\\n• 用户只要求盘点时，把请求送到相应复核入口。缺乏可用的文件对照时不声明重复，避免推断哪份文件应该保留。\\n• 符合整理意图时选择馆藏整理任务。移动文件、删除副本和修改元数据由用户在对应工具里确认。\"},\"scopes\":{\"system\":\"全局提示词\",\"search\":\"搜索与任务识别\",\"translate\":\"标题和简介翻译\",\"tags\":\"文本标签\",\"vision\":\"封面与单帧标签\",\"timeline\":\"时间轴预览标签\",\"official\":\"官方样张标签\",\"metadata\":\"元数据修改计划\",\"organize\":\"馆藏整理计划\"},\"descriptions\":{\"system\":\"为所有任务设置通用偏好，例如用词、语气，以及证据不足时怎样表达。\",\"search\":\"把自然语言转成馆藏筛选条件、库外关键词或作品处理计划。\",\"translate\":\"将标题和简介翻成繁体中文（台湾）、简体中文或英语。译文可在作品详情中复核。\",\"tags\":\"根据标题、简介和来源标签给出有文字依据的标签候选。\",\"vision\":\"根据封面或单帧中的可见细节提出画面标签。\",\"timeline\":\"对照相邻和不同时间点的预览，判断画面内容及其变化。\",\"official\":\"根据厂牌样张提出画面标签，并标明对应的样张编号。\",\"metadata\":\"根据提问拟定元数据草稿，供确认和编辑。\",\"organize\":\"识别重复文件、不同剪辑版本和资料缺项等整理需求，交由馆藏工具复核。\"}},\"usage\":{\"historyLoadFailed\":\"Peach 用量记录读取失败\",\"title\":\"AI 用量\",\"accessUnavailable\":\"当前入口无法查看用量。\",\"loadUnavailable\":\"未能读取 AI 用量。\",\"period\":\"最近 {{days}} 天由 Peach 发起的请求\",\"empty\":\"暂无 AI 用量记录。\",\"loading\":\"正在读取 AI 用量…\",\"tokens\":\"{{count}} token\",\"requests\":\"{{count}} 次请求\",\"breakdown\":\"输入 {{input}} · 输出 {{output}}\",\"missing\":\"其中 {{count}} 次请求没有返回 Token 用量。\",\"unreported\":\"未报告 Token 用量\",\"history\":\"Peach 历史用量\",\"range\":\"日期范围\",\"rangeDays\":\"最近 {{days}} 天\",\"service\":\"用量服务\",\"allServices\":\"所有服务\",\"metric\":\"用量指标\",\"requestSeries\":\"请求数\",\"meteredRequests\":\"已计量请求\",\"input\":\"输入 token\",\"output\":\"输出 token\",\"compare\":\"账户与 Peach 用量\",\"accountService\":\"对比账户\",\"organizationHelp\":\"组织用量来自服务商。Peach 用量来自本实例的请求记录，两项按所选日期范围展示。\",\"balanceHelp\":\"DeepSeek 显示当前账户余额。Peach 用量按所选日期范围统计。\",\"adminKeyRequired\":\"在 Peach 服务端配置 {{key}} 后，自动读取组织用量。\",\"accountDisconnected\":\"连接 DeepSeek 后自动读取账户余额。\",\"accountDenied\":\"服务商拒绝读取账户数据，请检查密钥的用量权限。\",\"accountFailed\":\"服务商账户数据读取失败\",\"accountConnection\":\"运行 Peach 的设备无法连接服务商。请检查该设备的网络或代理。\",\"accountCredentials\":\"Peach 无法读取账户凭据。请在运行 Peach 的设备上检查服务商配置。\",\"accountEndpoint\":\"已配置自定义服务地址。请在服务商账户页查看用量或余额。\",\"accountIncomplete\":\"服务商未返回完整的账户数据。可以重试，或到服务商账户页核对。\",\"accountStatus\":\"服务商返回 HTTP {{status}}。可以重试，或到服务商账户页核对。\",\"accountTimeout\":\"等待服务商返回账户数据超时。\",\"accountUnsupported\":\"此服务没有可用的账户数据接口。\",\"accountCustom\":\"Peach 记录这条连接中由本应用发起的请求。账户总用量请到服务商处查看。\",\"accountLoading\":\"正在读取服务商账户数据…\",\"subscriptionHelp\":\"请在 ChatGPT 用量页查看共享订阅额度。Peach 显示的用量由模型服务返回。\",\"peach\":\"Peach 已记录\",\"organizationOther\":\"组织其他用量\",\"organizationUsed\":\"组织已用 Token\",\"balance\":\"当前余额\",\"subscription\":\"订阅额度\",\"accountUnknown\":\"账户用量未知\",\"accountDashboard\":\"查看平台账户用量\",\"planLink\":\"查看 ChatGPT 订阅额度\"},\"taskConnectFirst\":\"请先连接一个 AI 服务。\",\"customTasks\":{\"add\":\"添加自定义任务\",\"new\":\"新任务\",\"name\":\"任务名称\",\"prompt\":\"任务提示词\",\"help\":\"在 AI 助手的「馆藏工具」中运行，可补充要处理的文字\",\"automatic\":\"自动选择（优先官方服务）\",\"saved\":\"已保存自定义任务\",\"removed\":\"已删除自定义任务\",\"remove\":\"删除任务\",\"confirmRemove\":\"确认删除\",\"removePrompt\":\"删除后会从「馆藏工具」移除\",\"cancel\":\"取消\"},\"taskConnectionMissing\":\"此任务配置的服务未连接。\",\"resetTaskProfile\":\"恢复默认模型设置\",\"taskModelReset\":\"已恢复默认模型设置\",\"taskSettingsSaved\":\"已保存设置\",\"taskModelSaved\":\"模型设置已保存，提示词尚未保存\",\"sharedTaskModel\":\"与「{{task}}」共用模型和思考强度。\",\"effort\":\"思考强度\",\"effortOptions\":{\"default\":\"模型默认\",\"none\":\"关闭\",\"low\":\"低\",\"medium\":\"中\",\"high\":\"高\",\"xhigh\":\"很高\",\"max\":\"最高\"},\"loading\":\"正在读取 AI 服务\",\"connectionMethod\":\"OpenAI 连接方式\",\"openaiKeyLabel\":\"OpenAI · API Key\",\"openaiOAuthLabel\":\"OpenAI · ChatGPT 订阅\",\"model\":\"模型\",\"chooseModel\":\"选择模型\",\"modelsAfterKey\":\"填写 API Key 后读取模型\",\"endpointMode\":\"API 接入点\",\"officialEndpoint\":\"官方地址\",\"customEndpoint\":\"自定义地址\",\"baseUrl\":\"API 基础地址\",\"port\":\"端口\",\"defaultPort\":\"默认端口\",\"endpointHelp\":\"填写基础地址，例如 http://127.0.0.1:3425/v1。远程地址需要 HTTPS。单独填写的端口优先。\",\"magpieKeyHelp\":\"同一台机器上的 Magpie 可填写 magpie-peach，让用量归到 Peach。\",\"endpointKey\":\"更改接入点后请填写该地址对应的 API Key\",\"readModels\":\"读取模型\",\"addProvider\":\"添加服务商\",\"removeProvider\":\"移除服务商\",\"cancelProvider\":\"取消\",\"customLabel\":\"服务商名称\",\"protocol\":\"API 协议\",\"protocols\":{\"openai\":\"OpenAI Chat Completions\",\"anthropic\":\"Anthropic Messages\"},\"enterModelId\":\"手动填写模型 ID\",\"catalogModel\":\"从模型目录选择\",\"manualModel\":\"模型 ID\",\"manualModelHelp\":\"填写服务商提供的完整模型 ID。保存后即可在 Peach 中选择。\",\"modelRecommendation\":\"本任务推荐\",\"useRecommendation\":\"使用推荐\",\"effortRecommendation\":\"当前模型推荐档位\",\"useEffortRecommendation\":\"使用推荐档位\",\"effortUnreported\":\"服务商未公布此模型的思考档位。可以沿用模型默认，或选择你已确认支持的档位。\",\"modelsAfterAuth\":\"连接 ChatGPT 后读取模型\",\"modelsLoading\":\"正在读取模型…\",\"modelsEmpty\":\"此连接未返回可用模型。\",\"retryModels\":\"重新读取模型\",\"visibility\":{\"title\":\"管理可见模型\",\"description\":\"添加、隐藏或拖动模型，调整本浏览器的 AI 助手模型菜单。各任务继续使用自己配置的模型\",\"pickModel\":\"选择要添加的模型\",\"allShown\":\"全部模型都已显示\",\"reset\":\"恢复全部模型和默认顺序\",\"empty\":\"尚未添加模型\",\"filter\":\"搜索模型\",\"count\":\"显示 {{shown}} / {{total}} 个模型\",\"noModels\":\"服务未返回模型\",\"noMatchingHidden\":\"没有匹配的隐藏模型\",\"noMatchingVisible\":\"没有匹配的可见模型\",\"noMatches\":\"没有匹配的模型\"},\"savedModel\":\"已保存模型 {{model}}\",\"keySaved\":\"已保存 API Key\",\"keyMissing\":\"未配置\",\"getKey\":\"获取 API Key\",\"verify\":\"验证连接\",\"verified\":\"验证通过，模型目录已返回 {{model}}。\",\"disconnect\":\"移除 API Key\",\"saved\":\"AI 服务设置已保存\"}"),
 	seedSharing: {
 		title: "公开资料共建",
 		enable: "参与公开资料共建",
@@ -17453,7 +17453,7 @@ var Ue = "peach.settings.v1", We = {
 			progressKept: "任务进度已保留，安装完成后自动继续。"
 		}
 	},
-	labels: /* @__PURE__ */ JSON.parse("{\"listSeparator\":\"、\",\"resumeAt\":{\"earlyToday\":\"今天凌晨 {{clock}}\",\"today\":\"今天 {{clock}}\",\"tonight\":\"今晚 {{clock}}\",\"earlyTomorrow\":\"明天凌晨 {{clock}}\",\"tomorrow\":\"明天 {{clock}}\",\"tomorrowNight\":\"明晚 {{clock}}\",\"dayAfter\":\"后天 {{clock}}\",\"date\":\"{{month}}月{{day}}日 {{clock}}\"},\"runtimePrepare\":{\"writer\":{\"standalone\":\"replication.enabled = false，按独立写者\",\"noDeviceId\":\"本机没有 device-id，判不出是不是写入端\",\"noWriter\":\"没有可验证的写入端\",\"otherWriter\":\"写入端是 {{owner}}，本机是只读端\",\"thisDevice\":\"本机是写入端\"}},\"standaloneUpdate\":{\"updatePackage\":\"更新包\",\"fullPackage\":\"完整包\"},\"downloadNamed\":\"下载 {{name}}\",\"onboarding\":{\"hostOption\":{\"thisDevice\":\"只有这台电脑\",\"lan\":\"同一局域网的设备\"},\"prompt\":{\"dataRoot\":\"数据目录（存放 Peach 数据库、缓存和设置文件）\",\"mediaDir\":\"媒体目录（必须已经存在，可以在外置硬盘上）\",\"moreMediaDir\":\"再加一个媒体目录（不加就直接回车）\",\"host\":\"谁可以访问：1 = {{thisDevice}}，2 = {{lan}}\",\"port\":\"端口\",\"mdnsName\":\"局域网访问地址（<名字>.local，只在允许局域网访问时发布）\",\"scan\":\"现在扫描 {{target}}？\"},\"scanTargetCount\":\"这 {{count}} 个文件夹\",\"retryReport\":\"{{reason}}（还可以再试 {{remaining}} 次）\",\"requiredMark\":\"（必填）\",\"notFilled\":\"（还没填）\",\"mountsExplanation\":\"Peach 数据库用 Windows 格式保存影片路径，前缀为 {{roots}}；实际媒体目录为 {{shown}}，按相同顺序保存在 [media.mounts] local，读取文件前自动转换。\",\"answer\":{\"thisDevice\":\"本机\",\"lan\":\"局域网\",\"yes\":\"是\",\"no\":\"否\"}},\"runtimeFacts\":{\"version\":\"版本\",\"os\":\"操作系统\",\"dataRoot\":\"数据目录\",\"settingsFile\":\"设置文件\",\"logs\":\"日志目录\",\"available\":\"可用\",\"ffmpegNotInstalled\":\"未安装；MP4 可直接播放，转码和缩略图需要安装 FFmpeg。\",\"untruncNotInstalled\":\"未安装；缺索引的 MP4 需要它才修得了。\",\"untruncExtractTo\":\"未安装；缺索引的 MP4 需要它才修得了。解压到 {{path}}。\",\"installedVersion\":\"已安装，版本 {{version}}\",\"installedInDataRoot\":\"已安装在数据目录\",\"ffmpegToolMissing\":\"未找到 {{tool}}；转码、媒体信息与缩略图需要 FFmpeg 工具包。\",\"ffmpegToolsMissing\":\"未找到 {{first}}、{{second}}；转码、媒体信息与缩略图需要 FFmpeg 工具包。\"},\"configuration\":{\"fileManagedNotice\":\"请在运行 Peach 的设备上编辑服务配置文件。\",\"sectionUnavailable\":\"无法读取{{section}}\",\"sectionRetry\":\"请重新读取；持续失败时导出诊断报告。\",\"tunnelStoppedUnsaved\":\"临时远程链接已停止；设置文件未能写入，请在本机检查设置文件。\",\"tunnelStopped\":\"已停止临时远程链接：没有访问密码时不保留公网入口。\",\"section\":{\"remoteReporting\":\"错误诊断设置\",\"librarySharing\":\"馆藏上传设置\",\"startup\":\"开机启动设置\",\"uninstall\":\"卸载信息\",\"storage\":\"存储空间\",\"peachProxy\":\"Peach 代理\",\"entryLinks\":\"外部入口\",\"updates\":\"版本更新\",\"updateJob\":\"更新任务\",\"access\":\"访问设置\",\"mediaSources\":\"媒体目录\",\"libraryCount\":\"媒体库状态\",\"mountDependencies\":\"挂载依赖\",\"facts\":\"运行信息\",\"network\":\"访问地址\",\"apiToken\":\"访问口令\",\"certificate\":\"HTTPS 证书\",\"tunnel\":\"公网入口\",\"automaticUpdates\":\"自动更新\",\"pushDiscovery\":\"推送发现\",\"downloads\":\"下载设置\"}},\"coverRepair\":{\"runLabel\":\"重判封面版式\",\"stoppedByUser\":\"用户停止任务\",\"serviceStopped\":\"服务关闭，下次启动接着做\"},\"followScheduler\":{\"runtimeUnavailable\":\"无法读取上次自动检查的运行状态\",\"sourcesFailed\":\"{{count}} 个来源检查失败\"},\"webAutoLandings\":{\"fieldOriginalTitle\":\"原标题\",\"fieldPerformers\":\"演员\",\"fieldReleaseDate\":\"发行日期\",\"fieldSeries\":\"系列\",\"fieldStudio\":\"厂牌\",\"fieldTags\":\"内容标签\",\"fieldTitle\":\"标题\",\"fieldUnionTags\":\"标签\",\"ruleVerifiedReplace\":\"官方来源一致，覆盖原值\",\"ruleVerifiedUnion\":\"补上来源多给的标签\"},\"webBatch\":{\"changedDuringDelete\":\"删除期间这一条已经变了\",\"stillOnDisk\":\"文件仍在盘上\"},\"webFeeds\":{\"cooling\":\"已暂时停止访问来源，本次未检查更新\",\"deferredRest\":\"其余 {{count}} 个来源将在恢复访问后检查更新\",\"sourceCooling\":\"已暂时停止访问 {{source}}，本次未检查更新\"},\"webFollow\":{\"nameContainsEvidence\":\"规范化名称存在包含关系，仅供人工确认\",\"profileLinkEvidence\":\"{{provider}} 首楼的创作者主页链接指向 {{service}}/{{handle}}\",\"sharedOfflineNote\":\"共享盘不在，只撤掉了本机这份。等盘回来要再撤一次，否则会被同步回来。\",\"suggestArchive\":\"归档站的创作者\",\"suggestFollowed\":\"已关注\",\"suggestTag\":\"Rule34.xxx 标签\",\"suggestTagArtist\":\"Rule34.xxx 的创作者\"},\"webJavDetail\":{\"anonymousUser\":\"匿名用户\"},\"webLinks\":{\"unreachable\":\"取不到：{{reason}}\"},\"webReview\":{\"commentVotes\":\"评论标记 {{votes}}\",\"coverNoCandidates\":\"所有已查渠道都没有封面候选\",\"coverUnfetched\":\"封面采集失败：{{reason}}\",\"currentNone\":\"当前值：尚无\",\"currentNoneOwned\":\"当前值：尚无（{{owner}}）\",\"currentValue\":\"当前值：{{value}}\",\"currentValueOwned\":\"当前值：{{value}}（{{owner}}）\",\"durationDelta\":\"时长差 {{seconds}} 秒\",\"equivalents\":\"等同于 {{codes}}\",\"evidenceInsufficient\":\"所选资料缺少足够依据\",\"evidenceKinds\":\"证据 {{kinds}}\",\"fc2Collection\":\"合集，{{count}} 个分片各自独立；封面不下发，分片回落到自己的缩略图\",\"matchedAssets\":\"{{count}} 个匹配资产\",\"metadataSources\":\"{{count}} 个资料来源\",\"sameCodeAssets\":\"{{count}} 个同番号资产\",\"seller\":\"卖家 {{seller}}\",\"separator\":\"；\",\"sharedPerformers\":\"共同演员 {{names}}\",\"sizeDelta\":\"体积差 {{percent}}%\",\"tokenOverlap\":\"词元重合 {{overlap}}\",\"videos\":\"{{count}} 部作品\",\"westernMatch\":\"{{verdict}} → {{name}}\",\"westernMatchSpelling\":\"{{verdict}} → {{name}}（写法 {{variant}}）\",\"westernVerdict\":{\"matched\":\"命中\",\"needs-review\":\"需人工确认\",\"no-profile\":\"确认无档案\",\"rate-limited\":\"来源限流\"}},\"webScraping\":{\"compareIncompleteMobileHint\":\"，未能完成封面比较；中国移动宽带直连 DMM 图片主机常在握手后被断开，请把 DMM / FANZA 的连接方式设成 Peach 代理。\",\"coverSaved\":\"高清封面已保存\",\"diagnosticDimensionMismatch\":\"完整图片尺寸与探测结果不一致 {{count}} 张\",\"diagnosticDownloadFailed\":\"完整下载失败 {{count}} 张\",\"diagnosticInvalidImage\":\"图片无法解码 {{count}} 张\",\"diagnosticPlaceholder\":\"「准备中」占位图 {{count}} 张\",\"diagnosticProbeFailed\":\"图片头请求失败 {{count}} 张\",\"diagnosticSeparator\":\"；\",\"diagnosticTooSmall\":\"图片宽度不足 700px {{count}} 张\",\"instagramPending\":\"Instagram 自动头像定位尚待独立登录会话验证\",\"kept\":\"已有图片保留。\",\"keptAfterDetails\":\"。已有图片保留。\",\"keptLocalNoBetter\":\"本机封面 {{localWidth}} × {{localHeight}}，来源可用封面 {{width}} × {{height}}；保留本机封面。没有找到更大或更合适的封面。\",\"keptLocalPartial\":\"本机封面 {{localWidth}} × {{localHeight}}，来源可用封面 {{width}} × {{height}}；保留本机封面。部分来源连接失败，未能完成全部来源比较。\",\"keptUserCover\":\"这部片用的是你换上的封面，没有联网替换。要换回刮削封面，在编辑资料里恢复。\",\"period\":\"。\",\"reusedCover\":\"复用 24 小时内核验过的本机封面（{{width}} × {{height}}），没有再向来源请求。\"},\"downloads\":{\"postprocessRetrying\":\"等待自动重试（{{retries}}/{{limit}}）\",\"postprocessRetriesExhausted\":\"自动重试 {{retries}} 次后仍未完成；{{detail}}\",\"postprocessRequeued\":\"等待重新处理\",\"reconcileUnexpected\":\"暂时无法更新下载状态，稍后会重试\",\"settingsUnreadable\":\"云下载设置无法读取，请检查设置文件或重新填写。\",\"settingsMalformed\":\"云下载设置格式不符，请检查设置文件或重新填写。\",\"settingsInvalid\":\"云下载设置含有无效值，请检查目标目录和等待上限。\"},\"downloadsClouddrive\":{\"permission\":{\"addOffline\":\"提交离线任务\",\"listOffline\":\"查看离线任务与配额\",\"modifyOffline\":\"取消离线任务\"},\"no115Prefix\":\"还没有填 115 目标目录，「推送发现」登记的前缀（{{known}}）里也没有 115 网盘上的。在「推送发现」卡里加上 CloudDrive2 里 115 的挂载根，再点检查；也可以直接填目标目录\",\"noPrefixes\":\"还没有填 115 目标目录，「推送发现」里也没有登记云端路径前缀。在「推送发现」卡里登记 CloudDrive2 里 115 的挂载根和它对应的媒体目录，再点检查；也可以直接填目标目录\",\"noPikpakRootPrefix\":\"还没有选 PikPak 根目录对应的媒体目录，「推送发现」里也没有 PikPak 云盘根那条前缀可以推。在下拉框里直接选，或在「推送发现」卡里登记 PikPak 的挂载根\",\"action\":{\"verifyToken\":\"核对 API 令牌\",\"findTarget\":\"查找目标目录\",\"refreshLanding\":\"刷新下载目录\",\"readQuota\":\"查离线配额\",\"listOffline\":\"查离线任务\",\"createFolder\":\"新建目录\",\"submitOffline\":\"提交离线任务\",\"cancelOffline\":\"取消离线任务\",\"findLandedFile\":\"查目标目录里的文件\",\"findPrefix\":\"查推送发现的云端路径前缀\",\"readProxy\":\"读取网盘代理\",\"readAccounts\":\"读取网盘账号\",\"saveProxy\":\"保存网盘代理\",\"readMountPoints\":\"读取挂载点\",\"readLibraryMounts\":\"读取媒体库挂载点\",\"readCacheDir\":\"读取缓存目录\"}},\"downloadsChannels\":{\"clouddriveTokenUnreadable\":\"CloudDrive2 令牌无法读取，请重新填写。\",\"pikpakSignInUnreadable\":\"PikPak 登录信息无法读取，请重新登录。\",\"tokenNeedsOffline\":\"CloudDrive2 令牌需要提交和查看离线任务权限。\",\"libraryCapabilityUnavailable\":\"无法确认「{{name}}」是否支持云下载。\",\"libraryCapabilityCheckFailed\":\"「{{name}}」的云下载检查失败：{{reason}}\",\"clouddriveCapabilityUnavailable\":\"无法确认 CloudDrive2 是否支持云下载，请检查连接与令牌。\",\"libraryNotMapped\":\"{{name}}尚未关联云端目录，请检查挂载或推送发现配置。\",\"qbittorrentCredentialsUnreadable\":\"qBittorrent 登录信息无法读取，请重新填写。\",\"qbittorrentCredentialsMissing\":\"qBittorrent 还没有填写用户名和密码。\"},\"downloadsPikpakBrowser\":{\"waiting\":\"浏览器窗口已打开，在里面登录 PikPak\",\"cancelled\":\"已取消浏览器登录\",\"notOpened\":\"浏览器没有打开：{{error}}\",\"failed\":\"浏览器登录出错：{{type}}\",\"windowClosed\":\"浏览器窗口已关闭，登录没有完成\",\"done\":\"已用浏览器登录 PikPak\",\"timeout\":\"{{minutes}} 分钟内没有完成登录，窗口已关闭。可以再点一次「用浏览器登录」\"},\"folderRules\":{\"conflict\":{\"differentOwner\":\"已有不同的归属\",\"perItemConfirmed\":\"已有逐件确认\",\"differentIdentity\":\"已有不同的身份关系\",\"ownerRejected\":\"已有归属否定\",\"childRule\":\"由子目录规则管理\"}},\"routesMedia\":{\"defaultPlayer\":\"系统默认播放器\",\"customPlayer\":\"自定义播放器…\",\"choosePlayer\":\"选择播放器\",\"subtitle\":{\"outsideFolder\":\"不在正片所在目录\",\"tooLarge\":\"文件过大\",\"notFound\":\"文件未找到\",\"imageBased\":\"图形字幕，播放器里不显示\",\"encodingUnknown\":\"编码未识别\"}},\"avatarPicker\":{\"source\":{\"gallery\":\"图库\",\"expoDirectory\":\"展会名录\",\"socialProfile\":\"社交主页\",\"onlineVideo\":\"在线作品\",\"videoCover\":\"作品封面\",\"coverFace\":\"封面人脸\",\"officialSite\":\"官网\",\"picked\":\"自己挑的\",\"fetched\":\"取过的图\",\"videoStill\":\"作品画面\",\"codeCover\":\"番号封面\",\"address\":\"地址\",\"thisDevice\":\"本机\"},\"sourceUnknown\":\"来源未记录\",\"named\":\"{{name}}\",\"galleryCategory\":\"图库 · {{category}}\",\"imageAddress\":\"图片地址 · {{host}}\",\"cropped\":\"{{label}} · 已裁剪\",\"assetFallback\":\"作品 {{id}}\",\"standIn\":\"代表作画面，非本人\",\"standInWithTitle\":\"代表作画面，非本人 · {{title}}\"},\"mediaTools\":{\"unknownVersion\":\"未知版本\",\"toolPackage\":\"工具包\"},\"taskResults\":{\"kind\":{\"check\":\"检查失败\",\"backfill\":\"补查失败\"},\"noResult\":\"来源未返回检查结果\"},\"desktopStartup\":{\"noDesktop\":\"此系统未提供桌面快捷方式\",\"desktopFailed\":\"{{error}}\",\"desktopUnknown\":\"无法确认桌面快捷方式状态\",\"noLoginItem\":\"此系统未提供登录自启入口\",\"trayMissing\":\"未找到本机托盘入口\",\"startupUnknown\":\"无法确认启动项状态\"},\"desktopUninstall\":{\"manual\":\"这个系统上先退出 Peach，再手动移除程序与数据目录\",\"macos\":\"先关闭开机自启并退出 Peach，再把「应用程序」中的 Peach 移到废纸篓；完全卸载时一并删除下列数据目录\",\"accepted\":\"正在卸载，Peach 将退出。完成后可关闭此页。\"},\"backgroundIssues\":{\"mediaCapacity\":{\"title\":\"存储容量不足，媒体修复已暂停\",\"link\":\"打开修复设置\"},\"mediaMounts\":{\"title\":\"媒体挂载需要处理\",\"link\":\"打开系统诊断\"},\"sourceAuth\":{\"title\":\"来源需要重新验证 · {{source}}\",\"link\":\"打开来源设置\"},\"pushDiscovery\":{\"title\":\"自动发现新文件入库失败\",\"link\":\"打开推送设置\"},\"pushDiscoveryWatch\":{\"title\":\"本机文件夹监视没有运行\",\"link\":\"打开推送设置\"},\"downloads\":{\"title\":\"暂时无法更新 {{count}} 个云下载任务的状态\",\"link\":\"查看云下载\"},\"followSchedule\":{\"title\":\"关注自动检查失败\",\"link\":\"打开关注调度\"},\"feedSchedule\":{\"title\":\"订阅源自动拉取失败\",\"link\":\"打开订阅源调度\"},\"tunnel\":{\"title\":\"公网入口连接失败\",\"link\":\"打开公网入口设置\"},\"librarySharing\":{\"title\":\"馆藏分享上传失败\",\"link\":\"打开可选遥测设置\"},\"automaticUpdates\":{\"title\":\"自动更新出错\",\"link\":\"打开自动更新设置\"},\"amaneBridge\":{\"title\":\"amane 桥未安装\",\"link\":\"打开 amane 设置\"},\"network\":{\"title\":\"网络不通\",\"link\":\"打开 Peach 代理设置\"},\"faceModels\":{\"title\":\"人脸模型下载失败\",\"link\":\"查看失败记录\"}},\"metadataAmane\":{\"rebuilt\":\"amane 桥已按 {{revision}} 重建\",\"bundled\":\"采集工具已随 Peach 安装，无需另行准备\",\"ready\":\"amane 运行环境已就绪\",\"auth\":{\"ageVerification\":\"站方要求年龄验证\",\"loginRequired\":\"站点要求登录，凭据缺失或已失效\",\"geoRestricted\":\"站方按地区拒绝了这个出口\",\"cloudflareChallenge\":\"撞上 Cloudflare 挑战页\",\"cloudflareBlocked\":\"被 Cloudflare 拦下\",\"ipBanned\":\"出口 IP 已被站方封禁\",\"httpError\":\"站方拒绝了这个出口\"},\"latestUnfetched\":\"查询失败\",\"trafficUnmetered\":\"独立采集工具的网络传输未提供逐任务计量\",\"trafficUnobserved\":\"外部采集器流量未观测\"},\"regions\":{\"jp\":\"日本\",\"kr\":\"韩国\",\"cn\":\"国产\",\"west\":\"欧美\",\"other\":\"其他\",\"none\":\"未判定\"},\"webCatalog\":{\"editionGroup\":\"多版本作品\",\"partGroup\":\"分卷作品\",\"unknownYear\":\"未知年份\"},\"related\":{\"sameCreator\":\"同创作者\",\"sameSeries\":\"同系列\",\"samePerformer\":\"同出演者\",\"similarTags\":\"标签接近\",\"sameStudio\":\"同厂牌\"},\"webEntity\":{\"suggestGroup\":{\"performer\":\"女优\",\"creator\":\"创作者\",\"studio\":\"厂牌\",\"agency\":\"事务所\",\"series\":\"系列\",\"tag\":\"标签\",\"asset\":\"视频\"}},\"fieldOwners\":{\"user\":\"手动填写\",\"review\":\"复核批准 {{identifier}}\",\"auto\":\"已自动保存 {{identifier}} 的资料\",\"scan\":\"文件名推导\",\"script\":\"维护脚本 {{identifier}}\"},\"performerHeader\":{\"current\":\"现名\",\"former\":\"旧名义\",\"other\":\"其它\"},\"catalogVersions\":{\"multipart\":\"分卷版\",\"singleFile\":\"完整文件\"},\"catalogEdition\":{\"censored\":\"有码\",\"chinese-subtitles\":\"中字\",\"uncensored\":\"无码\",\"uncensored-leak\":\"无码流出\",\"uncensored-crack\":\"无码破解\"},\"catalogParts\":{\"main\":\"本篇\",\"bonus\":\"特典 {{number}}\"},\"photoSet\":{\"untitled\":\"未命名图集\"},\"organizeTemplates\":{\"placeholder\":{\"code\":\"番号\",\"title\":\"标题\",\"studio\":\"厂牌\",\"series\":\"系列\",\"year\":\"发行年\",\"actors\":\"出演者\",\"cd\":\"分片号\",\"mosaic\":\"有码无码\",\"definition\":\"画质\"},\"example\":{\"title\":\"标题\",\"studio\":\"厂牌\",\"series\":\"系列\",\"actors\":\"甲、乙\"}},\"organize\":{\"preset\":{\"codeOnly\":\"仅番号\",\"codeTitle\":\"番号和标题\",\"codeDefinition\":\"番号和画质\",\"codeActors\":\"番号和出演者\",\"byStudio\":\"按厂牌建文件夹\",\"bySeries\":\"按系列建文件夹\",\"byActors\":\"按出演者建文件夹\",\"byYear\":\"按发行年建文件夹\",\"studioThenCode\":\"厂牌下按番号建文件夹\"},\"skip\":{\"offline\":\"来源未挂载\",\"missingField\":\"字段缺失\",\"outsideRoot\":\"不在来源根内\",\"targetExists\":\"目标已存在\",\"crossVolume\":\"跨盘\",\"tooLong\":\"路径过长\"},\"failure\":{\"sourceMissing\":\"源文件不存在\",\"renameFailed\":\"改名失败：{{error}}\",\"ledgerRolledBack\":\"数据库写入失败，已改回原名：{{error}}\",\"ledgerStuck\":\"数据库写入失败且改不回原名，需要人工处理：{{error}}\",\"moveUnverified\":\"移动中断后无法确认文件身份，请核对两个路径再重试\",\"assetGone\":\"资产已不在馆藏，未执行整理\"}},\"junk\":{\"installerAttachment\":\"媒体目录中的安装附件\",\"pageArchiveAsset\":\"网页存档的脚本或样式附件\",\"promoPageImage\":\"推广网页存档的横幅、标志或导航图片\",\"shortAttachmentCluster\":\"同目录长正片旁有 {{count}} 条极短小附件，须核验内容\",\"shortAttachmentSpread\":\"同体积、时长与分辨率的极短附件散布在 {{count}} 个发行目录，须核验内容\",\"downloadShortVideo\":\"{{code}} 下载包里的附带短视频，正片长 {{minutes}} 分\",\"downloadArchive\":\"{{code}} 下载包里的附带压缩包，须核验内容\",\"downloadFile\":\"{{code}} 下载包里的附带文件，名字不带本片番号\",\"repeatedCopies\":\"同名同体积的副本散布在 {{count}} 个目录\",\"fullVersionExists\":\"同番号有 {{minutes}} 分完整版\",\"underFourMinutes\":\"不足 4 分钟\",\"under120Mb\":\"小于 120 MB\",\"promoDirectory\":\"住在推广目录\",\"numberedSourceVideo\":\"编号视频可能只有来源水印，须核验内容\",\"internetShortcut\":\"网址快捷方式\",\"pageArchive\":\"网页存档\",\"wholeNamePromo\":\"整个名字都是推广语\",\"visualPromotion\":\"{{total}} 帧中 {{matched}} 帧含推广线索，{{claims}} 帧含推广用语\",\"mostlyPromo\":\"推广语占了名字主体\",\"promoNeighbours\":\"同目录另有 {{count}} 个同类推广名\",\"promoCreator\":\"创作者位是推广站域名\",\"promoDirectoryPack\":\"目录是「域名+番号」的推广打包\",\"decoratedImage\":\"装饰符小图\",\"promoBrand\":\"推广品牌名\"},\"classification\":{\"settledCode\":\"{{reason}}；只移除创作者投影，番号不改写\",\"siteRelease\":\"目录与媒体文件同为站点作品号 {{site}}；官网目录 {{catalog}}\",\"versionedDirectory\":\"目录名是发行标识 {{identity}} 与画质版本后缀；不作为账号，也不推断目录内文件的番号\",\"gachincoPpv\":\"目录与分段文件使用 Gachinco PPV 作品号及画质后缀；不作为账号\",\"matchingIdentity\":\"目录与媒体文件的发行标识 {{identity}} 一致；画质与版本后缀不作为账号\",\"matchingProduct\":\"目录商品标识与媒体文件 {{product}} 一致；番号不改写\",\"matchingDmmProduct\":\"目录番号 {{identifier}} 与文件 DMM 商品标识一致；番号不改写\"},\"studioIcons\":{\"undecodable\":\"解不开\",\"wordmarkAspect\":\"内容比 {{aspect}} 是字标\",\"onlySize\":\"只有 {{size}}\",\"faceFound\":\"{{size}} 里检出一张脸（{{score}}）\",\"hostIcon\":\"{{url}} 是 {{host}} 的主机级图标（sha256 {{digest}}）\",\"originSiteWordmark\":\"站点自己的字标\",\"originBiggest\":\"这一趟取到的最大一枚\",\"originIconMark\":\"与 icon 位同一枚方标\",\"bakedFrom\":\"{{origin}}（{{size}}）烤成方图\",\"allTooSmall\":\"这一趟取到的都不到 {{edge}}：{{items}}\",\"noLinks\":\"数据库里这个厂牌没有能取图的链接（存档快照不算）\",\"originLedgerAvatar\":\"数据库里登记的社媒头像\",\"originDeclared\":\"官网声明的图标\",\"originHeaderImage\":\"站点 header 里的 <img>\",\"originNamedAvatar\":\"人指定的社媒头像\",\"originProfileAvatar\":\"{{profile}} 的头像\",\"paddedWordmark\":\"没有可用的方形标识，已将字标补边成方图（{{size}}／内容比 {{aspect}}）\",\"sameAsIcon\":\"与 icon 位同一份方图（原字标 {{size}}）\",\"triedNothing\":\"试过 {{tried}}，一份字节都没取回来\",\"tried\":\"试过 {{tried}}：{{details}}\",\"noCandidates\":\"没有候选\",\"namedLogoNothing\":\"指定的 logo 来源一份字节都没取回来\",\"namedLogoUndecodable\":\"指定的 logo 来源解不开\",\"shortEdge\":\"短边 {{edge}} < {{minimum}}\",\"namedLogo\":\"用户指定的 logo 来源\",\"namedLogoNotSquare\":\"指定的 logo 来源烤不成方图\",\"sameAsNamedLogo\":\"与 logo 位同一份指定来源（{{size}}）烤成方图\",\"namedWordmarkNothing\":\"指定的字标来源一份字节都没取回来\",\"namedWordmarkUndecodable\":\"指定的字标来源解不开\",\"namedWordmarkNotSquare\":\"指定的字标来源烤不成方图\",\"namedWordmarkBaked\":\"指定的字标来源（{{origin}}）烤成方图\",\"namedSquareNothing\":\"指定的方标来源一份字节都没取回来\",\"namedSquareUndecodable\":\"指定的方标来源解不开\",\"namedSquareNotSquare\":\"指定的方标来源烤不成方图\",\"croppedShortEdge\":\"裁出来的方标短边 {{edge}} < {{minimum}}\",\"namedSquareCropped\":\"指定的方标来源（{{size}}）裁出方标\",\"faceDetected\":\"{{evidence}}；检出人脸\"},\"studioSites\":{\"parked\":\"停放页\",\"parkedTitle\":\"{{parked}}（标题自述在出售域名：{{title}}）\",\"parkedOrForSale\":\"{{parked}}或域名出售页\",\"parkingHost\":{\"finalUrl\":\"{{parked}}（最终地址指向 {{host}}）\",\"headers\":\"{{parked}}（响应头指向 {{host}}）\",\"body\":\"{{parked}}（正文指向 {{host}}）\"},\"certificateInvalid\":\"{{reason}}；HTTPS 证书无效\",\"emptyShell\":\"页面只有 {{bytes}} 字节，疑似空壳\",\"forSaleTitle\":\"标题自述在出售域名（{{title}}）\",\"unavailableTitle\":\"站点自述不可用（{{title}}）\",\"domainEcho\":\"标题只是域名回显，没有自述身份（{{title}}）\",\"confirmed\":\"{{confirmed}}；实测标题：{{title}}\",\"none\":\"无\",\"nothingToCompare\":\"厂牌名与别名里都没有可比对的字符\",\"matchedAlias\":\"（对上的是别名「{{alias}}」）\",\"titleNamesAdult\":\"标题自述厂牌名{{matched}}，且页面是成人站\",\"titleNamesNotAdult\":\"标题有厂牌名但页面不像成人站；需人工确认（{{title}}）\",\"derivedHostAdult\":\"域名由厂牌名推出，且页面是成人站（标题用假名写品牌名）\",\"bodyNames\":\"标题未自述，但正文出现厂牌名；需人工看图确认\",\"noName\":\"标题与正文都没有厂牌名（标题：{{title}}）\",\"noCandidates\":\"没有可推导的候选域名\",\"platform\":\"发行平台不是厂牌，没有「厂牌官网」可查；链接按平台登记，有实际卖主的账号才是 creator（docs/dev/IDENTITY.md）\",\"unreachable\":\"取不到：{{error}}\"},\"webLibraryShortcuts\":{\"representativeImage\":\"{{name}} · 代表作\"},\"libraryProcessing\":{\"issues\":\"{{count}} 项需要处理，可重试未完成的部分。\",\"issuesAllPaused\":\"{{count}} 项都卡在来源限流上，等一会儿再跑一次。\",\"issuesSomePaused\":\"{{count}} 项需要处理，其中 {{paused}} 项是来源限流，等一会儿再跑；其余可重试未完成的部分。\",\"budgetSkipped\":\"{{head}}，还有 {{count}} 部没问外部来源，再跑一次接着采。\",\"budget\":{\"requests\":\"本趟采集次数已用完\",\"seconds\":\"本趟采集时间已用完\",\"bytes\":\"本趟下载量已用完\"},\"budgetAndIssues\":\"{{budget}} {{issues}}\",\"step\":{\"scanFiles\":\"扫描文件\",\"checkFolders\":\"检查媒体目录\",\"checkJunk\":\"检查垃圾文件\",\"probeAndCheckJunk\":\"读取媒体属性与检查垃圾\",\"checkCompanions\":\"检查配套文件\",\"makePreviews\":\"生成视频预览\",\"checkPreviewSettings\":\"检查媒体预览设置\",\"fetchMetadataAndCovers\":\"采集外部资料与封面\",\"fetchCovers\":\"采集缺失封面\"},\"source\":{\"onePondo\":\"一本道\",\"localNfo\":\"本地 NFO\",\"makers\":\"片商官网\"}},\"feedFollowup\":{\"cover\":{\"fetching\":\"正在取这一部的封面\",\"queuedCover\":\"排在新作封面采集的队里\",\"queuedAfterScrape\":\"排在新作资料采集后面，资料取完就取封面\",\"coverGone\":\"取到过的封面已不在本机，到了重试时间再取\",\"lastAttemptFailed\":\"上次没取到：{{reason}}\",\"ignored\":\"已标为不想看，后台不再替它取图\",\"scrapeFailed\":\"资料没取到，到了重试时间连同封面再试\",\"nextCheck\":\"等下一轮订阅检查分批取图\",\"unfinished\":\"封面处理未完成\",\"connectFailed\":\"来源连接失败\"},\"chainLink\":\"{{first}}、{{rest}}\",\"sourceAddress\":\"来源地址\"},\"codeCreators\":{\"reason\":{\"urlIdentity\":\"存在 URL 身份（如 pixiv 画师），不是发行目录\",\"notCodeShaped\":\"名字不是番号形态\",\"embeddedCode\":\"目录名里嵌着番号 {{code}}，与目录内文件对得上\",\"noMatchingFile\":\"名字像番号，但目录内没有同番号文件；可能是真实账号名\",\"sitePost\":\"目录与文件同为站点作品号 {{identity}}\",\"matchingCode\":\"目录与文件同为番号 {{identity}}\"}},\"metadataCreatorAttributions\":{\"shapePrefix\":\"「{{prefix}}+编号+出演者」\",\"shapeCastNumberTitle\":\"「出演者组合-编号-标题」\",\"labelShape\":\"文件名是{{shape}}的发行命名，{{total}} 部里 {{files}} 部命中、出演者 {{performers}} 位轮换；疑似厂牌或系列，需查资料站或用户确认\",\"sourceIdentity\":\"保留独立来源的创作者关系\",\"protected\":\"兼容字段属于用户或复核判断\",\"onlineAccount\":\"在线账号身份，不参与本地目录判定\",\"identityConflict\":\"实体有外部身份引用或用户判断，需逐项复核\",\"verifiedStudio\":\"公开发行来源确认其为厂牌；作品不归属真人发布账号\",\"platform\":\"名称是发行平台；实际卖主或账号才是创作者\",\"repostSite\":\"名称是转载站水印或站点日期目录\",\"studio\":\"同作品发行厂牌为 {{studio}}，与创作者名称或其别名一致\",\"studioRelease\":\"已登记厂牌名称与同作品发行文件的厂牌 token 一致\",\"structural\":\"名称是已核定的结构目录\",\"releaseTitle\":\"名称与带厂牌、发行日期的场景标题一致\",\"catalogTitle\":\"名称与同作品的发行标题完全一致\",\"performerOverlap\":\"与出演者姓名或别名一致，尚无卖主身份或同人确认\",\"legacyProjection\":\"只有历史目录投影；需账号、水印、发行来源或用户确认\",\"collectionIdentity\":\"目录的月份或画质后缀与已存在的完整账号名对应\"},\"avatarOnline\":{\"cached\":\"已缓存的社交头像\",\"cachedOn\":\"已缓存的社交头像 · {{date}}\"},\"seedFollowup\":{\"conflict\":\"包里说的与本机不一致；本机这条不是种子写的，种子不动它\",\"duplicate\":\"包里一条对上本机两位，可能是重复身份；合并不可逆，由人决定\",\"withdrawalConflict\":\"{{detail}}；{{reason}}\"},\"seedCorrections\":{\"anchorAmbiguous\":\"身份锚点未唯一命中，保留断言\",\"anchorMissing\":\"身份锚点未匹配，找不到可撤销的实体\",\"profileDiffers\":\"现有资料与精确撤销值不一致，保留断言\",\"pointerDiffers\":\"现有归属与精确撤销值不一致，保留断言\",\"otherWriter\":\"断言归其他写入者所有，保留断言\"},\"westernArtwork\":{\"noSoloCovers\":\"没有单人作品封面可比，只留候选\",\"noCoverMatch\":\"没有比上封面的图，只留候选\"},\"avatarProvider\":{\"missingHash\":\"缺少内容哈希，不能进入复核候选\",\"duplicateOf\":\"与 {{entity}} 的头像内容完全相同\"},\"portraitArtwork\":{\"fullCover\":\"完整封面\",\"frame\":\"高清帧 {{name}}\",\"evidence\":\"单人作品 {{work}} {{label}}\"},\"compositeAliasRepair\":{\"collision\":\"撞 entity {{entity}}（{{kind}}）{{name}}\",\"notComposite\":\"不是罗马字复合人名\",\"notStageName\":\"{{kind}} 的括号不是艺名\",\"canonicalNeedsReview\":\"规范名要人工定留哪一个\"},\"entityIdentityResearch\":{\"unencodable\":\"{{wiki}}「{{key}}」（写不成站上编码）\",\"pageMissing\":\"{{wiki}}「{{key}}」（页不存在）\",\"notListing\":\"{{wiki}}「{{key}}」（不是作品一览）\",\"labelPage\":\"{{wiki}}「{{key}}」页是作品一览：{{works}} 部、出演者 {{performers}} 位；名称指向厂牌或系列，不是个人账号\",\"labelPageWithPrefix\":\"{{wiki}}「{{key}}」页是作品一览：{{works}} 部、出演者 {{performers}} 位，番号前缀 {{prefix}}；名称指向厂牌或系列，不是个人账号\",\"unresolved\":\"公开来源未能确认身份，已尝试按页名 {{queried}} 查找。同名命中不构成唯一身份依据。\",\"fullCredit\":\"发行文件完整署名与公开出演者身份一致\",\"labelCredit\":\"厂牌发行文件完整署名\"},\"studioFollowup\":{\"evidence\":\"{{note}}；标题「{{title}}」\"},\"performerAliasFollowup\":{\"site\":{\"missed\":\"未命中\",\"gone\":\"未命中：档案已不存在\",\"failed\":\"查询失败：{{error}}\",\"missedBecause\":\"未命中：{{note}}\",\"notInCast\":\"女优栏里没有她\",\"hit\":\"命中 {{pages}}\",\"noSearchName\":\"未命中：没有能拿去检索的名字\",\"nameNotOnPage\":\"页面上没有数据库里她的名字\"},\"reject\":{\"empty\":\"空名\",\"uncertain\":\"带不确定标记\",\"romaji\":\"罗马字写法\",\"shortSingle\":\"短单名，会命中别人\",\"oneOff\":\"一次性称呼\",\"descriptive\":\"描述性称呼\",\"romajiSingle\":\"罗马字单名，会命中别人\"},\"note\":{\"manyPeople\":\"「{{key}}」对上多个人\",\"searchMissed\":\"「{{key}}」检索未命中\",\"separator\":\"；\",\"unencodable\":\"「{{key}}」写不成站上的编码\",\"manyPages\":\"「{{key}}」有 {{count}} 张人物页都列着\",\"noPage\":\"「{{key}}」没有人物页列着\",\"castIs\":\"{{code}} 的女优栏是 {{cast}}\",\"castEmpty\":\"{{code}} 的女优栏是空的\",\"castMany\":\"女优栏里不止一位列着她：{{pages}}\",\"list\":\"、\"},\"detail\":{\"gone\":\"实体不在或不是女优\",\"renamed\":\"数据库里这条实体现在叫 {{name}}\",\"have\":\"已经有这个写法\",\"taken\":\"{{owner}}（实体 {{entity}}）已经用着这个写法\",\"listed\":\"{{site}} 页面列着数据库里她的名字\",\"merged\":\"{{sites}} 名字栏把两条实体列成同一个人：{{absorbed}}（实体 {{source}}）并入 {{kept}}（实体 {{target}}），迁 {{assets}} 部作品\"}},\"performerProfileFollowup\":{\"action\":{\"write\":\"写入\",\"fresh\":\"未过期\",\"miss\":\"未命中\",\"unfetched\":\"采集失败\",\"taken\":\"占用\",\"bind\":\"绑定\",\"conflict\":\"冲突\"},\"note\":{\"separator\":\"；\",\"list\":\"、\",\"comma\":\"，\",\"notOnSite\":\"站上没有 {{key}}\",\"nameNotOnTalentPage\":\"{{key}} 的页上没有数据库里她的名字：{{names}}\",\"sameNameMany\":\"站上叫 {{key}} 的不止一位\",\"loginPage\":\"{{key}} 回的是登入页\",\"notFound\":\"{{key}} 搜不到她\",\"noWorkCode\":\"没有能进作品页的番号\",\"castMany\":\"{{code}} 的出演表里不止一位对得上：{{names}}\",\"castIs\":\"{{code}} 的出演表是 {{cast}}\",\"castEmpty\":\"{{code}} 的出演表是空的\"},\"detail\":{\"conflict\":\"{{field}}：{{values}}；资料表不改\",\"fetchedRecently\":\"资料取回不到 30 天\",\"manyPages\":\"{{count}} 张资料页都列着她\",\"nameNotOnPage\":\"资料页上没有数据库里她的名字\",\"listed\":\"资料页列着数据库里她的名字\",\"handWritten\":\"这一行是人写的，不覆盖\",\"minnanoId\":\"minnano-av 编号 {{id}}\",\"minnanoIdTaken\":\"minnano-av 编号 {{id}} 已属另一条实体\",\"boundPageFresh\":\"编号已绑，女优页取回不到 30 天\",\"talentListed\":\"talent {{id}} 的名义里有她\",\"idTakenNoWrite\":\"编号已属另一条实体，资料不写\",\"backfilled\":\"资料表里没有别的来源，按这页补写\",\"boundFresh\":\"编号已绑，资料取回不到 30 天\",\"castMatched\":\"{{work}} 的出演表里对得上她\",\"refetch\":\"编号已绑，重取女优页\",\"noActorPage\":\"{{detail}}。无法读取女优页，相关资料留空\",\"idTaken\":\"编号已属另一条实体\",\"sameNameMany\":\"站上同名不止一位：{{ids}}\",\"card\":\"演员卡 {{id}} 列着她的名字\",\"cardWithRecord\":\"演员卡 {{id}}（{{record}}）列着她的名字\",\"cardTaken\":\"演员 id {{id}} 已属另一条实体\"},\"site\":{\"failed\":\"查询失败：{{error}}\",\"fresh\":\"资料未过期\",\"noSearchName\":\"未命中：没有能拿去检索的名字\",\"missedBecause\":\"未命中：{{note}}\",\"entityChanged\":\"未命中：数据库里这条实体已经变了\",\"hit\":\"命中 {{page}}\",\"talentTaken\":\"占用：talent {{id}} 已属另一条实体\",\"pageTaken\":\"占用：{{page}} 已属另一条实体\",\"notJav\":\"不查：JAV 目录站里没有她\",\"bound\":\"编号已绑\",\"cardHit\":\"命中 {{id}}\",\"cardTaken\":\"占用 {{id}}\"}},\"cli\":{\"libraryProcessing\":\"资料处理\"},\"devCopyRuntime\":{\"trayMissing\":\"未连接源码托盘，启动托盘后可重试生效\",\"interrupted\":\"生效任务已中断，可以重试\",\"building\":\"已保存，正在构建…\",\"waitingRestart\":\"已保存，等待重载服务…\",\"refreshing\":\"已保存，正在刷新…\",\"built\":\"构建完成，正在刷新…\",\"reloading\":\"已保存，正在重载服务…\",\"reloaded\":\"服务已重载，正在刷新…\"},\"tunnel\":{\"stateUnreadable\":\"Tunnel 状态文件不可读\",\"stateInvalid\":\"Tunnel 状态文件格式错误\",\"notSettled\":\"上次 Tunnel 运行意外中断，结果无法确认\",\"exited\":\"cloudflared 已退出\"},\"dockerUpdate\":{\"noImageTag\":\"容器里没有镜像标签，compose.yaml 可能还是旧版；换成仓库当前的 compose.yaml 并重建容器后可一键更新。\",\"pinnedTag\":\"镜像标签是 {{tag}}，Watchtower 只换同一标签的新镜像；把 .env 的 PEACH_VERSION 删掉或改成 edge 后可一键更新。\",\"noToken\":\"更新令牌还没有生成，重建 Peach 容器后可一键更新。\",\"updating\":\"Watchtower 正在拉取新镜像并重建容器。\"},\"pushDiscovery\":{\"localOff\":\"本地通道没有打开\",\"noLocalRoots\":\"本地来源在这台机器上没有可监视的目录\",\"watchUnavailable\":\"文件监视不可用：{{error}}\",\"watchFailed\":\"文件监视启动失败：{{error}}\"},\"supportBundle\":{\"cliDescription\":\"保存本机脱敏诊断包，无需启动 Peach 服务\"},\"folderPicker\":{\"prompt\":\"选择媒体目录\"},\"scan\":{\"summary\":\"✓ {{location}}: {{files}} 文件 / {{size}} TB / 耗时 {{seconds}}s；附属文件未登记 {{sidecars}} 个；清单中已消失 {{gone}} 个；字幕 {{subtitles}} 条（孤立 {{orphans}} 条）；垃圾移入回收站 {{junk}} 个，待复核 {{junkReview}} 个；路径重复待复核 {{conflicts}} 组\",\"progress\":\"  {{seconds}}s  {{files}} 文件  {{size}} TB\"},\"reviewCsv\":{\"moreFiles\":\"{{names}} 等 {{count}} 份\"},\"upgradeRepairs\":{\"video\":\"影片 {{id}}\",\"manualAliasKept\":\"人工别名保持原样\",\"item\":{\"receipt\":\"更新后自动处理\",\"existing\":\"更新已有资料\",\"background\":\"后台更新进度\"},\"receiptUnreadable\":\"更新后的处理记录无法读取\",\"receiptRetry\":\"处理记录无法读取，请重试\",\"mediaPaused\":\"{{error}}；影片自动补全已暂停，请检查缓存后显式重试\",\"displayProbeRetired\":\"已停用自动显示尺寸重探，保留已有测量和预览\"},\"processingControl\":{\"scope\":{\"knownFiles\":\"本趟处理（已登记文件，未含未知新增）\",\"thisRun\":\"本趟处理\",\"wholeTask\":\"整趟任务\"},\"basis\":{\"registeredHistory\":\"根据已登记的 {{count}} 个视频、{{size}} GiB及本机同类历史耗时粗估\",\"registeredRough\":\"根据已登记的 {{count}} 个视频、{{size}} GiB粗估，运行后校准\",\"counting\":\"正在统计新目录的文件数量和大小\",\"stageRough\":\"根据当前阶段待处理数量粗估，运行后校准\",\"allStages\":\"汇总当前阶段与所有待执行阶段的剩余耗时\",\"measured\":\"根据当前阶段最近完成的 {{count}} 个视频耗时校准\"}},\"taskResources\":{\"ownersMissing\":\"这轮任务尚未登记资源归属\",\"meterMissing\":\"这轮任务尚未登记传输计量\",\"cpuCounter\":\"任务 CPU 计数器读取失败：{{error}}\",\"cpuCapacity\":\"执行端 CPU 可用容量读取失败：{{error}}\",\"gpuIdentity\":\"无法确定 GPU 进程身份：{{error}}\",\"gpuShared\":\"共享服务进程的 GPU 使用无法准确归属到这一轮\",\"readingMissing\":\"执行端没有返回资源读数\",\"transferMissing\":\"执行端没有返回传输读数\",\"network\":{\"cloudMount\":\"网盘挂载的缓存与预读无法按任务取得实际网速\",\"smb\":\"SMB 的缓存与预读无法按任务取得实际网速\",\"fingerprint\":\"浏览器指纹传输流量未观测\"}},\"gpuUsage\":{\"noCounters\":\"当前平台未提供逐进程 GPU 计数器\",\"macos\":\"当前版本尚未接入 macOS 的逐进程 GPU 计数；不能使用整机占用代替任务占用\",\"windowsComponent\":\"Windows GPU 计数器组件不可用\",\"openFailed\":\"无法打开 GPU 计数器（{{code}}）\",\"collectFailed\":\"GPU 计数器读取失败（{{code}}）\",\"waiting\":\"等待下一次 GPU 采样\",\"detailMissing\":\"GPU 计数器明细读取失败（{{code}}）\",\"detailFailed\":\"GPU 计数器明细读取失败（{{code}}）\",\"waitingProcesses\":\"等待读取任务的 GPU 进程\",\"noDrmDevice\":\"未发现可读取的 DRM GPU 设备；容器需映射设备，驱动需支持逐进程计数\",\"sharedClient\":\"多个进程共享 GPU 客户端，使用量无法准确归属\",\"taskCounter\":\"任务 GPU 计数器读取失败：{{error}}\"},\"processingTraffic\":{\"metadata\":\"影片资料\",\"previews\":\"预览与封面\",\"temporary\":\"临时文件\",\"mountUnobserved\":\"挂载缓存与预读未观测\",\"mediaReadMissing\":\"媒体读取量未知\"},\"librarySharing\":{\"field\":{\"works\":\"去重后的作品编号，以及评分、喜欢、不喜欢、已看、稍后看、播放次数、观看比例与手动添加的受控内容标签；自定义备注标签不上传\",\"preferences\":\"出演者、创作者、厂牌、系列、手动标签、年代与时长分组的收藏、喜欢、不喜欢、观看数量和评分分布（有编号作品与无编号条目分开），以及主动收藏的实体名称\",\"counts\":\"馆藏文件数量、有编号作品数量与无编号条目数量\",\"capacity\":\"近 7 天和 30 天的容量观测天数、播放活跃天数及其记录覆盖天数。包含数据与缓存的当前占用、峰值、已观测正增长量，以及缓存清理量（自动与手动合计，不含备份和日志）。缺失数据留空，不补足 30 天。\",\"instance\":\"同意后随机生成的研究实例标识，用于关联本实例的馆藏、容量和参与状态；重新开启时更换，不使用机器指纹或诊断标识\",\"participation\":\"启用及每日最多一次的联系状态、版本和最近联系时间，以及快照编号、字段版本、原始与压缩字节数和准备／投递状态；关闭时后台只尝试一次最小关闭状态，不附快照信息。离线、卸载和发送失败不视为关闭，实例数不等于人数\",\"version\":\"Peach 版本、字段版本与 UTC 自然周\"},\"notice\":\"上传移除直接身份信息的馆藏、偏好和容量聚合，并使用随机研究实例标识关联参与状态。启用后每日最多联系一次；关闭时后台仅尝试一次最小关闭状态，之后停发。播放活跃天数不代表全部日常使用；容量和参与状态不含新增路径、作品或账号信息。\"},\"remoteReporting\":{\"field\":{\"usage\":\"Peach 版本、分发方式（Windows／macOS 应用、Docker、wheel 或源码）、操作系统类型与版本、CPU 架构与核数、内存档位、Python 版本、运行环境与公开构建编号；每天最多一条活跃日志和一条日联系会话汇总。开启后自动生成随机技术实例标识，用于统计受影响实例和升级路径，与研究标识独立；关闭后移除本机标识，再开启生成新值。连续运行时按 UTC 日统计，代表运行中的实例，不代表人数、真实会话或当天有人操作。\",\"errors\":\"诊断补充：故障环节、异常链、Peach 与白名单框架的代码文件名/函数名/行号、结构化错误码、媒体工具故障类别、浏览器白名单异常类型与正式脚本构建映射、客户端浏览器品牌及主要版本与系统大类、HTTP 方法/路由模板/关联错误编号、同类故障次数与统计日期；同一版本的同类故障只上传一次完整诊断，每天最多 5 条，全部发生次数每 6 小时或退出时合并为计数日志。盘掉线、媒体缺失或损坏、磁盘满、超时与数据库忙等环境条件只统计类别、代码位置与次数，不上传完整诊断。\"},\"notice\":\"发送至 Sentry。不上报错误原文、完整日志、诊断 ZIP、媒体名称、路径、网址、观看记录或凭据。接收服务会接触连接 IP；关闭后停止新发送，已发送的信息无法撤回。\"},\"sync\":{\"sameFile\":\"本机直接使用共享副本，不需要复制\",\"sharedOffline\":\"共享副本所在的盘不可达，本地照常读写\",\"bothMissing\":\"两侧都没有数据库\",\"sharedMissing\":\"共享副本不存在，用本地副本播种\",\"localMissing\":\"本地副本不存在，从共享副本拉取\",\"markerMissing\":\"缺少同步标记，无法判断两份数据库的先后\",\"writerMismatch\":\"同一世代的写入端标记不一致\",\"diverged\":\"共享副本已到第 {{shared}} 代，本地仍是第 {{local}} 代且有未回写的改动\",\"sharedNewer\":\"共享副本更新\",\"localNewer\":\"本地副本更新\",\"localDirty\":\"本地有待回写的改动\",\"inSync\":\"两侧一致\",\"otherWriter\":\"当前写入端是 {{owner}}，本机不能推送\",\"thisWriter\":\"本机是写入端；{{reason}}\",\"writerIs\":\"写入端是 {{owner}}；{{reason}}\",\"noWriter\":\"没有可验证的写入端\",\"takeOverNeedsSync\":\"接管前必须两侧一致；当前是 {{action}}：{{reason}}\",\"tookOver\":\"本机已成为唯一写入端\",\"readOnlyConflict\":\"数据库处于冲突状态（{{detail}}），本机暂时只读。请在托盘执行「同步数据库」；若提示仍冲突，需按日志人工处理。\",\"readOnlyWriter\":\"数据库由 {{owner}} 负责写入，本机当前只能浏览。请改在该机器上操作，或在托盘执行「由本机接管数据库写入」（要求两侧数据一致）后再试。\",\"readOnlyOtherMachine\":\"数据库由 另一台机器 负责写入，本机当前只能浏览。请改在该机器上操作，或在托盘执行「由本机接管数据库写入」（要求两侧数据一致）后再试。\"},\"dataStorage\":{\"cleaned\":\"已清理{{labels}}，释放 {{size}}\",\"cleanedInUse\":\"已清理{{labels}}，释放 {{size}}；{{failed}} 个文件正在使用，未能删除\",\"cleanedThenFailed\":\"已清理{{labels}}，释放 {{size}}；{{error}}\",\"cleanedInUseThenFailed\":\"已清理{{labels}}，释放 {{size}}；{{failed}} 个文件正在使用，未能删除；{{error}}\",\"relocation\":{\"docker\":\"Docker 将 Peach 数据保存在挂到 /data 的数据卷中。迁到另一块磁盘时，需要在宿主机更改挂载位置。\",\"unmanaged\":\"迁移要由托盘或无桌面服务（python -m peach.server）停止并重新启动 Peach，当前服务是直接启动的。请改用其中一种方式启动后再迁移；也可以退出 Peach，手动移动数据目录，再将 PEACH_DATA_ROOT 设为新位置\",\"outsideRoot\":\"部分数据设置在数据目录之外，请退出 Peach 后手动迁移\",\"linked\":\"部分数据使用了目录链接，请退出 Peach 后手动迁移\"},\"dockerStep\":{\"volume\":\"查出数据卷的名字（以 _peach-data 结尾）\",\"stop\":\"在 compose.yaml 所在目录停止 Peach\",\"copy\":\"把数据卷复制到新文件夹；新文件夹要让 UID 1000 可写\",\"copyCommand\":\"docker run --rm -v <数据卷名>:/from -v <新文件夹>:/to alpine cp -a /from/. /to/\",\"edit\":\"把 compose.yaml 里的 peach-data:/data 改成 <新文件夹>:/data，再启动；确认一切正常前不要删除旧数据卷\"},\"relocating\":\"正在迁移数据目录，Peach 将暂时退出，完成后自动重新打开。\",\"relocatingHeadless\":\"正在迁移数据目录，服务会暂停，完成后自动恢复，稍后刷新页面。\",\"startFailed\":\"未能开始迁移：{{error}}\",\"notRelocated\":\"数据目录未能迁移：{{error}}\",\"notMoved\":\"数据目录未迁移，仍在原位置：{{error}}\",\"moved\":\"数据目录已迁移\",\"startupNotUpdated\":\"开机自启与桌面图标未能更新（{{error}}），请在设置页重新打开\",\"leftovers\":\"原位置还有文件未能删除，确认新位置一切正常后可手动删除：{{path}}\",\"copyTitle\":\"正在迁移 Peach 数据\"},\"ledgerBackups\":{\"integrity\":{\"openFailed\":\"无法打开：{{error}}\",\"foreignKeys\":\"外键检查发现 {{count}} 条失效引用\",\"checkFailed\":\"检查失败：{{error}}\"},\"refused\":{\"ledgerMissing\":\"当前数据库不存在，不清退任何备份\",\"integrity\":\"当前数据库 integrity_check 不是 ok：{{check}}\"},\"settle\":{\"interrupted\":\"上次从备份恢复被中断\",\"restoreIncomplete\":\"恢复没有完成（{{error}}）\",\"kept\":\"{{reason}}；当前账本完整性检查通过，保持不变\",\"completed\":\"{{reason}}；已用迁好的备份完成恢复\",\"rolledBack\":\"{{reason}}；已退回恢复前的账本\",\"unresolved\":\"{{reason}}；当前账本和恢复前的另存都没有通过完整性检查，请从备份列表另选一份恢复\",\"savedAs\":\"{{message}}，恢复前的账本另存在 {{name}}\"}},\"updateTasks\":{\"unnamedTask\":\"后台任务\",\"stateUnknown\":\"任务状态未知\",\"libraryProcessing\":\"馆藏资料与预览处理\"},\"storageBudget\":{\"reason\":{\"diskLow\":\"{{path}} 可用空间 {{free}} GiB，低于保留值 {{reserve}} GiB\",\"afterWrite\":\"{{path}} 预计写入后\",\"limitReached\":\"{{name}} {{amount}} GiB，达到上限 {{limit}} GiB\"},\"part\":{\"data\":\"Peach 数据\",\"cache\":\"Peach 缓存\",\"external\":\"外部缓存\"},\"reasonList\":\"{{first}}；{{rest}}\",\"statusUnreadable\":\"容量检查记录读取失败：{{error}}\",\"layoutUnreadable\":\"容量目录读取失败：{{error}}\"},\"diagnostics\":{\"separator\":\"；\",\"label\":{\"configuration\":\"配置\",\"database\":\"数据库\",\"schema\":\"数据库迁移\",\"tools\":\"FFmpeg／OpenSSL\",\"security\":\"访问安全\",\"mediaMounts\":\"媒体挂载\",\"dataRoot\":\"数据目录\",\"port\":\"服务端口\",\"tasks\":\"后台任务\",\"version\":\"版本\"},\"reason\":{\"configurationUnreadable\":\"配置文件无法读取\",\"setupIncomplete\":\"尚未完成首次配置\",\"configurationReadable\":\"配置可读取\",\"databaseMissing\":\"数据库不存在\",\"databaseEmpty\":\"数据库尚未初始化\",\"databaseUnreadable\":\"数据库无法读取\",\"databaseSchemaUnreadable\":\"数据库结构无法读取\",\"databaseReadable\":\"数据库可读取\",\"schemaCurrent\":\"迁移校验通过\",\"schemaPending\":\"存在待执行迁移\",\"schemaMismatch\":\"迁移记录与当前程序不一致\",\"schemaUnavailable\":\"无法校验数据库迁移状态\",\"toolsMissing\":\"未找到：{{names}}\",\"toolsUnusable\":\"无法执行：{{names}}\",\"av1Missing\":\"FFmpeg 缺少 AV1 软件解码器\",\"toolsUsable\":\"媒体工具可执行，AV1 软件解码器可用\",\"toolsFound\":\"工具路径已找到\",\"accessUnreadable\":\"访问密码配置无法读取\",\"passwordOff\":\"局域网或公网入口未开启访问密码\",\"passwordOn\":\"已开启访问密码\",\"loopbackOnly\":\"仅监听本机\",\"noLocalSources\":\"没有已配置的本地来源\",\"sourcesReadable\":\"来源可读取\",\"mountsChecking\":\"挂载检测尚未完成\",\"dataRootDenied\":\"没有权限写入数据目录\",\"dataRootUnwritable\":\"数据目录无法写入\",\"dataRootWritable\":\"临时写入与清理通过\",\"hostNotIp\":\"监听地址不是 IP，无法检查端口状态\",\"portInUse\":\"端口正在使用\",\"portUnknown\":\"无法确认端口状态\",\"portAvailable\":\"端口当前可用\",\"taskFailuresUnknown\":\"任务失败记录读取失败\",\"noTaskFailures\":\"没有已记录的任务失败\",\"taskFailures\":\"存在已记录的任务失败\",\"versions\":\"Peach {{peach}} · Python {{python}}\",\"databaseMigrating\":\"正在更新本地数据库\"},\"action\":{\"repairConfiguration\":\"在本机修复配置文件\",\"completeSetup\":\"完成首次配置\",\"checkDatabase\":\"检查本机数据库与备份\",\"checkSchema\":\"在本机核对数据库迁移与备份\",\"updateTools\":\"更新媒体工具\",\"checkAccess\":\"在本机检查访问密码配置\",\"enablePassword\":\"在配置中开启访问密码\",\"checkMounts\":\"检查媒体目录与挂载状态\",\"fixDataRootPermission\":\"调整数据目录的写入权限\",\"checkDataRoot\":\"检查数据目录与可用空间\",\"viewFailedTasks\":\"在任务中心查看失败任务\"}},\"libraryDiagnostics\":{\"group\":{\"identification\":\"识别失败\",\"metadata\":\"补资料失败\",\"cover\":\"缺封面\",\"duration\":\"缺时长\"},\"source\":{\"proxy\":\"代理连接失败\",\"timeout\":\"来源连接超时\",\"network\":\"无法连接来源\",\"authRequired\":\"来源要求登录或拒绝当前出口\",\"challenge\":\"来源要求人机验证\",\"blocked\":\"来源拦截当前出口\",\"accountSuspended\":\"来源临时停用了登录账号\",\"geoRestricted\":\"来源限制当前地区\",\"rateLimited\":\"来源正在限流\",\"serverError\":\"来源服务异常\",\"parseError\":\"资料解析失败\",\"notFound\":\"上次查询未命中\",\"cooling\":\"已暂时停止访问来源\",\"failed\":\"来源资料读取失败\",\"parsed\":\"资料解析通过\",\"parsedBefore\":\"曾解析成功，近期解析状态待复查\",\"connectedOnly\":\"连接成功，尚未检查资料解析\",\"checkedBefore\":\"已有检查记录，解析状态待复查\",\"unchecked\":\"尚无检查或解析记录，可在来源和凭证中检查连接\"}},\"settingsFile\":{\"comment\":{\"header\":\"Peach 设置文件。优先级：环境变量 > 本文件 > 程序默认值；手动修改后重启服务生效。\\n本文件保存在 Peach 数据目录中；该目录由 PEACH_DATA_ROOT 或项目旁的 peach-data 决定。\\nDocker：本文件位于 /data/config.toml；将 /data 放在数据卷中，重建容器时保留该卷。\\nDocker 中的 /media 是容器内的媒体目录，宿主机目录由 Compose 挂载到这里。\\nDocker 部署说明：https://github.com/peach-mitao/peach/blob/master/docs/zh-CN/deploy/DOCKER.md\\n生成入口：peach init（Peach 数据目录：{{dataRoot}}）\",\"directories\":\"Peach 数据目录下的子目录，例如 database、logs；省略时使用同名目录。\\n也可填写绝对路径。Docker 中相对目录位于 /data 下；其他目录需要单独挂载并保留数据。\",\"locations\":\"通常在网页的媒体目录中填写实际目录即可；Peach 保存时自动维护本表和 [media.mounts]。\\n以下说明供手动编辑配置参考；已有影片按本表查找文件，改成不匹配的值会使影片无法读取。\\nlocal、115、pikpak 等键表示媒体来源；值是数据库中影片路径的目录前缀。\\nPeach 数据库在所有系统上都保存 Windows 格式的路径，例如 R:\\\\media\\\\a.mp4。\\n因此 Docker / Linux / macOS 也使用本表；R:\\\\media 无需在这些系统上实际存在。\\n例：本表 local = 'R:\\\\media'，[media.mounts] local = '/media'。\\nPeach 会把数据库中的 R:\\\\media\\\\a.mp4 转换为 /media/a.mp4，再读取文件。\\n本表必须匹配数据库中的路径；Docker / Linux / macOS 搬动实际目录时保留本表，修改 [media.mounts]。\\nWindows 示例：local = ['D:\\\\Videos', 'E:\\\\Movies']，直接使用本机媒体目录。\",\"libraries\":\"[media.locations] 中的目录前缀 -> 界面显示的媒体库名称；不写时取目录名。\\n名称与路径表是身份配置的兼容投影；媒体库归属以 library_catalog 和 storage_roots 为准。\",\"libraryIcons\":\"[media.locations] 中的目录前缀 -> 媒体库图标。取值是 peach.media_libraries.LIBRARY_ICONS 里的图标名，\\n不认识的值忽略：只含一个来源的馆藏回落到该来源的图标，跨来源的用 database。\",\"costs\":\"[media.locations] 中的目录前缀 -> 代理流量保护。free 关闭，metered 开启。\",\"mounts\":\"与 [media.locations] 使用相同的媒体来源键；值是 Peach 实际读取文件的目录。\\nDocker 填容器内路径，例如 local = '/media'；宿主机目录在 Compose 的 volumes 中配置。\\nLinux / macOS 也使用本机绝对路径，例如 /mnt/media 或 /Volumes/Media。\\n一个来源有多个目录时，两表都写数组，目录数量和顺序必须相同。\\nDocker / Linux / macOS 必须提供实际目录，否则无法读取该来源的媒体文件；媒体记录仍保留。\\nWindows 直接读取 [media.locations] 中的目录，无需填写本表。\",\"server\":\"Docker 服务固定监听 0.0.0.0:8900；宿主机访问地址与端口由 Compose 配置。\\n此处 host、port 用于直接运行 peach serve；Docker 入口参数优先。\\nmdns_name 在局域网里必须唯一：两台机器同名会互相抢占。\\nreview_writer_origin 是允许修改数据库的设备的地址；只读设备通过它获取待确认资料。\\n留空表示本机不显示另一台设备的待确认资料。\",\"replication\":\"两台电脑之间的数据库复制设置（ADR-0017）；只有一台允许修改数据库，另一台只读。\\n单机与独立 Docker 部署保持 enabled = false。\\n关闭时不启动同步观察器、不探测 SMB；桌面托盘不显示 Ledger 菜单项。\\nshared_root 是两台电脑交换数据库副本的目录；留空时使用 Peach 数据目录旁的 peach-sync。\\nsmb_* 用于连接另一台电脑的共享目录；留空时不连接共享目录。\",\"tunnel\":\"Cloudflare Tunnel 默认关闭；打开前必须先设置访问密码。\\n按环境变量 PEACH_CLOUDFLARED、binary、内置包、PATH 的顺序寻找 cloudflared；\\n设了环境变量时不读 binary。\\nmode = \\\"quick\\\" 是随机地址的临时链接；\\\"named\\\" 用自建命名隧道，只在源码开发\\n环境可用，需要 hostname（Cloudflare 后台绑定的公开主机名）和 token（隧道令牌）。\\ntoken 是凭据：这个文件是它唯一的存放处，不要复制到别处，也不要提交进 Git。\"}},\"mountReachability\":{\"ok\":\"可读取\",\"permission_denied\":\"没有权限读取\",\"missing\":\"目录不存在\",\"not_directory\":\"目标不是目录\",\"unavailable\":\"目录读取失败\",\"unmapped\":\"未配置挂载点\",\"checking\":\"正在检测\",\"timeout\":\"探测未返回\",\"sourceState\":\"{{label}}：{{state}}\"},\"followDiscovery\":{\"idExact\":\"站内 id 精确匹配\",\"nameExact\":\"创作者名精确匹配\",\"namePrefix\":\"创作者名以该词开头\",\"nameContains\":\"创作者名包含该词\",\"fanboxOfficial\":\"FANBOX 官方资料与归档身份一致\",\"authorPage\":\"作者页存在\",\"tagHasWorks\":\"站内标签 {{tag}} 下有作品\",\"tagExists\":\"站内存在标签 {{tag}}\",\"tagCount\":\"站内标签 {{tag}} 下有 {{count}} 件作品\",\"tagPrefixCount\":\"站内标签以该词开头：{{tag}} 下有 {{count}} 件作品\",\"tagPrefixExists\":\"站内存在以该词开头的标签 {{tag}}\",\"withTagType\":\"{{evidence}}，站上归为{{kind}}\",\"tagType\":{\"artist\":\"作者\",\"character\":\"角色\",\"copyright\":\"作品\",\"metadata\":\"元数据\",\"general\":\"标签\"},\"googleSearch\":\"用 Google 继续查找 F95zone\",\"googleSearchReason\":\"F95zone 站内索引未命中，请核对搜索结果里的真实线程链接\",\"threadTitle\":\"线程 {{thread}}\",\"searchTitle\":\"站内搜索按标题命中「{{query}}」\",\"searchTitlePrefix\":\"站内搜索按标题开头命中「{{query}}」\",\"withForumLabels\":\"{{evidence}}，版块标签 {{labels}}\",\"threadExists\":\"线程存在\",\"categoryHit\":\"{{category}} 分类命中\",\"withVersion\":\"{{evidence}}，当前版本 {{version}}\",\"profileHandle\":\"F95 首楼名片上的手柄 {{handle}}：{{evidence}}\"},\"followSecrets\":{\"why\":{\"fanbox\":\"公开列表不需要登录；帖子详情被 FANBOX 验证页拦住时，可用浏览器会话取得正文、多图和外部资源链接。\",\"gofile\":\"用于展开 Gofile 文件页，取得其中的图片和视频列表；Gofile 当前要求 Premium 才能读取 contents API，不配置仍会保留文件页链接。\",\"iwara\":\"公开作者视频无需登录；有访问限制的视频需要账号访问权及有效登录凭据。\",\"rule34xxx\":\"网页版挂了 Cloudflare 验证码，Peach 不绕验证码，只能走官方 API。\",\"f95zone\":\"发现更新不需要登录；只有取附件和 masked 下载链接才需要会话。\",\"simpcity\":\"站点不让游客读帖，检查更新必须带登录会话；前面的 DDoS-Guard 对标准桌面浏览器标识不出质询，Peach 也不解任何质询，cookie 失效就原样报错。\"},\"howto\":{\"fanbox\":\"登录 FANBOX 后，从一次成功的 api.fanbox.cc/post.info 请求复制整条 Cookie 请求头。\",\"gofile\":\"登录 Premium Gofile 账户后，在个人资料页复制 API token。\",\"iwara\":\"登录 Iwara 后，从成功的 apiq.iwara.tv/video 请求复制 Authorization 中 Bearer 后的值，填写 access_token。令牌过期后需重新复制。\",\"rule34xxx\":\"登录后在账号设置页生成 API key，把 user_id 和 api_key 写进凭据文件。\",\"f95zone\":\"登录后从浏览器复制整条 Cookie 请求头，写进凭据文件的 cookie 字段。\",\"simpcity\":\"登录后从浏览器复制整条 Cookie 请求头，写进凭据文件的 cookie 字段。\"}},\"subtitles\":{\"language\":{\"zh-Hans\":\"简体中文\",\"zh-Hant\":\"繁體中文\",\"zh\":\"中文\",\"en\":\"英语\",\"ja\":\"日语\",\"ko\":\"韩语\"}},\"metadata\":{\"authWall\":{\"credentialAdvice\":\"换一份凭据后重跑\",\"status\":\"来源返回 {{status}}，{{advice}}\",\"redirect\":\"重定向终点落在 {{path}}，{{advice}}\",\"loginPage\":\"{{page}}，{{advice}}\",\"javdbLoginPage\":\"javdb 登录页\",\"ambiguous\":\"来源返回 {{status}}：可能是凭据失效，也可能是出口 IP 被封，先看站点是否要求登录再决定换凭据还是等\"},\"warning\":{\"performerRepeated\":\"来源演员名含重复片段，已规范化：{{original}} → {{name}}\",\"releaseDateInvalid\":\"来源发行日期无效，已忽略：{{value}}\",\"releaseDateNormalized\":\"来源发行时间已规范化为日期：{{value}} → {{normalized}}\",\"tooManyLinks\":\"来源返回 {{count}} 个链接；候选只保留前 {{limit}} 个，完整值仍在原始快照\",\"valueRepeated\":\"来源值含重复片段，已规范化：{{original}} → {{name}}\"},\"evidence\":{\"runtime\":\"{{minutes}} 分钟\",\"poster\":\"海报（{{host}}）\",\"cover\":\"封面（{{host}}）\",\"trailer\":\"预告片（{{host}}）\",\"screenshots\":\"{{count}} 张截图（{{hosts}}）\",\"screenshotsMore\":\"{{count}} 张截图（{{hosts}} 等）\",\"externalSource\":\"外部来源\"}},\"javdbBrowserLogin\":{\"waiting\":\"请在打开的浏览器窗口中登录 JavDB。登录后会自动保存会话。\",\"done\":\"已连接 JavDB，登录会话已保存。\",\"cancelled\":\"已取消 JavDB 登录。\",\"windowClosed\":\"JavDB 登录窗口已关闭。\",\"timeout\":\"在 {{minutes}} 分钟内未完成 JavDB 登录，请重新打开登录窗口。\",\"failed\":\"未能保存 JavDB 登录会话。请重新连接或手动导入 Cookie。\",\"browserMissing\":\"未找到可用的本机浏览器，请手动导入 JavDB Cookie。\",\"proxyWithCredentials\":\"浏览器无法使用带认证的来源代理。请检查连接方式或手动导入 JavDB Cookie。\"},\"sourceBrowserLogin\":{\"waiting\":\"请在打开的浏览器窗口中登录。确认会话后会自动保存。\",\"done\":\"已连接，登录会话已保存。\",\"cancelled\":\"已取消登录。\",\"windowClosed\":\"登录窗口已关闭。\",\"timeout\":\"在 {{minutes}} 分钟内未确认登录会话。请重新打开登录窗口。\",\"failed\":\"未能保存登录会话。请重新连接或手动配置凭据。\",\"browserMissing\":\"未找到可用的本机浏览器，请手动配置凭据。\",\"proxyWithCredentials\":\"浏览器无法使用带认证的代理。请检查连接方式或手动配置凭据。\"},\"sourceChecks\":{\"sampleMatched\":\"已查询并核对样本 {{code}}。\",\"sampleMissing\":\"未找到样本 {{code}}，请检查来源查询是否可用。\",\"sampleIncomplete\":\"样本 {{code}} 的身份或标题未能核对。\",\"mobileBroadbandHint\":\"中国移动宽带直连 DMM 图片主机常在握手后被断开，请把 DMM / FANZA 的连接方式设成 Peach 代理。\",\"target\":{\"page\":\"来源页面\",\"lookup\":\"作品样本查询\",\"session\":\"登录会话\",\"cdn\":\"图片 CDN\"},\"cooldown\":\"已暂时停止访问来源，请稍后重试。\",\"proxy\":\"代理连接失败，请检查 Peach 代理。\",\"timeout\":\"来源连接超时，请稍后重试或检查连接方式。\",\"cdnUnreachable\":\"无法连接来源。{{hint}}\",\"unreachable\":\"无法连接来源，请检查连接方式。\",\"challenge\":\"来源返回人机验证页，请检查来源验证状态或更换出口。\",\"rateLimited\":\"来源正在限流，请稍后重试。\",\"notFound\":\"来源检查地址不存在，请核对站点地址。\",\"signIn\":\"来源要求登录或验证，请在官网完成登录后重试。\",\"sessionMissing\":\"请先保存 JavDB Cookie。\",\"sessionRejected\":\"JavDB 要求重新登录。请在官网登录后更新 Cookie。\",\"sessionVerified\":\"JavDB 登录会话有效。\",\"sessionUnconfirmed\":\"未能确认 JavDB 登录状态。请查看官网个人资料页是否能打开。\",\"reason\":\"{{reason}}。\",\"unavailable\":\"来源暂不可用，请稍后重试。\",\"needsCode\":\"片商官网按番号选择，请输入馆藏番号检查高清封面。\",\"noImageHost\":\"这个来源没有固定的图片主机，图片这一跳未检查。\"},\"sourcePreflight\":{\"outcome\":{\"ok\":\"可连接\",\"auth\":\"登录或人机验证\",\"http\":\"HTTP 错误\",\"cooldown\":\"暂时停止访问\",\"network\":\"网络失败\",\"skipped\":\"未检查\"}},\"scrapingAccess\":{\"makers\":\"片商官网\",\"unreachable\":\"无法连接来源，请检查该来源的网络设置\"},\"feeds\":{\"kind\":{\"javdbActor\":\"JAV 订阅\",\"dmmActress\":\"JAV 订阅 · DMM\"}},\"followCheck\":{\"coolingDown\":\"本次跳过 {{provider}}。来源限制了请求频率，请在 {{seconds}} 秒后重试\"},\"followEvidence\":{\"runLabel\":\"删除旧快照\",\"stoppedByUser\":\"用户停止任务\"},\"followStore\":{\"evidenceUnwritable\":\"无法写入证据目录 {{path}}：{{error}}\"},\"timelineSheets\":{\"stoppedByUser\":\"已按停\"},\"fc2Similarity\":{\"commentOnly\":\"匿名评论等价标记只作候选\",\"collection\":\"涉及合集，只能复核分片关系，不能整体合并\",\"notInLedger\":\"其中一个番号尚不在本地 ledger\",\"partConflict\":\"本地文件分片标记不同\",\"reason\":\"{{left}} ↔ {{right}}；证据：{{kinds}}\"},\"fc2Sellers\":{\"nameMatchesAccounts\":\"同名命中多个账号\",\"nameOtherAccount\":\"同名对应不同 FC2 账号\",\"sharedName\":\"不同 FC2 账号使用相同卖家名称\",\"conflictingAccounts\":\"作品来源给出不同卖家账号\",\"evidence\":\"作品 {{code}} 的販売者：{{name}}；账号 {{account}}\",\"rejectedName\":\"摄取判定不收这个卖家名\"},\"westernProfiles\":{\"conflict\":{\"officialExists\":\"已有官网\",\"otherAccount\":\"{{site}} 已登记另一个账号\",\"otherPage\":\"{{host}} 已登记另一页\"}},\"resourceIdentification\":{\"onlineCandidate\":\"联网识别候选，需核对来源页\"},\"followSources\":{\"linkEvidence\":\"链接直接指明\",\"iwaraExternalPlayer\":\"Iwara 此条目使用外部播放器，请打开来源页面观看\",\"postTitle\":\"{{site}} 帖子 {{post}}\"},\"fanbox\":{\"cover\":\"封面\",\"image\":\"图片 {{number}}\",\"file\":\"文件 {{number}}\"},\"seesaa\":{\"reviewCast\":\"社区 Wiki 的出演断言需要人工复核；人物页链接不自动合并艺名\",\"incompleteCast\":\"出演栏含未识别或不确定内容，无法确认完整出演名单\"},\"resourceSearch\":{\"requestTimedOut\":\"请求超时\",\"connectionFailed\":\"无法访问\",\"unauthorized\":\"需要身份验证（HTTP 401）\",\"accessDenied\":\"拒绝访问（HTTP 403）\",\"rateLimited\":\"请求被限流（HTTP 429）\",\"httpFailure\":\"请求失败（HTTP {{status}}）\",\"invalidResponse\":\"响应格式无效\",\"indexerRejected\":\"索引器返回错误\",\"requestFailed\":\"请求失败\",\"reject\":{\"code\":\"番号不符\",\"size\":\"体积不在区间\",\"seeders\":\"没有人做种\",\"hash\":\"取不到 infohash\"},\"rejectedCount\":\"{{reason}} {{count}} 条\",\"allRejected\":\"索引器返回了 {{total}} 条结果，都没通过筛选：{{counts}}\",\"noIndexer\":\"没有启用备用索引器\",\"busy\":\"资源搜索正在进行，请稍后重试\",\"indexerFailed\":\"{{indexer}}：请求失败或响应格式不正确，请检查索引器\",\"indexerError\":\"{{indexer}}：{{error}}\",\"allFailed\":\"所有索引器都未能完成搜索\"},\"javdbPublic\":{\"magnetsUnfetched\":\"JavDB 磁链区查询失败：{{error}}\",\"reviewPagesQueried\":\"已查询前 {{pages}} 页评论资源。\",\"commentsUnfetched\":\"JavDB 评论区查询失败：{{error}}\"},\"javdb\":{\"commentSource\":\"JavDB 评论\"},\"magnetChain\":{\"staleReused\":\"已沿用上次结果：{{error}}\",\"sourceFailed\":\"{{source}}：{{error}}\",\"sourceUnfetched\":\"{{source}}：搜索失败\",\"incomplete\":\"部分来源搜索失败，请稍后重试。\"},\"wantsMagnets\":{\"linksUnfetched\":\"资源链接查询失败，请稍后重试。\",\"chainUnfetched\":\"资源搜索失败，请稍后重试。\"},\"javBrowser\":{\"sourceFailures\":\"{{failures}}\",\"sourceFailuresWaiting\":\"{{error}}，等待自动重试\",\"searchRetriesExhausted\":\"自动重试 {{attempts}} 次后搜索仍失败。{{error}}\",\"noMatchWithSourceFailure\":\"其余来源没找到。{{error}}。来源恢复后自动补查\",\"idle\":\"可以加入 Peach 馆藏\",\"queued\":\"等待搜索磁力\",\"searching\":\"正在搜索磁力\",\"submitted\":\"云下载进行中\",\"ingested\":\"已加入 Peach 馆藏\",\"owned\":\"馆藏已有该番号影片\",\"failed\":\"添加失败，可重试\",\"noMatch\":\"未找到可自动下载的磁力，可重试\",\"noMatchSourcesPaused\":\"其余来源没找到。{{sources}} 搜索失败，恢复后自动补查\",\"searchFailedWith\":\"资源搜索失败：{{error}}\",\"noOtherMagnet\":\"没有其他可用磁力，可在 Peach 手动选择资源\",\"disabled\":\"浏览器添加已关闭\",\"searchUnavailable\":\"资源搜索暂不可用，请在 Peach 检查来源后重试\",\"retriesExhausted\":\"自动重试 {{attempts}} 次后仍未完成；搜索或云下载提交失败，请在 Peach 检查来源和下载渠道后重试\",\"submitFailed\":\"搜索或云下载提交失败，请在 Peach 检查来源和下载渠道后重试\",\"retryWaiting\":\"暂时不可用，等待自动重试\",\"sourcesWaiting\":\"{{sources}} 搜索失败，等待自动重试\",\"sourcesUnfetched\":\"{{sources}} 搜索失败\",\"searchFailedWaiting\":\"资源搜索失败：{{error}}；等待自动重试\",\"sourcesExhausted\":\"{{sources}} 自动重试 {{attempts}} 次后仍无法完成搜索\"},\"followCreators\":{\"evidence\":{\"source\":\"{{provider}} 关注来源本身\",\"archived\":\"{{provider}} 归档的原站账号 {{account}}\",\"profileCard\":\"{{provider}} 名片 {{account}}\"},\"hold\":{\"sameKeyFiled\":\"同一名字键的来源已建档\",\"sameKeySplit\":\"同一名字键的来源分属几个实体\",\"notAName\":\"名字是平台、目录或转载站\",\"nameTaken\":\"数据库里已有同名创作者\",\"namesCollide\":\"几组关注作者归一成同一个名字\"},\"held\":\"{{name}}（{{reason}}）\"},\"downloadPostprocess\":{\"waiting\":\"等待识别正片并整理\",\"noTemplate\":\"未配置整理模板\",\"keepTorrentFiles\":\"保留 qBittorrent 文件的原路径，以便继续做种\",\"noVerifiedRename\":\"{{location}} 缺少官方核验改名通道\",\"nothingToOrganize\":\"无需整理\",\"recognizing\":\"正在识别正片\",\"doneSkipped\":\"正片已绑定，资料已采集；整理跳过：{{reason}}\",\"done\":\"正片已绑定，资料已采集并完成整理\",\"donePending\":\"{{summary}}；部分资料等来源恢复后重新采集：{{pending}}\"},\"browserTransport\":{\"trafficUnobserved\":\"浏览器采集流量未观测\"},\"followBackfill\":{\"rule34-details\":\"补齐 rule34.xxx 细节\",\"rule34video-characters\":\"补记 rule34video 角色\"},\"downloadsQbittorrent\":{\"addressMissing\":\"还没有填写 qBittorrent 地址\",\"credentialsMissing\":\"还没有填写 qBittorrent 用户名和密码\",\"savePathMissing\":\"还没有填写 qBittorrent 保存目录\",\"mediaRootMissing\":\"还没有选择对应的媒体库目录\",\"savePathUnavailable\":\"默认保存目录读取失败：{{details}}\",\"action\":{\"login\":\"登录\",\"readVersion\":\"读取版本\",\"readWebapiVersion\":\"读取 WebAPI 版本\",\"readPreferences\":\"读取 qBittorrent 设置\",\"readTorrents\":\"读取 qBittorrent 任务\",\"addTorrent\":\"提交任务\",\"deleteTorrent\":\"取消任务\"}}}"),
+	labels: /* @__PURE__ */ JSON.parse("{\"listSeparator\":\"、\",\"resumeAt\":{\"earlyToday\":\"今天凌晨 {{clock}}\",\"today\":\"今天 {{clock}}\",\"tonight\":\"今晚 {{clock}}\",\"earlyTomorrow\":\"明天凌晨 {{clock}}\",\"tomorrow\":\"明天 {{clock}}\",\"tomorrowNight\":\"明晚 {{clock}}\",\"dayAfter\":\"后天 {{clock}}\",\"date\":\"{{month}}月{{day}}日 {{clock}}\"},\"runtimePrepare\":{\"writer\":{\"standalone\":\"replication.enabled = false，按独立写者\",\"noDeviceId\":\"本机没有 device-id，判不出是不是写入端\",\"noWriter\":\"没有可验证的写入端\",\"otherWriter\":\"写入端是 {{owner}}，本机是只读端\",\"thisDevice\":\"本机是写入端\"}},\"standaloneUpdate\":{\"updatePackage\":\"更新包\",\"fullPackage\":\"完整包\"},\"downloadNamed\":\"下载 {{name}}\",\"onboarding\":{\"hostOption\":{\"thisDevice\":\"只有这台电脑\",\"lan\":\"同一局域网的设备\"},\"prompt\":{\"dataRoot\":\"数据目录（存放 Peach 数据库、缓存和设置文件）\",\"mediaDir\":\"媒体目录（必须已经存在，可以在外置硬盘上）\",\"moreMediaDir\":\"再加一个媒体目录（不加就直接回车）\",\"host\":\"谁可以访问：1 = {{thisDevice}}，2 = {{lan}}\",\"port\":\"端口\",\"mdnsName\":\"局域网访问地址（<名字>.local，只在允许局域网访问时发布）\",\"scan\":\"现在扫描 {{target}}？\"},\"scanTargetCount\":\"这 {{count}} 个文件夹\",\"retryReport\":\"{{reason}}（还可以再试 {{remaining}} 次）\",\"requiredMark\":\"（必填）\",\"notFilled\":\"（还没填）\",\"mountsExplanation\":\"Peach 数据库用 Windows 格式保存影片路径，前缀为 {{roots}}；实际媒体目录为 {{shown}}，按相同顺序保存在 [media.mounts] local，读取文件前自动转换。\",\"answer\":{\"thisDevice\":\"本机\",\"lan\":\"局域网\",\"yes\":\"是\",\"no\":\"否\"}},\"runtimeFacts\":{\"version\":\"版本\",\"os\":\"操作系统\",\"dataRoot\":\"数据目录\",\"settingsFile\":\"设置文件\",\"logs\":\"日志目录\",\"available\":\"可用\",\"ffmpegNotInstalled\":\"未安装；MP4 可直接播放，转码和缩略图需要安装 FFmpeg。\",\"untruncNotInstalled\":\"未安装；缺索引的 MP4 需要它才修得了。\",\"untruncExtractTo\":\"未安装；缺索引的 MP4 需要它才修得了。解压到 {{path}}。\",\"installedVersion\":\"已安装，版本 {{version}}\",\"installedInDataRoot\":\"已安装在数据目录\",\"ffmpegToolMissing\":\"未找到 {{tool}}；转码、媒体信息与缩略图需要 FFmpeg 工具包。\",\"ffmpegToolsMissing\":\"未找到 {{first}}、{{second}}；转码、媒体信息与缩略图需要 FFmpeg 工具包。\"},\"configuration\":{\"fileManagedNotice\":\"请在运行 Peach 的设备上编辑服务配置文件。\",\"sectionUnavailable\":\"无法读取{{section}}\",\"sectionRetry\":\"请重新读取；持续失败时导出诊断报告。\",\"tunnelStoppedUnsaved\":\"临时远程链接已停止；设置文件未能写入，请在本机检查设置文件。\",\"tunnelStopped\":\"已停止临时远程链接：没有访问密码时不保留公网入口。\",\"section\":{\"remoteReporting\":\"错误诊断设置\",\"librarySharing\":\"馆藏上传设置\",\"startup\":\"开机启动设置\",\"uninstall\":\"卸载信息\",\"storage\":\"存储空间\",\"peachProxy\":\"Peach 代理\",\"entryLinks\":\"外部入口\",\"updates\":\"版本更新\",\"updateJob\":\"更新任务\",\"access\":\"访问设置\",\"mediaSources\":\"媒体目录\",\"libraryCount\":\"媒体库状态\",\"mountDependencies\":\"挂载依赖\",\"facts\":\"运行信息\",\"network\":\"访问地址\",\"apiToken\":\"访问口令\",\"certificate\":\"HTTPS 证书\",\"tunnel\":\"公网入口\",\"automaticUpdates\":\"自动更新\",\"pushDiscovery\":\"推送发现\",\"downloads\":\"下载设置\"}},\"coverRepair\":{\"runLabel\":\"重判封面版式\",\"stoppedByUser\":\"用户停止任务\",\"serviceStopped\":\"服务关闭，下次启动接着做\"},\"followScheduler\":{\"runtimeUnavailable\":\"无法读取上次自动检查的运行状态\",\"sourcesFailed\":\"{{count}} 个来源检查失败\"},\"webAutoLandings\":{\"fieldOriginalTitle\":\"原标题\",\"fieldPerformers\":\"演员\",\"fieldReleaseDate\":\"发行日期\",\"fieldSeries\":\"系列\",\"fieldStudio\":\"厂牌\",\"fieldTags\":\"内容标签\",\"fieldTitle\":\"标题\",\"fieldUnionTags\":\"标签\",\"ruleVerifiedReplace\":\"官方来源一致，覆盖原值\",\"ruleVerifiedUnion\":\"补上来源多给的标签\"},\"webBatch\":{\"changedDuringDelete\":\"删除期间这一条已经变了\",\"stillOnDisk\":\"文件仍在盘上\"},\"webFeeds\":{\"cooling\":\"已暂时停止访问来源，本次未检查更新\",\"deferredRest\":\"其余 {{count}} 个来源将在恢复访问后检查更新\",\"sourceCooling\":\"已暂时停止访问 {{source}}，本次未检查更新\"},\"webFollow\":{\"nameContainsEvidence\":\"规范化名称存在包含关系，仅供人工确认\",\"profileLinkEvidence\":\"{{provider}} 首楼的创作者主页链接指向 {{service}}/{{handle}}\",\"sharedOfflineNote\":\"共享盘不在，只撤掉了本机这份。等盘回来要再撤一次，否则会被同步回来。\",\"suggestArchive\":\"归档站的创作者\",\"suggestFollowed\":\"已关注\",\"suggestTag\":\"Rule34.xxx 标签\",\"suggestTagArtist\":\"Rule34.xxx 的创作者\"},\"webJavDetail\":{\"anonymousUser\":\"匿名用户\"},\"webLinks\":{\"unreachable\":\"取不到：{{reason}}\"},\"webReview\":{\"commentVotes\":\"评论标记 {{votes}}\",\"coverNoCandidates\":\"所有已查渠道都没有封面候选\",\"coverUnfetched\":\"封面采集失败：{{reason}}\",\"currentNone\":\"当前值：尚无\",\"currentNoneOwned\":\"当前值：尚无（{{owner}}）\",\"currentValue\":\"当前值：{{value}}\",\"currentValueOwned\":\"当前值：{{value}}（{{owner}}）\",\"durationDelta\":\"时长差 {{seconds}} 秒\",\"equivalents\":\"等同于 {{codes}}\",\"evidenceInsufficient\":\"所选资料缺少足够依据\",\"evidenceKinds\":\"证据 {{kinds}}\",\"fc2Collection\":\"合集，{{count}} 个分片各自独立；封面不下发，分片回落到自己的缩略图\",\"matchedAssets\":\"{{count}} 个匹配资产\",\"metadataSources\":\"{{count}} 个资料来源\",\"sameCodeAssets\":\"{{count}} 个同番号资产\",\"seller\":\"卖家 {{seller}}\",\"separator\":\"；\",\"sharedPerformers\":\"共同演员 {{names}}\",\"sizeDelta\":\"体积差 {{percent}}%\",\"tokenOverlap\":\"词元重合 {{overlap}}\",\"videos\":\"{{count}} 部作品\",\"westernMatch\":\"{{verdict}} → {{name}}\",\"westernMatchSpelling\":\"{{verdict}} → {{name}}（写法 {{variant}}）\",\"westernVerdict\":{\"matched\":\"命中\",\"needs-review\":\"需人工确认\",\"no-profile\":\"确认无档案\",\"rate-limited\":\"来源限流\"}},\"webScraping\":{\"compareIncompleteMobileHint\":\"，未能完成封面比较；中国移动宽带直连 DMM 图片主机常在握手后被断开，请把 DMM / FANZA 的连接方式设成 Peach 代理。\",\"coverSaved\":\"高清封面已保存\",\"diagnosticDimensionMismatch\":\"完整图片尺寸与探测结果不一致 {{count}} 张\",\"diagnosticDownloadFailed\":\"完整下载失败 {{count}} 张\",\"diagnosticInvalidImage\":\"图片无法解码 {{count}} 张\",\"diagnosticPlaceholder\":\"「准备中」占位图 {{count}} 张\",\"diagnosticProbeFailed\":\"图片头请求失败 {{count}} 张\",\"diagnosticSeparator\":\"；\",\"diagnosticTooSmall\":\"图片宽度不足 700px {{count}} 张\",\"instagramPending\":\"Instagram 自动头像定位尚待独立登录会话验证\",\"kept\":\"已有图片保留。\",\"keptAfterDetails\":\"。已有图片保留。\",\"keptLocalNoBetter\":\"本机封面 {{localWidth}} × {{localHeight}}，来源可用封面 {{width}} × {{height}}；保留本机封面。没有找到更大或更合适的封面。\",\"keptLocalPartial\":\"本机封面 {{localWidth}} × {{localHeight}}，来源可用封面 {{width}} × {{height}}；保留本机封面。部分来源连接失败，未能完成全部来源比较。\",\"keptUserCover\":\"这部片用的是你换上的封面，没有联网替换。要换回刮削封面，在编辑资料里恢复。\",\"period\":\"。\",\"reusedCover\":\"复用 24 小时内核验过的本机封面（{{width}} × {{height}}），没有再向来源请求。\"},\"downloads\":{\"postprocessRetrying\":\"等待自动重试（{{retries}}/{{limit}}）\",\"postprocessRetriesExhausted\":\"自动重试 {{retries}} 次后仍未完成；{{detail}}\",\"postprocessRequeued\":\"等待重新处理\",\"reconcileUnexpected\":\"暂时无法更新下载状态，稍后会重试\",\"settingsUnreadable\":\"云下载设置无法读取，请检查设置文件或重新填写。\",\"settingsMalformed\":\"云下载设置格式不符，请检查设置文件或重新填写。\",\"settingsInvalid\":\"云下载设置含有无效值，请检查目标目录和等待上限。\"},\"downloadsClouddrive\":{\"permission\":{\"addOffline\":\"提交离线任务\",\"listOffline\":\"查看离线任务与配额\",\"modifyOffline\":\"取消离线任务\"},\"no115Prefix\":\"还没有填 115 目标目录，「推送发现」登记的前缀（{{known}}）里也没有 115 网盘上的。在「推送发现」卡里加上 CloudDrive2 里 115 的挂载根，再点检查；也可以直接填目标目录\",\"noPrefixes\":\"还没有填 115 目标目录，「推送发现」里也没有登记云端路径前缀。在「推送发现」卡里登记 CloudDrive2 里 115 的挂载根和它对应的媒体目录，再点检查；也可以直接填目标目录\",\"noPikpakRootPrefix\":\"还没有选 PikPak 根目录对应的媒体目录，「推送发现」里也没有 PikPak 云盘根那条前缀可以推。在下拉框里直接选，或在「推送发现」卡里登记 PikPak 的挂载根\",\"action\":{\"verifyToken\":\"核对 API 令牌\",\"findTarget\":\"查找目标目录\",\"refreshLanding\":\"刷新下载目录\",\"readQuota\":\"查离线配额\",\"listOffline\":\"查离线任务\",\"createFolder\":\"新建目录\",\"submitOffline\":\"提交离线任务\",\"cancelOffline\":\"取消离线任务\",\"findLandedFile\":\"查目标目录里的文件\",\"findPrefix\":\"查推送发现的云端路径前缀\",\"readProxy\":\"读取网盘代理\",\"readAccounts\":\"读取网盘账号\",\"saveProxy\":\"保存网盘代理\",\"readMountPoints\":\"读取挂载点\",\"readLibraryMounts\":\"读取媒体库挂载点\",\"readCacheDir\":\"读取缓存目录\"}},\"downloadsChannels\":{\"clouddriveTokenUnreadable\":\"CloudDrive2 令牌无法读取，请重新填写。\",\"pikpakSignInUnreadable\":\"PikPak 登录信息无法读取，请重新登录。\",\"tokenNeedsOffline\":\"CloudDrive2 令牌需要提交和查看离线任务权限。\",\"libraryCapabilityUnavailable\":\"无法确认「{{name}}」是否支持云下载。\",\"libraryCapabilityCheckFailed\":\"「{{name}}」的云下载检查失败：{{reason}}\",\"clouddriveCapabilityUnavailable\":\"无法确认 CloudDrive2 是否支持云下载，请检查连接与令牌。\",\"libraryNotMapped\":\"{{name}}尚未关联云端目录，请检查挂载或推送发现配置。\",\"qbittorrentCredentialsUnreadable\":\"qBittorrent 登录信息无法读取，请重新填写。\",\"qbittorrentCredentialsMissing\":\"qBittorrent 还没有填写用户名和密码。\"},\"downloadsPikpakBrowser\":{\"waiting\":\"浏览器窗口已打开，在里面登录 PikPak\",\"cancelled\":\"已取消浏览器登录\",\"notOpened\":\"浏览器没有打开：{{error}}\",\"failed\":\"浏览器登录出错：{{type}}\",\"windowClosed\":\"浏览器窗口已关闭，登录没有完成\",\"done\":\"已用浏览器登录 PikPak\",\"timeout\":\"{{minutes}} 分钟内没有完成登录，窗口已关闭。可以再点一次「用浏览器登录」\"},\"folderRules\":{\"conflict\":{\"differentOwner\":\"已有不同的归属\",\"perItemConfirmed\":\"已有逐件确认\",\"differentIdentity\":\"已有不同的身份关系\",\"ownerRejected\":\"已有归属否定\",\"childRule\":\"由子目录规则管理\"}},\"routesMedia\":{\"defaultPlayer\":\"系统默认播放器\",\"customPlayer\":\"自定义播放器…\",\"choosePlayer\":\"选择播放器\",\"subtitle\":{\"outsideFolder\":\"不在正片所在目录\",\"tooLarge\":\"文件过大\",\"notFound\":\"文件未找到\",\"imageBased\":\"图形字幕，播放器里不显示\",\"encodingUnknown\":\"编码未识别\"}},\"avatarPicker\":{\"source\":{\"gallery\":\"图库\",\"expoDirectory\":\"展会名录\",\"socialProfile\":\"社交主页\",\"onlineVideo\":\"在线作品\",\"videoCover\":\"作品封面\",\"coverFace\":\"封面人脸\",\"officialSite\":\"官网\",\"picked\":\"自己挑的\",\"fetched\":\"取过的图\",\"videoStill\":\"作品画面\",\"codeCover\":\"番号封面\",\"address\":\"地址\",\"thisDevice\":\"本机\"},\"sourceUnknown\":\"来源未记录\",\"named\":\"{{name}}\",\"galleryCategory\":\"图库 · {{category}}\",\"imageAddress\":\"图片地址 · {{host}}\",\"cropped\":\"{{label}} · 已裁剪\",\"assetFallback\":\"作品 {{id}}\",\"standIn\":\"代表作画面，非本人\",\"standInWithTitle\":\"代表作画面，非本人 · {{title}}\"},\"mediaTools\":{\"unknownVersion\":\"未知版本\",\"toolPackage\":\"工具包\"},\"taskResults\":{\"kind\":{\"check\":\"检查失败\",\"backfill\":\"补查失败\"},\"noResult\":\"来源未返回检查结果\"},\"desktopStartup\":{\"noDesktop\":\"此系统未提供桌面快捷方式\",\"desktopFailed\":\"{{error}}\",\"desktopUnknown\":\"无法确认桌面快捷方式状态\",\"noLoginItem\":\"此系统未提供登录自启入口\",\"trayMissing\":\"未找到本机托盘入口\",\"startupUnknown\":\"无法确认启动项状态\"},\"desktopUninstall\":{\"manual\":\"这个系统上先退出 Peach，再手动移除程序与数据目录\",\"macos\":\"先关闭开机自启并退出 Peach，再把「应用程序」中的 Peach 移到废纸篓；完全卸载时一并删除下列数据目录\",\"accepted\":\"正在卸载，Peach 将退出。完成后可关闭此页。\"},\"backgroundIssues\":{\"mediaCapacity\":{\"title\":\"存储容量不足，媒体修复已暂停\",\"link\":\"打开修复设置\"},\"mediaMounts\":{\"title\":\"媒体挂载需要处理\",\"link\":\"打开系统诊断\"},\"sourceAuth\":{\"title\":\"来源需要重新验证 · {{source}}\",\"link\":\"打开来源设置\"},\"pushDiscovery\":{\"title\":\"自动发现新文件入库失败\",\"link\":\"打开推送设置\"},\"pushDiscoveryWatch\":{\"title\":\"本机文件夹监视没有运行\",\"link\":\"打开推送设置\"},\"downloads\":{\"title\":\"暂时无法更新 {{count}} 个云下载任务的状态\",\"link\":\"查看云下载\"},\"followSchedule\":{\"title\":\"关注自动检查失败\",\"link\":\"打开关注调度\"},\"feedSchedule\":{\"title\":\"订阅源自动拉取失败\",\"link\":\"打开订阅源调度\"},\"tunnel\":{\"title\":\"公网入口连接失败\",\"link\":\"打开公网入口设置\"},\"librarySharing\":{\"title\":\"馆藏分享上传失败\",\"link\":\"打开可选遥测设置\"},\"automaticUpdates\":{\"title\":\"自动更新出错\",\"link\":\"打开自动更新设置\"},\"amaneBridge\":{\"title\":\"amane 桥未安装\",\"link\":\"打开 amane 设置\"},\"network\":{\"title\":\"网络不通\",\"link\":\"打开 Peach 代理设置\"},\"faceModels\":{\"title\":\"人脸模型下载失败\",\"link\":\"查看失败记录\"}},\"metadataAmane\":{\"rebuilt\":\"amane 桥已按 {{revision}} 重建\",\"bundled\":\"采集工具已随 Peach 安装，无需另行准备\",\"ready\":\"amane 运行环境已就绪\",\"auth\":{\"ageVerification\":\"站方要求年龄验证\",\"loginRequired\":\"站点要求登录，凭据缺失或已失效\",\"geoRestricted\":\"站方按地区拒绝了这个出口\",\"cloudflareChallenge\":\"撞上 Cloudflare 挑战页\",\"cloudflareBlocked\":\"被 Cloudflare 拦下\",\"ipBanned\":\"出口 IP 已被站方封禁\",\"httpError\":\"站方拒绝了这个出口\"},\"latestUnfetched\":\"查询失败\",\"trafficUnmetered\":\"独立采集工具的网络传输未提供逐任务计量\",\"trafficUnobserved\":\"外部采集器流量未观测\"},\"regions\":{\"jp\":\"日本\",\"kr\":\"韩国\",\"cn\":\"国产\",\"west\":\"欧美\",\"other\":\"其他\",\"none\":\"未判定\"},\"webCatalog\":{\"editionGroup\":\"多版本作品\",\"partGroup\":\"分卷作品\",\"unknownYear\":\"未知年份\"},\"related\":{\"sameCreator\":\"同创作者\",\"sameSeries\":\"同系列\",\"samePerformer\":\"同出演者\",\"similarTags\":\"标签接近\",\"sameStudio\":\"同厂牌\"},\"webEntity\":{\"suggestGroup\":{\"performer\":\"女优\",\"creator\":\"创作者\",\"studio\":\"厂牌\",\"agency\":\"事务所\",\"series\":\"系列\",\"tag\":\"标签\",\"asset\":\"视频\"}},\"fieldOwners\":{\"user\":\"手动填写\",\"review\":\"复核批准 {{identifier}}\",\"auto\":\"已自动保存 {{identifier}} 的资料\",\"scan\":\"文件名推导\",\"script\":\"维护脚本 {{identifier}}\"},\"performerHeader\":{\"current\":\"现名\",\"former\":\"旧名义\",\"other\":\"其它\"},\"catalogVersions\":{\"multipart\":\"分卷版\",\"singleFile\":\"完整文件\"},\"catalogEdition\":{\"censored\":\"有码\",\"chinese-subtitles\":\"中字\",\"uncensored\":\"无码\",\"uncensored-leak\":\"无码流出\",\"uncensored-crack\":\"无码破解\"},\"catalogParts\":{\"main\":\"本篇\",\"bonus\":\"特典 {{number}}\"},\"photoSet\":{\"untitled\":\"未命名图集\"},\"organizeTemplates\":{\"placeholder\":{\"code\":\"番号\",\"title\":\"标题\",\"studio\":\"厂牌\",\"series\":\"系列\",\"year\":\"发行年\",\"actors\":\"出演者\",\"cd\":\"分片号\",\"mosaic\":\"有码无码\",\"definition\":\"画质\"},\"example\":{\"title\":\"标题\",\"studio\":\"厂牌\",\"series\":\"系列\",\"actors\":\"甲、乙\"}},\"organize\":{\"preset\":{\"codeOnly\":\"仅番号\",\"codeTitle\":\"番号和标题\",\"codeDefinition\":\"番号和画质\",\"codeActors\":\"番号和出演者\",\"byStudio\":\"按厂牌建文件夹\",\"bySeries\":\"按系列建文件夹\",\"byActors\":\"按出演者建文件夹\",\"byYear\":\"按发行年建文件夹\",\"studioThenCode\":\"厂牌下按番号建文件夹\"},\"skip\":{\"offline\":\"来源未挂载\",\"missingField\":\"字段缺失\",\"outsideRoot\":\"不在来源根内\",\"targetExists\":\"目标已存在\",\"crossVolume\":\"跨盘\",\"tooLong\":\"路径过长\"},\"failure\":{\"sourceMissing\":\"源文件不存在\",\"renameFailed\":\"改名失败：{{error}}\",\"ledgerRolledBack\":\"数据库写入失败，已改回原名：{{error}}\",\"ledgerStuck\":\"数据库写入失败且改不回原名，需要人工处理：{{error}}\",\"moveUnverified\":\"移动中断后无法确认文件身份，请核对两个路径再重试\",\"assetGone\":\"资产已不在馆藏，未执行整理\"}},\"junk\":{\"installerAttachment\":\"媒体目录中的安装附件\",\"pageArchiveAsset\":\"网页存档的脚本或样式附件\",\"promoPageImage\":\"推广网页存档的横幅、标志或导航图片\",\"shortAttachmentCluster\":\"同目录长正片旁有 {{count}} 条极短小附件，须核验内容\",\"shortAttachmentSpread\":\"同体积、时长与分辨率的极短附件散布在 {{count}} 个发行目录，须核验内容\",\"downloadShortVideo\":\"{{code}} 下载包里的附带短视频，正片长 {{minutes}} 分\",\"downloadArchive\":\"{{code}} 下载包里的附带压缩包，须核验内容\",\"downloadFile\":\"{{code}} 下载包里的附带文件，名字不带本片番号\",\"repeatedCopies\":\"同名同体积的副本散布在 {{count}} 个目录\",\"fullVersionExists\":\"同番号有 {{minutes}} 分完整版\",\"underFourMinutes\":\"不足 4 分钟\",\"under120Mb\":\"小于 120 MB\",\"promoDirectory\":\"住在推广目录\",\"numberedSourceVideo\":\"编号视频可能只有来源水印，须核验内容\",\"internetShortcut\":\"网址快捷方式\",\"pageArchive\":\"网页存档\",\"wholeNamePromo\":\"整个名字都是推广语\",\"promoCopyCandidate\":\"文件名和大小与推广附件相同，须核验内容\",\"visualPromotion\":\"{{total}} 帧中 {{matched}} 帧含推广线索，{{claims}} 帧含推广用语\",\"mostlyPromo\":\"推广语占了名字主体\",\"promoNeighbours\":\"同目录另有 {{count}} 个同类推广名\",\"promoCreator\":\"创作者位是推广站域名\",\"promoDirectoryPack\":\"目录是「域名+番号」的推广打包\",\"decoratedImage\":\"装饰符小图\",\"promoBrand\":\"推广品牌名\"},\"classification\":{\"settledCode\":\"{{reason}}；只移除创作者投影，番号不改写\",\"siteRelease\":\"目录与媒体文件同为站点作品号 {{site}}；官网目录 {{catalog}}\",\"versionedDirectory\":\"目录名是发行标识 {{identity}} 与画质版本后缀；不作为账号，也不推断目录内文件的番号\",\"gachincoPpv\":\"目录与分段文件使用 Gachinco PPV 作品号及画质后缀；不作为账号\",\"matchingIdentity\":\"目录与媒体文件的发行标识 {{identity}} 一致；画质与版本后缀不作为账号\",\"matchingProduct\":\"目录商品标识与媒体文件 {{product}} 一致；番号不改写\",\"matchingDmmProduct\":\"目录番号 {{identifier}} 与文件 DMM 商品标识一致；番号不改写\"},\"studioIcons\":{\"undecodable\":\"解不开\",\"wordmarkAspect\":\"内容比 {{aspect}} 是字标\",\"onlySize\":\"只有 {{size}}\",\"faceFound\":\"{{size}} 里检出一张脸（{{score}}）\",\"hostIcon\":\"{{url}} 是 {{host}} 的主机级图标（sha256 {{digest}}）\",\"originSiteWordmark\":\"站点自己的字标\",\"originBiggest\":\"这一趟取到的最大一枚\",\"originIconMark\":\"与 icon 位同一枚方标\",\"bakedFrom\":\"{{origin}}（{{size}}）烤成方图\",\"allTooSmall\":\"这一趟取到的都不到 {{edge}}：{{items}}\",\"noLinks\":\"数据库里这个厂牌没有能取图的链接（存档快照不算）\",\"originLedgerAvatar\":\"数据库里登记的社媒头像\",\"originDeclared\":\"官网声明的图标\",\"originHeaderImage\":\"站点 header 里的 <img>\",\"originNamedAvatar\":\"人指定的社媒头像\",\"originProfileAvatar\":\"{{profile}} 的头像\",\"paddedWordmark\":\"没有可用的方形标识，已将字标补边成方图（{{size}}／内容比 {{aspect}}）\",\"sameAsIcon\":\"与 icon 位同一份方图（原字标 {{size}}）\",\"triedNothing\":\"试过 {{tried}}，一份字节都没取回来\",\"tried\":\"试过 {{tried}}：{{details}}\",\"noCandidates\":\"没有候选\",\"namedLogoNothing\":\"指定的 logo 来源一份字节都没取回来\",\"namedLogoUndecodable\":\"指定的 logo 来源解不开\",\"shortEdge\":\"短边 {{edge}} < {{minimum}}\",\"namedLogo\":\"用户指定的 logo 来源\",\"namedLogoNotSquare\":\"指定的 logo 来源烤不成方图\",\"sameAsNamedLogo\":\"与 logo 位同一份指定来源（{{size}}）烤成方图\",\"namedWordmarkNothing\":\"指定的字标来源一份字节都没取回来\",\"namedWordmarkUndecodable\":\"指定的字标来源解不开\",\"namedWordmarkNotSquare\":\"指定的字标来源烤不成方图\",\"namedWordmarkBaked\":\"指定的字标来源（{{origin}}）烤成方图\",\"namedSquareNothing\":\"指定的方标来源一份字节都没取回来\",\"namedSquareUndecodable\":\"指定的方标来源解不开\",\"namedSquareNotSquare\":\"指定的方标来源烤不成方图\",\"croppedShortEdge\":\"裁出来的方标短边 {{edge}} < {{minimum}}\",\"namedSquareCropped\":\"指定的方标来源（{{size}}）裁出方标\",\"faceDetected\":\"{{evidence}}；检出人脸\"},\"studioSites\":{\"parked\":\"停放页\",\"parkedTitle\":\"{{parked}}（标题自述在出售域名：{{title}}）\",\"parkedOrForSale\":\"{{parked}}或域名出售页\",\"parkingHost\":{\"finalUrl\":\"{{parked}}（最终地址指向 {{host}}）\",\"headers\":\"{{parked}}（响应头指向 {{host}}）\",\"body\":\"{{parked}}（正文指向 {{host}}）\"},\"certificateInvalid\":\"{{reason}}；HTTPS 证书无效\",\"emptyShell\":\"页面只有 {{bytes}} 字节，疑似空壳\",\"forSaleTitle\":\"标题自述在出售域名（{{title}}）\",\"unavailableTitle\":\"站点自述不可用（{{title}}）\",\"domainEcho\":\"标题只是域名回显，没有自述身份（{{title}}）\",\"confirmed\":\"{{confirmed}}；实测标题：{{title}}\",\"none\":\"无\",\"nothingToCompare\":\"厂牌名与别名里都没有可比对的字符\",\"matchedAlias\":\"（对上的是别名「{{alias}}」）\",\"titleNamesAdult\":\"标题自述厂牌名{{matched}}，且页面是成人站\",\"titleNamesNotAdult\":\"标题有厂牌名但页面不像成人站；需人工确认（{{title}}）\",\"derivedHostAdult\":\"域名由厂牌名推出，且页面是成人站（标题用假名写品牌名）\",\"bodyNames\":\"标题未自述，但正文出现厂牌名；需人工看图确认\",\"noName\":\"标题与正文都没有厂牌名（标题：{{title}}）\",\"noCandidates\":\"没有可推导的候选域名\",\"platform\":\"发行平台不是厂牌，没有「厂牌官网」可查；链接按平台登记，有实际卖主的账号才是 creator（docs/dev/IDENTITY.md）\",\"unreachable\":\"取不到：{{error}}\"},\"webLibraryShortcuts\":{\"representativeImage\":\"{{name}} · 代表作\"},\"libraryProcessing\":{\"issues\":\"{{count}} 项需要处理，可重试未完成的部分。\",\"issuesAllPaused\":\"{{count}} 项都卡在来源限流上，等一会儿再跑一次。\",\"issuesSomePaused\":\"{{count}} 项需要处理，其中 {{paused}} 项是来源限流，等一会儿再跑；其余可重试未完成的部分。\",\"budgetSkipped\":\"{{head}}，还有 {{count}} 部没问外部来源，再跑一次接着采。\",\"budget\":{\"requests\":\"本趟采集次数已用完\",\"seconds\":\"本趟采集时间已用完\",\"bytes\":\"本趟下载量已用完\"},\"budgetAndIssues\":\"{{budget}} {{issues}}\",\"step\":{\"scanFiles\":\"扫描文件\",\"checkFolders\":\"检查媒体目录\",\"checkJunk\":\"检查垃圾文件\",\"probeAndCheckJunk\":\"读取媒体属性与检查垃圾\",\"checkCompanions\":\"检查配套文件\",\"makePreviews\":\"生成视频预览\",\"checkPreviewSettings\":\"检查媒体预览设置\",\"fetchMetadataAndCovers\":\"采集外部资料与封面\",\"fetchCovers\":\"采集缺失封面\"},\"source\":{\"onePondo\":\"一本道\",\"localNfo\":\"本地 NFO\",\"makers\":\"片商官网\"}},\"feedFollowup\":{\"cover\":{\"fetching\":\"正在取这一部的封面\",\"queuedCover\":\"排在新作封面采集的队里\",\"queuedAfterScrape\":\"排在新作资料采集后面，资料取完就取封面\",\"coverGone\":\"取到过的封面已不在本机，到了重试时间再取\",\"lastAttemptFailed\":\"上次没取到：{{reason}}\",\"ignored\":\"已标为不想看，后台不再替它取图\",\"scrapeFailed\":\"资料没取到，到了重试时间连同封面再试\",\"nextCheck\":\"等下一轮订阅检查分批取图\",\"unfinished\":\"封面处理未完成\",\"connectFailed\":\"来源连接失败\"},\"chainLink\":\"{{first}}、{{rest}}\",\"sourceAddress\":\"来源地址\"},\"codeCreators\":{\"reason\":{\"urlIdentity\":\"存在 URL 身份（如 pixiv 画师），不是发行目录\",\"notCodeShaped\":\"名字不是番号形态\",\"embeddedCode\":\"目录名里嵌着番号 {{code}}，与目录内文件对得上\",\"noMatchingFile\":\"名字像番号，但目录内没有同番号文件；可能是真实账号名\",\"sitePost\":\"目录与文件同为站点作品号 {{identity}}\",\"matchingCode\":\"目录与文件同为番号 {{identity}}\"}},\"metadataCreatorAttributions\":{\"shapePrefix\":\"「{{prefix}}+编号+出演者」\",\"shapeCastNumberTitle\":\"「出演者组合-编号-标题」\",\"labelShape\":\"文件名是{{shape}}的发行命名，{{total}} 部里 {{files}} 部命中、出演者 {{performers}} 位轮换；疑似厂牌或系列，需查资料站或用户确认\",\"sourceIdentity\":\"保留独立来源的创作者关系\",\"protected\":\"兼容字段属于用户或复核判断\",\"onlineAccount\":\"在线账号身份，不参与本地目录判定\",\"identityConflict\":\"实体有外部身份引用或用户判断，需逐项复核\",\"verifiedStudio\":\"公开发行来源确认其为厂牌；作品不归属真人发布账号\",\"platform\":\"名称是发行平台；实际卖主或账号才是创作者\",\"repostSite\":\"名称是转载站水印或站点日期目录\",\"studio\":\"同作品发行厂牌为 {{studio}}，与创作者名称或其别名一致\",\"studioRelease\":\"已登记厂牌名称与同作品发行文件的厂牌 token 一致\",\"structural\":\"名称是已核定的结构目录\",\"releaseTitle\":\"名称与带厂牌、发行日期的场景标题一致\",\"catalogTitle\":\"名称与同作品的发行标题完全一致\",\"performerOverlap\":\"与出演者姓名或别名一致，尚无卖主身份或同人确认\",\"legacyProjection\":\"只有历史目录投影；需账号、水印、发行来源或用户确认\",\"collectionIdentity\":\"目录的月份或画质后缀与已存在的完整账号名对应\"},\"avatarOnline\":{\"cached\":\"已缓存的社交头像\",\"cachedOn\":\"已缓存的社交头像 · {{date}}\"},\"seedFollowup\":{\"conflict\":\"包里说的与本机不一致；本机这条不是种子写的，种子不动它\",\"duplicate\":\"包里一条对上本机两位，可能是重复身份；合并不可逆，由人决定\",\"withdrawalConflict\":\"{{detail}}；{{reason}}\"},\"seedCorrections\":{\"anchorAmbiguous\":\"身份锚点未唯一命中，保留断言\",\"anchorMissing\":\"身份锚点未匹配，找不到可撤销的实体\",\"profileDiffers\":\"现有资料与精确撤销值不一致，保留断言\",\"pointerDiffers\":\"现有归属与精确撤销值不一致，保留断言\",\"otherWriter\":\"断言归其他写入者所有，保留断言\"},\"westernArtwork\":{\"noSoloCovers\":\"没有单人作品封面可比，只留候选\",\"noCoverMatch\":\"没有比上封面的图，只留候选\"},\"avatarProvider\":{\"missingHash\":\"缺少内容哈希，不能进入复核候选\",\"duplicateOf\":\"与 {{entity}} 的头像内容完全相同\"},\"portraitArtwork\":{\"fullCover\":\"完整封面\",\"frame\":\"高清帧 {{name}}\",\"evidence\":\"单人作品 {{work}} {{label}}\"},\"compositeAliasRepair\":{\"collision\":\"撞 entity {{entity}}（{{kind}}）{{name}}\",\"notComposite\":\"不是罗马字复合人名\",\"notStageName\":\"{{kind}} 的括号不是艺名\",\"canonicalNeedsReview\":\"规范名要人工定留哪一个\"},\"entityIdentityResearch\":{\"unencodable\":\"{{wiki}}「{{key}}」（写不成站上编码）\",\"pageMissing\":\"{{wiki}}「{{key}}」（页不存在）\",\"notListing\":\"{{wiki}}「{{key}}」（不是作品一览）\",\"labelPage\":\"{{wiki}}「{{key}}」页是作品一览：{{works}} 部、出演者 {{performers}} 位；名称指向厂牌或系列，不是个人账号\",\"labelPageWithPrefix\":\"{{wiki}}「{{key}}」页是作品一览：{{works}} 部、出演者 {{performers}} 位，番号前缀 {{prefix}}；名称指向厂牌或系列，不是个人账号\",\"unresolved\":\"公开来源未能确认身份，已尝试按页名 {{queried}} 查找。同名命中不构成唯一身份依据。\",\"fullCredit\":\"发行文件完整署名与公开出演者身份一致\",\"labelCredit\":\"厂牌发行文件完整署名\"},\"studioFollowup\":{\"evidence\":\"{{note}}；标题「{{title}}」\"},\"performerAliasFollowup\":{\"site\":{\"missed\":\"未命中\",\"gone\":\"未命中：档案已不存在\",\"failed\":\"查询失败：{{error}}\",\"missedBecause\":\"未命中：{{note}}\",\"notInCast\":\"女优栏里没有她\",\"hit\":\"命中 {{pages}}\",\"noSearchName\":\"未命中：没有能拿去检索的名字\",\"nameNotOnPage\":\"页面上没有数据库里她的名字\"},\"reject\":{\"empty\":\"空名\",\"uncertain\":\"带不确定标记\",\"romaji\":\"罗马字写法\",\"shortSingle\":\"短单名，会命中别人\",\"oneOff\":\"一次性称呼\",\"descriptive\":\"描述性称呼\",\"romajiSingle\":\"罗马字单名，会命中别人\"},\"note\":{\"manyPeople\":\"「{{key}}」对上多个人\",\"searchMissed\":\"「{{key}}」检索未命中\",\"separator\":\"；\",\"unencodable\":\"「{{key}}」写不成站上的编码\",\"manyPages\":\"「{{key}}」有 {{count}} 张人物页都列着\",\"noPage\":\"「{{key}}」没有人物页列着\",\"castIs\":\"{{code}} 的女优栏是 {{cast}}\",\"castEmpty\":\"{{code}} 的女优栏是空的\",\"castMany\":\"女优栏里不止一位列着她：{{pages}}\",\"list\":\"、\"},\"detail\":{\"gone\":\"实体不在或不是女优\",\"renamed\":\"数据库里这条实体现在叫 {{name}}\",\"have\":\"已经有这个写法\",\"taken\":\"{{owner}}（实体 {{entity}}）已经用着这个写法\",\"listed\":\"{{site}} 页面列着数据库里她的名字\",\"merged\":\"{{sites}} 名字栏把两条实体列成同一个人：{{absorbed}}（实体 {{source}}）并入 {{kept}}（实体 {{target}}），迁 {{assets}} 部作品\"}},\"performerProfileFollowup\":{\"action\":{\"write\":\"写入\",\"fresh\":\"未过期\",\"miss\":\"未命中\",\"unfetched\":\"采集失败\",\"taken\":\"占用\",\"bind\":\"绑定\",\"conflict\":\"冲突\"},\"note\":{\"separator\":\"；\",\"list\":\"、\",\"comma\":\"，\",\"notOnSite\":\"站上没有 {{key}}\",\"nameNotOnTalentPage\":\"{{key}} 的页上没有数据库里她的名字：{{names}}\",\"sameNameMany\":\"站上叫 {{key}} 的不止一位\",\"loginPage\":\"{{key}} 回的是登入页\",\"notFound\":\"{{key}} 搜不到她\",\"noWorkCode\":\"没有能进作品页的番号\",\"castMany\":\"{{code}} 的出演表里不止一位对得上：{{names}}\",\"castIs\":\"{{code}} 的出演表是 {{cast}}\",\"castEmpty\":\"{{code}} 的出演表是空的\"},\"detail\":{\"conflict\":\"{{field}}：{{values}}；资料表不改\",\"fetchedRecently\":\"资料取回不到 30 天\",\"manyPages\":\"{{count}} 张资料页都列着她\",\"nameNotOnPage\":\"资料页上没有数据库里她的名字\",\"listed\":\"资料页列着数据库里她的名字\",\"handWritten\":\"这一行是人写的，不覆盖\",\"minnanoId\":\"minnano-av 编号 {{id}}\",\"minnanoIdTaken\":\"minnano-av 编号 {{id}} 已属另一条实体\",\"boundPageFresh\":\"编号已绑，女优页取回不到 30 天\",\"talentListed\":\"talent {{id}} 的名义里有她\",\"idTakenNoWrite\":\"编号已属另一条实体，资料不写\",\"backfilled\":\"资料表里没有别的来源，按这页补写\",\"boundFresh\":\"编号已绑，资料取回不到 30 天\",\"castMatched\":\"{{work}} 的出演表里对得上她\",\"refetch\":\"编号已绑，重取女优页\",\"noActorPage\":\"{{detail}}。无法读取女优页，相关资料留空\",\"idTaken\":\"编号已属另一条实体\",\"sameNameMany\":\"站上同名不止一位：{{ids}}\",\"card\":\"演员卡 {{id}} 列着她的名字\",\"cardWithRecord\":\"演员卡 {{id}}（{{record}}）列着她的名字\",\"cardTaken\":\"演员 id {{id}} 已属另一条实体\"},\"site\":{\"failed\":\"查询失败：{{error}}\",\"fresh\":\"资料未过期\",\"noSearchName\":\"未命中：没有能拿去检索的名字\",\"missedBecause\":\"未命中：{{note}}\",\"entityChanged\":\"未命中：数据库里这条实体已经变了\",\"hit\":\"命中 {{page}}\",\"talentTaken\":\"占用：talent {{id}} 已属另一条实体\",\"pageTaken\":\"占用：{{page}} 已属另一条实体\",\"notJav\":\"不查：JAV 目录站里没有她\",\"bound\":\"编号已绑\",\"cardHit\":\"命中 {{id}}\",\"cardTaken\":\"占用 {{id}}\"}},\"cli\":{\"libraryProcessing\":\"资料处理\"},\"devCopyRuntime\":{\"trayMissing\":\"未连接源码托盘，启动托盘后可重试生效\",\"interrupted\":\"生效任务已中断，可以重试\",\"building\":\"已保存，正在构建…\",\"waitingRestart\":\"已保存，等待重载服务…\",\"refreshing\":\"已保存，正在刷新…\",\"built\":\"构建完成，正在刷新…\",\"reloading\":\"已保存，正在重载服务…\",\"reloaded\":\"服务已重载，正在刷新…\"},\"tunnel\":{\"stateUnreadable\":\"Tunnel 状态文件不可读\",\"stateInvalid\":\"Tunnel 状态文件格式错误\",\"notSettled\":\"上次 Tunnel 运行意外中断，结果无法确认\",\"exited\":\"cloudflared 已退出\"},\"dockerUpdate\":{\"noImageTag\":\"容器里没有镜像标签，compose.yaml 可能还是旧版；换成仓库当前的 compose.yaml 并重建容器后可一键更新。\",\"pinnedTag\":\"镜像标签是 {{tag}}，Watchtower 只换同一标签的新镜像；把 .env 的 PEACH_VERSION 删掉或改成 edge 后可一键更新。\",\"noToken\":\"更新令牌还没有生成，重建 Peach 容器后可一键更新。\",\"updating\":\"Watchtower 正在拉取新镜像并重建容器。\"},\"pushDiscovery\":{\"localOff\":\"本地通道没有打开\",\"noLocalRoots\":\"本地来源在这台机器上没有可监视的目录\",\"watchUnavailable\":\"文件监视不可用：{{error}}\",\"watchFailed\":\"文件监视启动失败：{{error}}\"},\"supportBundle\":{\"cliDescription\":\"保存本机脱敏诊断包，无需启动 Peach 服务\"},\"folderPicker\":{\"prompt\":\"选择媒体目录\"},\"scan\":{\"summary\":\"✓ {{location}}: {{files}} 文件 / {{size}} TB / 耗时 {{seconds}}s；附属文件未登记 {{sidecars}} 个；清单中已消失 {{gone}} 个；字幕 {{subtitles}} 条（孤立 {{orphans}} 条）；垃圾移入回收站 {{junk}} 个，待复核 {{junkReview}} 个；路径重复待复核 {{conflicts}} 组\",\"progress\":\"  {{seconds}}s  {{files}} 文件  {{size}} TB\"},\"reviewCsv\":{\"moreFiles\":\"{{names}} 等 {{count}} 份\"},\"upgradeRepairs\":{\"video\":\"影片 {{id}}\",\"manualAliasKept\":\"人工别名保持原样\",\"item\":{\"receipt\":\"更新后自动处理\",\"existing\":\"更新已有资料\",\"background\":\"后台更新进度\"},\"receiptUnreadable\":\"更新后的处理记录无法读取\",\"receiptRetry\":\"处理记录无法读取，请重试\",\"mediaPaused\":\"{{error}}；影片自动补全已暂停，请检查缓存后显式重试\",\"displayProbeRetired\":\"已停用自动显示尺寸重探，保留已有测量和预览\"},\"processingControl\":{\"scope\":{\"knownFiles\":\"本趟处理（已登记文件，未含未知新增）\",\"thisRun\":\"本趟处理\",\"wholeTask\":\"整趟任务\"},\"basis\":{\"registeredHistory\":\"根据已登记的 {{count}} 个视频、{{size}} GiB及本机同类历史耗时粗估\",\"registeredRough\":\"根据已登记的 {{count}} 个视频、{{size}} GiB粗估，运行后校准\",\"counting\":\"正在统计新目录的文件数量和大小\",\"stageRough\":\"根据当前阶段待处理数量粗估，运行后校准\",\"allStages\":\"汇总当前阶段与所有待执行阶段的剩余耗时\",\"measured\":\"根据当前阶段最近完成的 {{count}} 个视频耗时校准\"}},\"taskResources\":{\"ownersMissing\":\"这轮任务尚未登记资源归属\",\"meterMissing\":\"这轮任务尚未登记传输计量\",\"cpuCounter\":\"任务 CPU 计数器读取失败：{{error}}\",\"cpuCapacity\":\"执行端 CPU 可用容量读取失败：{{error}}\",\"gpuIdentity\":\"无法确定 GPU 进程身份：{{error}}\",\"gpuShared\":\"共享服务进程的 GPU 使用无法准确归属到这一轮\",\"readingMissing\":\"执行端没有返回资源读数\",\"transferMissing\":\"执行端没有返回传输读数\",\"network\":{\"cloudMount\":\"网盘挂载的缓存与预读无法按任务取得实际网速\",\"smb\":\"SMB 的缓存与预读无法按任务取得实际网速\",\"fingerprint\":\"浏览器指纹传输流量未观测\"}},\"gpuUsage\":{\"noCounters\":\"当前平台未提供逐进程 GPU 计数器\",\"macos\":\"当前版本尚未接入 macOS 的逐进程 GPU 计数；不能使用整机占用代替任务占用\",\"windowsComponent\":\"Windows GPU 计数器组件不可用\",\"openFailed\":\"无法打开 GPU 计数器（{{code}}）\",\"collectFailed\":\"GPU 计数器读取失败（{{code}}）\",\"waiting\":\"等待下一次 GPU 采样\",\"detailMissing\":\"GPU 计数器明细读取失败（{{code}}）\",\"detailFailed\":\"GPU 计数器明细读取失败（{{code}}）\",\"waitingProcesses\":\"等待读取任务的 GPU 进程\",\"noDrmDevice\":\"未发现可读取的 DRM GPU 设备；容器需映射设备，驱动需支持逐进程计数\",\"sharedClient\":\"多个进程共享 GPU 客户端，使用量无法准确归属\",\"taskCounter\":\"任务 GPU 计数器读取失败：{{error}}\"},\"processingTraffic\":{\"metadata\":\"影片资料\",\"previews\":\"预览与封面\",\"temporary\":\"临时文件\",\"mountUnobserved\":\"挂载缓存与预读未观测\",\"mediaReadMissing\":\"媒体读取量未知\"},\"librarySharing\":{\"field\":{\"works\":\"去重后的作品编号，以及评分、喜欢、不喜欢、已看、稍后看、播放次数、观看比例与手动添加的受控内容标签；自定义备注标签不上传\",\"preferences\":\"出演者、创作者、厂牌、系列、手动标签、年代与时长分组的收藏、喜欢、不喜欢、观看数量和评分分布（有编号作品与无编号条目分开），以及主动收藏的实体名称\",\"counts\":\"馆藏文件数量、有编号作品数量与无编号条目数量\",\"capacity\":\"近 7 天和 30 天的容量观测天数、播放活跃天数及其记录覆盖天数。包含数据与缓存的当前占用、峰值、已观测正增长量，以及缓存清理量（自动与手动合计，不含备份和日志）。缺失数据留空，不补足 30 天。\",\"instance\":\"同意后随机生成的研究实例标识，用于关联本实例的馆藏、容量和参与状态；重新开启时更换，不使用机器指纹或诊断标识\",\"participation\":\"启用及每日最多一次的联系状态、版本和最近联系时间，以及快照编号、字段版本、原始与压缩字节数和准备／投递状态；关闭时后台只尝试一次最小关闭状态，不附快照信息。离线、卸载和发送失败不视为关闭，实例数不等于人数\",\"version\":\"Peach 版本、字段版本与 UTC 自然周\"},\"notice\":\"上传移除直接身份信息的馆藏、偏好和容量聚合，并使用随机研究实例标识关联参与状态。启用后每日最多联系一次；关闭时后台仅尝试一次最小关闭状态，之后停发。播放活跃天数不代表全部日常使用；容量和参与状态不含新增路径、作品或账号信息。\"},\"remoteReporting\":{\"field\":{\"usage\":\"Peach 版本、分发方式（Windows／macOS 应用、Docker、wheel 或源码）、操作系统类型与版本、CPU 架构与核数、内存档位、Python 版本、运行环境与公开构建编号；每天最多一条活跃日志和一条日联系会话汇总。开启后自动生成随机技术实例标识，用于统计受影响实例和升级路径，与研究标识独立；关闭后移除本机标识，再开启生成新值。连续运行时按 UTC 日统计，代表运行中的实例，不代表人数、真实会话或当天有人操作。\",\"errors\":\"诊断补充：故障环节、异常链、Peach 与白名单框架的代码文件名/函数名/行号、结构化错误码、媒体工具故障类别、浏览器白名单异常类型与正式脚本构建映射、客户端浏览器品牌及主要版本与系统大类、HTTP 方法/路由模板/关联错误编号、同类故障次数与统计日期；同一版本的同类故障只上传一次完整诊断，每天最多 5 条，全部发生次数每 6 小时或退出时合并为计数日志。盘掉线、媒体缺失或损坏、磁盘满、超时与数据库忙等环境条件只统计类别、代码位置与次数，不上传完整诊断。\"},\"notice\":\"发送至 Sentry。不上报错误原文、完整日志、诊断 ZIP、媒体名称、路径、网址、观看记录或凭据。接收服务会接触连接 IP；关闭后停止新发送，已发送的信息无法撤回。\"},\"sync\":{\"sameFile\":\"本机直接使用共享副本，不需要复制\",\"sharedOffline\":\"共享副本所在的盘不可达，本地照常读写\",\"bothMissing\":\"两侧都没有数据库\",\"sharedMissing\":\"共享副本不存在，用本地副本播种\",\"localMissing\":\"本地副本不存在，从共享副本拉取\",\"markerMissing\":\"缺少同步标记，无法判断两份数据库的先后\",\"writerMismatch\":\"同一世代的写入端标记不一致\",\"diverged\":\"共享副本已到第 {{shared}} 代，本地仍是第 {{local}} 代且有未回写的改动\",\"sharedNewer\":\"共享副本更新\",\"localNewer\":\"本地副本更新\",\"localDirty\":\"本地有待回写的改动\",\"inSync\":\"两侧一致\",\"otherWriter\":\"当前写入端是 {{owner}}，本机不能推送\",\"thisWriter\":\"本机是写入端；{{reason}}\",\"writerIs\":\"写入端是 {{owner}}；{{reason}}\",\"noWriter\":\"没有可验证的写入端\",\"takeOverNeedsSync\":\"接管前必须两侧一致；当前是 {{action}}：{{reason}}\",\"tookOver\":\"本机已成为唯一写入端\",\"readOnlyConflict\":\"数据库处于冲突状态（{{detail}}），本机暂时只读。请在托盘执行「同步数据库」；若提示仍冲突，需按日志人工处理。\",\"readOnlyWriter\":\"数据库由 {{owner}} 负责写入，本机当前只能浏览。请改在该机器上操作，或在托盘执行「由本机接管数据库写入」（要求两侧数据一致）后再试。\",\"readOnlyOtherMachine\":\"数据库由 另一台机器 负责写入，本机当前只能浏览。请改在该机器上操作，或在托盘执行「由本机接管数据库写入」（要求两侧数据一致）后再试。\"},\"dataStorage\":{\"cleaned\":\"已清理{{labels}}，释放 {{size}}\",\"cleanedInUse\":\"已清理{{labels}}，释放 {{size}}；{{failed}} 个文件正在使用，未能删除\",\"cleanedThenFailed\":\"已清理{{labels}}，释放 {{size}}；{{error}}\",\"cleanedInUseThenFailed\":\"已清理{{labels}}，释放 {{size}}；{{failed}} 个文件正在使用，未能删除；{{error}}\",\"relocation\":{\"docker\":\"Docker 将 Peach 数据保存在挂到 /data 的数据卷中。迁到另一块磁盘时，需要在宿主机更改挂载位置。\",\"unmanaged\":\"迁移要由托盘或无桌面服务（python -m peach.server）停止并重新启动 Peach，当前服务是直接启动的。请改用其中一种方式启动后再迁移；也可以退出 Peach，手动移动数据目录，再将 PEACH_DATA_ROOT 设为新位置\",\"outsideRoot\":\"部分数据设置在数据目录之外，请退出 Peach 后手动迁移\",\"linked\":\"部分数据使用了目录链接，请退出 Peach 后手动迁移\"},\"dockerStep\":{\"volume\":\"查出数据卷的名字（以 _peach-data 结尾）\",\"stop\":\"在 compose.yaml 所在目录停止 Peach\",\"copy\":\"把数据卷复制到新文件夹；新文件夹要让 UID 1000 可写\",\"copyCommand\":\"docker run --rm -v <数据卷名>:/from -v <新文件夹>:/to alpine cp -a /from/. /to/\",\"edit\":\"把 compose.yaml 里的 peach-data:/data 改成 <新文件夹>:/data，再启动；确认一切正常前不要删除旧数据卷\"},\"relocating\":\"正在迁移数据目录，Peach 将暂时退出，完成后自动重新打开。\",\"relocatingHeadless\":\"正在迁移数据目录，服务会暂停，完成后自动恢复，稍后刷新页面。\",\"startFailed\":\"未能开始迁移：{{error}}\",\"notRelocated\":\"数据目录未能迁移：{{error}}\",\"notMoved\":\"数据目录未迁移，仍在原位置：{{error}}\",\"moved\":\"数据目录已迁移\",\"startupNotUpdated\":\"开机自启与桌面图标未能更新（{{error}}），请在设置页重新打开\",\"leftovers\":\"原位置还有文件未能删除，确认新位置一切正常后可手动删除：{{path}}\",\"copyTitle\":\"正在迁移 Peach 数据\"},\"ledgerBackups\":{\"integrity\":{\"openFailed\":\"无法打开：{{error}}\",\"foreignKeys\":\"外键检查发现 {{count}} 条失效引用\",\"checkFailed\":\"检查失败：{{error}}\"},\"refused\":{\"ledgerMissing\":\"当前数据库不存在，不清退任何备份\",\"integrity\":\"当前数据库 integrity_check 不是 ok：{{check}}\"},\"settle\":{\"interrupted\":\"上次从备份恢复被中断\",\"restoreIncomplete\":\"恢复没有完成（{{error}}）\",\"kept\":\"{{reason}}；当前账本完整性检查通过，保持不变\",\"completed\":\"{{reason}}；已用迁好的备份完成恢复\",\"rolledBack\":\"{{reason}}；已退回恢复前的账本\",\"unresolved\":\"{{reason}}；当前账本和恢复前的另存都没有通过完整性检查，请从备份列表另选一份恢复\",\"savedAs\":\"{{message}}，恢复前的账本另存在 {{name}}\"}},\"updateTasks\":{\"unnamedTask\":\"后台任务\",\"stateUnknown\":\"任务状态未知\",\"libraryProcessing\":\"馆藏资料与预览处理\"},\"storageBudget\":{\"reason\":{\"diskLow\":\"{{path}} 可用空间 {{free}} GiB，低于保留值 {{reserve}} GiB\",\"afterWrite\":\"{{path}} 预计写入后\",\"limitReached\":\"{{name}} {{amount}} GiB，达到上限 {{limit}} GiB\"},\"part\":{\"data\":\"Peach 数据\",\"cache\":\"Peach 缓存\",\"external\":\"外部缓存\"},\"reasonList\":\"{{first}}；{{rest}}\",\"statusUnreadable\":\"容量检查记录读取失败：{{error}}\",\"layoutUnreadable\":\"容量目录读取失败：{{error}}\"},\"diagnostics\":{\"separator\":\"；\",\"label\":{\"configuration\":\"配置\",\"database\":\"数据库\",\"schema\":\"数据库迁移\",\"tools\":\"FFmpeg／OpenSSL\",\"security\":\"访问安全\",\"mediaMounts\":\"媒体挂载\",\"dataRoot\":\"数据目录\",\"port\":\"服务端口\",\"tasks\":\"后台任务\",\"version\":\"版本\"},\"reason\":{\"configurationUnreadable\":\"配置文件无法读取\",\"setupIncomplete\":\"尚未完成首次配置\",\"configurationReadable\":\"配置可读取\",\"databaseMissing\":\"数据库不存在\",\"databaseEmpty\":\"数据库尚未初始化\",\"databaseUnreadable\":\"数据库无法读取\",\"databaseSchemaUnreadable\":\"数据库结构无法读取\",\"databaseReadable\":\"数据库可读取\",\"schemaCurrent\":\"迁移校验通过\",\"schemaPending\":\"存在待执行迁移\",\"schemaMismatch\":\"迁移记录与当前程序不一致\",\"schemaUnavailable\":\"无法校验数据库迁移状态\",\"toolsMissing\":\"未找到：{{names}}\",\"toolsUnusable\":\"无法执行：{{names}}\",\"av1Missing\":\"FFmpeg 缺少 AV1 软件解码器\",\"toolsUsable\":\"媒体工具可执行，AV1 软件解码器可用\",\"toolsFound\":\"工具路径已找到\",\"accessUnreadable\":\"访问密码配置无法读取\",\"passwordOff\":\"局域网或公网入口未开启访问密码\",\"passwordOn\":\"已开启访问密码\",\"loopbackOnly\":\"仅监听本机\",\"noLocalSources\":\"没有已配置的本地来源\",\"sourcesReadable\":\"来源可读取\",\"mountsChecking\":\"挂载检测尚未完成\",\"dataRootDenied\":\"没有权限写入数据目录\",\"dataRootUnwritable\":\"数据目录无法写入\",\"dataRootWritable\":\"临时写入与清理通过\",\"hostNotIp\":\"监听地址不是 IP，无法检查端口状态\",\"portInUse\":\"端口正在使用\",\"portUnknown\":\"无法确认端口状态\",\"portAvailable\":\"端口当前可用\",\"taskFailuresUnknown\":\"任务失败记录读取失败\",\"noTaskFailures\":\"没有已记录的任务失败\",\"taskFailures\":\"存在已记录的任务失败\",\"versions\":\"Peach {{peach}} · Python {{python}}\",\"databaseMigrating\":\"正在更新本地数据库\"},\"action\":{\"repairConfiguration\":\"在本机修复配置文件\",\"completeSetup\":\"完成首次配置\",\"checkDatabase\":\"检查本机数据库与备份\",\"checkSchema\":\"在本机核对数据库迁移与备份\",\"updateTools\":\"更新媒体工具\",\"checkAccess\":\"在本机检查访问密码配置\",\"enablePassword\":\"在配置中开启访问密码\",\"checkMounts\":\"检查媒体目录与挂载状态\",\"fixDataRootPermission\":\"调整数据目录的写入权限\",\"checkDataRoot\":\"检查数据目录与可用空间\",\"viewFailedTasks\":\"在任务中心查看失败任务\"}},\"libraryDiagnostics\":{\"group\":{\"identification\":\"识别失败\",\"metadata\":\"补资料失败\",\"cover\":\"缺封面\",\"duration\":\"缺时长\"},\"source\":{\"proxy\":\"代理连接失败\",\"timeout\":\"来源连接超时\",\"network\":\"无法连接来源\",\"authRequired\":\"来源要求登录或拒绝当前出口\",\"challenge\":\"来源要求人机验证\",\"blocked\":\"来源拦截当前出口\",\"accountSuspended\":\"来源临时停用了登录账号\",\"geoRestricted\":\"来源限制当前地区\",\"rateLimited\":\"来源正在限流\",\"serverError\":\"来源服务异常\",\"parseError\":\"资料解析失败\",\"notFound\":\"上次查询未命中\",\"cooling\":\"已暂时停止访问来源\",\"failed\":\"来源资料读取失败\",\"parsed\":\"资料解析通过\",\"parsedBefore\":\"曾解析成功，近期解析状态待复查\",\"connectedOnly\":\"连接成功，尚未检查资料解析\",\"checkedBefore\":\"已有检查记录，解析状态待复查\",\"unchecked\":\"尚无检查或解析记录，可在来源和凭证中检查连接\"}},\"settingsFile\":{\"comment\":{\"header\":\"Peach 设置文件。优先级：环境变量 > 本文件 > 程序默认值；手动修改后重启服务生效。\\n本文件保存在 Peach 数据目录中；该目录由 PEACH_DATA_ROOT 或项目旁的 peach-data 决定。\\nDocker：本文件位于 /data/config.toml；将 /data 放在数据卷中，重建容器时保留该卷。\\nDocker 中的 /media 是容器内的媒体目录，宿主机目录由 Compose 挂载到这里。\\nDocker 部署说明：https://github.com/peach-mitao/peach/blob/master/docs/zh-CN/deploy/DOCKER.md\\n生成入口：peach init（Peach 数据目录：{{dataRoot}}）\",\"directories\":\"Peach 数据目录下的子目录，例如 database、logs；省略时使用同名目录。\\n也可填写绝对路径。Docker 中相对目录位于 /data 下；其他目录需要单独挂载并保留数据。\",\"locations\":\"通常在网页的媒体目录中填写实际目录即可；Peach 保存时自动维护本表和 [media.mounts]。\\n以下说明供手动编辑配置参考；已有影片按本表查找文件，改成不匹配的值会使影片无法读取。\\nlocal、115、pikpak 等键表示媒体来源；值是数据库中影片路径的目录前缀。\\nPeach 数据库在所有系统上都保存 Windows 格式的路径，例如 R:\\\\media\\\\a.mp4。\\n因此 Docker / Linux / macOS 也使用本表；R:\\\\media 无需在这些系统上实际存在。\\n例：本表 local = 'R:\\\\media'，[media.mounts] local = '/media'。\\nPeach 会把数据库中的 R:\\\\media\\\\a.mp4 转换为 /media/a.mp4，再读取文件。\\n本表必须匹配数据库中的路径；Docker / Linux / macOS 搬动实际目录时保留本表，修改 [media.mounts]。\\nWindows 示例：local = ['D:\\\\Videos', 'E:\\\\Movies']，直接使用本机媒体目录。\",\"libraries\":\"[media.locations] 中的目录前缀 -> 界面显示的媒体库名称；不写时取目录名。\\n名称与路径表是身份配置的兼容投影；媒体库归属以 library_catalog 和 storage_roots 为准。\",\"libraryIcons\":\"[media.locations] 中的目录前缀 -> 媒体库图标。取值是 peach.media_libraries.LIBRARY_ICONS 里的图标名，\\n不认识的值忽略：只含一个来源的馆藏回落到该来源的图标，跨来源的用 database。\",\"costs\":\"[media.locations] 中的目录前缀 -> 代理流量保护。free 关闭，metered 开启。\",\"mounts\":\"与 [media.locations] 使用相同的媒体来源键；值是 Peach 实际读取文件的目录。\\nDocker 填容器内路径，例如 local = '/media'；宿主机目录在 Compose 的 volumes 中配置。\\nLinux / macOS 也使用本机绝对路径，例如 /mnt/media 或 /Volumes/Media。\\n一个来源有多个目录时，两表都写数组，目录数量和顺序必须相同。\\nDocker / Linux / macOS 必须提供实际目录，否则无法读取该来源的媒体文件；媒体记录仍保留。\\nWindows 直接读取 [media.locations] 中的目录，无需填写本表。\",\"server\":\"Docker 服务固定监听 0.0.0.0:8900；宿主机访问地址与端口由 Compose 配置。\\n此处 host、port 用于直接运行 peach serve；Docker 入口参数优先。\\nmdns_name 在局域网里必须唯一：两台机器同名会互相抢占。\\nreview_writer_origin 是允许修改数据库的设备的地址；只读设备通过它获取待确认资料。\\n留空表示本机不显示另一台设备的待确认资料。\",\"replication\":\"两台电脑之间的数据库复制设置（ADR-0017）；只有一台允许修改数据库，另一台只读。\\n单机与独立 Docker 部署保持 enabled = false。\\n关闭时不启动同步观察器、不探测 SMB；桌面托盘不显示 Ledger 菜单项。\\nshared_root 是两台电脑交换数据库副本的目录；留空时使用 Peach 数据目录旁的 peach-sync。\\nsmb_* 用于连接另一台电脑的共享目录；留空时不连接共享目录。\",\"tunnel\":\"Cloudflare Tunnel 默认关闭；打开前必须先设置访问密码。\\n按环境变量 PEACH_CLOUDFLARED、binary、内置包、PATH 的顺序寻找 cloudflared；\\n设了环境变量时不读 binary。\\nmode = \\\"quick\\\" 是随机地址的临时链接；\\\"named\\\" 用自建命名隧道，只在源码开发\\n环境可用，需要 hostname（Cloudflare 后台绑定的公开主机名）和 token（隧道令牌）。\\ntoken 是凭据：这个文件是它唯一的存放处，不要复制到别处，也不要提交进 Git。\"}},\"mountReachability\":{\"ok\":\"可读取\",\"permission_denied\":\"没有权限读取\",\"missing\":\"目录不存在\",\"not_directory\":\"目标不是目录\",\"unavailable\":\"目录读取失败\",\"unmapped\":\"未配置挂载点\",\"checking\":\"正在检测\",\"timeout\":\"探测未返回\",\"sourceState\":\"{{label}}：{{state}}\"},\"followDiscovery\":{\"idExact\":\"站内 id 精确匹配\",\"nameExact\":\"创作者名精确匹配\",\"namePrefix\":\"创作者名以该词开头\",\"nameContains\":\"创作者名包含该词\",\"fanboxOfficial\":\"FANBOX 官方资料与归档身份一致\",\"authorPage\":\"作者页存在\",\"tagHasWorks\":\"站内标签 {{tag}} 下有作品\",\"tagExists\":\"站内存在标签 {{tag}}\",\"tagCount\":\"站内标签 {{tag}} 下有 {{count}} 件作品\",\"tagPrefixCount\":\"站内标签以该词开头：{{tag}} 下有 {{count}} 件作品\",\"tagPrefixExists\":\"站内存在以该词开头的标签 {{tag}}\",\"withTagType\":\"{{evidence}}，站上归为{{kind}}\",\"tagType\":{\"artist\":\"作者\",\"character\":\"角色\",\"copyright\":\"作品\",\"metadata\":\"元数据\",\"general\":\"标签\"},\"googleSearch\":\"用 Google 继续查找 F95zone\",\"googleSearchReason\":\"F95zone 站内索引未命中，请核对搜索结果里的真实线程链接\",\"threadTitle\":\"线程 {{thread}}\",\"searchTitle\":\"站内搜索按标题命中「{{query}}」\",\"searchTitlePrefix\":\"站内搜索按标题开头命中「{{query}}」\",\"withForumLabels\":\"{{evidence}}，版块标签 {{labels}}\",\"threadExists\":\"线程存在\",\"categoryHit\":\"{{category}} 分类命中\",\"withVersion\":\"{{evidence}}，当前版本 {{version}}\",\"profileHandle\":\"F95 首楼名片上的手柄 {{handle}}：{{evidence}}\"},\"followSecrets\":{\"why\":{\"fanbox\":\"公开列表不需要登录；帖子详情被 FANBOX 验证页拦住时，可用浏览器会话取得正文、多图和外部资源链接。\",\"gofile\":\"用于展开 Gofile 文件页，取得其中的图片和视频列表；Gofile 当前要求 Premium 才能读取 contents API，不配置仍会保留文件页链接。\",\"iwara\":\"公开作者视频无需登录；有访问限制的视频需要账号访问权及有效登录凭据。\",\"rule34xxx\":\"网页版挂了 Cloudflare 验证码，Peach 不绕验证码，只能走官方 API。\",\"f95zone\":\"发现更新不需要登录；只有取附件和 masked 下载链接才需要会话。\",\"simpcity\":\"站点不让游客读帖，检查更新必须带登录会话；前面的 DDoS-Guard 对标准桌面浏览器标识不出质询，Peach 也不解任何质询，cookie 失效就原样报错。\"},\"howto\":{\"fanbox\":\"登录 FANBOX 后，从一次成功的 api.fanbox.cc/post.info 请求复制整条 Cookie 请求头。\",\"gofile\":\"登录 Premium Gofile 账户后，在个人资料页复制 API token。\",\"iwara\":\"登录 Iwara 后，从成功的 apiq.iwara.tv/video 请求复制 Authorization 中 Bearer 后的值，填写 access_token。令牌过期后需重新复制。\",\"rule34xxx\":\"登录后在账号设置页生成 API key，把 user_id 和 api_key 写进凭据文件。\",\"f95zone\":\"登录后从浏览器复制整条 Cookie 请求头，写进凭据文件的 cookie 字段。\",\"simpcity\":\"登录后从浏览器复制整条 Cookie 请求头，写进凭据文件的 cookie 字段。\"}},\"subtitles\":{\"language\":{\"zh-Hans\":\"简体中文\",\"zh-Hant\":\"繁體中文\",\"zh\":\"中文\",\"en\":\"英语\",\"ja\":\"日语\",\"ko\":\"韩语\"}},\"metadata\":{\"authWall\":{\"credentialAdvice\":\"换一份凭据后重跑\",\"status\":\"来源返回 {{status}}，{{advice}}\",\"redirect\":\"重定向终点落在 {{path}}，{{advice}}\",\"loginPage\":\"{{page}}，{{advice}}\",\"javdbLoginPage\":\"javdb 登录页\",\"ambiguous\":\"来源返回 {{status}}：可能是凭据失效，也可能是出口 IP 被封，先看站点是否要求登录再决定换凭据还是等\"},\"warning\":{\"performerRepeated\":\"来源演员名含重复片段，已规范化：{{original}} → {{name}}\",\"releaseDateInvalid\":\"来源发行日期无效，已忽略：{{value}}\",\"releaseDateNormalized\":\"来源发行时间已规范化为日期：{{value}} → {{normalized}}\",\"tooManyLinks\":\"来源返回 {{count}} 个链接；候选只保留前 {{limit}} 个，完整值仍在原始快照\",\"valueRepeated\":\"来源值含重复片段，已规范化：{{original}} → {{name}}\"},\"evidence\":{\"runtime\":\"{{minutes}} 分钟\",\"poster\":\"海报（{{host}}）\",\"cover\":\"封面（{{host}}）\",\"trailer\":\"预告片（{{host}}）\",\"screenshots\":\"{{count}} 张截图（{{hosts}}）\",\"screenshotsMore\":\"{{count}} 张截图（{{hosts}} 等）\",\"externalSource\":\"外部来源\"}},\"javdbBrowserLogin\":{\"waiting\":\"请在打开的浏览器窗口中登录 JavDB。登录后会自动保存会话。\",\"done\":\"已连接 JavDB，登录会话已保存。\",\"cancelled\":\"已取消 JavDB 登录。\",\"windowClosed\":\"JavDB 登录窗口已关闭。\",\"timeout\":\"在 {{minutes}} 分钟内未完成 JavDB 登录，请重新打开登录窗口。\",\"failed\":\"未能保存 JavDB 登录会话。请重新连接或手动导入 Cookie。\",\"browserMissing\":\"未找到可用的本机浏览器，请手动导入 JavDB Cookie。\",\"proxyWithCredentials\":\"浏览器无法使用带认证的来源代理。请检查连接方式或手动导入 JavDB Cookie。\"},\"sourceBrowserLogin\":{\"waiting\":\"请在打开的浏览器窗口中登录。确认会话后会自动保存。\",\"done\":\"已连接，登录会话已保存。\",\"cancelled\":\"已取消登录。\",\"windowClosed\":\"登录窗口已关闭。\",\"timeout\":\"在 {{minutes}} 分钟内未确认登录会话。请重新打开登录窗口。\",\"failed\":\"未能保存登录会话。请重新连接或手动配置凭据。\",\"browserMissing\":\"未找到可用的本机浏览器，请手动配置凭据。\",\"proxyWithCredentials\":\"浏览器无法使用带认证的代理。请检查连接方式或手动配置凭据。\"},\"sourceChecks\":{\"sampleMatched\":\"已查询并核对样本 {{code}}。\",\"sampleMissing\":\"未找到样本 {{code}}，请检查来源查询是否可用。\",\"sampleIncomplete\":\"样本 {{code}} 的身份或标题未能核对。\",\"mobileBroadbandHint\":\"中国移动宽带直连 DMM 图片主机常在握手后被断开，请把 DMM / FANZA 的连接方式设成 Peach 代理。\",\"target\":{\"page\":\"来源页面\",\"lookup\":\"作品样本查询\",\"session\":\"登录会话\",\"cdn\":\"图片 CDN\"},\"cooldown\":\"已暂时停止访问来源，请稍后重试。\",\"proxy\":\"代理连接失败，请检查 Peach 代理。\",\"timeout\":\"来源连接超时，请稍后重试或检查连接方式。\",\"cdnUnreachable\":\"无法连接来源。{{hint}}\",\"unreachable\":\"无法连接来源，请检查连接方式。\",\"challenge\":\"来源返回人机验证页，请检查来源验证状态或更换出口。\",\"rateLimited\":\"来源正在限流，请稍后重试。\",\"notFound\":\"来源检查地址不存在，请核对站点地址。\",\"signIn\":\"来源要求登录或验证，请在官网完成登录后重试。\",\"sessionMissing\":\"请先保存 JavDB Cookie。\",\"sessionRejected\":\"JavDB 要求重新登录。请在官网登录后更新 Cookie。\",\"sessionVerified\":\"JavDB 登录会话有效。\",\"sessionUnconfirmed\":\"未能确认 JavDB 登录状态。请查看官网个人资料页是否能打开。\",\"reason\":\"{{reason}}。\",\"unavailable\":\"来源暂不可用，请稍后重试。\",\"needsCode\":\"片商官网按番号选择，请输入馆藏番号检查高清封面。\",\"noImageHost\":\"这个来源没有固定的图片主机，图片这一跳未检查。\"},\"sourcePreflight\":{\"outcome\":{\"ok\":\"可连接\",\"auth\":\"登录或人机验证\",\"http\":\"HTTP 错误\",\"cooldown\":\"暂时停止访问\",\"network\":\"网络失败\",\"skipped\":\"未检查\"}},\"scrapingAccess\":{\"makers\":\"片商官网\",\"unreachable\":\"无法连接来源，请检查该来源的网络设置\"},\"feeds\":{\"kind\":{\"javdbActor\":\"JAV 订阅\",\"dmmActress\":\"JAV 订阅 · DMM\"}},\"followCheck\":{\"coolingDown\":\"本次跳过 {{provider}}。来源限制了请求频率，请在 {{seconds}} 秒后重试\"},\"followEvidence\":{\"runLabel\":\"删除旧快照\",\"stoppedByUser\":\"用户停止任务\"},\"followStore\":{\"evidenceUnwritable\":\"无法写入证据目录 {{path}}：{{error}}\"},\"timelineSheets\":{\"stoppedByUser\":\"已按停\"},\"fc2Similarity\":{\"commentOnly\":\"匿名评论等价标记只作候选\",\"collection\":\"涉及合集，只能复核分片关系，不能整体合并\",\"notInLedger\":\"其中一个番号尚不在本地 ledger\",\"partConflict\":\"本地文件分片标记不同\",\"reason\":\"{{left}} ↔ {{right}}；证据：{{kinds}}\"},\"fc2Sellers\":{\"nameMatchesAccounts\":\"同名命中多个账号\",\"nameOtherAccount\":\"同名对应不同 FC2 账号\",\"sharedName\":\"不同 FC2 账号使用相同卖家名称\",\"conflictingAccounts\":\"作品来源给出不同卖家账号\",\"evidence\":\"作品 {{code}} 的販売者：{{name}}；账号 {{account}}\",\"rejectedName\":\"摄取判定不收这个卖家名\"},\"westernProfiles\":{\"conflict\":{\"officialExists\":\"已有官网\",\"otherAccount\":\"{{site}} 已登记另一个账号\",\"otherPage\":\"{{host}} 已登记另一页\"}},\"resourceIdentification\":{\"onlineCandidate\":\"联网识别候选，需核对来源页\"},\"followSources\":{\"linkEvidence\":\"链接直接指明\",\"iwaraExternalPlayer\":\"Iwara 此条目使用外部播放器，请打开来源页面观看\",\"postTitle\":\"{{site}} 帖子 {{post}}\"},\"fanbox\":{\"cover\":\"封面\",\"image\":\"图片 {{number}}\",\"file\":\"文件 {{number}}\"},\"seesaa\":{\"reviewCast\":\"社区 Wiki 的出演断言需要人工复核；人物页链接不自动合并艺名\",\"incompleteCast\":\"出演栏含未识别或不确定内容，无法确认完整出演名单\"},\"resourceSearch\":{\"requestTimedOut\":\"请求超时\",\"connectionFailed\":\"无法访问\",\"unauthorized\":\"需要身份验证（HTTP 401）\",\"accessDenied\":\"拒绝访问（HTTP 403）\",\"rateLimited\":\"请求被限流（HTTP 429）\",\"httpFailure\":\"请求失败（HTTP {{status}}）\",\"invalidResponse\":\"响应格式无效\",\"indexerRejected\":\"索引器返回错误\",\"requestFailed\":\"请求失败\",\"reject\":{\"code\":\"番号不符\",\"size\":\"体积不在区间\",\"seeders\":\"没有人做种\",\"hash\":\"取不到 infohash\"},\"rejectedCount\":\"{{reason}} {{count}} 条\",\"allRejected\":\"索引器返回了 {{total}} 条结果，都没通过筛选：{{counts}}\",\"noIndexer\":\"没有启用备用索引器\",\"busy\":\"资源搜索正在进行，请稍后重试\",\"indexerFailed\":\"{{indexer}}：请求失败或响应格式不正确，请检查索引器\",\"indexerError\":\"{{indexer}}：{{error}}\",\"allFailed\":\"所有索引器都未能完成搜索\"},\"javdbPublic\":{\"magnetsUnfetched\":\"JavDB 磁链区查询失败：{{error}}\",\"reviewPagesQueried\":\"已查询前 {{pages}} 页评论资源。\",\"commentsUnfetched\":\"JavDB 评论区查询失败：{{error}}\"},\"javdb\":{\"commentSource\":\"JavDB 评论\"},\"magnetChain\":{\"staleReused\":\"已沿用上次结果：{{error}}\",\"sourceFailed\":\"{{source}}：{{error}}\",\"sourceUnfetched\":\"{{source}}：搜索失败\",\"incomplete\":\"部分来源搜索失败，请稍后重试。\"},\"wantsMagnets\":{\"linksUnfetched\":\"资源链接查询失败，请稍后重试。\",\"chainUnfetched\":\"资源搜索失败，请稍后重试。\"},\"javBrowser\":{\"sourceFailures\":\"{{failures}}\",\"sourceFailuresWaiting\":\"{{error}}，等待自动重试\",\"searchRetriesExhausted\":\"自动重试 {{attempts}} 次后搜索仍失败。{{error}}\",\"noMatchWithSourceFailure\":\"其余来源没找到。{{error}}。来源恢复后自动补查\",\"idle\":\"可以加入 Peach 馆藏\",\"queued\":\"等待搜索磁力\",\"searching\":\"正在搜索磁力\",\"submitted\":\"云下载进行中\",\"ingested\":\"已加入 Peach 馆藏\",\"owned\":\"馆藏已有该番号影片\",\"failed\":\"添加失败，可重试\",\"noMatch\":\"未找到可自动下载的磁力，可重试\",\"noMatchSourcesPaused\":\"其余来源没找到。{{sources}} 搜索失败，恢复后自动补查\",\"searchFailedWith\":\"资源搜索失败：{{error}}\",\"noOtherMagnet\":\"没有其他可用磁力，可在 Peach 手动选择资源\",\"disabled\":\"浏览器添加已关闭\",\"searchUnavailable\":\"资源搜索暂不可用，请在 Peach 检查来源后重试\",\"retriesExhausted\":\"自动重试 {{attempts}} 次后仍未完成；搜索或云下载提交失败，请在 Peach 检查来源和下载渠道后重试\",\"submitFailed\":\"搜索或云下载提交失败，请在 Peach 检查来源和下载渠道后重试\",\"retryWaiting\":\"暂时不可用，等待自动重试\",\"sourcesWaiting\":\"{{sources}} 搜索失败，等待自动重试\",\"sourcesUnfetched\":\"{{sources}} 搜索失败\",\"searchFailedWaiting\":\"资源搜索失败：{{error}}；等待自动重试\",\"sourcesExhausted\":\"{{sources}} 自动重试 {{attempts}} 次后仍无法完成搜索\"},\"followCreators\":{\"evidence\":{\"source\":\"{{provider}} 关注来源本身\",\"archived\":\"{{provider}} 归档的原站账号 {{account}}\",\"profileCard\":\"{{provider}} 名片 {{account}}\"},\"hold\":{\"sameKeyFiled\":\"同一名字键的来源已建档\",\"sameKeySplit\":\"同一名字键的来源分属几个实体\",\"notAName\":\"名字是平台、目录或转载站\",\"nameTaken\":\"数据库里已有同名创作者\",\"namesCollide\":\"几组关注作者归一成同一个名字\"},\"held\":\"{{name}}（{{reason}}）\"},\"downloadPostprocess\":{\"waiting\":\"等待识别正片并整理\",\"noTemplate\":\"未配置整理模板\",\"keepTorrentFiles\":\"保留 qBittorrent 文件的原路径，以便继续做种\",\"noVerifiedRename\":\"{{location}} 缺少官方核验改名通道\",\"nothingToOrganize\":\"无需整理\",\"recognizing\":\"正在识别正片\",\"doneSkipped\":\"正片已绑定，资料已采集；整理跳过：{{reason}}\",\"done\":\"正片已绑定，资料已采集并完成整理\",\"donePending\":\"{{summary}}；部分资料等来源恢复后重新采集：{{pending}}\"},\"browserTransport\":{\"trafficUnobserved\":\"浏览器采集流量未观测\"},\"followBackfill\":{\"rule34-details\":\"补齐 rule34.xxx 细节\",\"rule34video-characters\":\"补记 rule34video 角色\"},\"downloadsQbittorrent\":{\"addressMissing\":\"还没有填写 qBittorrent 地址\",\"credentialsMissing\":\"还没有填写 qBittorrent 用户名和密码\",\"savePathMissing\":\"还没有填写 qBittorrent 保存目录\",\"mediaRootMissing\":\"还没有选择对应的媒体库目录\",\"savePathUnavailable\":\"默认保存目录读取失败：{{details}}\",\"action\":{\"login\":\"登录\",\"readVersion\":\"读取版本\",\"readWebapiVersion\":\"读取 WebAPI 版本\",\"readPreferences\":\"读取 qBittorrent 设置\",\"readTorrents\":\"读取 qBittorrent 任务\",\"addTorrent\":\"提交任务\",\"deleteTorrent\":\"取消任务\"}}}"),
 	taste: {
 		items: "{{items}}",
 		category: {
@@ -40990,14 +40990,16 @@ var h0 = "min-w-0", g0 = {
 	default: "rounded-2xl shadow-card",
 	chart: "rounded-2-5xl",
 	surface: "rounded-surface",
-	plain: "rounded-2xl"
+	plain: "rounded-2xl",
+	tile: "rounded-xl"
 }, v0 = {
 	line: "border border-border-button-default",
 	soft: "border border-separator-border",
 	error: "outline-1 -outline-offset-1 outline-border-error-default"
 }, y0 = {
 	none: "",
-	default: "p-5"
+	default: "p-5",
+	tile: "p-3"
 }, b0 = "cursor-pointer outline-none not-data-selected:hover:bg-card-hover focus-visible:ring-2 focus-visible:ring-border-focus-ring focus-visible:ring-offset-3", x0 = "relative data-selected:bg-background-primary-default data-selected:shadow-none data-selected:after:pointer-events-none data-selected:after:absolute data-selected:after:inset-0 data-selected:after:z-1 data-selected:after:rounded-[inherit] data-selected:after:border-2 data-selected:after:border-border-focus-ring";
 function S0(e = {}) {
 	let { variant: t = "filled", padding: n = "default", interactive: r, selectable: i, bordered: a, className: o } = e, s = e.radius ?? (t === "outlined" ? "surface" : "default");
@@ -41537,54 +41539,54 @@ var Iv = {
 function zv(e) {
 	Rv.get(e)?.destroy();
 }
-function Bv(e, { variant: t = "", axes: n } = {}) {
+function Bv(e, { variant: t = "", axes: n, position: r } = {}) {
 	if (!e) return null;
 	if (e.dataset.overlayScrollbar) {
 		if (!n || e.dataset.overlayAxes === n.join("")) return null;
 		zv(e);
 	}
-	let r = e === document.documentElement, i = r ? ["y"] : n ?? ["y", "x"], a = getComputedStyle(e), o = !r && (a.position === "absolute" || a.position === "fixed" || e.matches("dialog,[popover]")), s = r ? document.body : o ? e : e.parentElement;
-	if (!s) return null;
-	e.dataset.overlayScrollbar = "true", e.dataset.overlayAxes = i.join("");
-	let c = s.style.position, l = new AbortController(), u = !1, d = r ? null : document.createElement("div");
-	d && (d.className = "ui-ov-edges", d.hidden = !0, d.setAttribute("aria-hidden", "true"), d.innerHTML = "<span class=\"ui-ov-edge-top\"></span><span class=\"ui-ov-edge-bottom\"></span>", s.append(d));
-	let f = i.map((e) => {
+	let i = e === document.documentElement, a = i ? ["y"] : n ?? ["y", "x"], o = r ?? getComputedStyle(e).position, s = !i && (o === "absolute" || o === "fixed" || e.matches("dialog,[popover]")), c = i ? document.body : s ? e : e.parentElement;
+	if (!c) return null;
+	e.dataset.overlayScrollbar = "true", e.dataset.overlayAxes = a.join("");
+	let l = c.style.position, u = new AbortController(), d = !1, f = i ? null : document.createElement("div");
+	f && (f.className = "ui-ov-edges", f.hidden = !0, f.setAttribute("aria-hidden", "true"), f.innerHTML = "<span class=\"ui-ov-edge-top\"></span><span class=\"ui-ov-edge-bottom\"></span>", c.append(f));
+	let p = a.map((e) => {
 		let n = document.createElement("div");
 		n.className = `ovtrack ${e === "y" ? "ov-y" : "ov-x"}${t ? ` ${t}` : ""}`, n.dataset.overlayScrollbarAxis = e, n.dataset.overlayTrack = e, n.hidden = !0;
 		let r = document.createElement("div");
-		return r.className = "ovthumb", r.dataset.overlayThumb = "", n.append(r), s.append(n), {
+		return r.className = "ovthumb", r.dataset.overlayThumb = "", n.append(r), c.append(n), {
 			axis: e,
 			track: n,
 			thumb: r,
 			range: 0,
 			travel: 0
 		};
-	}), p = () => {
+	}), m = () => {
 		let t = 0, n = 0, r = e;
-		for (; r && r !== s;) {
+		for (; r && r !== c;) {
 			let e = r;
 			t += e.offsetLeft, n += e.offsetTop, r = e.offsetParent;
 		}
-		if (r === s) return {
+		if (r === c) return {
 			left: t,
 			top: n
 		};
-		let i = s.getBoundingClientRect(), a = e.getBoundingClientRect();
+		let i = c.getBoundingClientRect(), a = e.getBoundingClientRect();
 		return {
-			left: a.left - i.left - s.clientLeft,
-			top: a.top - i.top - s.clientTop
+			left: a.left - i.left - c.clientLeft,
+			top: a.top - i.top - c.clientTop
 		};
-	}, m = r, h = !1, g = () => {
-		m || (m = !0, getComputedStyle(s).position === "static" && (s.style.position = "relative", u = !0));
-		let { left: t, top: n } = r || o ? {
+	}, h = i, g = !1, _ = () => {
+		h || (h = !0, getComputedStyle(c).position === "static" && (c.style.position = "relative", d = !0));
+		let { left: t, top: n } = i || s ? {
 			left: 0,
 			top: 0
-		} : p();
+		} : m();
 		return {
 			left: t,
 			top: n,
-			hostWidth: r ? 0 : s.clientWidth,
-			hostHeight: r ? 0 : s.clientHeight,
+			hostWidth: i ? 0 : c.clientWidth,
+			hostHeight: i ? 0 : c.clientHeight,
 			width: e.clientWidth,
 			height: e.clientHeight,
 			contentWidth: e.scrollWidth,
@@ -41592,99 +41594,99 @@ function Bv(e, { variant: t = "", axes: n } = {}) {
 			scrollTop: e.scrollTop,
 			scrollLeft: e.scrollLeft
 		};
-	}, _ = ({ axis: e, track: t }, n) => {
-		r || (e === "y" ? (t.style.top = `${n.top + 8}px`, t.style.height = `${Math.max(0, n.height - 16)}px`, t.style.right = `${n.hostWidth - n.left - n.width}px`) : (t.style.left = `${n.left + 8}px`, t.style.width = `${Math.max(0, n.width - 16)}px`, t.style.bottom = `${n.hostHeight - n.top - n.height}px`));
-	}, v = 0, y = "", b = (t = e.scrollTop, n = e.scrollLeft) => {
-		if (o) {
+	}, v = ({ axis: e, track: t }, n) => {
+		i || (e === "y" ? (t.style.top = `${n.top + 8}px`, t.style.height = `${Math.max(0, n.height - 16)}px`, t.style.right = `${n.hostWidth - n.left - n.width}px`) : (t.style.left = `${n.left + 8}px`, t.style.width = `${Math.max(0, n.width - 16)}px`, t.style.bottom = `${n.hostHeight - n.top - n.height}px`));
+	}, y = 0, b = "", x = (t = e.scrollTop, n = e.scrollLeft) => {
+		if (s) {
 			let e = `translate(${n}px,${t}px)`;
-			f.forEach(({ track: t }) => {
+			p.forEach(({ track: t }) => {
 				t.style.transform = e;
-			}), d && (d.style.transform = e);
+			}), f && (f.style.transform = e);
 		}
-		if (d) {
-			let n = v > 1 && t > 1, r = v > 1 && t < v - 1, i = `${n}:${r}`;
-			i !== y && (y = i, d.hidden = !n && !r, d.classList.toggle("ui-can-scroll-top", n), d.classList.toggle("ui-can-scroll-bottom", r), n || r ? (e.style.setProperty("--scroll-edge-top", n ? "16px" : "0px"), e.style.setProperty("--scroll-edge-bottom", r ? "16px" : "0px")) : (e.style.removeProperty("--scroll-edge-top"), e.style.removeProperty("--scroll-edge-bottom")), e.toggleAttribute("data-scroll-edges", !o && (n || r)));
+		if (f) {
+			let n = y > 1 && t > 1, r = y > 1 && t < y - 1, i = `${n}:${r}`;
+			i !== b && (b = i, f.hidden = !n && !r, f.classList.toggle("ui-can-scroll-top", n), f.classList.toggle("ui-can-scroll-bottom", r), n || r ? (e.style.setProperty("--scroll-edge-top", n ? "16px" : "0px"), e.style.setProperty("--scroll-edge-bottom", r ? "16px" : "0px")) : (e.style.removeProperty("--scroll-edge-top"), e.style.removeProperty("--scroll-edge-bottom")), e.toggleAttribute("data-scroll-edges", !s && (n || r)));
 		}
-		f.forEach(({ axis: e, thumb: r, range: i, travel: a }) => {
+		p.forEach(({ axis: e, thumb: r, range: i, travel: a }) => {
 			if (i <= 1) return;
 			let o = a > 0 ? Math.max(0, Math.min(1, (e === "y" ? t : n) / i)) * a : 0;
 			r.style.transform = `translate${e === "y" ? "Y" : "X"}(${o}px)`;
 		});
-	}, x = null, S = () => {
-		x === null && (x = requestAnimationFrame(() => {
-			x = null, b();
+	}, S = null, C = () => {
+		S === null && (S = requestAnimationFrame(() => {
+			S = null, x();
 		}));
-	}, C = () => {
-		if (h) return;
-		w !== null && (cancelAnimationFrame(w), w = null);
-		let t = g();
-		if (v = t.contentHeight - t.height, d) {
+	}, w = () => {
+		if (g) return;
+		T !== null && (cancelAnimationFrame(T), T = null);
+		let t = _();
+		if (y = t.contentHeight - t.height, f) {
 			let n = e.dataset.modalBody;
-			n !== void 0 && (d.dataset.modalEdges = n), d.style.left = `${t.left}px`, d.style.top = `${t.top}px`, d.style.width = `${t.width}px`, d.style.height = `${t.height}px`;
+			n !== void 0 && (f.dataset.modalEdges = n), f.style.left = `${t.left}px`, f.style.top = `${t.top}px`, f.style.width = `${t.width}px`, f.style.height = `${t.height}px`;
 		}
-		f.forEach((e) => {
-			let { axis: n, track: i, thumb: a } = e, o = n === "y", s = o ? t.height : t.width, c = o ? t.contentHeight : t.contentWidth, l = c - s;
+		p.forEach((e) => {
+			let { axis: n, track: r, thumb: a } = e, o = n === "y", s = o ? t.height : t.width, c = o ? t.contentHeight : t.contentWidth, l = c - s;
 			if (e.range = l, e.travel = 0, l <= 1) {
-				i.hidden = !0;
+				r.hidden = !0;
 				return;
 			}
-			i.hidden = !1, _(e, t);
-			let u = r ? o ? i.clientHeight : i.clientWidth : Math.max(0, s - 16);
+			r.hidden = !1, v(e, t);
+			let u = i ? o ? r.clientHeight : r.clientWidth : Math.max(0, s - 16);
 			if (!u) return;
 			let d = Math.min(u, Math.max(24, s / c * u));
 			e.travel = u - d, a.style[o ? "height" : "width"] = `${d}px`;
-		}), b(t.scrollTop, t.scrollLeft);
-	}, w = null, T = () => {
-		w === null && (w = requestAnimationFrame(() => {
-			w = null, C();
+		}), x(t.scrollTop, t.scrollLeft);
+	}, T = null, E = () => {
+		T === null && (T = requestAnimationFrame(() => {
+			T = null, w();
 		}));
 	};
-	(r ? document : e).addEventListener("scroll", S, {
+	(i ? document : e).addEventListener("scroll", C, {
 		passive: !0,
-		signal: l.signal
+		signal: u.signal
 	});
-	let E = new ResizeObserver(C);
-	E.observe(e), r || e.addEventListener("load", T, {
+	let D = new ResizeObserver(w);
+	D.observe(e), i || e.addEventListener("load", E, {
 		capture: !0,
-		signal: l.signal
+		signal: u.signal
 	});
-	let D;
-	if (r) E.observe(document.body);
+	let O;
+	if (i) D.observe(document.body);
 	else {
 		let t = /* @__PURE__ */ new Set(), n = () => {
 			let n = new Set([...e.children].filter((e) => !e.matches(".ovtrack,.ui-ov-edges")));
 			t.forEach((e) => {
-				n.has(e) || (E.unobserve(e), t.delete(e));
+				n.has(e) || (D.unobserve(e), t.delete(e));
 			}), n.forEach((e) => {
-				t.has(e) || (E.observe(e), t.add(e));
+				t.has(e) || (D.observe(e), t.add(e));
 			});
 		};
-		n(), D = new MutationObserver(() => {
-			n(), T();
-		}), D.observe(e, { childList: !0 });
+		n(), O = new MutationObserver(() => {
+			n(), E();
+		}), O.observe(e, { childList: !0 });
 	}
-	f.forEach(({ axis: t, track: n, thumb: r }) => n.addEventListener("pointerdown", (i) => {
-		let a = t === "y", o = n.getBoundingClientRect(), s = r.getBoundingClientRect(), c = a ? o.height - s.height : o.width - s.width, u = a ? e.scrollHeight - e.clientHeight : e.scrollWidth - e.clientWidth;
-		if (c <= 0 || u <= 0) return;
+	p.forEach(({ axis: t, track: n, thumb: r }) => n.addEventListener("pointerdown", (i) => {
+		let a = t === "y", o = n.getBoundingClientRect(), s = r.getBoundingClientRect(), c = a ? o.height - s.height : o.width - s.width, l = a ? e.scrollHeight - e.clientHeight : e.scrollWidth - e.clientWidth;
+		if (c <= 0 || l <= 0) return;
 		let d = (e) => a ? e.clientY : e.clientX, f = a ? s.top : s.left, p = a ? s.bottom : s.right, m = d(i) >= f && d(i) <= p ? d(i) - f : (a ? s.height : s.width) / 2, h = a ? o.top : o.left, g = (t) => {
-			let n = Math.max(0, Math.min(u, (d(t) - h - m) / c * u));
+			let n = Math.max(0, Math.min(l, (d(t) - h - m) / c * l));
 			a ? e.scrollTop = n : e.scrollLeft = n;
 		}, _ = () => {
 			n.classList.remove("dragging"), n.removeEventListener("pointermove", g), n.removeEventListener("pointerup", _), n.removeEventListener("pointercancel", _);
 		};
-		n.classList.add("dragging"), n.setPointerCapture(i.pointerId), n.addEventListener("pointermove", g, { signal: l.signal }), n.addEventListener("pointerup", _, { signal: l.signal }), n.addEventListener("pointercancel", _, { signal: l.signal }), g(i), i.preventDefault();
-	}, { signal: l.signal }));
-	let O = Object.assign(C, {
+		n.classList.add("dragging"), n.setPointerCapture(i.pointerId), n.addEventListener("pointermove", g, { signal: u.signal }), n.addEventListener("pointerup", _, { signal: u.signal }), n.addEventListener("pointercancel", _, { signal: u.signal }), g(i), i.preventDefault();
+	}, { signal: u.signal }));
+	let k = Object.assign(w, {
 		repair() {
 			let e = !1;
-			for (let t of [...f.map(({ track: e }) => e), ...d ? [d] : []]) t.parentElement !== s && (s.append(t), e = !0);
-			e && T();
+			for (let t of [...p.map(({ track: e }) => e), ...f ? [f] : []]) t.parentElement !== c && (c.append(t), e = !0);
+			e && E();
 		},
 		destroy() {
-			Rv.get(e) === O && (h = !0, Rv.delete(e), l.abort(), E.disconnect(), D?.disconnect(), x !== null && cancelAnimationFrame(x), w !== null && cancelAnimationFrame(w), f.forEach(({ track: e }) => e.remove()), d?.remove(), delete e.dataset.overlayScrollbar, delete e.dataset.overlayAxes, delete e.dataset.scrollEdges, e.style.removeProperty("--scroll-edge-top"), e.style.removeProperty("--scroll-edge-bottom"), u && s.style.position === "relative" && ![...Rv.keys()].some((e) => e.parentElement === s) && (s.style.position = c));
+			Rv.get(e) === k && (g = !0, Rv.delete(e), u.abort(), D.disconnect(), O?.disconnect(), S !== null && cancelAnimationFrame(S), T !== null && cancelAnimationFrame(T), p.forEach(({ track: e }) => e.remove()), f?.remove(), delete e.dataset.overlayScrollbar, delete e.dataset.overlayAxes, delete e.dataset.scrollEdges, e.style.removeProperty("--scroll-edge-top"), e.style.removeProperty("--scroll-edge-bottom"), d && c.style.position === "relative" && ![...Rv.keys()].some((e) => e.parentElement === c) && (c.style.position = l));
 		}
 	});
-	return Rv.set(e, O), O;
+	return Rv.set(e, k), k;
 }
 // src/ui-kit/scroll.ts
 var Vv = /* @__PURE__ */ new Map(), Hv, Uv = 240, Wv = 50, Gv = 70, Kv = .55, qv = .35, Jv = 480;
@@ -42644,7 +42646,7 @@ function Vy(e) {
 	let { wide: n, viewBox: r } = kv(e), i = n ? ({ className: t }) => /* @__PURE__ */ (0, K.jsx)("svg", {
 		"aria-hidden": !0,
 		viewBox: r,
-		className: `iconwide shrink-0 fill-current ${t ?? "h-4 w-auto"}`,
+		className: G("iconwide shrink-0 fill-current", t ?? "h-4 w-auto"),
 		children: /* @__PURE__ */ (0, K.jsx)("use", { href: `#i-${e}` })
 	}) : ({ className: t }) => /* @__PURE__ */ (0, K.jsx)("svg", {
 		"aria-hidden": !0,
@@ -42652,7 +42654,7 @@ function Vy(e) {
 		fill: "none",
 		strokeLinecap: "round",
 		strokeLinejoin: "round",
-		className: `shrink-0 stroke-current stroke-2 ${t ?? "size-4"}`,
+		className: G("shrink-0 stroke-current stroke-2", t ?? "size-4"),
 		children: /* @__PURE__ */ (0, K.jsx)("use", { href: `#i-${e}` })
 	});
 	return i.displayName = `SpriteGlyph(${e})`, By.set(e, i), i;
@@ -43922,7 +43924,7 @@ function i3(e) {
 		if (!t) return;
 		let n = document.createElement("span");
 		n.setAttribute("aria-hidden", "true"), n.dataset.movingSurface = e, n.hidden = !0, t.prepend(n), t.dataset.surfaceHost = e;
-		let r = matchMedia("(prefers-reduced-motion: reduce)"), i = matchMedia("(hover: hover) and (pointer: fine)"), a = !1, o = null, s = null, c = "", l, u = e === "selection" ? "[role=\"tab\"],label[data-rac]" : "[role=\"option\"],button", d = () => [...t.querySelectorAll(u)].filter((e) => e.getBoundingClientRect().width > 0), f = () => {
+		let r = matchMedia("(prefers-reduced-motion: reduce)"), i = matchMedia("(hover: hover) and (pointer: fine)"), a = !1, o = null, s = null, c = "", l, u = e === "selection" ? "[role=\"tab\"],label[data-rac]" : "[role=\"option\"],[role=\"menuitem\"],button", d = () => [...t.querySelectorAll(u)].filter((e) => e.getBoundingClientRect().width > 0), f = () => {
 			l?.cancel(), n.hidden = !0, s = null, c = "", delete t.dataset.surfaceReady;
 		}, p = (u = !1) => {
 			let p = d(), m = p.find((e) => e.hasAttribute("data-selected") || e.getAttribute("aria-selected") === "true"), h = e === "selection" ? m : o;
@@ -43994,7 +43996,7 @@ function o3(e) {
 		ref: t
 	});
 }
-var s3 = "inline-flex w-max max-w-full items-center gap-0.5 overflow-x-auto overscroll-x-contain rounded-2lg bg-background-tertiary-default p-1", c3 = "flex min-h-7 flex-none cursor-pointer items-center gap-1.5 rounded-md px-2.5 py-1 max-sm:px-2 text-body-medium whitespace-nowrap text-text-secondary outline-none transition-colors hover:text-text-primary focus-visible:ring-2 focus-visible:ring-border-focus-ring data-focus-visible:ring-2 data-focus-visible:ring-border-focus-ring data-selected:bg-background-primary-default data-selected:text-text-primary data-selected:shadow-card dark:data-selected:bg-background-primary-hover";
+var s3 = "inline-flex w-max max-w-full items-center gap-0.5 overflow-x-auto overscroll-x-contain rounded-2lg bg-background-tertiary-default p-1", c3 = "flex min-h-7 flex-none cursor-pointer items-center gap-1.5 rounded-md px-2.5 py-1 max-sm:px-2 text-body-medium whitespace-nowrap text-text-secondary outline-none transition-colors hover:text-text-primary focus-visible:ring-2 focus-visible:ring-border-focus-ring data-focus-visible:ring-2 data-focus-visible:ring-border-focus-ring data-selected:bg-segment-selected data-selected:text-text-primary data-selected:shadow-card";
 // src/react/components/configuration-fields.tsx
 function l3({ id: e, label: t, value: n, onChange: r, options: i, isDisabled: a, isInvalid: o, errorMessage: s, children: c }) {
 	let l = `${e}-label`, u = `${e}-error`, d = !!(o && s);
@@ -44373,7 +44375,7 @@ function k3({ prefix: e, renderValue: t, size: n, ...r }) {
 	});
 	let i = n === "sm" ? "me-0.5" : "me-0.75", a = (n) => /* @__PURE__ */ (0, K.jsxs)(K.Fragment, { children: [/* @__PURE__ */ (0, K.jsx)("span", {
 		"aria-hidden": !0,
-		className: `shrink-0 text-text-tertiary ${i}`,
+		className: G("shrink-0 text-text-tertiary", i),
 		children: e
 	}), typeof t == "function" ? t(n) : t ?? n.defaultChildren] });
 	return /* @__PURE__ */ (0, K.jsx)(N2, {
@@ -46314,8 +46316,35 @@ function B6({ reading: e, label: t = V(e?.sent ? "shell:fileTransfer.processing"
 		showValueLabel: !!e?.total && !e.sent
 	});
 }
-// src/react/boardui/components/base/radio/radio.tsx
+// src/react/components/attachment-thumb.tsx
 var V6 = {
+	square: "size-14",
+	wide: "h-14 w-28"
+};
+function H6({ shape: e = "square", title: t, removeLabel: n, onRemove: r, removeDisabled: i, attrs: a, children: o }) {
+	return /* @__PURE__ */ (0, K.jsxs)("div", {
+		...a,
+		title: t,
+		className: G("relative shrink-0 overflow-hidden rounded-xl border border-border-button-default bg-background-secondary-default", V6[e]),
+		children: [o, /* @__PURE__ */ (0, K.jsx)("div", {
+			"data-attachment-remove": "",
+			className: "absolute end-0.5 top-0.5 size-6 overflow-hidden rounded-full",
+			children: /* @__PURE__ */ (0, K.jsx)(q, {
+				type: "button",
+				variant: "secondary",
+				size: "xs",
+				iconOnly: !0,
+				leadingIcon: G1,
+				disabled: i,
+				onClick: r,
+				"aria-label": n,
+				title: n
+			})
+		})]
+	});
+}
+// src/react/boardui/components/base/radio/radio.tsx
+var U6 = {
 	sm: {
 		dot: "size-3.5",
 		inner: "size-[5px]",
@@ -46333,8 +46362,8 @@ var V6 = {
 		label: "text-body-medium"
 	}
 };
-function H6({ selected: e = !1, size: t = "sm", focusVisible: n = !1, className: r }) {
-	let i = V6[t];
+function W6({ selected: e = !1, size: t = "sm", focusVisible: n = !1, className: r }) {
+	let i = U6[t];
 	return /* @__PURE__ */ (0, K.jsxs)("span", {
 		"aria-hidden": !0,
 		className: G("relative flex shrink-0 items-center justify-center rounded-full", i.dot, n && "ring-2 ring-border-focus-ring ring-offset-2", r),
@@ -46345,7 +46374,7 @@ function H6({ selected: e = !1, size: t = "sm", focusVisible: n = !1, className:
 		]
 	});
 }
-function U6({ className: e, children: t, ref: n, ...r }) {
+function G6({ className: e, children: t, ref: n, ...r }) {
 	return /* @__PURE__ */ (0, K.jsx)(s1, {
 		ref: n,
 		...r,
@@ -46353,13 +46382,13 @@ function U6({ className: e, children: t, ref: n, ...r }) {
 		children: t
 	});
 }
-function W6({ className: e, children: t, size: n = "md", ref: r, ...i }) {
-	let a = V6[n];
+function K6({ className: e, children: t, size: n = "md", ref: r, ...i }) {
+	let a = U6[n];
 	return /* @__PURE__ */ (0, K.jsx)(c1, {
 		ref: r,
 		...i,
 		className: (t) => G("group inline-flex items-center select-none", a.gap, t.isDisabled ? "cursor-not-allowed opacity-50" : "cursor-pointer", typeof e == "function" ? e(t) : e),
-		children: (e) => /* @__PURE__ */ (0, K.jsxs)(K.Fragment, { children: [/* @__PURE__ */ (0, K.jsx)(H6, {
+		children: (e) => /* @__PURE__ */ (0, K.jsxs)(K.Fragment, { children: [/* @__PURE__ */ (0, K.jsx)(W6, {
 			selected: e.isSelected,
 			size: n,
 			focusVisible: e.isFocusVisible
@@ -46370,7 +46399,7 @@ function W6({ className: e, children: t, size: n = "md", ref: r, ...i }) {
 	});
 }
 // src/react/boardui/components/base/textarea/textarea.tsx
-var G6 = Nr({
+var q6 = Nr({
 	field: "relative flex w-full flex-col rounded-2lg bg-background-tertiary-default text-foreground-icon-tertiary ring-2 ring-inset ring-transparent transition-[background-color,box-shadow,color] duration-[var(--input-transition-ms)] ease",
 	fieldSize: {
 		medium: "p-2",
@@ -46383,8 +46412,8 @@ var G6 = Nr({
 	},
 	footer: "flex w-full items-start justify-between gap-3",
 	count: "ms-auto shrink-0 pt-px text-caption-1-medium text-text-tertiary tabular-nums"
-}), K6 = 20;
-function q6({ size: e, rows: t = 3, autoResize: n = !1, maxRows: r, resize: i = "vertical", fieldClassName: a, className: o, ref: s, groupRef: c, onInput: l, ...u }) {
+}), J6 = 20;
+function Y6({ size: e, rows: t = 3, autoResize: n = !1, maxRows: r, resize: i = "vertical", fieldClassName: a, className: o, ref: s, groupRef: c, onInput: l, ...u }) {
 	let d = (0, H.useContext)(s0), f = e ?? d.size ?? "medium", p = (0, H.useRef)(null), m = (e) => {
 		p.current = e, typeof s == "function" ? s(e) : s && (s.current = e);
 	}, h = () => {
@@ -46394,14 +46423,14 @@ function q6({ size: e, rows: t = 3, autoResize: n = !1, maxRows: r, resize: i = 
 			e.style.height = "", e.style.maxHeight = "", e.style.overflowY = "";
 			return;
 		}
-		let i = parseFloat(window.getComputedStyle(e).lineHeight) || K6, a = r ? r * i : 1e400;
+		let i = parseFloat(window.getComputedStyle(e).lineHeight) || J6, a = r ? r * i : 1e400;
 		e.style.height = "0px";
 		let o = Math.max(e.scrollHeight, t * i);
 		e.style.height = `${Math.min(o, a)}px`, e.style.maxHeight = r ? `${a}px` : "", e.style.overflowY = o > a ? "auto" : "hidden";
 	};
 	return (0, H.useLayoutEffect)(h), /* @__PURE__ */ (0, K.jsx)(yu, {
 		ref: c,
-		className: ({ isFocusWithin: e, isHovered: t, isDisabled: n, isInvalid: r }) => G(G6.field, G6.fieldSize[f], t && !e && !n && !r && "ring-border-button-hover", e && !n && !r && "ring-border-button-active", n && "bg-input-disabled-background text-input-disabled-foreground", r && "bg-background-tertiary-error text-foreground-icon-error", d.fieldClassName, a),
+		className: ({ isFocusWithin: e, isHovered: t, isDisabled: n, isInvalid: r }) => G(q6.field, q6.fieldSize[f], t && !e && !n && !r && "ring-border-button-hover", e && !n && !r && "ring-border-button-active", n && "bg-input-disabled-background text-input-disabled-foreground", r && "bg-background-tertiary-error text-foreground-icon-error", d.fieldClassName, a),
 		children: /* @__PURE__ */ (0, K.jsx)(N1, {
 			ref: m,
 			rows: t,
@@ -46409,12 +46438,12 @@ function q6({ size: e, rows: t = 3, autoResize: n = !1, maxRows: r, resize: i = 
 			onInput: (e) => {
 				h(), l?.(e);
 			},
-			className: G(G6.textarea, G6.resize[n ? "none" : i], d.inputClassName, o)
+			className: G(q6.textarea, q6.resize[n ? "none" : i], d.inputClassName, o)
 		})
 	});
 }
-q6.displayName = "TextareaBase";
-function J6({ label: e, hint: t, tooltip: n, placeholder: r, rows: i, autoResize: a, maxRows: o, resize: s, maxLength: c, showCount: l = !1, fieldClassName: u, ref: d, groupRef: f, className: p, value: m, defaultValue: h, onChange: g, ..._ }) {
+Y6.displayName = "TextareaBase";
+function X6({ label: e, hint: t, tooltip: n, placeholder: r, rows: i, autoResize: a, maxRows: o, resize: s, maxLength: c, showCount: l = !1, fieldClassName: u, ref: d, groupRef: f, className: p, value: m, defaultValue: h, onChange: g, ..._ }) {
 	let [v, y] = (0, H.useState)(() => (h ?? "").length), b = m === void 0 ? v : m.length;
 	return /* @__PURE__ */ (0, K.jsx)(c0, {
 		..._,
@@ -46432,7 +46461,7 @@ function J6({ label: e, hint: t, tooltip: n, placeholder: r, rows: i, autoResize
 				tooltip: n,
 				children: e
 			}),
-			/* @__PURE__ */ (0, K.jsx)(q6, {
+			/* @__PURE__ */ (0, K.jsx)(Y6, {
 				ref: d,
 				groupRef: f,
 				placeholder: r,
@@ -46444,42 +46473,42 @@ function J6({ label: e, hint: t, tooltip: n, placeholder: r, rows: i, autoResize
 				fieldClassName: u
 			}),
 			(t || l) && /* @__PURE__ */ (0, K.jsxs)("div", {
-				className: G6.footer,
+				className: q6.footer,
 				children: [t && /* @__PURE__ */ (0, K.jsx)(o0, {
 					isInvalid: m,
 					children: t
 				}), l && /* @__PURE__ */ (0, K.jsx)("span", {
-					className: G(G6.count, m && "text-text-error-primary"),
+					className: G(q6.count, m && "text-text-error-primary"),
 					children: c ? `${b}/${c}` : b
 				})]
 			})
 		] })
 	});
 }
-J6.displayName = "Textarea";
+X6.displayName = "Textarea";
 // src/jav-artwork.ts
-function Y6(e) {
+function Z6(e) {
 	return [
 		"small",
 		"sleeve",
 		"preview"
 	].includes(String(e)) ? "small" : "big";
 }
-function X6(e) {
+function Q6(e) {
 	return {
-		javLayout: Y6(e.javLayout),
-		javImage: Z6(e.javLayout === "preview" ? "thumbnail" : e.javImage)
+		javLayout: Z6(e.javLayout),
+		javImage: $6(e.javLayout === "preview" ? "thumbnail" : e.javImage)
 	};
 }
-function Z6(e) {
+function $6(e) {
 	return e === "thumbnail" ? "thumbnail" : "cover";
 }
 // src/number-setting.ts
-function Q6(e, t, n, r) {
+function eb(e, t, n, r) {
 	return Number.isInteger(e) && e >= t && e <= n ? e : r;
 }
 // src/settings-store.ts
-function $6(e, t) {
+function tb(e, t) {
 	let n = /* @__PURE__ */ new Set(), r = 0, i = () => {
 		r += 1, n.forEach((e) => e());
 	};
@@ -46504,7 +46533,7 @@ function $6(e, t) {
 	};
 }
 // src/application/navigation-items.ts
-var eb = [
+var nb = [
 	[
 		"",
 		V("navigation:sidebar.home"),
@@ -46570,7 +46599,7 @@ var eb = [
 		V("navigation:sidebar.manage"),
 		"wrench"
 	]
-], tb = [
+], rb = [
 	[
 		"stats",
 		V("navigation:manage.stats"),
@@ -46616,7 +46645,7 @@ var eb = [
 		V("navigation:manage.configuration"),
 		"folder-cog"
 	]
-], nb = [
+], ib = [
 	"stats",
 	"taste",
 	"cleanup",
@@ -46624,17 +46653,17 @@ var eb = [
 	"activity",
 	"configuration"
 ];
-function rb(e) {
-	return [.../* @__PURE__ */ new Set([...(Array.isArray(e) ? e : []).filter((e) => nb.includes(e)), ...nb])];
+function ab(e) {
+	return [.../* @__PURE__ */ new Set([...(Array.isArray(e) ? e : []).filter((e) => ib.includes(e)), ...ib])];
 }
-var ib = tb.flatMap(([e, t, n]) => e === "configuration" ? [] : [[
+var ob = rb.flatMap(([e, t, n]) => e === "configuration" ? [] : [[
 	e === "follow" ? "follow-manage" : e === "cleanup" ? "data-cleanup" : e,
 	t,
 	n
 ]]);
-[...eb, ...ib];
+[...nb, ...ob];
 // src/sidebar.ts
-var ab = [
+var sb = [
 	"",
 	"ai",
 	"follow",
@@ -46644,7 +46673,7 @@ var ab = [
 	"studios",
 	"flagged",
 	"manage"
-], ob = [
+], cb = [
 	"series",
 	"agencies",
 	"playlists",
@@ -46655,13 +46684,13 @@ var ab = [
 	"trash",
 	"follow-manage",
 	"quality"
-], sb = /* @__PURE__ */ new Set([...ab, ...ob]), cb = (e) => e === "ads" || e === "dupes" ? "data-cleanup" : e;
-function lb(e) {
-	let t = Array.isArray(e) ? e.filter((e) => typeof e == "string") : [], n = [...new Set(t.map(cb))].filter((e) => sb.has(e));
-	return n.length ? n : [...ab];
+], lb = /* @__PURE__ */ new Set([...sb, ...cb]), ub = (e) => e === "ads" || e === "dupes" ? "data-cleanup" : e;
+function db(e) {
+	let t = Array.isArray(e) ? e.filter((e) => typeof e == "string") : [], n = [...new Set(t.map(ub))].filter((e) => lb.has(e));
+	return n.length ? n : [...sb];
 }
 // src/sidebar-filters.ts
-var ub = [
+var fb = [
 	"storage",
 	"duration",
 	"region",
@@ -46671,30 +46700,30 @@ var ub = [
 	"contentTags",
 	"videoProperties",
 	"followingTags"
-], db = [
+], pb = [
 	"storage",
 	"duration",
 	"contentTags"
-], fb = [
+], mb = [
 	"rating",
 	"resolution",
 	"size",
 	"release"
-], pb = {
-	catalog: [...ub, ...fb],
-	follow: db
+], hb = {
+	catalog: [...fb, ...mb],
+	follow: pb
 };
-function mb(e) {
+function gb(e) {
 	if (!e || typeof e != "object" || Array.isArray(e)) return {};
 	let t = e, n = {};
 	for (let e of ["catalog", "follow"]) {
-		let r = t[e], i = pb[e];
+		let r = t[e], i = hb[e];
 		Array.isArray(r) && (n[e] = [...new Set(r.filter((e) => i.includes(e)))]);
 	}
 	return n;
 }
 // src/navigation-order.ts
-var hb = {
+var _b = {
 	review: {
 		label: V("navigation:navigationGroups.review"),
 		items: [
@@ -46762,22 +46791,22 @@ var hb = {
 			["content", V("navigation:preferenceSections.content")]
 		]
 	}
-}, gb = (e) => hb[e].items.map(([e]) => e), _b = (e) => e === "favorites" ? ["all"] : [];
-function vb(e, t) {
-	let n = gb(e), r = Array.isArray(t) ? t.filter((e) => typeof e == "string" && n.includes(e)) : [];
+}, vb = (e) => _b[e].items.map(([e]) => e), yb = (e) => e === "favorites" ? ["all"] : [];
+function bb(e, t) {
+	let n = vb(e), r = Array.isArray(t) ? t.filter((e) => typeof e == "string" && n.includes(e)) : [];
 	return [.../* @__PURE__ */ new Set([
-		..._b(e),
+		...yb(e),
 		...r,
 		...n
 	])];
 }
-function yb(e) {
+function xb(e) {
 	if (!e || typeof e != "object" || Array.isArray(e)) return {};
 	let t = e;
-	return Object.fromEntries(Object.keys(hb).filter((e) => Array.isArray(t[e])).map((e) => [e, vb(e, t[e])]));
+	return Object.fromEntries(Object.keys(_b).filter((e) => Array.isArray(t[e])).map((e) => [e, bb(e, t[e])]));
 }
 // src/sort-preferences.ts
-var bb = [
+var Sb = [
 	["seed", V("settings:shared.random")],
 	["rating", V("settings:shared.rating")],
 	["o", V("settings:shared.climaxCount")],
@@ -46786,13 +46815,13 @@ var bb = [
 	["size", V("settings:shared.fileSize")],
 	["new", V("settings:shared.dateAdded")],
 	["played", V("settings:shared.lastWatched")]
-], xb = ["release", V("settings:sortOrder.releaseDate")], Sb = [...bb, xb].map(([e]) => e);
+], Cb = ["release", V("settings:sortOrder.releaseDate")], wb = [...Sb, Cb].map(([e]) => e);
 V("settings:sortOrder.highestFirst"), V("settings:sortOrder.lowestFirst"), V("settings:sortOrder.mostFirst"), V("settings:sortOrder.fewestFirst"), V("settings:sortOrder.mostFirst"), V("settings:sortOrder.fewestFirst"), V("settings:sortOrder.longestFirst"), V("settings:sortOrder.shortestFirst"), V("settings:sortOrder.largestFirst"), V("settings:sortOrder.smallestFirst"), V("settings:sortOrder.newestFirst"), V("settings:sortOrder.oldestFirst"), V("settings:sortOrder.recentFirst"), V("settings:sortOrder.leastRecentFirst"), V("settings:sortOrder.newestFirst"), V("settings:sortOrder.oldestFirst");
-var Cb = {
+var Tb = {
 	big: ["size", "desc"],
 	short: ["dur", "asc"],
 	long: ["dur", "desc"]
-}, wb = {
+}, Eb = {
 	catalog: [
 		"performer",
 		"studio",
@@ -46819,9 +46848,9 @@ var Cb = {
 		"studio",
 		"tags"
 	]
-}, Tb = {
+}, Db = {
 	catalog: [
-		...wb.catalog,
+		...Eb.catalog,
 		"rating",
 		"o",
 		"plays",
@@ -46832,7 +46861,7 @@ var Cb = {
 		"release"
 	],
 	jav: [
-		...wb.jav,
+		...Eb.jav,
 		"release",
 		"rating",
 		"o",
@@ -46843,13 +46872,13 @@ var Cb = {
 		"played"
 	],
 	follow: [
-		...wb.follow,
+		...Eb.follow,
 		"new",
 		"hot",
 		"dur"
 	],
 	releases: [
-		...wb.releases,
+		...Eb.releases,
 		"release_date",
 		"source_score",
 		"duration",
@@ -46857,7 +46886,7 @@ var Cb = {
 		"taste"
 	],
 	discover: [
-		...wb.discover,
+		...Eb.discover,
 		"taste",
 		"release_date",
 		"source_score",
@@ -46865,59 +46894,59 @@ var Cb = {
 		"code"
 	],
 	javOnline: [
-		...wb.javOnline,
+		...Eb.javOnline,
 		"release",
 		"dur",
 		"code"
 	]
 };
-function Eb(e, t) {
-	let n = Tb[e], r = t && typeof t == "object" && !Array.isArray(t) ? t : {}, i = (e) => Array.isArray(e) ? [...new Set(e.filter((e) => typeof e == "string" && n.includes(e)))] : [], a = i(r.order), o = wb[e];
+function Ob(e, t) {
+	let n = Db[e], r = t && typeof t == "object" && !Array.isArray(t) ? t : {}, i = (e) => Array.isArray(e) ? [...new Set(e.filter((e) => typeof e == "string" && n.includes(e)))] : [], a = i(r.order), o = Eb[e];
 	return a.some((e) => o.includes(e)) || a.unshift(...o), {
 		order: [.../* @__PURE__ */ new Set([...a, ...n])],
 		hidden: i(r.hidden).filter((e) => !o.includes(e))
 	};
 }
-function Db(e) {
+function kb(e) {
 	if (!e || typeof e != "object" || Array.isArray(e)) return {};
 	let t = e;
-	return Object.fromEntries(Object.keys(Tb).filter((e) => Object.hasOwn(t, e)).map((e) => [e, Eb(e, t[e])]));
+	return Object.fromEntries(Object.keys(Db).filter((e) => Object.hasOwn(t, e)).map((e) => [e, Ob(e, t[e])]));
 }
 // src/player/gesture-settings.ts
-var Ob = {
+var Ab = {
 	touchGestures: !0,
 	holdRate: 2,
 	swipeSeconds: 15,
 	doubleTapPercent: 35,
 	seekSeconds: 10,
 	autoFullscreen: !1
-}, kb = (e, t, n, r) => typeof e == "number" && Number.isFinite(e) ? Math.min(n, Math.max(t, e)) : r;
-function Ab(e = {}) {
+}, jb = (e, t, n, r) => typeof e == "number" && Number.isFinite(e) ? Math.min(n, Math.max(t, e)) : r;
+function Mb(e = {}) {
 	return {
 		touchGestures: e.touchGestures !== !1,
-		holdRate: kb(e.holdRate, 1.25, 4, Ob.holdRate),
-		swipeSeconds: kb(e.swipeSeconds, 1, 60, Ob.swipeSeconds),
-		doubleTapPercent: kb(e.doubleTapPercent, 15, 45, Ob.doubleTapPercent),
-		seekSeconds: kb(e.seekSeconds, 1, 300, Ob.seekSeconds),
+		holdRate: jb(e.holdRate, 1.25, 4, Ab.holdRate),
+		swipeSeconds: jb(e.swipeSeconds, 1, 60, Ab.swipeSeconds),
+		doubleTapPercent: jb(e.doubleTapPercent, 15, 45, Ab.doubleTapPercent),
+		seekSeconds: jb(e.seekSeconds, 1, 300, Ab.seekSeconds),
 		autoFullscreen: e.autoFullscreen === !0
 	};
 }
 // src/player/after-playback.ts
-var jb = [
+var Nb = [
 	"stop",
 	"next",
 	"repeat-all",
 	"shuffle",
 	"repeat-one"
-], Mb = [
+], Pb = [
 	"auto",
 	"browser",
 	"inline"
-], Nb = [
+], Fb = [
 	"theme",
 	"accent",
 	"homeGlow"
-], Pb = [
+], Ib = [
 	"catalogView",
 	"photoLayout",
 	"followLayout",
@@ -46934,37 +46963,37 @@ var jb = [
 	"recentTags",
 	"queueSort",
 	"pageSizes",
-	...Nb
-], Fb = ["queueSort", "pageSizes"], Ib = (e, t) => JSON.stringify(e) === JSON.stringify(t);
-function Lb(e) {
-	return structuredClone(Object.fromEntries(Pb.map((t) => [t, e[t]])));
+	...Fb
+], Lb = ["queueSort", "pageSizes"], Rb = (e, t) => JSON.stringify(e) === JSON.stringify(t);
+function zb(e) {
+	return structuredClone(Object.fromEntries(Ib.map((t) => [t, e[t]])));
 }
-function Rb(e, t) {
-	let n = Object.fromEntries(Pb.filter((n) => !Ib(e[n], t[n])).map((e) => [e, t[e]]));
-	for (let r of Fb) r in n && Object.assign(n, { [r]: Object.fromEntries(Object.entries(t[r] ?? {}).filter(([t, n]) => !Ib(e[r]?.[t], n))) });
+function Bb(e, t) {
+	let n = Object.fromEntries(Ib.filter((n) => !Rb(e[n], t[n])).map((e) => [e, t[e]]));
+	for (let r of Lb) r in n && Object.assign(n, { [r]: Object.fromEntries(Object.entries(t[r] ?? {}).filter(([t, n]) => !Rb(e[r]?.[t], n))) });
 	return n;
 }
-function zb(e, t) {
+function Vb(e, t) {
 	let n = {
 		...e,
 		...t
 	};
-	for (let r of Fb) r in t && Object.assign(n, { [r]: {
+	for (let r of Lb) r in t && Object.assign(n, { [r]: {
 		...e[r],
 		...t[r]
 	} });
 	return n;
 }
-function Bb(e, t) {
-	let n = Lb(e.value), r = Rb(Lb(t), n);
-	if (e.value.localAppearance) for (let e of Nb) delete r[e];
+function Hb(e, t) {
+	let n = zb(e.value), r = Bb(zb(t), n);
+	if (e.value.localAppearance) for (let e of Fb) delete r[e];
 	let i = {}, a = {}, o = {}, s = !1, c = !1, l = !1, u = e.value.localAppearance, d = () => {}, f = (s = !1) => {
-		let c = zb(zb(zb(r, i), o), a), u = Pb.filter((n) => e.value.localAppearance && Nb.includes(n) ? !1 : (n in c || s && Nb.includes(n)) && !Ib(e.value[n], n in c ? c[n] : t[n]));
+		let c = Vb(Vb(Vb(r, i), o), a), u = Ib.filter((n) => e.value.localAppearance && Fb.includes(n) ? !1 : (n in c || s && Fb.includes(n)) && !Rb(e.value[n], n in c ? c[n] : t[n]));
 		if (u.length) {
 			l = !0;
 			try {
 				for (let n of u) Object.assign(e.value, { [n]: structuredClone(n in c ? c[n] : t[n]) });
-				n = Lb(e.value), e.save();
+				n = zb(e.value), e.save();
 			} finally {
 				l = !1;
 			}
@@ -46993,20 +47022,20 @@ function Bb(e, t) {
 	};
 	return e.subscribe(() => {
 		if (l) return;
-		let t = Lb(e.value), r = Rb(n, t);
+		let t = zb(e.value), r = Bb(n, t);
 		n = t;
 		let i = u && !e.value.localAppearance;
-		if (u = e.value.localAppearance, u || i) for (let e of Nb) delete r[e];
-		Object.keys(r).length && (a = zb(a, r), p()), i && f(!0);
+		if (u = e.value.localAppearance, u || i) for (let e of Fb) delete r[e];
+		Object.keys(r).length && (a = Vb(a, r), p()), i && f(!0);
 	}), (e, t) => {
 		let n = !s;
 		d = t, i = e, s = !0, f();
-		let o = n && Object.keys(r).some((t) => !(t in e) || Fb.some((n) => n === t && Object.keys(r[n] ?? {}).some((t) => !(t in (e[n] ?? {})))));
+		let o = n && Object.keys(r).some((t) => !(t in e) || Lb.some((n) => n === t && Object.keys(r[n] ?? {}).some((t) => !(t in (e[n] ?? {})))));
 		(o || Object.keys(a).length) && p(o ? r : void 0);
 	};
 }
 // src/appearance/top-toolbar.ts
-var Vb = [
+var Ub = [
 	"immerseBtn",
 	"wallBtn",
 	"selectMode",
@@ -47014,29 +47043,29 @@ var Vb = [
 	"notificationCenter",
 	"tutorialBtn"
 ];
-function Hb(e) {
-	let t = e && typeof e == "object" ? e : {}, n = (e) => Array.isArray(e) ? [...new Set(e.filter((e) => Vb.includes(e)))] : [];
+function Wb(e) {
+	let t = e && typeof e == "object" ? e : {}, n = (e) => Array.isArray(e) ? [...new Set(e.filter((e) => Ub.includes(e)))] : [];
 	return {
-		order: [.../* @__PURE__ */ new Set([...n(t.order), ...Vb])],
+		order: [.../* @__PURE__ */ new Set([...n(t.order), ...Ub])],
 		hidden: n(t.hidden)
 	};
 }
 // src/appearance/settings.ts
-var Ub = [
+var Gb = [
 	"system",
 	"light",
 	"dark"
-], Wb = [
+], Kb = [
 	0,
 	7,
 	30,
 	90
-], Gb = {
+], qb = {
 	resume: 3,
 	recommendation: 1,
 	follow: 1,
 	task: 2
-}, Kb = {
+}, Jb = {
 	batchSize: 60,
 	defaultSort: "seed",
 	defaultSortDirection: "",
@@ -47060,8 +47089,8 @@ var Ub = [
 	theaterMode: !1,
 	theme: "system",
 	groupCollapse: !0,
-	sidebarOrder: [...ab],
-	manageOrder: [...nb],
+	sidebarOrder: [...sb],
+	manageOrder: [...ib],
 	homeGlow: B3,
 	accent: F3,
 	performerNameLanguage: "zh-CN",
@@ -47081,28 +47110,28 @@ var Ub = [
 	homeTiers: !0,
 	homePreviewOnly: !1,
 	autoChineseSubtitles: !1
-}, qb = (e, t, n) => t.includes(e) ? e : n;
-function Jb(e) {
+}, Yb = (e, t, n) => t.includes(e) ? e : n;
+function Xb(e) {
 	let t = e && typeof e == "object" ? e : {}, n = {
-		...Kb,
+		...Jb,
 		...t
 	};
-	n.followInitialDays = Wb.includes(+n.followInitialDays) ? +n.followInitialDays : 30, delete n.rotateMinutes;
+	n.followInitialDays = Kb.includes(+n.followInitialDays) ? +n.followInitialDays : 30, delete n.rotateMinutes;
 	let r = !1;
 	"swipeMinutes" in n && (delete n.swipeMinutes, r = !0);
 	let i = +n.sortDefaultsVersion || 0;
 	i < 2 && n.defaultSort === "new" && (n.defaultSort = "seed", r = !0);
-	let a = Cb[n.defaultSort];
-	i < 3 && a && (n.defaultSort = a[0], r = !0), n.sortDefaultsVersion = 3, n.batchSize = Q6(+n.batchSize, 1, 200, 60), n.defaultSort = qb(n.defaultSort, Sb, "seed"), n.defaultSortDirection = qb(n.defaultSortDirection, [
+	let a = Tb[n.defaultSort];
+	i < 3 && a && (n.defaultSort = a[0], r = !0), n.sortDefaultsVersion = 3, n.batchSize = eb(+n.batchSize, 1, 200, 60), n.defaultSort = Yb(n.defaultSort, wb, "seed"), n.defaultSortDirection = Yb(n.defaultSortDirection, [
 		"",
 		"asc",
 		"desc"
-	], ""), n.hoverDelaySeconds = Q6(+n.hoverDelaySeconds, 0, 60, 5), n.hoverPreview = n.hoverPreview !== !1;
-	let o = Ab(n);
-	n.touchGestures = o.touchGestures, n.holdRate = o.holdRate, n.swipeSeconds = o.swipeSeconds, n.doubleTapPercent = o.doubleTapPercent, n.autoFullscreen = o.autoFullscreen, n.seekSeconds = Q6(+n.seekSeconds, 1, 300, 10), delete n.loginDays, delete n.metadataRefreshDays, n.ambientMode = n.ambientMode !== !1, n.theaterMode = n.theaterMode === !0, n.groupCollapse = n.groupCollapse !== !1, n.detailAutoplay = n.detailAutoplay !== !1, n.playbackLoudness = n.playbackLoudness === !0, n.autoChineseSubtitles = n.autoChineseSubtitles === !0, n.afterPlayback = qb(n.afterPlayback, jb, "next"), n.resumeRestartPercent = Q6(+n.resumeRestartPercent, 0, 20, 5), n.miniplayer = n.miniplayer !== !1, n.pictureInPictureMode = qb(n.pictureInPictureMode, Mb, "auto"), n.uiSounds = n.uiSounds !== !1, n.feedAutoScroll = n.feedAutoScroll !== !1, n.feedNewRows = n.feedNewRows !== !1, n.homeShortsLimit = n.homeShortsLimit === 0 ? 0 : Q6(+n.homeShortsLimit, 6, 60, 18), n.homeTiers = n.homeTiers !== !1, n.homePreviewOnly = n.homePreviewOnly === !0, n.containHomeScroll = n.containHomeScroll === !0, n.completionPrompt = n.completionPrompt !== !1, n.searchRecommendations = n.searchRecommendations !== !1, n.ingestNotices = n.ingestNotices !== !1, n.ingestToasts = t.ingestToasts ?? n.ingestNotices, n.ingestToasts = n.ingestToasts !== !1, n.browserNotices = t.browserNotices === !0;
-	let s = t.notificationLimits, c = { ...Gb };
-	for (let e of Object.keys(Gb)) c[e] = Q6(s?.[e] ?? NaN, 0, 10, Gb[e]);
-	return n.notificationLimits = c, n.showFeedbackButton = n.showFeedbackButton !== !1, n.topToolbar = Hb(n.topToolbar), n.feedHideGroupCompilations = n.feedHideGroupCompilations !== !1, n.feedHideSoloCompilations = n.feedHideSoloCompilations === !0, n.feedHideExcerpts = n.feedHideExcerpts !== !1, n.searchHistoryLimit = Q6(+n.searchHistoryLimit, 0, 50, 10), n.relatedLimit = Q6(+n.relatedLimit, 0, 60, 20), n.feedLimit = Q6(+n.feedLimit, 1, 100, 12), Object.assign(n, X6(n)), n.theme = qb(n.theme, Ub, "system"), n.localAppearance = n.localAppearance === !0, n.catalogView = n.catalogView === "list" ? "list" : "cards", n.followLayout = n.followLayout === "table" ? "table" : "default", n.photoLayout = n.photoLayout === "fixed" ? "fixed" : "masonry", n.followPageSize = Q6(+n.followPageSize, 1, 200, 20), n.recentTags = Array.isArray(n.recentTags) ? n.recentTags.filter((e) => typeof e == "string" && e.trim() && e.length <= 512).slice(0, 12) : [], n.queueSort = Object.fromEntries(Object.entries({
+	], ""), n.hoverDelaySeconds = eb(+n.hoverDelaySeconds, 0, 60, 5), n.hoverPreview = n.hoverPreview !== !1;
+	let o = Mb(n);
+	n.touchGestures = o.touchGestures, n.holdRate = o.holdRate, n.swipeSeconds = o.swipeSeconds, n.doubleTapPercent = o.doubleTapPercent, n.autoFullscreen = o.autoFullscreen, n.seekSeconds = eb(+n.seekSeconds, 1, 300, 10), delete n.loginDays, delete n.metadataRefreshDays, n.ambientMode = n.ambientMode !== !1, n.theaterMode = n.theaterMode === !0, n.groupCollapse = n.groupCollapse !== !1, n.detailAutoplay = n.detailAutoplay !== !1, n.playbackLoudness = n.playbackLoudness === !0, n.autoChineseSubtitles = n.autoChineseSubtitles === !0, n.afterPlayback = Yb(n.afterPlayback, Nb, "next"), n.resumeRestartPercent = eb(+n.resumeRestartPercent, 0, 20, 5), n.miniplayer = n.miniplayer !== !1, n.pictureInPictureMode = Yb(n.pictureInPictureMode, Pb, "auto"), n.uiSounds = n.uiSounds !== !1, n.feedAutoScroll = n.feedAutoScroll !== !1, n.feedNewRows = n.feedNewRows !== !1, n.homeShortsLimit = n.homeShortsLimit === 0 ? 0 : eb(+n.homeShortsLimit, 6, 60, 18), n.homeTiers = n.homeTiers !== !1, n.homePreviewOnly = n.homePreviewOnly === !0, n.containHomeScroll = n.containHomeScroll === !0, n.completionPrompt = n.completionPrompt !== !1, n.searchRecommendations = n.searchRecommendations !== !1, n.ingestNotices = n.ingestNotices !== !1, n.ingestToasts = t.ingestToasts ?? n.ingestNotices, n.ingestToasts = n.ingestToasts !== !1, n.browserNotices = t.browserNotices === !0;
+	let s = t.notificationLimits, c = { ...qb };
+	for (let e of Object.keys(qb)) c[e] = eb(s?.[e] ?? NaN, 0, 10, qb[e]);
+	return n.notificationLimits = c, n.showFeedbackButton = n.showFeedbackButton !== !1, n.topToolbar = Wb(n.topToolbar), n.feedHideGroupCompilations = n.feedHideGroupCompilations !== !1, n.feedHideSoloCompilations = n.feedHideSoloCompilations === !0, n.feedHideExcerpts = n.feedHideExcerpts !== !1, n.searchHistoryLimit = eb(+n.searchHistoryLimit, 0, 50, 10), n.relatedLimit = eb(+n.relatedLimit, 0, 60, 20), n.feedLimit = eb(+n.feedLimit, 1, 100, 12), Object.assign(n, Q6(n)), n.theme = Yb(n.theme, Gb, "system"), n.localAppearance = n.localAppearance === !0, n.catalogView = n.catalogView === "list" ? "list" : "cards", n.followLayout = n.followLayout === "table" ? "table" : "default", n.photoLayout = n.photoLayout === "fixed" ? "fixed" : "masonry", n.followPageSize = eb(+n.followPageSize, 1, 200, 20), n.recentTags = Array.isArray(n.recentTags) ? n.recentTags.filter((e) => typeof e == "string" && e.trim() && e.length <= 512).slice(0, 12) : [], n.queueSort = Object.fromEntries(Object.entries({
 		"junk-files": ["size", "new"],
 		"quality-goals": [
 			"size",
@@ -47117,12 +47146,12 @@ function Jb(e) {
 			"asc",
 			"desc"
 		].includes(r.dir) ? [[e, r]] : [];
-	})), n.pageSizes = Object.fromEntries(Object.entries(n.pageSizes ?? {}).filter(([e, t]) => /^[a-zA-Z0-9_-]{1,80}$/.test(e) && Number.isInteger(t) && Number(t) >= 1 && Number(t) <= 200)), n.performerNameLanguage = qb(n.performerNameLanguage, V0, "zh-CN"), n.interfaceLanguage = ht(n.interfaceLanguage) ? n.interfaceLanguage : "auto", n.systemLanguage = gt(n.systemLanguage), n.homeGlow = V3(n.homeGlow), n.accent = I3(n.accent), n.sidebarOrder = lb(n.sidebarOrder), n.sidebarFilters = mb(n.sidebarFilters), n.manageOrder = rb(n.manageOrder), n.navigationOrders = yb(n.navigationOrders), n.sortControls = Db(n.sortControls), n.libraryOrder = Array.isArray(n.libraryOrder) ? [...new Set(n.libraryOrder.filter((e) => typeof e == "string"))] : [], {
+	})), n.pageSizes = Object.fromEntries(Object.entries(n.pageSizes ?? {}).filter(([e, t]) => /^[a-zA-Z0-9_-]{1,80}$/.test(e) && Number.isInteger(t) && Number(t) >= 1 && Number(t) <= 200)), n.performerNameLanguage = Yb(n.performerNameLanguage, V0, "zh-CN"), n.interfaceLanguage = ht(n.interfaceLanguage) ? n.interfaceLanguage : "auto", n.systemLanguage = gt(n.systemLanguage), n.homeGlow = V3(n.homeGlow), n.accent = I3(n.accent), n.sidebarOrder = db(n.sidebarOrder), n.sidebarFilters = gb(n.sidebarFilters), n.manageOrder = ab(n.manageOrder), n.navigationOrders = xb(n.navigationOrders), n.sortControls = kb(n.sortControls), n.libraryOrder = Array.isArray(n.libraryOrder) ? [...new Set(n.libraryOrder.filter((e) => typeof e == "string"))] : [], {
 		settings: n,
 		migrated: r
 	};
 }
-function Yb(e) {
+function Zb(e) {
 	let t = {};
 	try {
 		t = JSON.parse(e.getItem("peach.settings.v1") || "{}");
@@ -47137,20 +47166,20 @@ function Yb(e) {
 	try {
 		n.recentTags ??= JSON.parse(e.getItem("peach.recentTags") || "[]");
 	} catch {}
-	return Jb(n);
+	return Xb(n);
 }
-var Xb = null, Zb = /* @__PURE__ */ new WeakMap();
-function Qb(e) {
-	let t = Zb.get(e);
-	return t || (t = Bb(e, Kb), Zb.set(e, t)), t;
+var Qb = null, $b = /* @__PURE__ */ new WeakMap();
+function e8(e) {
+	let t = $b.get(e);
+	return t || (t = Hb(e, Jb), $b.set(e, t)), t;
 }
-function $b() {
-	if (Xb) return Xb;
-	let { settings: e, migrated: t } = Yb(localStorage);
-	return Xb = $6(Ue, e), Qb(Xb), t && Xb.save(), Xb;
+function t8() {
+	if (Qb) return Qb;
+	let { settings: e, migrated: t } = Zb(localStorage);
+	return Qb = tb(Ue, e), e8(Qb), t && Qb.save(), Qb;
 }
 // src/react/client-updates.tsx
-function e8() {
+function n8() {
 	try {
 		let e = JSON.parse(document.getElementById("peach-client-runtime")?.textContent || "null");
 		return typeof e?.version == "string" && typeof e?.build_id == "string" ? {
@@ -47162,7 +47191,7 @@ function e8() {
 	}
 }
 // src/react/components/action-spinner.tsx
-function t8({ className: e, label: t }) {
+function r8({ className: e, label: t }) {
 	return /* @__PURE__ */ (0, K.jsx)("span", {
 		"data-action-spinner": "",
 		...t ? {
@@ -47174,7 +47203,7 @@ function t8({ className: e, label: t }) {
 	});
 }
 // src/react/components/collapse-region.tsx
-function n8({ open: e, children: t, ...n }) {
+function i8({ open: e, children: t, ...n }) {
 	let r = (0, H.useRef)(null), i = (0, H.useRef)(!1);
 	return (0, H.useLayoutEffect)(() => {
 		let t = r.current;
@@ -47186,12 +47215,12 @@ function n8({ open: e, children: t, ...n }) {
 	});
 }
 // node_modules/@tanstack/react-query/build/modern/QueryClientProvider.js
-var r8 = H.createContext(void 0), i8 = ({ client: e, children: t }) => (H.useEffect(() => (e.mount(), () => {
+var a8 = H.createContext(void 0), o8 = ({ client: e, children: t }) => (H.useEffect(() => (e.mount(), () => {
 	e.unmount();
-}), [e]), /* @__PURE__ */ (0, K.jsx)(r8.Provider, {
+}), [e]), /* @__PURE__ */ (0, K.jsx)(a8.Provider, {
 	value: e,
 	children: t
-})), a8 = class {
+})), s8 = class {
 	constructor() {
 		this.listeners = /* @__PURE__ */ new Set(), this.subscribe = this.subscribe.bind(this);
 	}
@@ -47205,7 +47234,7 @@ var r8 = H.createContext(void 0), i8 = ({ client: e, children: t }) => (H.useEff
 	}
 	onSubscribe() {}
 	onUnsubscribe() {}
-}, o8 = new class extends a8 {
+}, c8 = new class extends s8 {
 	#e;
 	#t;
 	#n;
@@ -47242,13 +47271,13 @@ var r8 = H.createContext(void 0), i8 = ({ client: e, children: t }) => (H.useEff
 	isFocused() {
 		return typeof this.#e == "boolean" ? this.#e : globalThis.document?.visibilityState !== "hidden";
 	}
-}(), s8 = {
+}(), l8 = {
 	setTimeout: (e, t) => setTimeout(e, t),
 	clearTimeout: (e) => clearTimeout(e),
 	setInterval: (e, t) => setInterval(e, t),
 	clearInterval: (e) => clearInterval(e)
-}, c8 = new class {
-	#e = s8;
+}, u8 = new class {
+	#e = l8;
 	setTimeoutProvider(e) {
 		this.#e = e;
 	}
@@ -47265,30 +47294,30 @@ var r8 = H.createContext(void 0), i8 = ({ client: e, children: t }) => (H.useEff
 		this.#e.clearInterval(e);
 	}
 }();
-function l8(e) {
+function d8(e) {
 	setTimeout(e, 0);
 }
 // node_modules/@tanstack/query-core/build/modern/utils.js
-var u8 = typeof window > "u" || "Deno" in globalThis;
-function d8() {}
-function f8(e, t) {
+var f8 = typeof window > "u" || "Deno" in globalThis;
+function p8() {}
+function m8(e, t) {
 	return typeof e == "function" ? e(t) : e;
 }
-function p8(e) {
+function h8(e) {
 	return typeof e == "number" && e >= 0 && e !== 1e400;
 }
-function m8(e, t) {
+function g8(e, t) {
 	return Math.max(e + (t || 0) - Date.now(), 0);
 }
-function h8(e, t) {
+function _8(e, t) {
 	return typeof e == "function" ? e(t) : e;
 }
-function g8(e, t) {
+function v8(e, t) {
 	let { type: n = "all", exact: r, fetchStatus: i, predicate: a, queryKey: o, stale: s } = e;
 	if (o) {
 		if (r) {
-			if (t.queryHash !== v8(o, t.options)) return !1;
-		} else if (!b8(t.queryKey, o)) return !1;
+			if (t.queryHash !== b8(o, t.options)) return !1;
+		} else if (!S8(t.queryKey, o)) return !1;
 	}
 	if (n !== "all") {
 		let e = t.isActive();
@@ -47296,95 +47325,95 @@ function g8(e, t) {
 	}
 	return !(typeof s == "boolean" && t.isStale() !== s || i && i !== t.state.fetchStatus || a && !a(t));
 }
-function _8(e, t) {
+function y8(e, t) {
 	let { exact: n, status: r, predicate: i, mutationKey: a } = e;
 	if (a) {
 		if (!t.options.mutationKey) return !1;
 		if (n) {
-			if (y8(t.options.mutationKey) !== y8(a)) return !1;
-		} else if (!b8(t.options.mutationKey, a)) return !1;
+			if (x8(t.options.mutationKey) !== x8(a)) return !1;
+		} else if (!S8(t.options.mutationKey, a)) return !1;
 	}
 	return !(r && t.state.status !== r || i && !i(t));
 }
-function v8(e, t) {
-	return (t?.queryKeyHashFn || y8)(e);
-}
-function y8(e) {
-	return JSON.stringify(e, (e, t) => w8(t) ? Object.keys(t).sort().reduce((e, n) => (e[n] = t[n], e), {}) : t);
-}
 function b8(e, t) {
+	return (t?.queryKeyHashFn || x8)(e);
+}
+function x8(e) {
+	return JSON.stringify(e, (e, t) => E8(t) ? Object.keys(t).sort().reduce((e, n) => (e[n] = t[n], e), {}) : t);
+}
+function S8(e, t) {
 	if (e === t) return !0;
 	if (typeof e != typeof t) return !1;
 	if (e && t && typeof e == "object" && typeof t == "object") {
 		if (Array.isArray(e) !== Array.isArray(t)) return !1;
 		if (Array.isArray(e) && Array.isArray(t)) {
 			if (t.length > e.length) return !1;
-			for (let n = 0; n < t.length; n++) if (!b8(e[n], t[n])) return !1;
+			for (let n = 0; n < t.length; n++) if (!S8(e[n], t[n])) return !1;
 			return !0;
 		}
 		let n = Object.keys(t);
-		for (let r of n) if (!b8(e[r], t[r])) return !1;
+		for (let r of n) if (!S8(e[r], t[r])) return !1;
 		return !0;
 	}
 	return !1;
 }
-var x8 = Object.prototype.hasOwnProperty;
-function S8(e, t, n = 0) {
+var C8 = Object.prototype.hasOwnProperty;
+function w8(e, t, n = 0) {
 	if (e === t) return e;
 	if (n > 500) return t;
-	let r = C8(e) && C8(t);
-	if (!r && !(w8(e) && w8(t))) return t;
+	let r = T8(e) && T8(t);
+	if (!r && !(E8(e) && E8(t))) return t;
 	let i = (r ? e : Object.keys(e)).length, a = r ? t : Object.keys(t), o = a.length, s = r ? Array(o) : {}, c = 0;
 	for (let l = 0; l < o; l++) {
 		let o = r ? l : a[l], u = e[o], d = t[o];
 		if (u === d) {
-			s[o] = u, (r ? l < i : x8.call(e, o)) && c++;
+			s[o] = u, (r ? l < i : C8.call(e, o)) && c++;
 			continue;
 		}
 		if (u === null || d === null || typeof u != "object" || typeof d != "object") {
 			s[o] = d;
 			continue;
 		}
-		let f = S8(u, d, n + 1);
+		let f = w8(u, d, n + 1);
 		s[o] = f, f === u && c++;
 	}
 	return i === o && c === i ? e : s;
 }
-function C8(e) {
+function T8(e) {
 	return Array.isArray(e) && e.length === Object.keys(e).length;
 }
-function w8(e) {
-	if (!T8(e)) return !1;
+function E8(e) {
+	if (!D8(e)) return !1;
 	let t = Object.getPrototypeOf(e), n = t?.constructor;
 	if (n === void 0) return !0;
 	if (typeof n != "function") return !1;
 	let r = n.prototype;
-	return !(!T8(r) || !r.hasOwnProperty("isPrototypeOf") || t !== Object.prototype);
+	return !(!D8(r) || !r.hasOwnProperty("isPrototypeOf") || t !== Object.prototype);
 }
-function T8(e) {
+function D8(e) {
 	return Object.prototype.toString.call(e) === "[object Object]";
 }
-function E8(e) {
+function O8(e) {
 	return new Promise((t) => {
-		c8.setTimeout(t, e);
+		u8.setTimeout(t, e);
 	});
 }
-function D8(e, t, n) {
-	return typeof n.structuralSharing == "function" ? n.structuralSharing(e, t) : n.structuralSharing === !1 ? t : S8(e, t);
+function k8(e, t, n) {
+	return typeof n.structuralSharing == "function" ? n.structuralSharing(e, t) : n.structuralSharing === !1 ? t : w8(e, t);
 }
-function O8(e, t, n, r) {
+function A8(e, t, n, r) {
 	let i = r ? [t, ...e] : [...e, t];
 	return n && i.length > n ? r ? i.slice(0, n) : i.slice(-n) : i;
 }
-var k8 = Symbol();
-function A8(e, t) {
-	return !e.queryFn && t?.initialPromise ? () => t.initialPromise : !e.queryFn || e.queryFn === k8 ? () => Promise.reject(/* @__PURE__ */ Error(`Missing queryFn: '${e.queryHash}'`)) : e.queryFn;
-}
 var j8 = Symbol();
-function M8(e, t, n, r) {
+function M8(e, t) {
+	return !e.queryFn && t?.initialPromise ? () => t.initialPromise : !e.queryFn || e.queryFn === j8 ? () => Promise.reject(/* @__PURE__ */ Error(`Missing queryFn: '${e.queryHash}'`)) : e.queryFn;
+}
+var N8 = Symbol();
+function P8(e, t, n, r) {
 	let i = !1, a;
 	return Object.defineProperties(e, {
-		[j8]: { value: r },
+		[N8]: { value: r },
 		signal: {
 			enumerable: !0,
 			get: () => (a ??= t(), i || (i = !0, a.aborted ? n() : a.addEventListener("abort", n, { once: !0 })), a)
@@ -47392,17 +47421,17 @@ function M8(e, t, n, r) {
 	}), e;
 }
 // node_modules/@tanstack/query-core/build/modern/environmentManager.js
-var N8 = () => u8, P8 = () => N8();
+var F8 = () => f8, I8 = () => F8();
 // node_modules/@tanstack/query-core/build/modern/infiniteQueryBehavior.js
-function F8(e) {
+function L8(e) {
 	return { onFetch: (t, n) => {
 		let r = t.options, i = t.fetchOptions?.meta?.fetchMore?.direction, a = t.state.data?.pages || [], o = t.state.data?.pageParams || [], s = {
 			pages: [],
 			pageParams: []
 		}, c = 0, l = async () => {
 			let n = !1, l = t, u = (e) => {
-				M8(e, () => t.signal, () => n = !0, l[j8]);
-			}, d = A8(t.options, t.fetchOptions), f = async (e, r, i) => {
+				P8(e, () => t.signal, () => n = !0, l[N8]);
+			}, d = M8(t.options, t.fetchOptions), f = async (e, r, i) => {
 				if (n) return Promise.reject(t.signal.reason);
 				if (r == null && e.pages.length) return Promise.resolve(e);
 				let a = (() => {
@@ -47416,12 +47445,12 @@ function F8(e) {
 					return u(e), e;
 				})(), o = await d(a), { maxPages: s } = t.options;
 				return {
-					pages: O8(e.pages, o, s, i),
-					pageParams: O8(e.pageParams, r, s, i)
+					pages: A8(e.pages, o, s, i),
+					pageParams: A8(e.pageParams, r, s, i)
 				};
 			};
 			if (i && a.length) {
-				let e = i === "backward", t = e ? L8 : I8, n = {
+				let e = i === "backward", t = e ? z8 : R8, n = {
 					pages: a,
 					pageParams: o
 				};
@@ -47429,7 +47458,7 @@ function F8(e) {
 			} else {
 				let t = e ?? a.length;
 				do {
-					let e = c === 0 ? o[0] === void 0 ? r.initialPageParam : o[0] : I8(r, s);
+					let e = c === 0 ? o[0] === void 0 ? r.initialPageParam : o[0] : R8(r, s);
 					if (c > 0 && e == null) break;
 					s = await f(s, e), c++;
 				} while (c < t);
@@ -47444,21 +47473,21 @@ function F8(e) {
 		}, n) : l;
 	} };
 }
-function I8(e, { pages: t, pageParams: n }) {
+function R8(e, { pages: t, pageParams: n }) {
 	let r = t.length - 1;
 	return t.length > 0 ? e.getNextPageParam(t[r], t, n[r], n) : void 0;
 }
-function L8(e, { pages: t, pageParams: n }) {
+function z8(e, { pages: t, pageParams: n }) {
 	return t.length > 0 ? e.getPreviousPageParam?.(t[0], t, n[0], n) : void 0;
 }
 // node_modules/@tanstack/query-core/build/modern/notifyManager.js
-var R8 = l8;
-function z8() {
+var B8 = d8;
+function V8() {
 	let e = [], t = 0, n = (e) => {
 		e();
 	}, r = (e) => {
 		e();
-	}, i = R8, a = (r) => {
+	}, i = B8, a = (r) => {
 		t ? e.push(r) : i(() => {
 			n(r);
 		});
@@ -47500,23 +47529,23 @@ function z8() {
 		}
 	};
 }
-var B8 = z8(), V8 = class {
+var H8 = V8(), U8 = class {
 	#e;
 	destroy() {
 		this.clearGcTimeout();
 	}
 	scheduleGc() {
-		this.clearGcTimeout(), p8(this.gcTime) && (this.#e = c8.setTimeout(() => {
+		this.clearGcTimeout(), h8(this.gcTime) && (this.#e = u8.setTimeout(() => {
 			this.optionalRemove();
 		}, this.gcTime));
 	}
 	updateGcTime(e) {
-		this.gcTime = Math.max(this.gcTime || 0, e ?? (P8() ? 1e400 : 3e5));
+		this.gcTime = Math.max(this.gcTime || 0, e ?? (I8() ? 1e400 : 3e5));
 	}
 	clearGcTimeout() {
-		this.#e !== void 0 && (c8.clearTimeout(this.#e), this.#e = void 0);
+		this.#e !== void 0 && (u8.clearTimeout(this.#e), this.#e = void 0);
 	}
-}, H8 = new class extends a8 {
+}, W8 = new class extends s8 {
 	#e = !0;
 	#t;
 	#n;
@@ -47549,32 +47578,32 @@ var B8 = z8(), V8 = class {
 	}
 }();
 // node_modules/@tanstack/query-core/build/modern/retryer.js
-function U8(e) {
+function G8(e) {
 	return Math.min(1e3 * 2 ** e, 3e4);
 }
-function W8(e) {
-	return (e ?? "online") !== "online" || H8.isOnline();
+function K8(e) {
+	return (e ?? "online") !== "online" || W8.isOnline();
 }
-var G8 = class extends Error {
+var q8 = class extends Error {
 	constructor(e) {
 		super("CancelledError"), this.revert = e?.revert, this.silent = e?.silent;
 	}
 };
-function K8(e) {
+function J8(e) {
 	let t = !1, n = 0, r, i = "pending", a, o, s = new Promise((e, t) => {
 		a = e, o = t;
 	});
-	s.catch(d8);
+	s.catch(p8);
 	let c = () => i !== "pending", l = (t) => {
 		if (!c()) {
-			let n = new G8(t);
+			let n = new q8(t);
 			h(n), e.onCancel?.(n);
 		}
 	}, u = () => {
 		t = !0;
 	}, d = () => {
 		t = !1;
-	}, f = () => o8.isFocused() && (e.networkMode === "always" || H8.isOnline()) && e.canRun(), p = () => W8(e.networkMode) && e.canRun(), m = (e) => {
+	}, f = () => c8.isFocused() && (e.networkMode === "always" || W8.isOnline()) && e.canRun(), p = () => K8(e.networkMode) && e.canRun(), m = (e) => {
 		c() || (r?.(), i = "resolved", a(e));
 	}, h = (e) => {
 		c() || (r?.(), i = "rejected", o(e));
@@ -47594,8 +47623,8 @@ function K8(e) {
 		}
 		Promise.resolve(r).then(m).catch((r) => {
 			if (c()) return;
-			let i = e.retry ?? (P8() ? 0 : 3), a = e.retryDelay ?? U8, o = typeof a == "function" ? a(n, r) : a, s = i === !0 || typeof i == "number" && n < i || typeof i == "function" && i(n, r);
-			t || !s ? h(r) : (n++, e.onFail?.(n, r), E8(o).then(() => c() || f() ? void 0 : g(f)).then(() => {
+			let i = e.retry ?? (I8() ? 0 : 3), a = e.retryDelay ?? G8, o = typeof a == "function" ? a(n, r) : a, s = i === !0 || typeof i == "number" && n < i || typeof i == "function" && i(n, r);
+			t || !s ? h(r) : (n++, e.onFail?.(n, r), O8(o).then(() => c() || f() ? void 0 : g(f)).then(() => {
 				t ? h(r) : _();
 			}));
 		});
@@ -47612,7 +47641,7 @@ function K8(e) {
 	};
 }
 // node_modules/@tanstack/query-core/build/modern/query.js
-var q8 = class extends V8 {
+var Y8 = class extends U8 {
 	#e;
 	#t;
 	#n;
@@ -47623,7 +47652,7 @@ var q8 = class extends V8 {
 	#s;
 	#c;
 	constructor(e) {
-		super(), this.#c = !1, this.#s = e.defaultOptions, this.setOptions(e.options), this.observers = [], this.#i = e.client, this.#r = this.#i.getQueryCache(), this.queryKey = e.queryKey, this.queryHash = e.queryHash, this.#t = X8(this.options), this.state = e.state ?? this.#t, this.scheduleGc();
+		super(), this.#c = !1, this.#s = e.defaultOptions, this.setOptions(e.options), this.observers = [], this.#i = e.client, this.#r = this.#i.getQueryCache(), this.queryKey = e.queryKey, this.queryHash = e.queryHash, this.#t = Q8(this.options), this.state = e.state ?? this.#t, this.scheduleGc();
 	}
 	get meta() {
 		return this.options.meta;
@@ -47639,15 +47668,15 @@ var q8 = class extends V8 {
 			...this.#s,
 			...e
 		}, e?._type && (this.#e = e._type), this.updateGcTime(this.options.gcTime), this.state && this.state.data === void 0) {
-			let e = X8(this.options);
-			e.data !== void 0 && (this.setState(Y8(e.data, e.dataUpdatedAt)), this.#t = e);
+			let e = Q8(this.options);
+			e.data !== void 0 && (this.setState(Z8(e.data, e.dataUpdatedAt)), this.#t = e);
 		}
 	}
 	optionalRemove() {
 		!this.observers.length && this.state.fetchStatus === "idle" && this.#r.remove(this);
 	}
 	setData(e, t) {
-		let n = D8(this.state.data, e, this.options);
+		let n = k8(this.state.data, e, this.options);
 		return this.#u({
 			data: n,
 			type: "success",
@@ -47663,7 +47692,7 @@ var q8 = class extends V8 {
 	}
 	cancel(e) {
 		let t = this.#a?.promise;
-		return this.#a?.cancel(e), t ? t.then(d8).catch(d8) : Promise.resolve();
+		return this.#a?.cancel(e), t ? t.then(p8).catch(p8) : Promise.resolve();
 	}
 	destroy() {
 		this.cancel({ silent: !0 }), super.destroy();
@@ -47675,22 +47704,22 @@ var q8 = class extends V8 {
 		this.destroy(), this.setState(this.resetState);
 	}
 	isActive() {
-		return this.observers.some((e) => h8(e.options.enabled, this) !== !1);
+		return this.observers.some((e) => _8(e.options.enabled, this) !== !1);
 	}
 	isDisabled() {
-		return this.getObserversCount() > 0 ? !this.isActive() : this.options.queryFn === k8 || !this.isFetched();
+		return this.getObserversCount() > 0 ? !this.isActive() : this.options.queryFn === j8 || !this.isFetched();
 	}
 	isFetched() {
 		return this.state.dataUpdateCount + this.state.errorUpdateCount > 0;
 	}
 	isStatic() {
-		return this.state.data !== void 0 && this.getObserversCount() > 0 && this.observers.some((e) => h8(e.options.staleTime, this) === "static");
+		return this.state.data !== void 0 && this.getObserversCount() > 0 && this.observers.some((e) => _8(e.options.staleTime, this) === "static");
 	}
 	isStale() {
 		return this.getObserversCount() > 0 ? this.observers.some((e) => e.getCurrentResult().isStale) : this.state.data === void 0 || this.state.isInvalidated;
 	}
 	isStaleByTime(e = 0) {
-		return this.state.data === void 0 ? !0 : e === "static" ? !1 : this.state.isInvalidated ? !0 : !m8(this.state.dataUpdatedAt, e);
+		return this.state.data === void 0 ? !0 : e === "static" ? !1 : this.state.isInvalidated ? !0 : !g8(this.state.dataUpdatedAt, e);
 	}
 	onFocus() {
 		this.observers.find((e) => e.shouldFetchOnWindowFocus())?.refetch({ cancelRefetch: !1 }), this.#a?.continue();
@@ -47730,7 +47759,7 @@ var q8 = class extends V8 {
 		}
 		let n = new AbortController(), r = (e) => {
 			Object.defineProperties(e, {
-				[j8]: {
+				[N8]: {
 					value: n.signal,
 					enumerable: !0
 				},
@@ -47740,7 +47769,7 @@ var q8 = class extends V8 {
 				}
 			});
 		}, i = () => {
-			let e = A8(this.options, t), n = (() => {
+			let e = M8(this.options, t), n = (() => {
 				let e = {
 					client: this.#i,
 					queryKey: this.queryKey,
@@ -47760,15 +47789,15 @@ var q8 = class extends V8 {
 			};
 			return r(e), e;
 		})();
-		(this.#e === "infinite" ? F8(this.options.pages) : this.options.behavior)?.onFetch(a, this), this.#n = this.state, (this.state.fetchStatus === "idle" || this.state.fetchMeta !== a.fetchOptions?.meta) && this.#u({
+		(this.#e === "infinite" ? L8(this.options.pages) : this.options.behavior)?.onFetch(a, this), this.#n = this.state, (this.state.fetchStatus === "idle" || this.state.fetchMeta !== a.fetchOptions?.meta) && this.#u({
 			type: "fetch",
 			meta: a.fetchOptions?.meta
 		});
-		let o = this.#a = K8({
+		let o = this.#a = J8({
 			initialPromise: t?.initialPromise,
 			fn: a.fetchFn,
 			onCancel: (e) => {
-				e instanceof G8 && e.revert && this.setState({
+				e instanceof q8 && e.revert && this.setState({
 					...this.#n,
 					fetchStatus: "idle"
 				}), n.abort();
@@ -47796,7 +47825,7 @@ var q8 = class extends V8 {
 				if (e === void 0) throw Error(`${this.queryHash} data is undefined`);
 				return this.setData(e), this.#r.config.onSuccess?.(e, this), this.#r.config.onSettled?.(e, this.state.error, this), e;
 			} catch (e) {
-				if (e instanceof G8) {
+				if (e instanceof q8) {
 					if (e.silent) {
 						if (this.#a !== o && this.#o) return this.#o;
 						throw e;
@@ -47837,13 +47866,13 @@ var q8 = class extends V8 {
 				};
 				case "fetch": return {
 					...t,
-					...J8(t.data, this.options),
+					...X8(t.data, this.options),
 					fetchMeta: e.meta ?? null
 				};
 				case "success": {
 					let n = {
 						...t,
-						...Y8(e.data, e.dataUpdatedAt),
+						...Z8(e.data, e.dataUpdatedAt),
 						dataUpdateCount: t.dataUpdateCount + 1,
 						...!e.manual && {
 							fetchStatus: "idle",
@@ -47877,7 +47906,7 @@ var q8 = class extends V8 {
 				};
 			}
 		};
-		this.state = t(this.state), B8.batch(() => {
+		this.state = t(this.state), H8.batch(() => {
 			this.observers.slice().forEach((e) => {
 				e.onQueryUpdate();
 			}), this.#r.notify({
@@ -47888,18 +47917,18 @@ var q8 = class extends V8 {
 		});
 	}
 };
-function J8(e, t) {
+function X8(e, t) {
 	return {
 		fetchFailureCount: 0,
 		fetchFailureReason: null,
-		fetchStatus: W8(t.networkMode) ? "fetching" : "paused",
+		fetchStatus: K8(t.networkMode) ? "fetching" : "paused",
 		...e === void 0 && {
 			error: null,
 			status: "pending"
 		}
 	};
 }
-function Y8(e, t) {
+function Z8(e, t) {
 	return {
 		data: e,
 		dataUpdatedAt: t ?? Date.now(),
@@ -47908,7 +47937,7 @@ function Y8(e, t) {
 		status: "success"
 	};
 }
-function X8(e) {
+function Q8(e) {
 	let t = typeof e.initialData == "function" ? e.initialData() : e.initialData, n = t !== void 0, r = n ? typeof e.initialDataUpdatedAt == "function" ? e.initialDataUpdatedAt() : e.initialDataUpdatedAt : 0;
 	return {
 		data: t,
@@ -47926,13 +47955,13 @@ function X8(e) {
 	};
 }
 // node_modules/@tanstack/query-core/build/modern/mutation.js
-var Z8 = class extends V8 {
+var $8 = class extends U8 {
 	#e;
 	#t;
 	#n;
 	#r;
 	constructor(e) {
-		super(), this.#e = e.client, this.mutationId = e.mutationId, this.#n = e.mutationCache, this.#t = [], this.state = e.state || Q8(), this.setOptions(e.options), this.scheduleGc();
+		super(), this.#e = e.client, this.mutationId = e.mutationId, this.#n = e.mutationCache, this.#t = [], this.state = e.state || ex(), this.setOptions(e.options), this.scheduleGc();
 	}
 	setOptions(e) {
 		this.options = e, this.updateGcTime(this.options.gcTime);
@@ -47967,7 +47996,7 @@ var Z8 = class extends V8 {
 			client: this.#e,
 			meta: this.options.meta,
 			mutationKey: this.options.mutationKey
-		}, r = this.#r = K8({
+		}, r = this.#r = J8({
 			fn: () => this.options.mutationFn ? this.options.mutationFn(e, n) : Promise.reject(/* @__PURE__ */ Error("No mutationFn found")),
 			onFail: (e, t) => {
 				this.#i({
@@ -48084,7 +48113,7 @@ var Z8 = class extends V8 {
 				};
 			}
 		};
-		this.state = t(this.state), B8.batch(() => {
+		this.state = t(this.state), H8.batch(() => {
 			this.#t.forEach((t) => {
 				t.onMutationUpdate(e);
 			}), this.#n.notify({
@@ -48095,7 +48124,7 @@ var Z8 = class extends V8 {
 		});
 	}
 };
-function Q8() {
+function ex() {
 	return {
 		context: void 0,
 		data: void 0,
@@ -48109,7 +48138,7 @@ function Q8() {
 	};
 }
 // node_modules/@tanstack/query-core/build/modern/mutationCache.js
-var $8 = class extends a8 {
+var tx = class extends s8 {
 	#e;
 	#t;
 	#n;
@@ -48117,7 +48146,7 @@ var $8 = class extends a8 {
 		super(), this.config = e, this.#e = /* @__PURE__ */ new Set(), this.#t = /* @__PURE__ */ new Map(), this.#n = 0;
 	}
 	build(e, t, n) {
-		let r = new Z8({
+		let r = new $8({
 			client: e,
 			mutationCache: this,
 			mutationId: ++this.#n,
@@ -48128,7 +48157,7 @@ var $8 = class extends a8 {
 	}
 	add(e) {
 		this.#e.add(e);
-		let t = ex(e);
+		let t = nx(e);
 		if (typeof t == "string") {
 			let n = this.#t.get(t);
 			n ? n.push(e) : this.#t.set(t, [e]);
@@ -48141,7 +48170,7 @@ var $8 = class extends a8 {
 	remove(e) {
 		if (this.#e.delete(e)) {
 			e.destroy();
-			let t = ex(e);
+			let t = nx(e);
 			if (typeof t == "string") {
 				let n = this.#t.get(t);
 				if (n) {
@@ -48161,7 +48190,7 @@ var $8 = class extends a8 {
 		return this.#e.has(e);
 	}
 	canRun(e) {
-		let t = ex(e);
+		let t = nx(e);
 		if (typeof t == "string") {
 			let n = this.#t.get(t)?.find((e) => e.state.status === "pending");
 			return !n || n === e;
@@ -48169,11 +48198,11 @@ var $8 = class extends a8 {
 		return !0;
 	}
 	runNext(e) {
-		let t = ex(e);
+		let t = nx(e);
 		return typeof t == "string" ? (this.#t.get(t)?.find((t) => t !== e && t.state.isPaused))?.continue() ?? Promise.resolve() : Promise.resolve();
 	}
 	clear() {
-		B8.batch(() => {
+		H8.batch(() => {
 			let e = this.getAll();
 			this.#e.clear(), this.#t.clear(), e.forEach((e) => e.destroy()), e.forEach((e) => {
 				this.notify({
@@ -48191,13 +48220,13 @@ var $8 = class extends a8 {
 			exact: !0,
 			...e
 		};
-		return this.getAll().find((e) => _8(t, e));
+		return this.getAll().find((e) => y8(t, e));
 	}
 	findAll(e = {}) {
-		return this.getAll().filter((t) => _8(e, t));
+		return this.getAll().filter((t) => y8(e, t));
 	}
 	notify(e) {
-		B8.batch(() => {
+		H8.batch(() => {
 			this.listeners.forEach((t) => {
 				t(e);
 			});
@@ -48205,21 +48234,21 @@ var $8 = class extends a8 {
 	}
 	resumePausedMutations() {
 		let e = this.getAll().filter((e) => e.state.isPaused);
-		return B8.batch(() => Promise.all(e.map((e) => e.continue().catch(d8))));
+		return H8.batch(() => Promise.all(e.map((e) => e.continue().catch(p8))));
 	}
 };
-function ex(e) {
+function nx(e) {
 	return e.options.scope?.id;
 }
 // node_modules/@tanstack/query-core/build/modern/queryCache.js
-var tx = class extends a8 {
+var rx = class extends s8 {
 	#e;
 	constructor(e = {}) {
 		super(), this.config = e, this.#e = /* @__PURE__ */ new Map();
 	}
 	build(e, t, n) {
-		let r = t.queryKey, i = t.queryHash ?? v8(r, t), a = this.get(i);
-		return a || (a = new q8({
+		let r = t.queryKey, i = t.queryHash ?? b8(r, t), a = this.get(i);
+		return a || (a = new Y8({
 			client: e,
 			queryKey: r,
 			queryHash: i,
@@ -48241,7 +48270,7 @@ var tx = class extends a8 {
 		}));
 	}
 	clear() {
-		B8.batch(() => {
+		H8.batch(() => {
 			this.getAll().forEach((e) => {
 				this.remove(e);
 			});
@@ -48258,34 +48287,34 @@ var tx = class extends a8 {
 			exact: !0,
 			...e
 		};
-		return this.getAll().find((e) => g8(t, e));
+		return this.getAll().find((e) => v8(t, e));
 	}
 	findAll(e = {}) {
 		let t = this.getAll();
-		return Object.keys(e).length > 0 ? t.filter((t) => g8(e, t)) : t;
+		return Object.keys(e).length > 0 ? t.filter((t) => v8(e, t)) : t;
 	}
 	notify(e) {
-		B8.batch(() => {
+		H8.batch(() => {
 			this.listeners.forEach((t) => {
 				t(e);
 			});
 		});
 	}
 	onFocus() {
-		B8.batch(() => {
+		H8.batch(() => {
 			this.getAll().forEach((e) => {
 				e.onFocus();
 			});
 		});
 	}
 	onOnline() {
-		B8.batch(() => {
+		H8.batch(() => {
 			this.getAll().forEach((e) => {
 				e.onOnline();
 			});
 		});
 	}
-}, nx = class {
+}, ix = class {
 	#e;
 	#t;
 	#n;
@@ -48295,12 +48324,12 @@ var tx = class extends a8 {
 	#o;
 	#s;
 	constructor(e = {}) {
-		this.#e = e.queryCache || new tx(), this.#t = e.mutationCache || new $8(), this.#n = e.defaultOptions || {}, this.#r = /* @__PURE__ */ new Map(), this.#i = /* @__PURE__ */ new Map(), this.#a = 0;
+		this.#e = e.queryCache || new rx(), this.#t = e.mutationCache || new tx(), this.#n = e.defaultOptions || {}, this.#r = /* @__PURE__ */ new Map(), this.#i = /* @__PURE__ */ new Map(), this.#a = 0;
 	}
 	mount() {
-		this.#a++, this.#a === 1 && (this.#o = o8.subscribe(async (e) => {
+		this.#a++, this.#a === 1 && (this.#o = c8.subscribe(async (e) => {
 			e && (await this.resumePausedMutations(), this.#e.onFocus());
-		}), this.#s = H8.subscribe(async (e) => {
+		}), this.#s = W8.subscribe(async (e) => {
 			e && (await this.resumePausedMutations(), this.#e.onOnline());
 		}));
 	}
@@ -48325,20 +48354,20 @@ var tx = class extends a8 {
 	}
 	ensureQueryData(e) {
 		let t = this.defaultQueryOptions(e), n = this.#e.build(this, t), r = n.state.data;
-		return r === void 0 ? this.fetchQuery(e) : (e.revalidateIfStale && n.isStaleByTime(h8(t.staleTime, n)) && this.prefetchQuery(t), Promise.resolve(r));
+		return r === void 0 ? this.fetchQuery(e) : (e.revalidateIfStale && n.isStaleByTime(_8(t.staleTime, n)) && this.prefetchQuery(t), Promise.resolve(r));
 	}
 	getQueriesData(e) {
 		return this.#e.findAll(e).map(({ queryKey: e, state: t }) => [e, t.data]);
 	}
 	setQueryData(e, t, n) {
-		let r = this.defaultQueryOptions({ queryKey: e }), i = f8(t, this.#e.get(r.queryHash)?.state.data);
+		let r = this.defaultQueryOptions({ queryKey: e }), i = m8(t, this.#e.get(r.queryHash)?.state.data);
 		if (i !== void 0) return this.#e.build(this, r).setData(i, {
 			...n,
 			manual: !0
 		});
 	}
 	setQueriesData(e, t, n) {
-		return B8.batch(() => this.#e.findAll(e).map(({ queryKey: e }) => [e, this.setQueryData(e, t, n)]));
+		return H8.batch(() => this.#e.findAll(e).map(({ queryKey: e }) => [e, this.setQueryData(e, t, n)]));
 	}
 	getQueryState(e) {
 		let t = this.defaultQueryOptions({ queryKey: e });
@@ -48346,7 +48375,7 @@ var tx = class extends a8 {
 	}
 	removeQueries(e) {
 		let t = this.#e;
-		B8.batch(() => {
+		H8.batch(() => {
 			t.findAll(e).forEach((e) => {
 				t.remove(e);
 			});
@@ -48354,7 +48383,7 @@ var tx = class extends a8 {
 	}
 	resetQueries(e, t) {
 		let n = this.#e;
-		return B8.batch(() => {
+		return H8.batch(() => {
 			let r = n.findAll(e), i = new Set(r);
 			return r.forEach((e) => {
 				e.reset();
@@ -48368,11 +48397,11 @@ var tx = class extends a8 {
 		let n = {
 			revert: !0,
 			...t
-		}, r = B8.batch(() => this.#e.findAll(e).map((e) => e.cancel(n)));
-		return Promise.all(r).then(d8).catch(d8);
+		}, r = H8.batch(() => this.#e.findAll(e).map((e) => e.cancel(n)));
+		return Promise.all(r).then(p8).catch(p8);
 	}
 	invalidateQueries(e, t = {}) {
-		return B8.batch(() => (this.#e.findAll(e).forEach((e) => {
+		return H8.batch(() => (this.#e.findAll(e).forEach((e) => {
 			e.invalidate();
 		}), e?.refetchType === "none" ? Promise.resolve() : this.refetchQueries({
 			...e,
@@ -48383,26 +48412,26 @@ var tx = class extends a8 {
 		let n = {
 			...t,
 			cancelRefetch: t.cancelRefetch ?? !0
-		}, r = B8.batch(() => this.#e.findAll(e).filter((e) => !e.isDisabled() && !e.isStatic()).map((e) => {
+		}, r = H8.batch(() => this.#e.findAll(e).filter((e) => !e.isDisabled() && !e.isStatic()).map((e) => {
 			let t = e.fetch(void 0, n), r = e.state.fetchStatus === "paused";
-			return (!n.throwOnError || r) && (t = t.catch(d8)), r ? Promise.resolve() : t;
+			return (!n.throwOnError || r) && (t = t.catch(p8)), r ? Promise.resolve() : t;
 		}));
-		return Promise.all(r).then(d8);
+		return Promise.all(r).then(p8);
 	}
 	async query(e) {
 		let t = this.defaultQueryOptions(e);
 		t.retry === void 0 && (t.retry = !1);
-		let n = this.#e.build(this, t), r = n.isStaleByTime(h8(t.staleTime, n)) ? await n.fetch(t) : n.state.data, i = t.select;
+		let n = this.#e.build(this, t), r = n.isStaleByTime(_8(t.staleTime, n)) ? await n.fetch(t) : n.state.data, i = t.select;
 		return i ? i(r) : r;
 	}
 	fetchQuery(e) {
 		let t = this.defaultQueryOptions(e);
 		t.retry === void 0 && (t.retry = !1);
 		let n = this.#e.build(this, t);
-		return n.isStaleByTime(h8(t.staleTime, n)) ? n.fetch(t) : Promise.resolve(n.state.data);
+		return n.isStaleByTime(_8(t.staleTime, n)) ? n.fetch(t) : Promise.resolve(n.state.data);
 	}
 	prefetchQuery(e) {
-		return this.fetchQuery(e).then(d8).catch(d8);
+		return this.fetchQuery(e).then(p8).catch(p8);
 	}
 	infiniteQuery(e) {
 		return e._type = "infinite", this.query(e);
@@ -48411,13 +48440,13 @@ var tx = class extends a8 {
 		return e._type = "infinite", this.fetchQuery(e);
 	}
 	prefetchInfiniteQuery(e) {
-		return this.fetchInfiniteQuery(e).then(d8).catch(d8);
+		return this.fetchInfiniteQuery(e).then(p8).catch(p8);
 	}
 	ensureInfiniteQueryData(e) {
 		return e._type = "infinite", this.ensureQueryData(e);
 	}
 	resumePausedMutations() {
-		return H8.isOnline() ? this.#t.resumePausedMutations() : Promise.resolve();
+		return W8.isOnline() ? this.#t.resumePausedMutations() : Promise.resolve();
 	}
 	getQueryCache() {
 		return this.#e;
@@ -48432,7 +48461,7 @@ var tx = class extends a8 {
 		this.#n = e;
 	}
 	setQueryDefaults(e, t) {
-		this.#r.set(y8(e), {
+		this.#r.set(x8(e), {
 			queryKey: e,
 			defaultOptions: t
 		});
@@ -48440,11 +48469,11 @@ var tx = class extends a8 {
 	getQueryDefaults(e) {
 		let t = [...this.#r.values()], n = {};
 		return t.forEach((t) => {
-			b8(e, t.queryKey) && Object.assign(n, t.defaultOptions);
+			S8(e, t.queryKey) && Object.assign(n, t.defaultOptions);
 		}), n;
 	}
 	setMutationDefaults(e, t) {
-		this.#i.set(y8(e), {
+		this.#i.set(x8(e), {
 			mutationKey: e,
 			defaultOptions: t
 		});
@@ -48452,7 +48481,7 @@ var tx = class extends a8 {
 	getMutationDefaults(e) {
 		let t = [...this.#i.values()], n = {};
 		return t.forEach((t) => {
-			b8(e, t.mutationKey) && Object.assign(n, t.defaultOptions);
+			S8(e, t.mutationKey) && Object.assign(n, t.defaultOptions);
 		}), n;
 	}
 	defaultQueryOptions(e) {
@@ -48463,7 +48492,7 @@ var tx = class extends a8 {
 			...e,
 			_defaulted: !0
 		};
-		return t.queryHash ||= v8(t.queryKey, t), t.refetchOnReconnect === void 0 && (t.refetchOnReconnect = t.networkMode !== "always"), t.throwOnError === void 0 && (t.throwOnError = !!t.suspense), !t.networkMode && t.persister && (t.networkMode = "offlineFirst"), t.queryFn === k8 && (t.enabled = !1), t;
+		return t.queryHash ||= b8(t.queryKey, t), t.refetchOnReconnect === void 0 && (t.refetchOnReconnect = t.networkMode !== "always"), t.throwOnError === void 0 && (t.throwOnError = !!t.suspense), !t.networkMode && t.persister && (t.networkMode = "offlineFirst"), t.queryFn === j8 && (t.enabled = !1), t;
 	}
 	defaultMutationOptions(e) {
 		return e?._defaulted ? e : {
@@ -48478,23 +48507,23 @@ var tx = class extends a8 {
 	}
 };
 // node_modules/framer-motion/dist/es/utils/use-constant.mjs
-function rx(e) {
+function ax(e) {
 	let t = (0, H.useRef)(null);
 	return t.current === null && (t.current = e()), t.current;
 }
 // node_modules/framer-motion/dist/es/context/MotionConfigContext.mjs
-var ix = /* @__PURE__ */ (0, H.createContext)({
+var ox = /* @__PURE__ */ (0, H.createContext)({
 	transformPagePoint: (e) => e,
 	isStatic: !1,
 	reducedMotion: "never"
 });
 // node_modules/framer-motion/dist/es/components/MotionConfig/index.mjs
-function ax({ children: e, ...t }) {
-	let n = (0, H.useContext)(ix);
+function sx({ children: e, ...t }) {
+	let n = (0, H.useContext)(ox);
 	t = {
 		...n,
 		...t
-	}, t.transition = K4(t.transition, n.transition), t.isStatic = rx(() => t.isStatic);
+	}, t.transition = K4(t.transition, n.transition), t.isStatic = ax(() => t.isStatic);
 	let r = (0, H.useMemo)(() => t, [
 		JSON.stringify(t.transition),
 		t.transformPagePoint,
@@ -48502,37 +48531,37 @@ function ax({ children: e, ...t }) {
 		t.skipAnimations,
 		t.isValidProp
 	]);
-	return (0, K.jsx)(ix.Provider, {
+	return (0, K.jsx)(ox.Provider, {
 		value: r,
 		children: e
 	});
 }
 // src/query/client.ts
-var ox = new nx({ defaultOptions: { queries: {
+var cx = new ix({ defaultOptions: { queries: {
 	gcTime: 1e400,
 	networkMode: "always",
 	retry: 0,
 	refetchOnWindowFocus: !1,
 	refetchOnMount: (e) => e.state.isInvalidated,
 	retryOnMount: !1
-} } }), sx = null;
-function cx() {
-	return sx?.isConnected || (sx = document.createElement("div"), sx.className = "peach-react", sx.dataset.reactOverlays = "", document.body.append(sx)), sx;
+} } }), lx = null;
+function ux() {
+	return lx?.isConnected || (lx = document.createElement("div"), lx.className = "peach-react", lx.dataset.reactOverlays = "", document.body.append(lx)), lx;
 }
-function lx({ children: e }) {
-	return /* @__PURE__ */ (0, K.jsx)(i8, {
-		client: ox,
-		children: /* @__PURE__ */ (0, K.jsx)(ax, {
+function dx({ children: e }) {
+	return /* @__PURE__ */ (0, K.jsx)(o8, {
+		client: cx,
+		children: /* @__PURE__ */ (0, K.jsx)(sx, {
 			reducedMotion: "user",
 			children: /* @__PURE__ */ (0, K.jsx)(oh, {
-				getContainer: cx,
+				getContainer: ux,
 				children: e
 			})
 		})
 	});
 }
 // src/react/boardui/components/base/slider/slider.tsx
-function ux({ className: e, label: t, showTooltip: n = !0, formatValue: r, thumbLabels: i, ...a }) {
+function fx({ className: e, label: t, showTooltip: n = !0, formatValue: r, thumbLabels: i, ...a }) {
 	return /* @__PURE__ */ (0, K.jsx)(zu, {
 		...a,
 		orientation: "horizontal",
@@ -48581,15 +48610,15 @@ function ux({ className: e, label: t, showTooltip: n = !0, formatValue: r, thumb
 		}
 	});
 }
-function dx({ thumbLabel: e = "Value", ...t }) {
-	return /* @__PURE__ */ (0, K.jsx)(ux, {
+function px({ thumbLabel: e = "Value", ...t }) {
+	return /* @__PURE__ */ (0, K.jsx)(fx, {
 		...t,
 		thumbLabels: [e]
 	});
 }
 // src/react/photo-lightbox/photo-lightbox.ts
-var fx = "/vendor/swiper/14.5.0/", px = null, mx = () => px ??= Promise.all([new Promise((e, t) => {
-	let n = `${fx}swiper-bundle.min.css`, r = document.querySelector(`link[href="${n}"]`);
+var mx = "/vendor/swiper/14.5.0/", hx = null, gx = () => hx ??= Promise.all([new Promise((e, t) => {
+	let n = `${mx}swiper-bundle.min.css`, r = document.querySelector(`link[href="${n}"]`);
 	if (r?.sheet) {
 		e();
 		return;
@@ -48603,11 +48632,11 @@ var fx = "/vendor/swiper/14.5.0/", px = null, mx = () => px ??= Promise.all([new
 		return;
 	}
 	let r = document.createElement("script");
-	r.src = `${fx}swiper-bundle.min.js`, r.onload = () => e(window.Swiper), r.onerror = () => t(/* @__PURE__ */ Error("swiper unavailable")), document.head.append(r);
+	r.src = `${mx}swiper-bundle.min.js`, r.onload = () => e(window.Swiper), r.onerror = () => t(/* @__PURE__ */ Error("swiper unavailable")), document.head.append(r);
 })]).then(([, e]) => e).catch((e) => {
-	throw px = null, e;
+	throw hx = null, e;
 });
-function hx(e, t, n, r = !1) {
+function _x(e, t, n, r = !1) {
 	let i = "fit", a = () => t.slides?.[t.activeIndex]?.querySelector("img"), o = () => {
 		let e = a();
 		if (!e?.naturalWidth || !e.naturalHeight) return 100;
@@ -48630,23 +48659,23 @@ function hx(e, t, n, r = !1) {
 		}
 	};
 }
-var gx = (e) => {
+var vx = (e) => {
 	let t = Number(e) || 0;
 	return t ? (t < 1048576 ? `${Math.max(1, Math.round(t / 1024))} KB` : Mv(t)).replace(" ", "\xA0") : V("catalog:shared.unknownSize");
-}, _x = (e) => e.asset?.name || e.name || V("catalog:photoLightbox.untitled");
-function vx(e, t) {
+}, yx = (e) => e.asset?.name || e.name || V("catalog:photoLightbox.untitled");
+function bx(e, t) {
 	let n = e.asset;
-	if (n) return [Nv[n.location ?? ""] || n.location || V("catalog:photoLightbox.unknownStorage"), gx(n.size)].join(" · ");
+	if (n) return [Nv[n.location ?? ""] || n.location || V("catalog:photoLightbox.unknownStorage"), vx(n.size)].join(" · ");
 	let r = t?.[0] && t[1] ? `${t[0]} × ${t[1]}` : "";
 	return [
 		e.source || V("catalog:photoLightbox.onlineImage"),
 		r,
-		e.size ? gx(e.size) : ""
+		e.size ? vx(e.size) : ""
 	].filter(Boolean).join(" · ");
 }
 // src/react/photo-lightbox/photo-lightbox-dialog.tsx
-var yx = () => /* @__PURE__ */ (0, K.jsx)(Dy, { name: "x" }), bx = () => /* @__PURE__ */ (0, K.jsx)(Dy, { name: "chevron-left" }), xx = () => /* @__PURE__ */ (0, K.jsx)(Dy, { name: "info" }), Sx = () => /* @__PURE__ */ (0, K.jsx)(Dy, { name: "zoom-out" }), Cx = () => /* @__PURE__ */ (0, K.jsx)(Dy, { name: "zoom-in" }), wx = () => /* @__PURE__ */ (0, K.jsx)(Dy, { name: "maximize" });
-function Tx({ slides: e, index: t, Swiper: n, host: r, onClose: i, devicePixels: a = !1, imageAction: o }) {
+var xx = () => /* @__PURE__ */ (0, K.jsx)(Dy, { name: "x" }), Sx = () => /* @__PURE__ */ (0, K.jsx)(Dy, { name: "chevron-left" }), Cx = () => /* @__PURE__ */ (0, K.jsx)(Dy, { name: "info" }), wx = () => /* @__PURE__ */ (0, K.jsx)(Dy, { name: "zoom-out" }), Tx = () => /* @__PURE__ */ (0, K.jsx)(Dy, { name: "zoom-in" }), Ex = () => /* @__PURE__ */ (0, K.jsx)(Dy, { name: "maximize" });
+function Dx({ slides: e, index: t, Swiper: n, host: r, onClose: i, devicePixels: a = !1, imageAction: o }) {
 	let { isFocusVisible: s } = no(), c = e.length > 1, l = (0, H.useId)(), u = (0, H.useRef)(null), d = (0, H.useRef)(null), f = (0, H.useRef)(null), p = (0, H.useRef)(null), m = (0, H.useRef)(null), h = (0, H.useRef)(null), g = (0, H.useRef)(null), _ = (0, H.useRef)(null), v = (0, H.useRef)(null), y = (0, H.useRef)(null), [b, x] = (0, H.useState)(t), [S, C] = (0, H.useState)(100), [w, T] = (0, H.useState)({}), [E, D] = (0, H.useState)(() => /* @__PURE__ */ new Set()), [O, k] = (0, H.useState)(() => /* @__PURE__ */ new Set()), [A, j] = (0, H.useState)(!1), [M, N] = (0, H.useState)({
 		at: t,
 		text: ""
@@ -48695,7 +48724,7 @@ function Tx({ slides: e, index: t, Swiper: n, host: r, onClose: i, devicePixels:
 				x(this.activeIndex), i(this.activeIndex);
 			} }
 		});
-		i(t, 0), v.current = hx(e, o, C, a);
+		i(t, 0), v.current = _x(e, o, C, a);
 		let s = Fv(e, g.current, _.current), c = (e = !1) => {
 			s.hide(), g.current?.setAttribute("aria-expanded", "false"), e && g.current && document.contains(g.current) && g.current.focus();
 		};
@@ -48762,7 +48791,7 @@ function Tx({ slides: e, index: t, Swiper: n, host: r, onClose: i, devicePixels:
 				"data-photo-close": "",
 				variant: "ghost",
 				iconOnly: !0,
-				leadingIcon: yx,
+				leadingIcon: xx,
 				"aria-label": V("catalog:shared.close"),
 				onClick: () => P()
 			}),
@@ -48803,7 +48832,7 @@ function Tx({ slides: e, index: t, Swiper: n, host: r, onClose: i, devicePixels:
 						"data-photo-nav": "back",
 						variant: "secondary",
 						iconOnly: !0,
-						leadingIcon: bx,
+						leadingIcon: Sx,
 						"aria-label": V("catalog:photoLightbox.previous")
 					}),
 					/* @__PURE__ */ (0, K.jsx)(q, {
@@ -48811,7 +48840,7 @@ function Tx({ slides: e, index: t, Swiper: n, host: r, onClose: i, devicePixels:
 						"data-photo-nav": "fwd",
 						variant: "secondary",
 						iconOnly: !0,
-						leadingIcon: bx,
+						leadingIcon: Sx,
 						"aria-label": V("catalog:photoLightbox.next")
 					})
 				]
@@ -48824,7 +48853,7 @@ function Tx({ slides: e, index: t, Swiper: n, host: r, onClose: i, devicePixels:
 						"data-photo-detail-toggle": "",
 						variant: "ghost",
 						iconOnly: !0,
-						leadingIcon: xx,
+						leadingIcon: Cx,
 						"aria-expanded": "false",
 						"aria-controls": l,
 						"aria-haspopup": "dialog",
@@ -48848,13 +48877,13 @@ function Tx({ slides: e, index: t, Swiper: n, host: r, onClose: i, devicePixels:
 								size: "xs",
 								variant: "ghost",
 								iconOnly: !0,
-								leadingIcon: Sx,
+								leadingIcon: wx,
 								"aria-label": V("catalog:photoLightbox.zoomOut"),
 								onClick: () => ne(S - 10)
 							}),
 							/* @__PURE__ */ (0, K.jsx)("div", {
 								"data-photo-zoom-range": "",
-								children: /* @__PURE__ */ (0, K.jsx)(dx, {
+								children: /* @__PURE__ */ (0, K.jsx)(px, {
 									thumbLabel: V("catalog:photoLightbox.zoom"),
 									minValue: 10,
 									maxValue: 400,
@@ -48869,7 +48898,7 @@ function Tx({ slides: e, index: t, Swiper: n, host: r, onClose: i, devicePixels:
 								size: "xs",
 								variant: "ghost",
 								iconOnly: !0,
-								leadingIcon: Cx,
+								leadingIcon: Tx,
 								"aria-label": V("catalog:photoLightbox.zoomIn"),
 								onClick: () => ne(S + 10)
 							}),
@@ -48882,7 +48911,7 @@ function Tx({ slides: e, index: t, Swiper: n, host: r, onClose: i, devicePixels:
 								size: "xs",
 								variant: "ghost",
 								iconOnly: !0,
-								leadingIcon: wx,
+								leadingIcon: Ex,
 								"aria-label": V("catalog:photoLightbox.fit"),
 								title: V("catalog:photoLightbox.fit"),
 								onClick: () => ne("fit")
@@ -48916,10 +48945,10 @@ function Tx({ slides: e, index: t, Swiper: n, host: r, onClose: i, devicePixels:
 							className: "text-body-2-medium",
 							"data-middle-truncate": "",
 							tabIndex: -1,
-							children: _x(F)
+							children: yx(F)
 						}, b), /* @__PURE__ */ (0, K.jsx)("span", {
 							"data-photo-detail-meta": "",
-							children: vx(F, w[b])
+							children: bx(F, w[b])
 						})]
 					}),
 					/* @__PURE__ */ (0, K.jsxs)("button", {
@@ -48927,7 +48956,7 @@ function Tx({ slides: e, index: t, Swiper: n, host: r, onClose: i, devicePixels:
 						"data-photo-reveal": "",
 						hidden: !I || !r,
 						onClick: (e) => void ee(e.currentTarget),
-						children: [A ? /* @__PURE__ */ (0, K.jsx)(t8, { label: V("catalog:detailSource.locating") }) : /* @__PURE__ */ (0, K.jsx)("span", {
+						children: [A ? /* @__PURE__ */ (0, K.jsx)(r8, { label: V("catalog:detailSource.locating") }) : /* @__PURE__ */ (0, K.jsx)("span", {
 							className: "contents",
 							dangerouslySetInnerHTML: { __html: jv("folder-open") }
 						}), /* @__PURE__ */ (0, K.jsx)("span", { children: V("catalog:photoLightbox.reveal") })]
@@ -48960,29 +48989,29 @@ function Tx({ slides: e, index: t, Swiper: n, host: r, onClose: i, devicePixels:
 	});
 }
 // node_modules/@zumer/snapdom/dist/snapdom.mjs
-var Ex = /* @__PURE__ */ c({
-	DEFAULT_STAGE: () => SP,
-	STAGES: () => bP,
-	assertNeeds: () => aD,
-	clearPlugins: () => fD,
-	getGlobalPlugins: () => hD,
-	normalizePlugin: () => sD,
-	registerPlugins: () => cD,
-	snapdom: () => OF
+var Ox = /* @__PURE__ */ c({
+	DEFAULT_STAGE: () => wP,
+	STAGES: () => SP,
+	assertNeeds: () => sD,
+	clearPlugins: () => mD,
+	getGlobalPlugins: () => _D,
+	normalizePlugin: () => lD,
+	registerPlugins: () => uD,
+	snapdom: () => AF
 });
-function Dx(e) {
+function kx(e) {
 	return e === !1 || typeof e == "string" && e.toLowerCase().trim() === "disabled" ? "disabled" : "soft";
 }
-function Ox(e = "soft") {
-	e === "disabled" && (ck.computedStyle = /* @__PURE__ */ new WeakMap(), ck.measureHints = /* @__PURE__ */ new WeakMap(), ck.baseStyle = new sk(50), ck.defaultStyle = new sk(64), ck.image = new sk(100), ck.background = new sk(100), ck.resource = new sk(150), ck.compress = /* @__PURE__ */ new Map());
+function Ax(e = "soft") {
+	e === "disabled" && (uk.computedStyle = /* @__PURE__ */ new WeakMap(), uk.measureHints = /* @__PURE__ */ new WeakMap(), uk.baseStyle = new lk(50), uk.defaultStyle = new lk(64), uk.image = new lk(100), uk.background = new lk(100), uk.resource = new lk(150), uk.compress = /* @__PURE__ */ new Map());
 }
-function kx(e) {
+function jx(e) {
 	let t = e.match(/url\((['"]?)(.*?)(\1)\)/);
 	if (!t) return null;
 	let n = t[2].trim();
 	return n.startsWith("#") ? null : n;
 }
-function Ax(e) {
+function Mx(e) {
 	let t = [], n = 0, r = 0, i = "";
 	for (let a = 0; a < e.length; a++) {
 		let o = e[a];
@@ -48990,15 +49019,15 @@ function Ax(e) {
 	}
 	return t.push(e.slice(n)), t;
 }
-function jx(e, t = 1) {
+function Nx(e, t = 1) {
 	let n = e.match(/^\s*-?(?:webkit-)?image-set\(([\s\S]*)\)\s*$/i);
 	if (!n) return null;
 	let r = [];
-	for (let e of Ax(n[1])) {
+	for (let e of Mx(n[1])) {
 		let t = e.match(/url\((['"]?)(.*?)(\1)\)/);
 		if (!t) continue;
 		let n = e.match(/type\(\s*["']([^"']+)["']\s*\)/i);
-		if (n && !dk.test(n[1].trim())) continue;
+		if (n && !pk.test(n[1].trim())) continue;
 		let i = e.replace(/url\((['"]?)[\s\S]*?\1\)/, " ").match(/(\d+(?:\.\d+)?)\s*(x|dpi|dppx)\b/i), a = 1;
 		if (i) {
 			let e = parseFloat(i[1]);
@@ -49011,7 +49040,7 @@ function jx(e, t = 1) {
 	}
 	return r.length ? (r.sort((e, t) => e.dppx - t.dppx), (r.find((e) => e.dppx >= t) || r[r.length - 1]).url) : null;
 }
-function Mx(e) {
+function Px(e) {
 	if (!e || e === "none") return "";
 	let t = e.replace(/translate[XY]?\([^)]*\)/g, "");
 	return t = t.replace(/matrix\(([^)]+)\)/g, (e, t) => {
@@ -49022,14 +49051,14 @@ function Mx(e) {
 		return n.length === 16 ? (n[12] = "0", n[13] = "0", `matrix3d(${n.join(", ")})`) : `matrix3d(${t})`;
 	}), t.trim().replace(/\s{2,}/g, " ");
 }
-function Nx(e, t) {
+function Fx(e, t) {
 	if (!t) return e;
 	let [n, r, i] = t.zoomed, a = e.indexOf("</style>") + 8;
 	if (a < 8 || !e.startsWith(n) || !e.startsWith(r, a) || !e.endsWith(i)) return e;
 	let [o, s, c] = t.flat;
 	return o + e.slice(n.length, a) + s + e.slice(a + r.length, e.length - i.length) + c;
 }
-function Px(e) {
+function Ix(e) {
 	if (/%[0-9A-Fa-f]{2}/.test(e)) return e;
 	try {
 		return encodeURI(e);
@@ -49037,7 +49066,7 @@ function Px(e) {
 		return e;
 	}
 }
-function Fx(e, t) {
+function Lx(e, t) {
 	if (!e || /^(data|blob|about|#)/i.test(e.trim())) return e;
 	try {
 		let n = t || typeof document < "u" && (document.baseURI || document.location?.href) || "http://localhost/";
@@ -49046,32 +49075,32 @@ function Fx(e, t) {
 		return e;
 	}
 }
-function Ix(e) {
+function Rx(e) {
 	return !!e && e.tagName === "INPUT" && (e.getAttribute("type") || "").toLowerCase() === "password";
 }
-function Lx(e) {
+function zx(e) {
 	return "•".repeat(String(e ?? "").length);
 }
-function Rx(e, t) {
+function Bx(e, t) {
 	return e?.nodeType === 1 && e.localName === t;
 }
-function zx(e) {
-	return e?.nodeType === 1 && e.namespaceURI === fk;
-}
-function Bx(e) {
-	return e?.nodeType === 1 && e.namespaceURI === pk;
-}
 function Vx(e) {
-	return e?.nodeType === 11 && !!e.host;
+	return e?.nodeType === 1 && e.namespaceURI === mk;
 }
 function Hx(e) {
+	return e?.nodeType === 1 && e.namespaceURI === hk;
+}
+function Ux(e) {
+	return e?.nodeType === 11 && !!e.host;
+}
+function Wx(e) {
 	let t = e?.parentNode;
 	return t?.nodeType === 11 ? t.host : null;
 }
-function Ux(e) {
+function Gx(e) {
 	return e?.nodeType === 9;
 }
-function Wx(e = "[SnapDOM]", { ttlMs: t = 3e5, maxEntries: n = 12 } = {}) {
+function Kx(e = "[SnapDOM]", { ttlMs: t = 3e5, maxEntries: n = 12 } = {}) {
 	let r = /* @__PURE__ */ new Map(), i = 0;
 	function a(a, o, s) {
 		if (i >= n) return;
@@ -49090,29 +49119,29 @@ function Wx(e = "[SnapDOM]", { ttlMs: t = 3e5, maxEntries: n = 12 } = {}) {
 		}
 	};
 }
-function Gx(e, t, n) {
-	if (vk.size >= _k) {
+function qx(e, t, n) {
+	if (bk.size >= yk) {
 		let e = Date.now();
-		for (let [t, n] of vk) n.until <= e && vk.delete(t);
-		for (; vk.size >= _k;) vk.delete(vk.keys().next().value);
+		for (let [t, n] of bk) n.until <= e && bk.delete(t);
+		for (; bk.size >= yk;) bk.delete(bk.keys().next().value);
 	}
-	vk.set(e, {
+	bk.set(e, {
 		until: Date.now() + n,
 		result: t
 	});
 }
-function Kx(e) {
+function Jx(e) {
 	return /^data:|^blob:|^about:blank$/i.test(e);
 }
-function qx(e, t) {
+function Yx(e, t) {
 	try {
 		let n = typeof location < "u" && location.href ? location.href : "http://localhost/", r = t.split(/\{url(?:Raw)?\}/)[0], i = new URL(r || ".", n);
 		if (new URL(e, n).origin === i.origin) return !0;
 	} catch {}
 	return !1;
 }
-function Jx(e, t) {
-	if (!t || Kx(e) || qx(e, t)) return !1;
+function Xx(e, t) {
+	if (!t || Jx(e) || Yx(e, t)) return !1;
 	try {
 		let t = typeof location < "u" && location.href ? location.href : "http://localhost/", n = new URL(e, t);
 		return typeof location < "u" ? n.origin !== location.origin : !0;
@@ -49120,16 +49149,16 @@ function Jx(e, t) {
 		return !!t;
 	}
 }
-function Yx(e, t) {
-	return t ? /\{url(?:Raw)?\}/.test(t) ? t.replace("{urlRaw}", () => Px(e)).replace("{url}", () => encodeURIComponent(e)) : /[?&]url=?$/.test(t) ? `${t}${encodeURIComponent(e)}` : t.endsWith("?") ? `${t}url=${encodeURIComponent(e)}` : t.endsWith("/") ? `${t}${Px(e)}` : `${t}${t.includes("?") ? "&" : "?"}url=${encodeURIComponent(e)}` : e;
+function Zx(e, t) {
+	return t ? /\{url(?:Raw)?\}/.test(t) ? t.replace("{urlRaw}", () => Ix(e)).replace("{url}", () => encodeURIComponent(e)) : /[?&]url=?$/.test(t) ? `${t}${encodeURIComponent(e)}` : t.endsWith("?") ? `${t}url=${encodeURIComponent(e)}` : t.endsWith("/") ? `${t}${Ix(e)}` : `${t}${t.includes("?") ? "&" : "?"}url=${encodeURIComponent(e)}` : e;
 }
-function Xx(e) {
+function Qx(e) {
 	return new Promise((t, n) => {
 		let r = new FileReader();
 		r.onload = () => t(String(r.result || "").replace(/^data:[^,]*/, (e) => e.replace(/\s+/g, ""))), r.onerror = () => n(/* @__PURE__ */ Error("read_failed")), r.readAsDataURL(e);
 	});
 }
-function Zx(e, t) {
+function $x(e, t) {
 	return new Headers(t.headers || {}).keys().next().done ? JSON.stringify([
 		t.as || "blob",
 		t.timeout ?? 3e3,
@@ -49139,19 +49168,19 @@ function Zx(e, t) {
 		e
 	]) : null;
 }
-function Qx(e) {
+function e5(e) {
 	try {
 		return new URL(e, globalThis.location?.href || "http://localhost/").origin;
 	} catch {
 		return "invalid-url";
 	}
 }
-function $x(e, t) {
+function t5(e, t) {
 	try {
 		e.onError?.(t);
 	} catch {}
 }
-async function e5(e, t = {}) {
+async function n5(e, t = {}) {
 	let n = t.as ?? "blob", r = t.timeout ?? 3e3, i = t.useProxy || "", a = t.errorTTL ?? 8e3, o = t.headers || {}, s = !!t.debug;
 	if (/^data:/i.test(e)) try {
 		if (n === "text") return {
@@ -49201,7 +49230,7 @@ async function e5(e, t = {}) {
 		let r = await t.blob(), i = r.type || t.headers.get("content-type") || "";
 		return n === "dataURL" ? {
 			ok: !0,
-			data: await Xx(r),
+			data: await Qx(r),
 			blob: r,
 			status: t.status,
 			url: e,
@@ -49248,14 +49277,14 @@ async function e5(e, t = {}) {
 	};
 	let c, l;
 	try {
-		c = Zx(e, {
+		c = $x(e, {
 			as: n,
 			timeout: r,
 			useProxy: i,
 			errorTTL: a,
 			credentials: t.credentials,
 			headers: o
-		}), l = Jx(e, i) ? Yx(e, i) : e;
+		}), l = Xx(e, i) ? Zx(e, i) : e;
 	} catch {
 		let n = {
 			ok: !1,
@@ -49265,15 +49294,15 @@ async function e5(e, t = {}) {
 			fromCache: !1,
 			reason: "network"
 		};
-		return $x(t, n), n;
+		return t5(t, n), n;
 	}
-	let u = vk.get(c);
+	let u = bk.get(c);
 	if (u && u.until > Date.now()) return {
 		...u.result,
 		fromCache: !0
 	};
-	u && vk.delete(c);
-	let d = gk.get(c);
+	u && bk.delete(c);
+	let d = vk.get(c);
 	if (d) return d;
 	let f = t.credentials;
 	if (!f) try {
@@ -49298,11 +49327,11 @@ async function e5(e, t = {}) {
 					fromCache: !1,
 					reason: "http_error"
 				};
-				if (c !== null && a > 0 && Gx(c, i, a), s) {
+				if (c !== null && a > 0 && qx(c, i, a), s) {
 					let t = `${r.status} ${r.statusText || ""}`.trim();
-					hk.warnOnce(`http:${r.status}:${n}:${Qx(e)}`, `Couldn't load ${e} (HTTP ${t}).`);
+					_k.warnOnce(`http:${r.status}:${n}:${e5(e)}`, `Couldn't load ${e} (HTTP ${t}).`);
 				}
-				return $x(t, i), i;
+				return t5(t, i), i;
 			}
 			if (n === "text") return {
 				ok: !0,
@@ -49314,7 +49343,7 @@ async function e5(e, t = {}) {
 			let i = await r.blob(), u = i.type || r.headers.get("content-type") || "";
 			return n === "dataURL" ? {
 				ok: !0,
-				data: await Xx(i),
+				data: await Qx(i),
 				blob: i,
 				status: r.status,
 				url: l,
@@ -49337,89 +49366,89 @@ async function e5(e, t = {}) {
 				fromCache: !1,
 				reason: o
 			};
-			if (c !== null && !/^blob:/i.test(e) && a > 0 && Gx(c, u, a), s) {
-				let t = `${o}:${n}:${Qx(e)}`, i = o === "timeout" ? `Timed out loading ${e} after ${r}ms. Raise the timeout option or set useProxy.` : o === "abort" ? `Loading ${e} was cancelled.` : `Couldn't load ${e} (network or CORS). Try the useProxy option.`;
-				hk.errorOnce(t, i);
+			if (c !== null && !/^blob:/i.test(e) && a > 0 && qx(c, u, a), s) {
+				let t = `${o}:${n}:${e5(e)}`, i = o === "timeout" ? `Timed out loading ${e} after ${r}ms. Raise the timeout option or set useProxy.` : o === "abort" ? `Loading ${e} was cancelled.` : `Couldn't load ${e} (network or CORS). Try the useProxy option.`;
+				_k.errorOnce(t, i);
 			}
-			return $x(t, u), u;
+			return t5(t, u), u;
 		} finally {
-			clearTimeout(m), gk.delete(c);
+			clearTimeout(m), vk.delete(c);
 		}
 	})();
-	return c !== null && gk.set(c, h), h;
+	return c !== null && vk.set(c, h), h;
 }
-async function t5(e, t = {}) {
+async function r5(e, t = {}) {
 	if (/^\s*url\(\s*['"]?data:/i.test(e) || /^((repeating-)?(linear|radial|conic)-gradient)\(/i.test(e) || e.trim() === "none") return e;
-	let n = jx(e, typeof devicePixelRatio < "u" && devicePixelRatio || 1) ?? kx(e);
+	let n = Nx(e, typeof devicePixelRatio < "u" && devicePixelRatio || 1) ?? jx(e);
 	if (!n) return e;
-	let r = Px(Fx(n)), i = (t.useProxy || "") + "|" + r, a = ck.background.get(i);
+	let r = Ix(Lx(n)), i = (t.useProxy || "") + "|" + r, a = uk.background.get(i);
 	if (a) return `url("${a}")`;
-	let o = await e5(r, {
+	let o = await n5(r, {
 		as: "dataURL",
 		useProxy: t.useProxy,
 		debug: t.debug
 	});
-	return o.ok ? (ck.background.set(i, o.data), `url("${o.data}")`) : "none";
+	return o.ok ? (uk.background.set(i, o.data), `url("${o.data}")`) : "none";
 }
-function n5(e, t) {
-	if (xk.has(t)) e.add(t);
+function i5(e, t) {
+	if (Ck.has(t)) e.add(t);
 	else if (t.startsWith("transform-origin-")) e.add("transform-origin");
 	else return !1;
 	return !0;
 }
-function r5(e) {
-	let t = e.replace(Fk, "$1").trim();
+function a5(e) {
+	let t = e.replace(Lk, "$1").trim();
 	return t ? t.replace(/(^|,)(\s*)(?=,|$)/g, "$1$2*") : "*";
 }
-function i5(e, t, n, r) {
+function o5(e, t, n, r) {
 	for (let i = 0; i < e.length; i++) {
 		if (--r.budget < 0) return !1;
 		let a = e[i], o = a.style, s = a.selectorText, c = !1, l = !1, u = !1, d = !1, f = !1, p = !1, m = !1, h = r.siblingFn && o ? o.cssText : null, g = h === null || h.includes("!important");
 		if (o) {
-			let e = !!s && Ek.test(s);
+			let e = !!s && Ok.test(s);
 			e && a.cssRules?.length && (f = !0);
 			for (let n = 0; n < o.length; n++) {
 				let i = o[n];
-				if (t.add(i), d ||= kk.has(i), (i.charCodeAt(0) === 98 ? Ok.test(i) : i === "all") && (p = !0, i.endsWith("-color") && i.charCodeAt(1) === 111 && !Dk.test(o.getPropertyValue(i)) && (m = !0)), r.svgGeometry && (n5(r.svgGeometry, i) ? c = !0 : Sk.test(i) && (l = !0)), e && (r.pseudoProps.add(i), f ||= Ik.test(i)), i === "container-type" && o.getPropertyValue(i) !== "normal" && (u = !0), g && o.getPropertyPriority(i) && r.importantProps.add(i), !r.leaksAcrossSubtrees && (i === "all" || i[0] === "c" && (i.startsWith("counter-") || i === "content" && o.getPropertyValue("content").includes("counter"))) && (r.leaksAcrossSubtrees = !0), i.length > 5 && (i[0] === "m" || i[0] === "p")) {
+				if (t.add(i), d ||= jk.has(i), (i.charCodeAt(0) === 98 ? Ak.test(i) : i === "all") && (p = !0, i.endsWith("-color") && i.charCodeAt(1) === 111 && !kk.test(o.getPropertyValue(i)) && (m = !0)), r.svgGeometry && (i5(r.svgGeometry, i) ? c = !0 : wk.test(i) && (l = !0)), e && (r.pseudoProps.add(i), f ||= Rk.test(i)), i === "container-type" && o.getPropertyValue(i) !== "normal" && (u = !0), g && o.getPropertyPriority(i) && r.importantProps.add(i), !r.leaksAcrossSubtrees && (i === "all" || i[0] === "c" && (i.startsWith("counter-") || i === "content" && o.getPropertyValue("content").includes("counter"))) && (r.leaksAcrossSubtrees = !0), i.length > 5 && (i[0] === "m" || i[0] === "p")) {
 					let e = i.startsWith("margin") ? "marginUnstable" : i.startsWith("padding") ? "paddingUnstable" : null;
-					e && !r[e] && Nk.test(o.getPropertyValue(i)) && (r[e] = !0);
+					e && !r[e] && Fk.test(o.getPropertyValue(i)) && (r[e] = !0);
 				}
 			}
 		}
 		let _ = s;
-		if (_ && _.includes(":has(") && (r.usesHas = !0), !r.leaksAcrossSubtrees && _ && Lk.test(_) && (r.leaksAcrossSubtrees = !0), _ && _.includes("&")) for (let e = a.parentRule; e && _.includes("&"); e = e.parentRule) e.selectorText && (_ = _.replace(/&/g, `:is(${e.selectorText})`));
+		if (_ && _.includes(":has(") && (r.usesHas = !0), !r.leaksAcrossSubtrees && _ && zk.test(_) && (r.leaksAcrossSubtrees = !0), _ && _.includes("&")) for (let e = a.parentRule; e && _.includes("&"); e = e.parentRule) e.selectorText && (_ = _.replace(/&/g, `:is(${e.selectorText})`));
 		let v = h !== null && h.includes("sibling-");
-		if (_ && (v || u || r.inContainer || zk.test(_) || _.includes("+") || _.includes("~"))) for (let e of m5(_, ",")) {
+		if (_ && (v || u || r.inContainer || Vk.test(_) || _.includes("+") || _.includes("~"))) for (let e of g5(_, ",")) {
 			let t = e.trim();
-			if (t && (v || u || r.inContainer || zk.test(t) || t.includes("+") || t.includes("~"))) {
+			if (t && (v || u || r.inContainer || Vk.test(t) || t.includes("+") || t.includes("~"))) {
 				let e = t.replace(/::part\([^)]*\)/g, "") || "*";
-				r.shareUnsafeSels.add(Ek.test(e) ? r5(e) : e);
+				r.shareUnsafeSels.add(Ok.test(e) ? a5(e) : e);
 			}
 		}
-		if ((c || l) && a5(a, _, c, r), p && r.chromeSels && !r.mediaOff && a.keyText === void 0 && (!_ || r.inScope ? r.chromeAll = !0 : (c5(_, r.chromeSels), m && c5(_, r.borderColorSels))), d && r.scrollSels && (!_ || r.inScope ? r.scrollAll = !0 : o5(_, r.scrollSels)), _ && _.includes(":")) for (let e in Pk) (e === "before" || e === "after") && !f || Pk[e].test(_) && n[e].push(r5(_));
+		if ((c || l) && s5(a, _, c, r), p && r.chromeSels && !r.mediaOff && a.keyText === void 0 && (!_ || r.inScope ? r.chromeAll = !0 : (u5(_, r.chromeSels), m && u5(_, r.borderColorSels))), d && r.scrollSels && (!_ || r.inScope ? r.scrollAll = !0 : c5(_, r.scrollSels)), _ && _.includes(":")) for (let e in Ik) (e === "before" || e === "after") && !f || Ik[e].test(_) && n[e].push(a5(_));
 		if (a.styleSheet) {
-			if (!u5(a.styleSheet, t, n, r)) return !1;
+			if (!f5(a.styleSheet, t, n, r)) return !1;
 		} else if (a.cssRules && a.cssRules.length) {
 			let e = a.constructor?.name === "CSSContainerRule", i = a.constructor?.name === "CSSScopeRule";
 			e && (r.inContainer++, r.leaksAcrossSubtrees = !0), i && (r.inScope = (r.inScope || 0) + 1);
-			let o = s5(a, r);
+			let o = l5(a, r);
 			o && r.mediaOff++;
-			let s = i5(a.cssRules, t, n, r);
+			let s = o5(a.cssRules, t, n, r);
 			if (o && r.mediaOff--, e && r.inContainer--, i && r.inScope--, !s) return !1;
 		}
 	}
 	return !0;
 }
-function a5(e, t, n, r) {
-	n && e.constructor?.name === "CSSKeyframeRule" ? r.svgKeyframes = !0 : !t || r.inScope ? n && (r.svgGeometryAll = !0) : o5(t, n ? r.svgGeometrySels : r.svgAnimSels);
+function s5(e, t, n, r) {
+	n && e.constructor?.name === "CSSKeyframeRule" ? r.svgKeyframes = !0 : !t || r.inScope ? n && (r.svgGeometryAll = !0) : c5(t, n ? r.svgGeometrySels : r.svgAnimSels);
 }
-function o5(e, t) {
-	for (let n of m5(e, ",")) {
+function c5(e, t) {
+	for (let n of g5(e, ",")) {
 		let e = n.trim();
-		e && t.add(Ek.test(e) ? r5(e) : e);
+		e && t.add(Ok.test(e) ? a5(e) : e);
 	}
 }
-function s5(e, t) {
+function l5(e, t) {
 	if (!t.view) return !1;
 	let n = e.media?.mediaText;
 	try {
@@ -49428,45 +49457,45 @@ function s5(e, t) {
 		return !1;
 	}
 }
-function c5(e, t) {
-	for (let n of m5(e, ",")) {
+function u5(e, t) {
+	for (let n of g5(e, ",")) {
 		let e = n.trim();
-		e && !e.includes("::") && !Ek.test(e) && t.add(e);
+		e && !e.includes("::") && !Ok.test(e) && t.add(e);
 	}
 }
-function l5(e, t) {
+function d5(e, t) {
 	try {
 		return e.cssRules;
 	} catch {
 		return t?.(e);
 	}
 }
-function u5(e, t, n, r) {
-	let i = l5(e, r.crossOriginRules);
+function f5(e, t, n, r) {
+	let i = d5(e, r.crossOriginRules);
 	if (!i) return !1;
 	let a = r.siblingFn, o = e.ownerNode;
 	r.siblingFn = r.siblingSupport && (o?.localName !== "style" || o.textContent.includes("sibling-"));
-	let s = s5(e, r);
+	let s = l5(e, r);
 	s && r.mediaOff++;
-	let c = i5(i, t, n, r);
+	let c = o5(i, t, n, r);
 	return s && r.mediaOff--, r.siblingFn = a, c;
 }
-function d5(e, t) {
+function p5(e, t) {
 	for (let n of e) {
 		let e = n.effect?.getKeyframes?.() || [];
 		for (let n of e) for (let e of Object.keys(n)) e === "offset" || e === "easing" || e === "composite" || e === "computedOffset" || t.add(e.replace(/[A-Z]/g, (e) => "-" + e.toLowerCase()));
 	}
 }
-function f5(e) {
+function m5(e) {
 	let t = /* @__PURE__ */ new Set();
-	return u5(e, t, {
+	return f5(e, t, {
 		before: [],
 		after: [],
 		firstLetter: [],
 		marker: [],
 		firstLine: []
 	}, {
-		budget: Mk,
+		budget: Pk,
 		usesHas: !1,
 		leaksAcrossSubtrees: !1,
 		shareUnsafeSels: /* @__PURE__ */ new Set(),
@@ -49477,10 +49506,10 @@ function f5(e) {
 		pseudoProps: /* @__PURE__ */ new Set()
 	}) ? t : null;
 }
-function p5(e, t) {
+function h5(e, t) {
 	let n = [], r = e.adoptedStyleSheets;
 	for (let i of [e.styleSheets, Array.isArray(r) ? r : []]) for (let e of i) {
-		let r = l5(e, t);
+		let r = d5(e, t);
 		if (!r) return null;
 		let i = r.length;
 		for (let e = 0; e < i; e++) {
@@ -49488,15 +49517,15 @@ function p5(e, t) {
 			if (t === 3) return null;
 			if (t !== 0) break;
 		}
-		if (n.push(r, i, r[0], r[i - 1]), i <= Rk) for (let e = 0; e < i; e++) n.push(r[e].cssRules?.length);
+		if (n.push(r, i, r[0], r[i - 1]), i <= Bk) for (let e = 0; e < i; e++) n.push(r[e].cssRules?.length);
 	}
 	if (typeof e.getAnimations == "function") {
 		let t = /* @__PURE__ */ new Set();
-		d5(e.getAnimations(), t), n.push(Array.from(t).sort().join());
+		p5(e.getAnimations(), t), n.push(Array.from(t).sort().join());
 	}
 	return n;
 }
-function m5(e, t) {
+function g5(e, t) {
 	if (!e.includes(t)) return [e];
 	let n = [], r = 0, i = null, a = 0;
 	for (let o = 0; o < e.length; o++) {
@@ -49505,7 +49534,7 @@ function m5(e, t) {
 	}
 	return n.push(e.slice(a)), n;
 }
-function h5(e) {
+function _5(e) {
 	let t = 0, n = null, r = 0;
 	for (let i = 0; i < e.length; i++) {
 		let a = e[i];
@@ -49520,7 +49549,7 @@ function h5(e) {
 	let l = (i.match(/^([a-zA-Z][\w-]*)/) || [])[1];
 	return l ? "t" + l.toLowerCase() : null;
 }
-function g5(e, t) {
+function v5(e, t) {
 	if (!t.length) return "";
 	if (t.some((e) => e.includes("&"))) return null;
 	let n = t.join(",");
@@ -49530,15 +49559,15 @@ function g5(e, t) {
 		return null;
 	}
 }
-function _5(e, t) {
+function y5(e, t) {
 	let n = {};
 	for (let r in t) {
 		let i = t[r];
-		(r === "before" || r === "after") && i.push("q"), n[r] = i.some((e) => e.includes(":scope")) ? null : g5(e, i);
+		(r === "before" || r === "after") && i.push("q"), n[r] = i.some((e) => e.includes(":scope")) ? null : v5(e, i);
 	}
 	return n;
 }
-function v5(e, t, n = Mk) {
+function b5(e, t, n = Pk) {
 	let r = {
 		universe: null,
 		pseudoUniverse: null,
@@ -49562,14 +49591,14 @@ function v5(e, t, n = Mk) {
 		}
 	};
 	try {
-		let i = new Set(Ck), a = {
+		let i = new Set(Tk), a = {
 			before: [],
 			after: [],
 			firstLetter: [],
 			marker: [],
 			firstLine: []
 		}, o = {
-			budget: Mk,
+			budget: Pk,
 			usesHas: !1,
 			leaksAcrossSubtrees: !1,
 			shareUnsafeSels: /* @__PURE__ */ new Set(),
@@ -49595,36 +49624,36 @@ function v5(e, t, n = Mk) {
 			siblingSupport: CSS.supports("opacity", "calc(sibling-index() / 2)")
 		}, s = e.adoptedStyleSheets, c = Array.isArray(s) ? [...e.styleSheets, ...s] : Array.from(e.styleSheets), l = 0;
 		for (let e of c) {
-			let n = l5(e, t);
+			let n = d5(e, t);
 			if (!n) return r;
 			l += n.length;
 		}
-		if (l > Mk) return r;
+		if (l > Pk) return r;
 		if (l > n) return {
 			...r,
 			declined: l
 		};
-		for (let e of c) if (!u5(e, i, a, o)) return r;
+		for (let e of c) if (!f5(e, i, a, o)) return r;
 		if (typeof e.getAnimations == "function") {
 			let t = /* @__PURE__ */ new Set();
-			d5(e.getAnimations(), t);
-			for (let e of t) i.add(e), n5(o.svgGeometry, e) && (o.svgGeometryAll = !0), kk.has(e) && (o.scrollAll = !0);
+			p5(e.getAnimations(), t);
+			for (let e of t) i.add(e), i5(o.svgGeometry, e) && (o.svgGeometryAll = !0), jk.has(e) && (o.scrollAll = !0);
 		}
 		if (o.svgKeyframes) for (let e of o.svgAnimSels) o.svgGeometrySels.add(e);
-		let u = e.createElement("div"), d = o.svgGeometryAll ? null : g5(u, Array.from(o.svgGeometrySels)), f = Array.from(o.shareUnsafeSels), p = g5(u, f) === null ? null : f.map((e) => ({
+		let u = e.createElement("div"), d = o.svgGeometryAll ? null : v5(u, Array.from(o.svgGeometrySels)), f = Array.from(o.shareUnsafeSels), p = v5(u, f) === null ? null : f.map((e) => ({
 			sel: e,
-			key: h5(e)
-		})), m = new Set(Tk);
-		for (let e of wk) i.has(e) && m.add(e);
+			key: _5(e)
+		})), m = new Set(Dk);
+		for (let e of Ek) i.has(e) && m.add(e);
 		for (let e of o.pseudoProps) m.add(e);
 		(o.pseudoProps.has("transform") || o.pseudoProps.has("rotate") || o.pseudoProps.has("scale")) && m.add("transform-origin"), o.pseudoProps.has("perspective") && m.add("perspective-origin");
-		let h = o.scrollAll ? null : g5(u, [...jk, ...o.scrollSels]), g = o.chromeAll ? null : g5(u, [...o.chromeSels]), _ = o.chromeAll ? null : g5(u, [...o.borderColorSels]);
+		let h = o.scrollAll ? null : v5(u, [...Nk, ...o.scrollSels]), g = o.chromeAll ? null : v5(u, [...o.chromeSels]), _ = o.chromeAll ? null : v5(u, [...o.borderColorSels]);
 		return {
 			universe: i,
 			pseudoUniverse: m,
 			svgGeometry: o.svgGeometry,
 			svgGeometrySel: d,
-			pseudoGates: _5(u, a),
+			pseudoGates: y5(u, a),
 			usesHas: o.usesHas,
 			leaksAcrossSubtrees: o.leaksAcrossSubtrees,
 			shareGate: p,
@@ -49639,33 +49668,33 @@ function v5(e, t, n = Mk) {
 		return r;
 	}
 }
-function y5(e) {
-	return Hk.add(e), e.setAttribute("data-snapdom-internal", ""), e;
+function x5(e) {
+	return Wk.add(e), e.setAttribute("data-snapdom-internal", ""), e;
 }
-function b5(e) {
-	return Hk.has(e);
+function S5(e) {
+	return Wk.has(e);
 }
-function x5(e, t, n) {
-	let r = Uk.get(e);
-	r ? r[1] = n : Uk.set(e, [t, n]);
+function C5(e, t, n) {
+	let r = Gk.get(e);
+	r ? r[1] = n : Gk.set(e, [t, n]);
 }
-function S5(e, t) {
-	let n = Uk.get(e);
-	return n ? t === n[0] || t === n[1] || (Uk.delete(e), !1) : !1;
+function w5(e, t) {
+	let n = Gk.get(e);
+	return n ? t === n[0] || t === n[1] || (Gk.delete(e), !1) : !1;
 }
-function C5(e, t = null) {
-	if (e = String(e).toLowerCase(), Kk.has(e)) {
+function T5(e, t = null) {
+	if (e = String(e).toLowerCase(), Jk.has(e)) {
 		let t = {};
-		return ck.defaultStyle.set(e, t), t;
+		return uk.defaultStyle.set(e, t), t;
 	}
-	let n = ck.defaultStyle.get(e);
+	let n = uk.defaultStyle.get(e);
 	if (n) {
-		let e = qk.get(n);
+		let e = Yk.get(n);
 		if (e) {
-			if (!t) D5(n, e.probe, null), qk.delete(n);
+			if (!t) k5(n, e.probe, null), Yk.delete(n);
 			else if (e.done.get(t) !== t.size) {
-				for (let r of t) if (!(r in n) && Jk.has(r)) {
-					D5(n, e.probe, t);
+				for (let r of t) if (!(r in n) && Xk.has(r)) {
+					k5(n, e.probe, t);
 					break;
 				}
 				e.done.set(t, t.size);
@@ -49674,147 +49703,147 @@ function C5(e, t = null) {
 		return n;
 	}
 	let r = document.createElement(e.includes("-") ? "span" : e);
-	return r.style.all = "initial", n = {}, D5(n, r, t), t && qk.set(n, {
+	return r.style.all = "initial", n = {}, k5(n, r, t), t && Yk.set(n, {
 		probe: r,
 		done: new WeakMap([[t, t.size]])
-	}), ck.defaultStyle.set(e, n), n;
+	}), uk.defaultStyle.set(e, n), n;
 }
-function w5() {
-	let e = [...document.querySelectorAll("#snapdom-sandbox")].find(b5);
-	return e || (e = document.createElement("div"), y5(e), e.id = "snapdom-sandbox", e.setAttribute("data-snapdom-sandbox", "true"), e.setAttribute("aria-hidden", "true"), e.style.position = "absolute", e.style.left = "-9999px", e.style.top = "-9999px", e.style.width = "0px", e.style.height = "0px", e.style.overflow = "hidden", document.body.appendChild(e)), e;
+function E5() {
+	let e = [...document.querySelectorAll("#snapdom-sandbox")].find(S5);
+	return e || (e = document.createElement("div"), x5(e), e.id = "snapdom-sandbox", e.setAttribute("data-snapdom-sandbox", "true"), e.setAttribute("aria-hidden", "true"), e.style.position = "absolute", e.style.left = "-9999px", e.style.top = "-9999px", e.style.width = "0px", e.style.height = "0px", e.style.overflow = "hidden", document.body.appendChild(e)), e;
 }
-function T5(e, t) {
-	let n = `${e.localName} ${e.type} ${e.disabled} ${t}`, r = ck.defaultStyle.get(n);
+function D5(e, t) {
+	let n = `${e.localName} ${e.type} ${e.disabled} ${t}`, r = uk.defaultStyle.get(n);
 	if (!r) {
 		let i = document.createElement(e.localName);
 		e.localName === "input" && (i.type = e.type), i.disabled = e.disabled, i.style.cssText = `all:revert;color-scheme:${t}`;
-		let a = w5();
+		let a = E5();
 		a.appendChild(i);
 		let o = getComputedStyle(i);
 		r = {};
-		for (let e of o) Ok.test(e) && (r[e] = o.getPropertyValue(e));
-		a.removeChild(i), ck.defaultStyle.set(n, r);
+		for (let e of o) Ak.test(e) && (r[e] = o.getPropertyValue(e));
+		a.removeChild(i), uk.defaultStyle.set(n, r);
 	}
 	return r;
 }
-function E5(e) {
-	let t = `${e.localName} ${e.type} border`, n = ck.defaultStyle.get(t);
+function O5(e) {
+	let t = `${e.localName} ${e.type} border`, n = uk.defaultStyle.get(t);
 	if (n === void 0) {
 		let r = document.createElement(e.localName.includes("-") ? "span" : e.localName);
 		e.localName === "input" && (r.type = e.type), r.style.cssText = "all:revert;color:rgb(1, 2, 3)";
-		let i = w5();
-		i.appendChild(r), n = getComputedStyle(r).getPropertyValue("border-top-color") === "rgb(1, 2, 3)", i.removeChild(r), ck.defaultStyle.set(t, n);
+		let i = E5();
+		i.appendChild(r), n = getComputedStyle(r).getPropertyValue("border-top-color") === "rgb(1, 2, 3)", i.removeChild(r), uk.defaultStyle.set(t, n);
 	}
 	return n;
 }
-function D5(e, t, n) {
-	let r = w5();
+function k5(e, t, n) {
+	let r = E5();
 	r.appendChild(t);
 	let i = getComputedStyle(t);
-	if (!Jk) {
-		Jk = /* @__PURE__ */ new Set();
-		for (let e of i) O5(e) || Jk.add(e);
-		for (let e of Ck) O5(e) || Jk.add(e);
+	if (!Xk) {
+		Xk = /* @__PURE__ */ new Set();
+		for (let e of i) A5(e) || Xk.add(e);
+		for (let e of Tk) A5(e) || Xk.add(e);
 	}
 	let a = (t) => {
-		!(t in e) && Jk.has(t) && (e[t] = i.getPropertyValue(t));
+		!(t in e) && Xk.has(t) && (e[t] = i.getPropertyValue(t));
 	};
-	if (!n) Jk.forEach(a);
-	else if (Yk.forEach(a), oA.forEach(a), n instanceof Set) n.forEach(a);
+	if (!n) Xk.forEach(a);
+	else if (Zk.forEach(a), cA.forEach(a), n instanceof Set) n.forEach(a);
 	else for (let e in n) a(e);
 	r.removeChild(t);
 }
-function O5(e) {
-	let t = $k.get(e);
+function A5(e) {
+	let t = tA.get(e);
 	if (t === void 0) {
 		let n = String(e).toLowerCase();
-		t = Qk.has(n) || Zk.test(n) || Xk.test(n), $k.set(e, t);
+		t = eA.has(n) || $k.test(n) || Qk.test(n), tA.set(e, t);
 	}
 	return t;
 }
-function k5(e, t) {
-	let n = oA.get(e);
+function j5(e, t) {
+	let n = cA.get(e);
 	if (n === void 0 || t[n] !== t[e]) return !1;
 	let r = t["writing-mode"];
 	if (r && r !== "horizontal-tb") return !1;
 	let i = t.direction;
 	return !(i && i !== "ltr");
 }
-function A5(e, t) {
-	return !nA.has(e) && (t === "inline" || eA.has(e) || tA.has(e));
+function M5(e, t) {
+	return !iA.has(e) && (t === "inline" || nA.has(e) || rA.has(e));
 }
-function j5(e, t, n) {
+function N5(e, t, n) {
 	let r = (t.display || "").toLowerCase();
-	if (r === "inline" || tA.has(e)) return !1;
+	if (r === "inline" || rA.has(e)) return !1;
 	if (n) return !0;
 	if ((t.float || "none").toLowerCase() !== "none") return !1;
 	let i = (t.position || "static").toLowerCase();
-	return i === "absolute" || i === "fixed" ? !1 : !cA.has(r);
+	return i === "absolute" || i === "fixed" ? !1 : !uA.has(r);
 }
-function M5(e) {
-	return gA.set(e, (O5(e) ? lA : 0) | (oA.has(e) ? uA : 0) | (rA.has(e) ? dA : 0) | (aA.has(e) ? fA : 0) | (e === "height" || e === "block-size" ? pA : 0) | (e === "width" || e === "inline-size" ? mA : 0)), _A.push(e), gA.get(e);
+function P5(e) {
+	return vA.set(e, (A5(e) ? dA : 0) | (cA.has(e) ? fA : 0) | (aA.has(e) ? pA : 0) | (sA.has(e) ? mA : 0) | (e === "height" || e === "block-size" ? hA : 0) | (e === "width" || e === "inline-size" ? gA : 0)), yA.push(e), vA.get(e);
 }
-function N5(e, t) {
-	let n = vA[e >> 6];
-	vA[e >> 6] = n === void 0 ? t : n < t ? n + ";" + t : t + ";" + n;
+function F5(e, t) {
+	let n = bA[e >> 6];
+	bA[e >> 6] = n === void 0 ? t : n < t ? n + ";" + t : t + ";" + n;
 }
-function P5(e, t, n = !0, r = !1, i = "", a = null) {
-	if (t = String(t || "").toLowerCase(), Kk.has(t)) return "";
-	let o = _A.length, s = C5(t, a), c = qk.get(s), l = (t) => {
+function I5(e, t, n = !0, r = !1, i = "", a = null) {
+	if (t = String(t || "").toLowerCase(), Jk.has(t)) return "";
+	let o = yA.length, s = T5(t, a), c = Yk.get(s), l = (t) => {
 		let n = s[t];
-		return n !== void 0 || !c || !Jk.has(t) ? n : (D5(s, c.probe, e), s[t]);
-	}, u = (e.display || "").toLowerCase(), d = u === "inline", f = A5(t, u), p = e["text-wrap-mode"] || e["white-space"] || "", m = p === "nowrap" || p === "pre", h = f && n && !(f && n && !d && m), g = !1, _ = h || iA.has(t);
+		return n !== void 0 || !c || !Xk.has(t) ? n : (k5(s, c.probe, e), s[t]);
+	}, u = (e.display || "").toLowerCase(), d = u === "inline", f = M5(t, u), p = e["text-wrap-mode"] || e["white-space"] || "", m = p === "nowrap" || p === "pre", h = f && n && !(f && n && !d && m), g = !1, _ = h || oA.has(t);
 	for (let t in e) {
-		let n = gA.get(t);
-		if (n === void 0 && gA.set(t, n = M5(t)), (n & hA) === 0) {
+		let n = vA.get(t);
+		if (n === void 0 && vA.set(t, n = P5(t)), (n & _A) === 0) {
 			let r = e[t];
-			r && r !== l(t) && (vA[n >> 6] = `${t}:${r}`);
+			r && r !== l(t) && (bA[n >> 6] = `${t}:${r}`);
 			continue;
 		}
-		if (n & lA || n & uA && k5(t, e)) continue;
+		if (n & dA || n & fA && j5(t, e)) continue;
 		let r = i && t === "min-width" ? i : e[t];
-		if (!(n & dA && _)) {
-			if (h && n & fA) {
-				r && r !== l(t) && (N5(n, `${t}:${r}`), r !== "auto" && (g = !0));
+		if (!(n & pA && _)) {
+			if (h && n & mA) {
+				r && r !== l(t) && (F5(n, `${t}:${r}`), r !== "auto" && (g = !0));
 				continue;
 			}
 			if (r && r !== l(t)) {
-				if ((n & pA || n & mA && !m) && r.endsWith("px") && r.includes(".")) {
+				if ((n & hA || n & gA && !m) && r.endsWith("px") && r.includes(".")) {
 					let e = parseFloat(r);
 					if (Number.isFinite(e)) {
-						N5(n, `${t}:${(e + sA).toFixed(3)}px`);
+						F5(n, `${t}:${(e + lA).toFixed(3)}px`);
 						continue;
 					}
 				}
-				N5(n, `${t}:${r}`);
+				F5(n, `${t}:${r}`);
 			}
 		}
 	}
-	let v = gA.get("min-width") ?? M5("min-width");
+	let v = vA.get("min-width") ?? P5("min-width");
 	if (h && !d && !r && !g) {
 		let t = e.width;
-		t && t !== "auto" && t !== s.width && N5(v, `min-width:${t}`);
+		t && t !== "auto" && t !== s.width && F5(v, `min-width:${t}`);
 	}
-	i && !("min-width" in e) && i !== s["min-width"] && N5(v, `min-width:${i}`);
+	i && !("min-width" in e) && i !== s["min-width"] && F5(v, `min-width:${i}`);
 	let y = [];
-	for (let e = 0; e < vA.length; e++) vA[e] !== void 0 && (y.push(vA[e]), vA[e] = void 0);
-	if (_A.length !== o) {
-		_A.sort((e, t) => e + ":" < t + ":" ? -1 : 1);
-		for (let e = 0; e < _A.length; e++) gA.set(_A[e], gA.get(_A[e]) & hA | e << 6);
-		return P5(e, t, n, r, i, a);
+	for (let e = 0; e < bA.length; e++) bA[e] !== void 0 && (y.push(bA[e]), bA[e] = void 0);
+	if (yA.length !== o) {
+		yA.sort((e, t) => e + ":" < t + ":" ? -1 : 1);
+		for (let e = 0; e < yA.length; e++) vA.set(yA[e], vA.get(yA[e]) & _A | e << 6);
+		return I5(e, t, n, r, i, a);
 	}
 	return y.join(";");
 }
-function F5(e) {
+function L5(e) {
 	let t = /* @__PURE__ */ new Set();
 	return e.nodeType !== Node.ELEMENT_NODE && e.nodeType !== Node.DOCUMENT_FRAGMENT_NODE ? [] : (e.tagName && t.add(e.tagName.toLowerCase()), typeof e.querySelectorAll == "function" && e.querySelectorAll("*").forEach((e) => t.add(e.tagName.toLowerCase())), Array.from(t));
 }
-function I5(e, t = null) {
+function R5(e, t = null) {
 	let n = /* @__PURE__ */ new Map();
 	for (let r of e) {
-		let e = C5(r, t);
+		let e = T5(r, t);
 		if (!e) continue;
-		let i = (t ? Object.entries(e).filter(([e]) => t.has(e)) : Object.entries(e)).filter(([t]) => !k5(t, e)).map(([e, t]) => `${e}:${t};`).sort(), a = i.join("");
+		let i = (t ? Object.entries(e).filter(([e]) => t.has(e)) : Object.entries(e)).filter(([t]) => !j5(t, e)).map(([e, t]) => `${e}:${t};`).sort(), a = i.join("");
 		a && (n.has(a) || n.set(a, {
 			tagList: [],
 			declarations: i
@@ -49842,12 +49871,12 @@ function I5(e, t = null) {
 	}
 	return a;
 }
-function L5(e) {
+function z5(e) {
 	let t = Array.from(new Set(e.values())).filter(Boolean).sort(), n = /* @__PURE__ */ new Map(), r = 1;
 	for (let e of t) n.set(e, `c${r++}`);
 	return n;
 }
-function R5(e) {
+function B5(e) {
 	try {
 		let t = e?.ownerDocument;
 		if (!t) return typeof window < "u" ? window : null;
@@ -49859,7 +49888,7 @@ function R5(e) {
 	} catch {}
 	return typeof window < "u" ? window : null;
 }
-function z5() {
+function V5() {
 	let e = {
 		length: 0,
 		getPropertyValue: () => "",
@@ -49867,51 +49896,51 @@ function z5() {
 	};
 	return e[Symbol.iterator] = function* () {}, e;
 }
-function B5(e, t) {
-	let n = R5(e), r = null;
+function H5(e, t) {
+	let n = B5(e), r = null;
 	try {
 		r = n && typeof n.getComputedStyle == "function" ? n.getComputedStyle(e, t) : null;
 	} catch {}
 	if (!r && typeof window < "u" && typeof window.getComputedStyle == "function") try {
 		e.ownerDocument === document && (r = window.getComputedStyle(e, t));
 	} catch {}
-	return r || z5();
+	return r || V5();
 }
 function Z(e, t = null) {
 	if (e?.nodeType !== 1) {
 		let n = typeof window < "u" ? window : null;
 		if (n && typeof n.getComputedStyle == "function") try {
-			return n.getComputedStyle(e, t) || z5();
+			return n.getComputedStyle(e, t) || V5();
 		} catch {
-			return z5();
+			return V5();
 		}
-		return z5();
+		return V5();
 	}
-	let n = ck.computedStyle.get(e);
-	if (n || ck.computedStyle.set(e, n = B5(e, null)), t === null) return n;
-	let r = ck.computedStyle.get(n);
-	r || ck.computedStyle.set(n, r = /* @__PURE__ */ new Map());
+	let n = uk.computedStyle.get(e);
+	if (n || uk.computedStyle.set(e, n = H5(e, null)), t === null) return n;
+	let r = uk.computedStyle.get(n);
+	r || uk.computedStyle.set(n, r = /* @__PURE__ */ new Map());
 	let i = r.get(t);
-	return i || r.set(t, i = B5(e, t)), i;
+	return i || r.set(t, i = H5(e, t)), i;
 }
-function V5(e) {
-	if (bA) return bA;
-	let t = Array.from(e).filter((e) => !O5(e));
-	return t.length ? bA = t : t;
+function U5(e) {
+	if (SA) return SA;
+	let t = Array.from(e).filter((e) => !A5(e));
+	return t.length ? SA = t : t;
 }
-function H5(e, t = null) {
+function W5(e, t = null) {
 	let n = {};
-	for (let r of t || V5(e)) {
+	for (let r of t || U5(e)) {
 		let t = e.getPropertyValue(r);
 		t && (n[r] = t);
 	}
-	for (let e of yA) {
+	for (let e of xA) {
 		let t = n[`border-${e}-style`], r = n[`border-${e}-width`];
 		(t === "none" || t === "hidden" || r === "0px") && (delete n[`border-${e}-style`], delete n[`border-${e}-width`], delete n[`border-${e}-color`]);
 	}
 	return n;
 }
-function U5(e) {
+function G5(e) {
 	let t = [], n = 0, r = 0, i = "";
 	for (let a = 0; a < e.length; a++) {
 		let o = e[a];
@@ -49919,7 +49948,7 @@ function U5(e) {
 	}
 	return t.push(e.slice(r).trim()), t;
 }
-function W5(e = 1e3) {
+function K5(e = 1e3) {
 	return typeof requestAnimationFrame != "function" || typeof document < "u" && document.visibilityState === "hidden" ? Promise.resolve() : new Promise((t) => {
 		let n = !1, r = () => {
 			n || (n = !0, t());
@@ -49933,7 +49962,7 @@ function W5(e = 1e3) {
 		setTimeout(r, e);
 	});
 }
-async function G5(e = document) {
+async function q5(e = document) {
 	let t = e.fonts, n = !1, r = t.ready.then(() => {
 		n = !0;
 	}, () => {
@@ -49945,54 +49974,54 @@ async function G5(e = document) {
 		await Promise.race([r, Promise.allSettled(e.map((e) => e.loaded))]);
 	}
 }
-function K5(e) {
+function J5(e) {
 	if (e !== !1 && e !== "auto") return null;
-	let t = performance.now() + (e === "auto" ? CA : SA), n = null, r = {
+	let t = performance.now() + (e === "auto" ? TA : wA), n = null, r = {
 		yielded: !1,
 		due: () => performance.now() >= t,
-		pause: () => n ||= q5().then(() => {
-			n = null, r.yielded = !0, t = performance.now() + SA;
+		pause: () => n ||= Y5().then(() => {
+			n = null, r.yielded = !0, t = performance.now() + wA;
 		})
 	};
 	return r;
 }
-function q5() {
+function Y5() {
 	return new Promise((e) => {
 		let t = new MessageChannel();
 		t.port1.onmessage = () => e(), t.port2.postMessage(0);
 	});
 }
-async function J5() {
-	wA >= 0 && performance.now() - wA > SA && await q5(), wA < 0 && (wA = performance.now(), q5().then(() => {
-		wA = -1;
+async function X5() {
+	EA >= 0 && performance.now() - EA > wA && await Y5(), EA < 0 && (EA = performance.now(), Y5().then(() => {
+		EA = -1;
 	}));
 }
-function Y5() {
+function Z5() {
 	if (typeof navigator > "u") return !1;
 	if (navigator.userAgentData) return navigator.userAgentData.platform === "iOS";
 	let e = navigator.userAgent || "", t = /iPhone|iPad|iPod/.test(e), n = navigator.maxTouchPoints > 2 && /Macintosh/.test(e);
 	return t || n;
 }
-function X5() {
+function Q5() {
 	if (typeof navigator > "u") return !1;
 	let e = navigator.userAgent || "";
-	if (e === TA) return EA;
-	TA = e;
+	if (e === DA) return OA;
+	DA = e;
 	let t = e.toLowerCase(), n = t.includes("safari") && !t.includes("chrome") && !t.includes("crios") && !t.includes("fxios") && !t.includes("android"), r = /applewebkit/i.test(e), i = /mobile/i.test(e), a = !/safari/i.test(e), o = r && i && a, s = /(micromessenger|wxwork|wecom|windowswechat|macwechat)/i.test(e), c = /(baiduboxapp|baidubrowser|baidusearch|baiduboxlite)/i.test(t), l = /ipad|iphone|ipod/.test(t) && r;
-	return EA = n || o || s || c || l;
+	return OA = n || o || s || c || l;
 }
-function Z5() {
+function $5() {
 	if (typeof navigator > "u") return !1;
 	let e = navigator.userAgent || "";
-	return e === DA ? OA : (DA = e, OA = e.toLowerCase().includes("firefox"));
+	return e === kA ? AA : (kA = e, AA = e.toLowerCase().includes("firefox"));
 }
 function Q(e, t, n) {
 	let r = e && typeof e == "object" && (e.options || e);
 	r && r.debug && (n === void 0 ? console.warn("[SnapDOM]", t) : console.warn("[SnapDOM]", t, n));
 }
-function Q5(e, t, n, r) {
+function e7(e, t, n, r) {
 	let i = e && e.warnings;
-	i && i.length < AA && i.push(r === void 0 ? {
+	i && i.length < MA && i.push(r === void 0 ? {
 		code: t,
 		message: n
 	} : {
@@ -50001,32 +50030,32 @@ function Q5(e, t, n, r) {
 		detail: r
 	});
 }
-function $5() {
-	PA = ++NA;
+function t7() {
+	IA = ++FA;
 }
-function e7(e) {
+function n7(e) {
 	let t = e && (e.nodeType === 1 ? e : e.parentElement);
 	for (; t;) {
-		if (b5(t)) return !0;
-		t = t.parentElement ? t.parentElement : Hx(t);
+		if (S5(t)) return !0;
+		t = t.parentElement ? t.parentElement : Wx(t);
 	}
 	return !1;
 }
-function t7(e) {
-	for (let t of e) if (n7(t)) return !0;
+function r7(e) {
+	for (let t of e) if (i7(t)) return !0;
 	return !1;
 }
-function n7(e) {
-	if (e7(e.target)) return !1;
-	if (e.type === "characterData" ? S5(e.target, e.target.data) : e.attributeName === "style" && S5(e.target, e.target.style.cssText)) return NA++, !1;
+function i7(e) {
+	if (n7(e.target)) return !1;
+	if (e.type === "characterData" ? w5(e.target, e.target.data) : e.attributeName === "style" && w5(e.target, e.target.style.cssText)) return FA++, !1;
 	if (e.type === "childList") {
 		let t = !0;
-		for (let n of e.addedNodes) if (!e7(n)) {
+		for (let n of e.addedNodes) if (!n7(n)) {
 			t = !1;
 			break;
 		}
 		if (t) {
-			for (let n of e.removedNodes) if (!e7(n)) {
+			for (let n of e.removedNodes) if (!n7(n)) {
 				t = !1;
 				break;
 			}
@@ -50035,81 +50064,81 @@ function n7(e) {
 	}
 	return !0;
 }
-function r7(e) {
+function a7(e) {
 	for (let t of e) {
 		let e = t.target.ownerDocument || document;
-		FA.set(e, (FA.get(e) || 0) + 1);
+		LA.set(e, (LA.get(e) || 0) + 1);
 		let n = t.target.nodeType === 1 ? t.target : t.target.parentElement || t.target.host;
-		for (; n; n = n.parentElement || Hx(n)) FA.set(n, (FA.get(n) || 0) + 1);
+		for (; n; n = n.parentElement || Wx(n)) LA.set(n, (LA.get(n) || 0) + 1);
 	}
 }
-function i7(e) {
+function o7(e) {
 	let t = e.ownerDocument || document;
-	return C7(t), (FA.get(t) || 0) - (FA.get(e) || 0);
-}
-function a7() {
-	PA = IA = ++NA;
-}
-function o7(e = document) {
-	return C7(e), IA;
+	return T7(t), (LA.get(t) || 0) - (LA.get(e) || 0);
 }
 function s7() {
-	return C7(), PA;
+	IA = RA = ++FA;
 }
-function c7(e) {
-	return e ? (C7(e.ownerDocument || document), h7(e, g7(e))) : 0;
+function c7(e = document) {
+	return T7(e), RA;
 }
 function l7() {
-	a7();
+	return T7(), IA;
 }
-function u7() {
-	NA++;
+function u7(e) {
+	return e ? (T7(e.ownerDocument || document), _7(e, v7(e))) : 0;
 }
 function d7() {
-	RA = ++NA;
+	s7();
 }
-function f7(e) {
-	LA.set(e, ++NA);
+function f7() {
+	FA++;
 }
-function p7(e) {
-	if (!e || e.nodeType !== 1) return;
-	let t = ++NA;
-	LA.set(e, t);
-	let n = e.querySelectorAll("*");
-	for (let e = 0; e < n.length; e++) LA.set(n[e], t);
+function p7() {
+	BA = ++FA;
 }
 function m7(e) {
-	p7(e.parentElement || e);
-	for (let t = e.parentElement; t; t = t.parentElement) f7(t);
+	zA.set(e, ++FA);
 }
-function h7(e, t = null) {
-	let n = Math.max(IA, RA, LA.get(e) || 0);
-	if (t) for (let e of t) n = Math.max(n, LA.get(e) || 0);
-	return n;
+function h7(e) {
+	if (!e || e.nodeType !== 1) return;
+	let t = ++FA;
+	zA.set(e, t);
+	let n = e.querySelectorAll("*");
+	for (let e = 0; e < n.length; e++) zA.set(n[e], t);
 }
 function g7(e) {
+	h7(e.parentElement || e);
+	for (let t = e.parentElement; t; t = t.parentElement) m7(t);
+}
+function _7(e, t = null) {
+	let n = Math.max(RA, BA, zA.get(e) || 0);
+	if (t) for (let e of t) n = Math.max(n, zA.get(e) || 0);
+	return n;
+}
+function v7(e) {
 	let t = e.getRootNode?.();
 	if (!t?.host) return null;
 	let n = [];
-	for (; t?.host;) t.mode === "open" && b7(t), n.push(t.host), t = t.host.getRootNode?.();
+	for (; t?.host;) t.mode === "open" && S7(t), n.push(t.host), t = t.host.getRootNode?.();
 	return n;
 }
-function _7(e) {
+function y7(e) {
 	e ||= document;
-	let t = zA.get(e);
-	if (!t || t.env !== IA) {
+	let t = VA.get(e);
+	if (!t || t.env !== RA) {
 		let n = !0;
 		try {
-			n = k7(e).usesHas;
+			n = j7(e).usesHas;
 		} catch {}
 		t = {
-			env: IA,
+			env: RA,
 			usesHas: n
-		}, zA.set(e, t);
+		}, VA.set(e, t);
 	}
 	return !t.usesHas;
 }
-function v7(e) {
+function b7(e) {
 	let t = (e) => e?.nodeType === 1 && (e.matches?.("style,link") || e.querySelector?.("style,link"));
 	for (let n of e) {
 		let e = n.target, r = e && (e.nodeType === 1 ? e : e.parentElement);
@@ -50119,50 +50148,50 @@ function v7(e) {
 	}
 	return null;
 }
-function y7(e) {
-	let t = e.filter(n7);
+function x7(e) {
+	let t = e.filter(i7);
 	if (!t.length) return;
-	r7(t), $5();
+	a7(t), t7();
 	let n = /* @__PURE__ */ new Set();
 	for (let e of t) {
 		let t = e.target.getRootNode && e.target.getRootNode();
 		if (!t || t.nodeType !== 11 || n.has(t)) continue;
-		n.add(t), t.host ? p7(t.host) : NA++;
+		n.add(t), t.host ? h7(t.host) : FA++;
 		let r = t.querySelectorAll("*");
-		for (let e = 0; e < r.length; e++) LA.set(r[e], NA);
+		for (let e = 0; e < r.length; e++) zA.set(r[e], FA);
 	}
 }
-function b7(e) {
-	if (e && !BA.has(e)) {
-		BA.add(e);
+function S7(e) {
+	if (e && !HA.has(e)) {
+		HA.add(e);
 		try {
-			let t = new MutationObserver(y7);
+			let t = new MutationObserver(x7);
 			t.observe(e, {
 				subtree: !0,
 				childList: !0,
 				characterData: !0,
 				attributes: !0
-			}), VA.push({
+			}), UA.push({
 				o: t,
 				root: e
 			});
 		} catch {}
 	}
 }
-function x7(e, t) {
-	for (let { root: n } of VA) {
+function C7(e, t) {
+	for (let { root: n } of UA) {
 		let r = n.host;
 		for (; r && r !== e && !e.contains(r);) r = r.getRootNode().host;
 		if (r) for (let e of n.getAnimations?.() || []) t.add(e);
 	}
 }
-function S7(e) {
-	let t = e.filter(n7);
+function w7(e) {
+	let t = e.filter(i7);
 	if (!t.length) return;
-	r7(t), $5();
-	let n = v7(e);
+	a7(t), t7();
+	let n = b7(e);
 	if (n) {
-		zA.delete(n), a7();
+		VA.delete(n), s7();
 		return;
 	}
 	let r = /* @__PURE__ */ new Set();
@@ -50170,32 +50199,32 @@ function S7(e) {
 		let t = e.target.nodeType === 1 ? e.target : e.target.parentElement;
 		if (!t) continue;
 		let n = t.ownerDocument || document;
-		if (!_7(n) || t === n.documentElement || t === n.body) {
-			d7();
+		if (!y7(n) || t === n.documentElement || t === n.body) {
+			p7();
 			return;
 		}
 		let i = t.parentElement || t;
-		r.has(i) || (r.add(i), m7(t));
+		r.has(i) || (r.add(i), g7(t));
 	}
 }
-function C7(e = document) {
-	if (e === UA || !e || e.nodeType !== 9) return;
-	if (HA.has(e)) {
-		UA = e;
+function T7(e = document) {
+	if (e === GA || !e || e.nodeType !== 9) return;
+	if (WA.has(e)) {
+		GA = e;
 		return;
 	}
-	HA.add(e), UA = e;
+	WA.add(e), GA = e;
 	let t = e.defaultView, n = (e) => {
-		t7(e) && a7();
-	}, r = a7;
+		r7(e) && s7();
+	}, r = s7;
 	try {
-		let t = new MutationObserver(S7);
+		let t = new MutationObserver(w7);
 		t.observe(e.documentElement, {
 			subtree: !0,
 			childList: !0,
 			characterData: !0,
 			attributes: !0
-		}), WA.push({
+		}), KA.push({
 			o: t,
 			head: !1,
 			doc: e
@@ -50208,7 +50237,7 @@ function C7(e = document) {
 			childList: !0,
 			characterData: !0,
 			attributes: !0
-		}), WA.push({
+		}), KA.push({
 			o: t,
 			head: !0,
 			doc: e
@@ -50219,9 +50248,9 @@ function C7(e = document) {
 	} catch {}
 	try {
 		let n = (t) => {
-			$5();
+			t7();
 			let n = t.composedPath?.()[0] || t.target;
-			n && n.nodeType === 1 && !e7(n) && _7(n.ownerDocument || e) ? m7(n) : d7();
+			n && n.nodeType === 1 && !n7(n) && y7(n.ownerDocument || e) ? g7(n) : p7();
 		};
 		e.addEventListener("focusin", n, {
 			capture: !0,
@@ -50254,9 +50283,9 @@ function C7(e = document) {
 			capture: !0,
 			passive: !0
 		}), t?.addEventListener("hashchange", () => {
-			$5(), d7();
+			t7(), p7();
 		}, { passive: !0 }), e.addEventListener("load", (e) => {
-			e7(e.target) || NA++;
+			n7(e.target) || FA++;
 		}, {
 			capture: !0,
 			passive: !0
@@ -50267,7 +50296,7 @@ function C7(e = document) {
 		t && (t.addEventListener?.("loadingdone", r), t.status === "loading" && t.ready?.then(r).catch(() => {}));
 	} catch {}
 }
-function w7(e, t) {
+function E7(e, t) {
 	if (!e?.querySelectorAll) return;
 	let n;
 	try {
@@ -50275,80 +50304,80 @@ function w7(e, t) {
 	} catch {
 		return;
 	}
-	let r = GA.get(e) || [];
+	let r = qA.get(e) || [];
 	if (r.length === n.length && r.every((e, t) => e === n[t])) return;
-	if (GA.set(e, n), $5(), e.nodeType === 11) {
-		e.host ? p7(e.host) : NA++;
-		for (let t of e.querySelectorAll("*")) LA.set(t, NA);
+	if (qA.set(e, n), t7(), e.nodeType === 11) {
+		e.host ? h7(e.host) : FA++;
+		for (let t of e.querySelectorAll("*")) zA.set(t, FA);
 		return;
 	}
 	let i = r.filter((e) => !n.includes(e)).concat(n.filter((e) => !r.includes(e)));
 	for (let e of i) if (e.isConnected) {
-		if (_7(t)) m7(e);
+		if (y7(t)) g7(e);
 		else {
-			d7();
+			p7();
 			return;
 		}
 	}
 }
-function T7(e, t = null) {
+function D7(e, t = null) {
 	if (!e) return;
-	w7(e, e);
-	let n = t || VA.filter(({ root: e }) => e.host?.isConnected).map(({ root: e }) => e);
-	for (let t of n) w7(t, e);
+	E7(e, e);
+	let n = t || UA.filter(({ root: e }) => e.host?.isConnected).map(({ root: e }) => e);
+	for (let t of n) E7(t, e);
 }
-function E7() {
-	C7();
+function O7() {
+	T7();
 	try {
-		for (let e = WA.length - 1; e >= 0; e--) {
-			let { o: t, head: n, doc: r } = WA[e];
+		for (let e = KA.length - 1; e >= 0; e--) {
+			let { o: t, head: n, doc: r } = KA[e];
 			if (r !== document && !r.defaultView) {
 				try {
 					t.disconnect();
 				} catch {}
-				HA.delete(r), UA === r && (UA = null), WA.splice(e, 1);
+				WA.delete(r), GA === r && (GA = null), KA.splice(e, 1);
 				continue;
 			}
 			let i = t.takeRecords();
-			i.length && (n ? t7(i) && a7() : S7(i));
+			i.length && (n ? r7(i) && s7() : w7(i));
 		}
-		for (let e = VA.length - 1; e >= 0; e--) {
-			let { o: t, root: n } = VA[e];
+		for (let e = UA.length - 1; e >= 0; e--) {
+			let { o: t, root: n } = UA[e];
 			if (!n.host || !n.host.isConnected) {
 				try {
 					t.disconnect();
 				} catch {}
-				BA.delete(n), VA.splice(e, 1);
+				HA.delete(n), UA.splice(e, 1);
 				continue;
 			}
 			let r = t.takeRecords();
-			r.length && y7(r);
+			r.length && x7(r);
 		}
 	} catch {}
 }
-function D7(e) {
+function k7(e) {
 	let t = e.href;
-	return !t || typeof CSSStyleSheet != "function" ? null : qA.has(t) ? qA.get(t) : (qA.set(t, null), e5(t, { as: "text" }).then((e) => {
+	return !t || typeof CSSStyleSheet != "function" ? null : YA.has(t) ? YA.get(t) : (YA.set(t, null), n5(t, { as: "text" }).then((e) => {
 		if (!e.ok || typeof e.data != "string" || /@import/i.test(e.data)) return;
 		let n = new CSSStyleSheet();
-		n.replaceSync(e.data), qA.set(t, n.cssRules), a7();
+		n.replaceSync(e.data), YA.set(t, n.cssRules), s7();
 	}).catch(() => {}), null);
 }
-function O7(e, t) {
-	let n = (XA.get(e) || 0) + t + YA;
-	XA.set(e, n), KA.get(e)?.declined <= n * JA && (KA.delete(e), zA.delete(e));
+function A7(e, t) {
+	let n = (QA.get(e) || 0) + t + ZA;
+	QA.set(e, n), JA.get(e)?.declined <= n * XA && (JA.delete(e), VA.delete(e));
 }
-function k7(e) {
-	let t = KA.get(e);
-	if (!t || t.epoch !== PA) {
-		let n = p5(e, D7);
-		if (t && n && t.env === IA && t.census && t.census.length === n.length && n.every((e, n) => e === t.census[n])) return t.epoch = PA, t;
+function j7(e) {
+	let t = JA.get(e);
+	if (!t || t.epoch !== IA) {
+		let n = h5(e, k7);
+		if (t && n && t.env === RA && t.census && t.census.length === n.length && n.every((e, n) => e === t.census[n])) return t.epoch = IA, t;
 		let r = t && t.universe;
 		t = {
-			epoch: PA,
-			env: IA,
+			epoch: IA,
+			env: RA,
 			census: n,
-			...v5(e, D7, (XA.get(e) || 0) * JA)
+			...b5(e, k7, (QA.get(e) || 0) * XA)
 		};
 		let i = t.universe;
 		if (r && i && r.size === i.size) {
@@ -50359,20 +50388,20 @@ function k7(e) {
 			}
 			e && (t.universe = r);
 		}
-		KA.set(e, t);
+		JA.set(e, t);
 	}
 	return t;
 }
-function A7(e, t) {
-	return t ? (t.scan || (t.scan = k7(e), t.scanEnv = IA), t.scan) : k7(e);
-}
-function j7(e) {
-	return N7(e.boxShadow);
-}
-function M7(e) {
-	return N7(e.textShadow);
+function M7(e, t) {
+	return t ? (t.scan || (t.scan = j7(e), t.scanEnv = RA), t.scan) : j7(e);
 }
 function N7(e) {
+	return F7(e.boxShadow);
+}
+function P7(e) {
+	return F7(e.textShadow);
+}
+function F7(e) {
 	if (!e || e === "none") return {
 		top: 0,
 		right: 0,
@@ -50400,7 +50429,7 @@ function N7(e) {
 		left: Math.ceil(s)
 	};
 }
-function P7(e) {
+function I7(e) {
 	let t = e.filter && e.filter !== "none" ? e.filter : e.webkitFilter || "", n = /blur\(\s*([0-9.]+)px\s*\)/gi, r = 0, i;
 	for (; i = n.exec(t);) r += parseFloat(i[1]) || 0;
 	let a = Math.ceil(r * 2);
@@ -50411,7 +50440,7 @@ function P7(e) {
 		left: a
 	};
 }
-function F7(e) {
+function L7(e) {
 	if ((e.outlineStyle || "none") === "none") return {
 		top: 0,
 		right: 0,
@@ -50426,7 +50455,7 @@ function F7(e) {
 		left: r
 	};
 }
-function I7(e) {
+function R7(e) {
 	let t = `${e.filter || ""} ${e.webkitFilter || ""}`.trim();
 	if (!t || t === "none") return {
 		bleed: {
@@ -50453,8 +50482,8 @@ function I7(e) {
 		has: s
 	};
 }
-function L7(e) {
-	let t = j7(e), n = M7(e), r = P7(e), i = F7(e), a = I7(e);
+function z7(e) {
+	let t = N7(e), n = P7(e), r = I7(e), i = L7(e), a = R7(e);
 	return {
 		top: Math.max(t.top, n.top) + r.top + i.top + a.bleed.top,
 		right: Math.max(t.right, n.right) + r.right + i.right + a.bleed.right,
@@ -50462,18 +50491,18 @@ function L7(e) {
 		left: Math.max(t.left, n.left) + r.left + i.left + a.bleed.left
 	};
 }
-function R7(e) {
+function B7(e) {
 	return e.boxShadow && e.boxShadow !== "none" || e.textShadow && e.textShadow !== "none" || (e.outlineStyle || "none") !== "none" || e.filter && e.filter !== "none" ? !0 : !!e.webkitFilter && e.webkitFilter !== "none";
 }
-function z7(e) {
+function V7(e) {
 	let t = e.overflowX || e.overflow || "visible", n = e.overflowY || e.overflow || "visible", r = !!e.contain && /\b(paint|content|strict)\b/.test(e.contain) || !!e.clipPath && e.clipPath !== "none";
 	return {
 		x: r || t !== "visible",
 		y: r || n !== "visible"
 	};
 }
-function B7(e, t, n, r = 1, i = 1) {
-	let a = 0, o = 0, s = 0, c = 0, l = z7(n.get(e) || Z(e));
+function H7(e, t, n, r = 1, i = 1) {
+	let a = 0, o = 0, s = 0, c = 0, l = V7(n.get(e) || Z(e));
 	if (l.x && l.y) return {
 		top: 0,
 		right: 0,
@@ -50484,8 +50513,8 @@ function B7(e, t, n, r = 1, i = 1) {
 	for (let d of t.values()) {
 		if (d === e || d.nodeType !== 1 || d.ownerDocument !== e.ownerDocument) continue;
 		let t = n.get(d);
-		if (!t || !R7(t)) continue;
-		let f = L7(t);
+		if (!t || !B7(t)) continue;
+		let f = z7(t);
 		if (!(f.top || f.right || f.bottom || f.left)) continue;
 		let p = d.getBoundingClientRect(), m = {
 			left: p.left - f.left / r,
@@ -50494,7 +50523,7 @@ function B7(e, t, n, r = 1, i = 1) {
 			bottom: p.bottom + f.bottom / i
 		};
 		for (let t = d.parentElement; t; t = t.parentElement) {
-			let r = z7(n.get(t) || Z(t));
+			let r = V7(n.get(t) || Z(t));
 			if (r.x || r.y) {
 				let e = t.getBoundingClientRect();
 				r.x && (m.left = Math.max(m.left, e.left), m.right = Math.min(m.right, e.right)), r.y && (m.top = Math.max(m.top, e.top), m.bottom = Math.min(m.bottom, e.bottom));
@@ -50510,7 +50539,7 @@ function B7(e, t, n, r = 1, i = 1) {
 		left: Math.max(0, Math.ceil(c))
 	};
 }
-function V7(e, t) {
+function U7(e, t) {
 	if (!e || !t || !t.style) return null;
 	let n = getComputedStyle(e);
 	try {
@@ -50523,7 +50552,7 @@ function V7(e, t) {
 	if (!r || r === "none") {
 		let n = null;
 		try {
-			n = W7(e).scale;
+			n = K7(e).scale;
 		} catch {}
 		try {
 			t.style.transform = "none";
@@ -50534,7 +50563,7 @@ function V7(e, t) {
 			c: 0,
 			d: 1
 		};
-		let r = K7({ scale: n });
+		let r = J7({ scale: n });
 		return {
 			a: r.a,
 			b: r.b,
@@ -50558,9 +50587,9 @@ function V7(e, t) {
 		};
 	}
 	let a = (t) => {
-		let n = W7(e).scale;
+		let n = K7(e).scale;
 		if (!n) return t;
-		let r = K7({
+		let r = J7({
 			scale: n,
 			baseTransform: `matrix(${t.a},${t.b},${t.c},${t.d},0,0)`
 		});
@@ -50602,7 +50631,7 @@ function V7(e, t) {
 		return null;
 	}
 }
-function H7(e, t, n, r, i) {
+function W7(e, t, n, r, i) {
 	let a = n.a, o = n.b, s = n.c, c = n.d, l = n.e || 0, u = n.f || 0;
 	function d(e, t) {
 		let n = e - r, d = t - i, f = a * n + s * d, p = o * n + c * d;
@@ -50624,7 +50653,7 @@ function H7(e, t, n, r, i) {
 		height: g - m
 	};
 }
-function U7(e, t, n) {
+function G7(e, t, n) {
 	let r = (e.transformOrigin || "0 0").trim().split(/\s+/), [i, a] = [r[0] || "0", r[1] || "0"], o = (e, t) => {
 		let n = e.toLowerCase();
 		return n === "left" || n === "top" ? 0 : n === "center" ? t / 2 : n === "right" || n === "bottom" ? t : n.endsWith("px") ? parseFloat(n) || 0 : n.endsWith("%") ? (parseFloat(n) || 0) * t / 100 : /^-?\d+(\.\d+)?$/.test(n) && parseFloat(n) || 0;
@@ -50634,7 +50663,7 @@ function U7(e, t, n) {
 		oy: o(a, n)
 	};
 }
-function W7(e) {
+function K7(e) {
 	let t = {
 		rotate: "0deg",
 		scale: null,
@@ -50689,10 +50718,10 @@ function W7(e) {
 	let r = getComputedStyle(e);
 	return t.rotate = r.rotate && r.rotate !== "none" ? r.rotate : "0deg", t.scale = r.scale && r.scale !== "none" ? r.scale : null, t.translate = r.translate && r.translate !== "none" ? r.translate : null, t;
 }
-function G7() {
-	if (QA?.isConnected) return QA;
+function q7() {
+	if (ej?.isConnected) return ej;
 	let e = document.createElement("div");
-	return e.id = "snapdom-measure-slot", e.setAttribute("aria-hidden", "true"), y5(e), Object.assign(e.style, {
+	return e.id = "snapdom-measure-slot", e.setAttribute("aria-hidden", "true"), x5(e), Object.assign(e.style, {
 		position: "absolute",
 		left: "-99999px",
 		top: "0px",
@@ -50702,9 +50731,9 @@ function G7() {
 		opacity: "0",
 		pointerEvents: "none",
 		contain: "size layout style"
-	}), document.documentElement.appendChild(e), QA = e, e;
+	}), document.documentElement.appendChild(e), ej = e, e;
 }
-function K7(e) {
+function J7(e) {
 	let t = (e) => {
 		let t = [], n = 0, r = 0, i = String(e).trim();
 		for (let e = 0; e < i.length; e++) i[e] === "(" ? n++ : i[e] === ")" ? n-- : /\s/.test(i[e]) && !n && (e > r && t.push(i.slice(r, e)), r = e + 1);
@@ -50732,23 +50761,23 @@ function K7(e) {
 		if (i.includes("%")) throw Error("Transform needs a reference box");
 		return new DOMMatrix(i);
 	} catch {
-		let t = G7(), n = document.createElement("div");
+		let t = q7(), n = document.createElement("div");
 		if (n.style.cssText = "all:initial!important;display:block!important;transform-origin:0 0!important", n.style.setProperty("width", `${Number.isFinite(e.width) ? e.width : 0}px`, "important"), n.style.setProperty("height", `${Number.isFinite(e.height) ? e.height : 0}px`, "important"), n.style.setProperty("transform", i, "important"), !n.style.transform) throw Error("[SnapDOM] Couldn't read the transform of an element.");
 		t.appendChild(n);
 		try {
-			return J7(n);
+			return X7(n);
 		} finally {
 			n.remove();
 		}
 	}
 }
-function q7(e) {
+function Y7(e) {
 	let t = Z(e), n = t.transform || "none";
 	if (n !== "none" && !/^matrix\(\s*1\s*,\s*0\s*,\s*0\s*,\s*1\s*,\s*0\s*,\s*0\s*\)$/i.test(n)) return !0;
 	let r = t.rotate && t.rotate !== "none" && t.rotate !== "0deg", i = t.scale && t.scale !== "none" && t.scale !== "1", a = t.translate && t.translate !== "none" && t.translate !== "0px 0px";
 	return !!(r || i || a);
 }
-function J7(e) {
+function X7(e) {
 	let t = getComputedStyle(e).transform;
 	if (!t || t === "none") return new DOMMatrix();
 	try {
@@ -50757,7 +50786,7 @@ function J7(e) {
 		return new WebKitCSSMatrix(t);
 	}
 }
-function Y7(e, t) {
+function Z7(e, t) {
 	if (!t) return null;
 	let n = e.ownerDocument || document, r = n.defaultView || window, i, a, o, s;
 	if (t === "viewport") i = 0, a = 0, o = n.documentElement?.clientWidth || r.innerWidth, s = n.documentElement?.clientHeight || r.innerHeight;
@@ -50772,39 +50801,39 @@ function Y7(e, t) {
 		bottom: a + s
 	} : null;
 }
-function X7(e) {
+function Q7(e) {
 	if (e.parentElement) return e.parentElement;
 	let t = e.getRootNode && e.getRootNode();
-	return Vx(t) ? t.host : null;
+	return Ux(t) ? t.host : null;
 }
-function Z7(e, t) {
-	for (let n = t; n; n = X7(n)) if (n === e) return !0;
+function $7(e, t) {
+	for (let n = t; n; n = Q7(n)) if (n === e) return !0;
 	return !1;
 }
-function Q7(e, t) {
-	for (let n = X7(e); n && n !== t && n?.nodeType === 1; n = X7(n)) {
+function e9(e, t) {
+	for (let n = Q7(e); n && n !== t && n?.nodeType === 1; n = Q7(n)) {
 		let e = Z(n);
-		if (e.position !== "static" || $7(e)) return n;
+		if (e.position !== "static" || t9(e)) return n;
 	}
 	return null;
 }
-function $7(e) {
+function t9(e) {
 	return e.transform && e.transform !== "none" || e.filter && e.filter !== "none" || e.backdropFilter && e.backdropFilter !== "none" || e.perspective && e.perspective !== "none" || /transform|perspective|filter/.test(e.willChange || "") || /layout|paint|strict|content/.test(e.contain || "");
 }
-function e9(e, t, n, r, i, a) {
+function n9(e, t, n, r, i, a) {
 	if (e.scrollTop || e.scrollLeft) return;
 	let o = r.get(e) || Z(e);
-	if ($7(o)) return;
+	if (t9(o)) return;
 	let s = o.position !== "static", c = /* @__PURE__ */ new Map();
 	for (let [o, l] of t) {
 		let t = n.get(o);
 		if (!t) continue;
 		let u = c.get(t);
-		if (u === void 0 && c.set(t, u = tj.exec(t)?.[1] || ""), !u || u === "absolute" && s || ej.has(o)) continue;
+		if (u === void 0 && c.set(t, u = rj.exec(t)?.[1] || ""), !u || u === "absolute" && s || nj.has(o)) continue;
 		let d = !1;
-		for (let t = X7(l); t && t !== e && t.nodeType === 1; t = X7(t)) {
+		for (let t = Q7(l); t && t !== e && t.nodeType === 1; t = Q7(t)) {
 			let e = r.get(t) || Z(t);
-			if (u === "absolute" && e.position !== "static" || $7(e)) {
+			if (u === "absolute" && e.position !== "static" || t9(e)) {
 				d = !0;
 				break;
 			}
@@ -50814,9 +50843,9 @@ function e9(e, t, n, r, i, a) {
 		i && Number.isFinite(p) && (o.style.left = `${p + i}px`), a && Number.isFinite(m) && (o.style.top = `${m + a}px`);
 	}
 }
-function t9(e, t) {
+function r9(e, t) {
 	try {
-		return K7({
+		return J7({
 			baseTransform: e,
 			rotate: t?.rotate,
 			scale: t?.scale
@@ -50825,24 +50854,24 @@ function t9(e, t) {
 		return null;
 	}
 }
-function n9(e, t, n, r, i) {
+function i9(e, t, n, r, i) {
 	let a = e.getBoundingClientRect();
-	zx(t) && Z(e).position === "static" && (t.style.position = "relative");
+	Vx(t) && Z(e).position === "static" && (t.style.position = "relative");
 	let o = [];
 	for (let [t, s] of n) {
 		if (s?.nodeType !== 1) continue;
-		let n = t.localName === "svg" && Bx(t) && !Bx(s.parentNode);
-		if (!zx(t) && !n || s === e || !Z7(e, s)) continue;
+		let n = t.localName === "svg" && Hx(t) && !Hx(s.parentNode);
+		if (!Vx(t) && !n || s === e || !$7(e, s)) continue;
 		let c = r.get(s) || Z(s), l = c.position;
 		if (l !== "fixed" && l !== "sticky" && l !== "-webkit-sticky" || t.style.position === "absolute") continue;
 		let u = s.getBoundingClientRect();
 		if (!(u.width > 0 && u.height > 0)) continue;
-		ej.add(t);
-		let d = c.transform && c.transform !== "none" ? c.transform : "", f = W7(s), p = !!(d || f.rotate !== "0deg" || f.scale || f.translate), m = p ? t9(d, f) : null, h = !m || !m.is2D || m.a === 1 && m.b === 0 && m.c === 0 && m.d === 1, g = u.width, _ = u.height;
+		nj.add(t);
+		let d = c.transform && c.transform !== "none" ? c.transform : "", f = K7(s), p = !!(d || f.rotate !== "0deg" || f.scale || f.translate), m = p ? r9(d, f) : null, h = !m || !m.is2D || m.a === 1 && m.b === 0 && m.c === 0 && m.d === 1, g = u.width, _ = u.height;
 		h || (g = s.offsetWidth || u.width, _ = s.offsetHeight || u.height);
-		let v = s.getRootNode && Vx(s.getRootNode()), y = a, b = e.clientLeft || 0, x = e.clientTop || 0;
+		let v = s.getRootNode && Ux(s.getRootNode()), y = a, b = e.clientLeft || 0, x = e.clientTop || 0;
 		if (v) {
-			let t = Q7(s, e);
+			let t = e9(s, e);
 			t && (y = t.getBoundingClientRect(), b = t.clientLeft || 0, x = t.clientTop || 0);
 		}
 		let S = u.left - y.left - b, C = u.top - y.top - x;
@@ -50850,7 +50879,7 @@ function n9(e, t, n, r, i) {
 			if (t.style.translate = "none", t.style.rotate = "none", t.style.scale = "none", h) t.style.transform = "none";
 			else {
 				t.style.transform = `matrix(${m.a},${m.b},${m.c},${m.d},0,0)`;
-				let { ox: e, oy: n } = U7(c, g, _), r = H7(g, _, {
+				let { ox: e, oy: n } = G7(c, g, _), r = W7(g, _, {
 					a: m.a,
 					b: m.b,
 					c: m.c,
@@ -50870,7 +50899,7 @@ function n9(e, t, n, r, i) {
 	}
 	for (let e of o) t.appendChild(e);
 }
-function r9(e, t, n = {}) {
+function a9(e, t, n = {}) {
 	if (!e || !t || !t.style) return;
 	let r = getComputedStyle(e);
 	try {
@@ -50895,7 +50924,7 @@ function r9(e, t, n = {}) {
 		Q(n, "Couldn't remove the root drop-shadow filter.", e);
 	}
 }
-function i9(e, t) {
+function o9(e, t) {
 	if (!e || !t || !t.style) return;
 	let n = 1;
 	try {
@@ -50907,13 +50936,13 @@ function i9(e, t) {
 		t.style.setProperty("zoom", "1", "important");
 	} catch {}
 }
-function a9(e) {
+function s9(e) {
 	let t = e.display || "";
 	if (t.includes("flex") || t.includes("grid") || t.startsWith("table") || t === "inline-block" || t === "flow-root" || e.position === "absolute" || e.position === "fixed" || e.float && e.float !== "none") return !0;
 	let n = e.overflowX || e.overflow || "visible", r = e.overflowY || e.overflow || "visible";
 	return !!(n !== "visible" || r !== "visible" || e.contain && /\b(layout|content|paint|strict)\b/.test(e.contain));
 }
-function o9(e, t) {
+function c9(e, t) {
 	let n = Array.from(e.childNodes), r = t === "top" ? n : n.reverse();
 	for (let e of r) {
 		if (e.nodeType === Node.TEXT_NODE) {
@@ -50924,7 +50953,7 @@ function o9(e, t) {
 		let n = getComputedStyle(e), r = String(n.display || "");
 		if (r !== "none") {
 			if (r === "contents") {
-				let n = o9(e, t);
+				let n = c9(e, t);
 				if (n !== void 0) return n;
 				continue;
 			}
@@ -50932,45 +50961,45 @@ function o9(e, t) {
 		}
 	}
 }
-function s9(e, t, n, r = null) {
+function l9(e, t, n, r = null) {
 	let i = [];
 	if (!e) return i;
 	let a = getComputedStyle(e);
-	if (a9(a)) return i;
+	if (s9(a)) return i;
 	for (let o of ["top", "bottom"]) {
 		let s = o === "top" ? "Top" : "Bottom";
 		if (o === "bottom" && i.push(null), (parseFloat(a[`border${s}Width`]) || 0) > 0 || (parseFloat(a[`padding${s}`]) || 0) > 0) continue;
 		let c = e, l = t;
 		for (; c;) {
-			let e = o9(c, o);
+			let e = c9(c, o);
 			if (!e) break;
 			let t = l ? n ? Array.from(l.children).find((t) => n.get(t) === e) || r?.get(e) || null : l.children[Array.from(c.children).indexOf(e)] || null : null, a = getComputedStyle(e);
-			if ((parseFloat(a[`margin${s}`]) || 0) > 0 && (i.push(e), t?.style && (t.style[`margin${s}`] = "0px")), a9(a) || (parseFloat(a[`border${s}Width`]) || 0) > 0 || (parseFloat(a[`padding${s}`]) || 0) > 0) break;
+			if ((parseFloat(a[`margin${s}`]) || 0) > 0 && (i.push(e), t?.style && (t.style[`margin${s}`] = "0px")), s9(a) || (parseFloat(a[`border${s}Width`]) || 0) > 0 || (parseFloat(a[`padding${s}`]) || 0) > 0) break;
 			c = e, l = t;
 		}
 	}
 	return i;
 }
-function c9(e, t) {
-	if (!rj.test(e) || e === "xmlns") return !0;
+function u9(e, t) {
+	if (!aj.test(e) || e === "xmlns") return !0;
 	if (e.includes(":")) {
 		let t = e.split(":", 1)[0];
-		if (!nj.has(t)) return !0;
+		if (!ij.has(t)) return !0;
 	}
 	return t ? e.startsWith("x-") || e.startsWith("v-") || e.startsWith(":") || e.startsWith("on:") || e.startsWith("bind:") || e.startsWith("let:") || e.startsWith("class:") : !1;
 }
-function l9(e, t = {}) {
+function d9(e, t = {}) {
 	if (!e) return;
 	let { stripFrameworkDirectives: n = !0 } = t, r = /* @__PURE__ */ new Map(), i = (e) => {
 		for (let t of e.getAttributeNames()) {
 			let i = r.get(t);
-			if (i === void 0 && r.set(t, i = c9(t, n)), i) {
+			if (i === void 0 && r.set(t, i = u9(t, n)), i) {
 				e.removeAttribute(t);
 				continue;
 			}
 			let a = e.getAttribute(t);
-			if (a === null || sj.test(a) || !aj.test(a)) continue;
-			let o = oj(a);
+			if (a === null || lj.test(a) || !sj.test(a)) continue;
+			let o = cj(a);
 			if (o !== a) try {
 				e.setAttribute(t, o);
 			} catch {}
@@ -50982,14 +51011,14 @@ function l9(e, t = {}) {
 	else if (s.nodeType === Node.COMMENT_NODE) a.push(s);
 	else {
 		let e = s.data;
-		if (aj.test(e)) {
-			let t = oj(e);
+		if (sj.test(e)) {
+			let t = cj(e);
 			t !== e && (s.data = t);
 		}
 	}
 	for (let e of a) e.remove();
 }
-function u9(e) {
+function f9(e) {
 	try {
 		let t = e.getAttribute?.("style") || "";
 		return /\b(height|width|block-size|inline-size)\s*:/.test(t);
@@ -50997,17 +51026,17 @@ function u9(e) {
 		return !1;
 	}
 }
-function d9(e) {
-	return Bx(e) || cj.has(e?.localName);
+function p9(e) {
+	return Hx(e) || uj.has(e?.localName);
 }
-function f9(e, t) {
-	if (e?.nodeType !== 1 || u9(e) || d9(e)) return !1;
+function m9(e, t) {
+	if (e?.nodeType !== 1 || f9(e) || p9(e)) return !1;
 	let n = t.position;
 	if (n === "absolute" || n === "fixed" || n === "sticky") return !1;
 	let r = t.display || "";
 	return !(r.includes("flex") || r.includes("grid") || r.startsWith("table") || t.transform && t.transform !== "none");
 }
-function p9(e, t, n = /* @__PURE__ */ new Map(), r = null) {
+function h9(e, t, n = /* @__PURE__ */ new Map(), r = null) {
 	function i(e, t) {
 		if (e?.nodeType !== 1 || t?.nodeType !== 1) return;
 		let a = [];
@@ -51024,7 +51053,7 @@ function p9(e, t, n = /* @__PURE__ */ new Map(), r = null) {
 			for (let e = 0; e < Math.min(n.length, r.length); e++) a.push([n[e], r[e]]);
 		}
 		let o = e.childElementCount > (r ? a.length : t.childElementCount), s = n.get(e) || getComputedStyle(e);
-		if (n.has(e) || n.set(e, s), o && f9(e, s)) {
+		if (n.has(e) || n.set(e, s), o && m9(e, s)) {
 			t.style.height || (t.style.height = "auto"), t.style.width || (t.style.width = "auto"), t.style.removeProperty("block-size"), t.style.removeProperty("inline-size"), t.style.minHeight || (t.style.minHeight = "0"), t.style.minWidth || (t.style.minWidth = "0"), t.style.maxHeight || (t.style.maxHeight = "none"), t.style.maxWidth || (t.style.maxWidth = "none");
 			let e = s.overflowY || s.overflowBlock || "visible", n = s.overflowX || s.overflowInline || "visible";
 			(e !== "visible" || n !== "visible") && (t.style.overflow = "visible");
@@ -51033,11 +51062,11 @@ function p9(e, t, n = /* @__PURE__ */ new Map(), r = null) {
 	}
 	i(e, t);
 }
-function m9(e) {
+function g9(e) {
 	let t = getComputedStyle(e);
 	return t.display !== "none" && t.position !== "absolute" && t.position !== "fixed";
 }
-function h9(e, t) {
+function _9(e, t) {
 	if (e?.nodeType !== 1) return !1;
 	if (e.getAttribute("data-capture") === "exclude") return t?.excludeMode === "remove";
 	if (Array.isArray(t?.exclude)) for (let n of t.exclude) try {
@@ -51057,28 +51086,28 @@ function h9(e, t) {
 	}
 	return !1;
 }
-function g9(e, t) {
+function v9(e, t) {
 	let n = getComputedStyle(e), r = e.getBoundingClientRect(), i = 1 / 0, a = -1 / 0, o = !1, s = Array.from(e.children);
 	for (let e of s) {
-		if (h9(e, t) || !m9(e)) continue;
+		if (_9(e, t) || !g9(e)) continue;
 		let n = e.getBoundingClientRect(), s = n.top - r.top, c = n.bottom - r.top;
 		c <= s || (s < i && (i = s), c > a && (a = c), o = !0);
 	}
 	let c = o ? Math.max(0, a - i) : 0, l = parseFloat(n.borderTopWidth) || 0, u = parseFloat(n.borderBottomWidth) || 0, d = parseFloat(n.paddingTop) || 0, f = parseFloat(n.paddingBottom) || 0;
 	return l + u + d + f + c;
 }
-function _9(e) {
+function y9(e) {
 	let t = document.implementation.createHTMLDocument(""), n = t.importNode(e, !0);
 	for (let e of [n, ...n.querySelectorAll("*")]) {
 		let r = e.localName.includes("-");
-		if (!zx(e) || !(r || e.hasAttribute("is"))) continue;
+		if (!Vx(e) || !(r || e.hasAttribute("is"))) continue;
 		let i = t.createElement(r ? "span" : e.localName);
 		for (let t of e.attributes) t.name !== "is" && i.setAttribute(t.name, t.value);
 		i.append(...e.childNodes), e === n ? n = i : e.replaceWith(i);
 	}
 	return n;
 }
-function v9(e, t) {
+function b9(e, t) {
 	try {
 		let n = new e.ownerDocument.defaultView.CSSStyleSheet();
 		n.replaceSync(t), e.adoptedStyleSheets = [n];
@@ -51087,14 +51116,14 @@ function v9(e, t) {
 		n.textContent = t, e.appendChild(n);
 	}
 }
-function y9(e, t, n, r, i, a) {
+function x9(e, t, n, r, i, a) {
 	let o = e.ownerDocument || document, s = e.getBoundingClientRect(), c = i > 0 && s.width > 0 ? s.width / i : 1, l = a > 0 && s.height > 0 ? s.height / a : 1;
 	if (Math.abs(c - l) > .02) return 0;
 	let u = o.createElement("div");
-	y5(u), u.style.cssText = "position:absolute!important;left:-9999px!important;top:0!important;width:" + i + "px!important;overflow:visible!important;visibility:hidden!important;";
+	x5(u), u.style.cssText = "position:absolute!important;left:-9999px!important;top:0!important;width:" + i + "px!important;overflow:visible!important;visibility:hidden!important;";
 	let d = u.attachShadow({ mode: "open" });
-	v9(d, n);
-	let f = _9(t);
+	b9(d, n);
+	let f = y9(t);
 	d.appendChild(f), o.body.appendChild(u);
 	let p = 0, m = [
 		"paddingLeft",
@@ -51124,11 +51153,11 @@ function y9(e, t, n, r, i, a) {
 		let e = f.getBoundingClientRect(), n = f.offsetWidth || i, o = f.offsetHeight || a, s = n > 0 && e.width > 0 ? e.width / n : 1, u = o > 0 && e.height > 0 ? e.height / o : 1, d = (e, t, n = !1) => {
 			let i = e.children, a = t.children, o = Math.min(i.length, a.length);
 			for (let e = 0; e < o; e++) {
-				let t = i[e], o = a[e], f = r.get(t), m = n || ej.has(t);
-				if (f?.nodeType === 1 && zx(t) && t.style && f.isConnected) {
+				let t = i[e], o = a[e], f = r.get(t), m = n || nj.has(t);
+				if (f?.nodeType === 1 && Vx(t) && t.style && f.isConnected) {
 					let e = f.getBoundingClientRect();
 					if (e.width > 0 && e.height > 0) {
-						let n = o.getBoundingClientRect(), r = e.width / c, i = e.height / l, a = n.width, d = n.height, h = f.offsetWidth || r, _ = f.offsetHeight || i, v = o.offsetWidth || a, y = o.offsetHeight || d, b = Math.abs(r - h) > lj || Math.abs(i - _) > lj || Math.abs(a - v) > lj || Math.abs(d - y) > lj;
+						let n = o.getBoundingClientRect(), r = e.width / c, i = e.height / l, a = n.width, d = n.height, h = f.offsetWidth || r, _ = f.offsetHeight || i, v = o.offsetWidth || a, y = o.offsetHeight || d, b = Math.abs(r - h) > dj || Math.abs(i - _) > dj || Math.abs(a - v) > dj || Math.abs(d - y) > dj;
 						if (m) {
 							let e = g(o, v, y);
 							r = a > 0 ? r * s * e.width / a : r, i = d > 0 ? i * u * e.height / d : i, a = e.width, d = e.height;
@@ -51137,7 +51166,7 @@ function y9(e, t, n, r, i, a) {
 							r = e.width, i = e.height, a = t.width, d = t.height;
 						}
 						let x = a - r, S = d - i;
-						(Math.abs(x) > lj || Math.abs(S) > lj) && (t.style.boxSizing = "border-box", t.style.width = `${$(r)}px`, t.style.height = `${$(i)}px`, p++);
+						(Math.abs(x) > dj || Math.abs(S) > dj) && (t.style.boxSizing = "border-box", t.style.width = `${$(r)}px`, t.style.height = `${$(i)}px`, p++);
 					}
 				}
 				d(t, o, m);
@@ -51149,25 +51178,25 @@ function y9(e, t, n, r, i, a) {
 	}
 	return p;
 }
-function b9(e, t = /* @__PURE__ */ new Set()) {
+function S9(e, t = /* @__PURE__ */ new Set()) {
 	let n = "";
 	if (!e) return n;
 	for (let r = 0; r < e.length; r++) {
 		let i = e[r];
 		try {
 			if (i.type === CSSRule.IMPORT_RULE && i.styleSheet) {
-				n += b9(i.styleSheet.cssRules, t);
+				n += S9(i.styleSheet.cssRules, t);
 				continue;
 			}
 			if (i.type === CSSRule.MEDIA_RULE && i.cssRules) {
-				let e = b9(i.cssRules, t);
+				let e = S9(i.cssRules, t);
 				e && (n += `@media ${i.conditionText}{${e}}`);
 				continue;
 			}
 			if (i.type === CSSRule.STYLE_RULE) {
 				let e = i.selectorText || "";
-				if (uj.test(e)) {
-					let r = i.cssText, a = m5(e, ","), o = a.filter((e) => uj.test(e));
+				if (fj.test(e)) {
+					let r = i.cssText, a = g5(e, ","), o = a.filter((e) => fj.test(e));
 					o.length < a.length && r.startsWith(e) && (r = o.join(",") + r.slice(e.length)), r && !t.has(r) && (t.add(r), n += r);
 				}
 			}
@@ -51175,7 +51204,7 @@ function b9(e, t = /* @__PURE__ */ new Set()) {
 	}
 	return n;
 }
-function x9(e) {
+function C9(e) {
 	let t = "";
 	for (let n of e.styleSheets) {
 		let e = -1;
@@ -51186,46 +51215,46 @@ function x9(e) {
 	}
 	return t;
 }
-function S9(e) {
+function w9(e) {
 	if (!e || !e.styleSheets) return "";
-	let t = x9(e), n = dj.get(e);
-	if (n && n.fp === t && n.env === IA) return n.css;
+	let t = C9(e), n = pj.get(e);
+	if (n && n.fp === t && n.env === RA) return n.css;
 	let r = /* @__PURE__ */ new Set(), i = "";
 	for (let t of Array.from(e.styleSheets)) try {
 		let e = t.cssRules;
-		e && (i += b9(e, r));
+		e && (i += S9(e, r));
 	} catch {}
-	return dj.set(e, {
+	return pj.set(e, {
 		fp: t,
-		env: IA,
+		env: RA,
 		css: i
 	}), i;
 }
-function C9(e, t, n) {
-	let r = F5(e.clone).sort(), i = r.join(","), a = ck.baseStyle.get(i), o;
-	a && a.universe === n ? o = a.css : (o = I5(r, n), ck.baseStyle.set(i, {
+function T9(e, t, n) {
+	let r = L5(e.clone).sort(), i = r.join(","), a = uk.baseStyle.get(i), o;
+	a && a.universe === n ? o = a.css : (o = R5(r, n), uk.baseStyle.set(i, {
 		universe: n,
 		css: o
 	}));
-	let s = S9(e.element?.ownerDocument || document);
+	let s = w9(e.element?.ownerDocument || document);
 	return e.fontsCSS = t, e.baseCSS = o, e.scrollbarCSS = s, {
 		baseCSS: o,
 		scrollbarCSS: s,
 		fontsCSS: t
 	};
 }
-function w9(e, t, n) {
+function E9(e, t, n) {
 	let r = null;
-	for (let [i, a] of fj) {
+	for (let [i, a] of mj) {
 		let o = n.getPropertyValue(i);
 		if (!o.includes("%")) continue;
 		if (n.writingMode !== "horizontal-tb") return;
-		r ||= T9(e, n);
+		r ||= D9(e, n);
 		let s = a === "x" ? r.w : r.h, c = o.replace(/(-?\d*\.?\d+(?:e[+-]?\d+)?)%/gi, (e, t) => `${s * t / 100}px`), l = parseFloat(a === "x" ? n.width : n.height);
 		t.style.setProperty(i, Number.isFinite(l) ? `${i.slice(0, 3)}(${c}, ${l}px)` : c);
 	}
 }
-function T9(e, t) {
+function D9(e, t) {
 	let n = e.ownerDocument, r = n.documentElement, i = {
 		w: r.clientWidth,
 		h: r.clientHeight
@@ -51246,26 +51275,26 @@ function T9(e, t) {
 		h: a.clientHeight - s("padding-top") - s("padding-bottom")
 	};
 }
-function E9() {
+function O9() {
 	try {
 		let e = document.createElement("canvas").getContext("2d");
 		if (e && typeof e.drawElementImage == "function") return "drawElementImage";
 	} catch {}
 	return null;
 }
-function D9(e, t, n, r) {
+function k9(e, t, n, r) {
 	let i = document.createElement("canvas");
-	i.setAttribute("layoutsubtree", ""), i.setAttribute("content", "drawable"), y5(i), i.style.cssText = "position:fixed;top:0;left:0;z-index:-2147483647;pointer-events:none";
+	i.setAttribute("layoutsubtree", ""), i.setAttribute("content", "drawable"), x5(i), i.style.cssText = "position:fixed;top:0;left:0;z-index:-2147483647;pointer-events:none";
 	let a = document.createElement("div");
 	a.setAttribute("drawable", ""), a.style.cssText = `all:initial;box-sizing:border-box;display:block;overflow:visible;width:${n}px;height:${r}px`;
 	let o = a.attachShadow({ mode: "open" });
-	return v9(o, t), o.appendChild(e), i.appendChild(a), {
+	return b9(o, t), o.appendChild(e), i.appendChild(a), {
 		canvas: i,
 		wrapper: a
 	};
 }
-async function O9(e, t, n) {
-	let r = E9();
+async function A9(e, t, n) {
+	let r = O9();
 	if (!r) return null;
 	let i = e.element, a = e.clone;
 	if (!i || !a) return null;
@@ -51281,7 +51310,7 @@ async function O9(e, t, n) {
 	} catch {
 		return null;
 	}
-	let s = i.getBoundingClientRect(), c = Math.max(1, s.width || i.offsetWidth || 1), l = Math.max(1, s.height || i.offsetHeight || 1), u = i.offsetWidth || Math.ceil(c), d = i.offsetHeight || Math.ceil(l), f = Number.isFinite(t.scale) && t.scale > 0 ? t.scale : 1, p = Number.isFinite(t.dpr) && t.dpr > 0 ? t.dpr : window.devicePixelRatio || 1, m = Math.max(1, Math.round(u * f * p)), h = Math.max(1, Math.round(d * f * p)), { canvas: g, wrapper: _ } = D9(a, (e.scrollbarCSS || "") + (e.baseCSS || "") + (e.fontsCSS || "") + (e.classCSS || ""), c, l);
+	let s = i.getBoundingClientRect(), c = Math.max(1, s.width || i.offsetWidth || 1), l = Math.max(1, s.height || i.offsetHeight || 1), u = i.offsetWidth || Math.ceil(c), d = i.offsetHeight || Math.ceil(l), f = Number.isFinite(t.scale) && t.scale > 0 ? t.scale : 1, p = Number.isFinite(t.dpr) && t.dpr > 0 ? t.dpr : window.devicePixelRatio || 1, m = Math.max(1, Math.round(u * f * p)), h = Math.max(1, Math.round(d * f * p)), { canvas: g, wrapper: _ } = k9(a, (e.scrollbarCSS || "") + (e.baseCSS || "") + (e.fontsCSS || "") + (e.classCSS || ""), c, l);
 	g.width = m, g.height = h, document.body.appendChild(g);
 	let v;
 	try {
@@ -51340,10 +51369,10 @@ async function O9(e, t, n) {
 		baseCSS: e.baseCSS || "",
 		scrollbarCSS: e.scrollbarCSS || ""
 	}, e.clone = e.nodeMap = e.styleCache = e.svgString = null;
-	let b = [...document.querySelectorAll("#snapdom-sandbox")].find(b5);
+	let b = [...document.querySelectorAll("#snapdom-sandbox")].find(S5);
 	return b && b.style.position === "absolute" && b.remove(), v;
 }
-function k9(e, t, { shiftContent: n = X5() } = {}) {
+function j9(e, t, { shiftContent: n = Q5() } = {}) {
 	let r = [
 		"x",
 		"y",
@@ -51357,12 +51386,12 @@ function k9(e, t, { shiftContent: n = X5() } = {}) {
 	if (s.length !== 4 || !s.every(Number.isFinite) || s[2] <= 0 || s[3] <= 0) throw Error("[SnapDOM] Can't crop: the SVG has no valid viewBox.");
 	let [c, l, u, d] = s, f = Math.max(c, r[0]), p = Math.max(l, r[1]), m = Math.min(c + u, r[0] + r[2]), h = Math.min(l + d, r[1] + r[3]);
 	if (!(m > f) || !(h > p)) throw RangeError("[SnapDOM] The crop area does not intersect the capture.");
-	let g = parseFloat((a.match(/\bwidth="([\d.]+)/i) || [])[1]), _ = parseFloat((a.match(/\bheight="([\d.]+)/i) || [])[1]), v = Number.isFinite(g) && g > 0 ? g / u : 1, y = Number.isFinite(_) && _ > 0 ? _ / d : 1, b = Math.max(1, (m - f) * v), x = Math.max(1, (h - p) * y), S = a.replace(/(\bwidth=")[^"]*/i, `$1${b}`).replace(/(\bheight=")[^"]*/i, `$1${x}`), C = n ? A9(e, a, f, p) : null;
+	let g = parseFloat((a.match(/\bwidth="([\d.]+)/i) || [])[1]), _ = parseFloat((a.match(/\bheight="([\d.]+)/i) || [])[1]), v = Number.isFinite(g) && g > 0 ? g / u : 1, y = Number.isFinite(_) && _ > 0 ? _ / d : 1, b = Math.max(1, (m - f) * v), x = Math.max(1, (h - p) * y), S = a.replace(/(\bwidth=")[^"]*/i, `$1${b}`).replace(/(\bheight=")[^"]*/i, `$1${x}`), C = n ? M9(e, a, f, p) : null;
 	if (C) return S.replace(/(\bviewBox=")[^"]*/i, (e, t) => `${t}0 0 ${m - f} ${h - p}`) + C.slice(a.length);
 	let w = S.replace(/(\bviewBox=")[^"]*/i, `$1${f} ${p} ${m - f} ${h - p}`);
 	return e.replace(a, w);
 }
-function A9(e, t, n, r) {
+function M9(e, t, n, r) {
 	if (!e.startsWith(t)) return null;
 	let i = /^\s*<foreignObject\b[^>]*>/i.exec(e.slice(t.length, t.length + 2048));
 	if (!i) return null;
@@ -51372,7 +51401,7 @@ function A9(e, t, n, r) {
 	}, s = o(a, "x", n), c = s && o(s, "y", r);
 	return c ? t + c + e.slice(t.length + a.length) : null;
 }
-function j9(e, t, n) {
+function N9(e, t, n) {
 	let r = e.match(/<svg\b[^>]*>/i);
 	if (!r) return null;
 	let i = r[0], a = String((i.match(/\bviewBox="([^"]+)"/i) || [])[1] || "").trim().split(/[\s,]+/).map(Number);
@@ -51399,14 +51428,14 @@ function j9(e, t, n) {
 	let p = (d < 0 ? 0 : d) + f.index, m = u.slice(0, p) + f[0].slice(0, -1) + `;zoom:${o} !important"` + u.slice(p + f[0].length);
 	return i.replace(/(\bwidth=")[^"]*/i, `$1${t}`).replace(/(\bheight=")[^"]*/i, `$1${n}`).replace(/(\bviewBox=")[^"]*/i, `$10 0 ${t} ${n}`) + c + m;
 }
-function M9(e) {
+function P9(e) {
 	return typeof e == "string" && /^data:image\/svg\+xml/i.test(e);
 }
-function N9(e) {
+function F9(e) {
 	let t = e.indexOf(",");
 	return t >= 0 ? decodeURIComponent(e.slice(t + 1)) : "";
 }
-function P9(e) {
+function I9(e) {
 	let t = e.indexOf(",");
 	if (t < 0) return "";
 	let n = e.slice(t + 1, t + 1201).replace(/%[0-9A-Fa-f]?$/, "");
@@ -51416,14 +51445,14 @@ function P9(e) {
 		return "";
 	}
 }
-function F9(e, t) {
-	let n = e.indexOf(",") + 1, r = P9(e).match(/<svg\b[^>]*>/i)?.[0], i = r && encodeURIComponent(r);
+function L9(e, t) {
+	let n = e.indexOf(",") + 1, r = I9(e).match(/<svg\b[^>]*>/i)?.[0], i = r && encodeURIComponent(r);
 	return !i || !e.startsWith(i, n) ? null : e.slice(0, n) + encodeURIComponent(t(r)) + e.slice(n + i.length);
 }
-function I9(e) {
+function R9(e) {
 	return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(e)}`;
 }
-function L9(e) {
+function z9(e) {
 	let t = [], n = "", r = 0;
 	for (let i = 0; i < e.length; i++) {
 		let a = e[i];
@@ -51431,7 +51460,7 @@ function L9(e) {
 	}
 	return n.trim() && t.push(n), t.map((e) => e.trim()).filter(Boolean);
 }
-function R9(e) {
+function B9(e) {
 	let t = [], n = "", r = 0;
 	for (let i = 0; i < e.length; i++) {
 		let a = e[i];
@@ -51448,8 +51477,8 @@ function R9(e) {
 	}
 	return i.join(" ");
 }
-function z9(e) {
-	let t = L9(e), n = null, r = null, i = null, a = [];
+function V9(e) {
+	let t = z9(e), n = null, r = null, i = null, a = [];
 	for (let e of t) {
 		let t = e.indexOf(":");
 		if (t < 0) continue;
@@ -51457,20 +51486,20 @@ function z9(e) {
 		o === "box-shadow" ? i = s : o === "filter" ? n = s : o === "-webkit-filter" ? r = s : a.push([o, s]);
 	}
 	if (i) {
-		let e = R9(i);
+		let e = B9(i);
 		e && (n = n ? `${n} ${e}` : e, r = r ? `${r} ${e}` : e);
 	}
 	let o = [...a];
 	return n && o.push(["filter", n]), r && o.push(["-webkit-filter", r]), o.map(([e, t]) => `${e}:${t}`).join(";");
 }
-function B9(e) {
-	return e.replace(/([^{}]+)\{([^}]*)\}/g, (e, t, n) => `${t}{${z9(n)}}`);
+function H9(e) {
+	return e.replace(/([^{}]+)\{([^}]*)\}/g, (e, t, n) => `${t}{${V9(n)}}`);
 }
-function V9(e) {
-	return e = e.replace(/<style[^>]*>([\s\S]*?)<\/style>/gi, (e, t) => e.replace(t, () => B9(t))), e = e.replace(/style=(['"])([\s\S]*?)\1/gi, (e, t, n) => `style=${t}${z9(n)}${t}`), e;
+function U9(e) {
+	return e = e.replace(/<style[^>]*>([\s\S]*?)<\/style>/gi, (e, t) => e.replace(t, () => H9(t))), e = e.replace(/style=(['"])([\s\S]*?)\1/gi, (e, t, n) => `style=${t}${V9(n)}${t}`), e;
 }
-function H9() {
-	return vj || (vj = (async () => {
+function W9() {
+	return bj || (bj = (async () => {
 		try {
 			let e = new Image();
 			e.decoding = "sync", e.src = "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%228%22%20height%3D%2220%22%3E%3CforeignObject%20width%3D%228%22%20height%3D%2220%22%3E%3Cdiv%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml%22%20style%3D%22width%3A4px%3Bheight%3A4px%3Bmargin-top%3A8px%3Bbackground%3A%23000%3Bbox-shadow%3A0%208px%200%200%20%23000%22%3E%3C%2Fdiv%3E%3C%2FforeignObject%3E%3C%2Fsvg%3E", await e.decode();
@@ -51489,9 +51518,9 @@ function H9() {
 				flippedY: !1
 			};
 		}
-	})(), vj);
+	})(), bj);
 }
-function U9(e) {
+function G9(e) {
 	let t = [], n = 0, r = 0;
 	for (let i = 0; i < e.length; i++) {
 		let a = e[i];
@@ -51513,24 +51542,24 @@ function U9(e) {
 		return r;
 	}).join(",");
 }
-function W9(e, t) {
-	let n = (e) => L9(e).map((e) => {
+function K9(e, t) {
+	let n = (e) => z9(e).map((e) => {
 		let n = e.indexOf(":");
 		if (n < 0) return e;
 		let r = e.slice(0, n).trim().toLowerCase();
-		return r === "text-shadow" || t && r === "box-shadow" ? `${r}:${U9(e.slice(n + 1))}` : e;
+		return r === "text-shadow" || t && r === "box-shadow" ? `${r}:${G9(e.slice(n + 1))}` : e;
 	}).join(";");
 	return e = e.replace(/<style[^>]*>([\s\S]*?)<\/style>/gi, (e, t) => e.replace(t, () => t.replace(/([^{}]+)\{([^}]*)\}/g, (e, t, r) => `${t}{${n(r)}}`))), e = e.replace(/style=(['"])([\s\S]*?)\1/gi, (e, t, r) => `style=${t}${n(r)}${t}`), e;
 }
-async function G9(e) {
+async function q9(e) {
 	if (!/(?:box-shadow|text-shadow)\s*:[^;"}]*px/i.test(e)) return {
 		svg: e,
 		naturalOnly: !1
 	};
-	let { native: t, flippedY: n } = await H9();
+	let { native: t, flippedY: n } = await W9();
 	try {
 		let r = e;
-		return t || (r = V9(r)), n && (r = W9(r, t)), {
+		return t || (r = U9(r)), n && (r = K9(r, t)), {
 			svg: r,
 			naturalOnly: !0
 		};
@@ -51541,21 +51570,21 @@ async function G9(e) {
 		};
 	}
 }
-function K9(e, t, n) {
+function J9(e, t, n) {
 	try {
 		let r = e.match(/<svg\b[^>]*>/i);
 		if (!r) return e;
 		let i = r[0], a = parseFloat((i.match(/\bwidth="([\d.]+)/i) || [])[1]), o = parseFloat((i.match(/\bheight="([\d.]+)/i) || [])[1]);
 		if (!Number.isFinite(a) || !Number.isFinite(o) || a <= 0 || o <= 0) return e;
-		let s = Math.min(1, xj / a, xj / o, Math.sqrt(Sj / (a * o)));
+		let s = Math.min(1, Cj / a, Cj / o, Math.sqrt(wj / (a * o)));
 		if (s >= 1) return e;
 		let c = Math.max(1, Math.floor(a * s)), l = Math.max(1, Math.floor(o * s));
-		return Q5(n, "raster-clamp", `capture ${Math.round(a)}x${Math.round(o)}px exceeds decode limits; downscaled to ${c}x${l}px`), Q(t, `${Math.round(a)}\xD7${Math.round(o)}px is too large for the browser to draw; scaled down to ${c}\xD7${l}px. For full size, export ${typeof CompressionStream == "function" ? "a PNG or JPEG" : "a JPEG"} blob, an SVG, or crop.`), e.replace(i, i.replace(/(\bwidth=")[\d.]+/i, `$1${c}`).replace(/(\bheight=")[\d.]+/i, `$1${l}`));
+		return e7(n, "raster-clamp", `capture ${Math.round(a)}x${Math.round(o)}px exceeds decode limits; downscaled to ${c}x${l}px`), Q(t, `${Math.round(a)}\xD7${Math.round(o)}px is too large for the browser to draw; scaled down to ${c}\xD7${l}px. For full size, export ${typeof CompressionStream == "function" ? "a PNG or JPEG" : "a JPEG"} blob, an SVG, or crop.`), e.replace(i, i.replace(/(\bwidth=")[\d.]+/i, `$1${c}`).replace(/(\bheight=")[\d.]+/i, `$1${l}`));
 	} catch {
 		return e;
 	}
 }
-function q9(e, t, n) {
+function Y9(e, t, n) {
 	let r = e.naturalWidth, i = e.naturalHeight, a = Math.min(8, i), o = document.createElement("canvas");
 	o.width = Math.max(1, Math.ceil(r * t)), o.height = Math.max(1, Math.ceil(a * 6 * n));
 	let s = o.getContext("2d", { willReadFrequently: !0 });
@@ -51573,10 +51602,10 @@ function q9(e, t, n) {
 		};
 	};
 }
-async function J9(e, t, n) {
-	y5(e), e.style.cssText = "position:fixed;left:-99999px;top:-99999px;pointer-events:none", document.body.appendChild(e);
+async function X9(e, t, n) {
+	x5(e), e.style.cssText = "position:fixed;left:-99999px;top:-99999px;pointer-events:none", document.body.appendChild(e);
 	try {
-		if (!n) return await wj(), await wj(), !1;
+		if (!n) return await Ej(), await Ej(), !1;
 		let e = performance.now() + (t ? 600 : 150), r = null;
 		for (;;) {
 			let i;
@@ -51587,7 +51616,7 @@ async function J9(e, t, n) {
 			}
 			if (i.ink && (!t || i.sig === r)) return !0;
 			if (r = i.sig, performance.now() > e) return i.ink;
-			await wj();
+			await Ej();
 		}
 	} finally {
 		try {
@@ -51595,21 +51624,21 @@ async function J9(e, t, n) {
 		} catch {}
 	}
 }
-function Y9() {
-	clearTimeout(Mj), Dj?.remove(), Dj = null, Oj = 0;
+function Z9() {
+	clearTimeout(Pj), kj?.remove(), kj = null, Aj = 0;
 }
-function X9(e) {
-	jj = e ?? Ej;
+function Q9(e) {
+	Nj = e ?? Oj;
 }
-function Z9(e) {
+function $9(e) {
 	if (typeof document > "u" || !document.body) return new Image();
-	if (clearTimeout(Mj), Dj && !Dj.contentDocument && Y9(), Dj && Oj > Tj && kj === 0 && Y9(), !Dj) {
+	if (clearTimeout(Pj), kj && !kj.contentDocument && Z9(), kj && Aj > Dj && jj === 0 && Z9(), !kj) {
 		let e = document.createElement("iframe");
-		y5(e), e.setAttribute("aria-hidden", "true"), e.style.cssText = "position:absolute;left:-9999px;top:0;width:0;height:0;border:0;visibility:hidden;pointer-events:none";
+		x5(e), e.setAttribute("aria-hidden", "true"), e.style.cssText = "position:absolute;left:-9999px;top:0;width:0;height:0;border:0;visibility:hidden;pointer-events:none";
 		try {
 			document.body.appendChild(e);
 		} catch {}
-		if (e.contentDocument) Dj = e, Oj = 0;
+		if (e.contentDocument) kj = e, Aj = 0;
 		else {
 			try {
 				e.remove();
@@ -51617,31 +51646,31 @@ function Z9(e) {
 			return new Image();
 		}
 	}
-	Oj += e.length, kj += 1;
-	let t = Dj.contentDocument.createElement("img");
+	Aj += e.length, jj += 1;
+	let t = kj.contentDocument.createElement("img");
 	return t.__snapdomDecodeFrame = !0, t;
 }
-function Q9(e, t = !1) {
-	!e || !e.__snapdomDecodeFrame || (e.__snapdomDecodeFrame = !1, kj = Math.max(0, kj - 1), t && (Aj = !0), !(kj > 0) && (Aj ? (Aj = !1, Y9()) : Mj = setTimeout(Y9, jj)));
+function eS(e, t = !1) {
+	!e || !e.__snapdomDecodeFrame || (e.__snapdomDecodeFrame = !1, jj = Math.max(0, jj - 1), t && (Mj = !0), !(jj > 0) && (Mj ? (Mj = !1, Z9()) : Pj = setTimeout(Z9, Nj)));
 }
-function $9(e, t) {
+function tS(e, t) {
 	return e.loading = "eager", e.decoding = "sync", e.crossOrigin = "anonymous", e.src = t, e.decode();
 }
-function eS(e) {
+function nS(e) {
 	if (typeof e != "string") return !1;
 	let t = e.indexOf(",") + 1, n = Math.max(48, Math.floor((e.length - t) / 200)), r = 0, i = 0;
 	for (let a = t; a + 48 <= e.length; a += n) {
 		let t = e.slice(a, a + 48);
-		r++, Ij.some((e) => t.includes(e)) || i++;
+		r++, Rj.some((e) => t.includes(e)) || i++;
 	}
 	return i * 2 > r;
 }
-function tS(e, t, n, r, i) {
+function rS(e, t, n, r, i) {
 	if (!t.naturalWidth) {
 		e.drawImage(t, 0, 0, n, r);
 		return;
 	}
-	let a = n * r, o = a > Nj && !eS(i) ? Math.min(Fj, Math.ceil(a / Pj)) : 1;
+	let a = n * r, o = a > Fj && !nS(i) ? Math.min(Lj, Math.ceil(a / Ij)) : 1;
 	if (o === 1) {
 		e.drawImage(t, 0, 0, n, r);
 		return;
@@ -51652,42 +51681,42 @@ function tS(e, t, n, r, i) {
 		e.drawImage(t, 0, a * c, s, (l - a) * c, 0, a, n, l - a);
 	}
 }
-async function nS(e, t, n = {}) {
+async function iS(e, t, n = {}) {
 	let { width: r, height: i, scale: a = 1, dpr: o = 1, meta: s = {}, backgroundColor: c, crop: l = null } = t, u = typeof HTMLCanvasElement < "u" && e instanceof HTMLCanvasElement ? e : null, d = e, f = !1, p = !1;
-	if (l && !M9(e)) throw RangeError("[SnapDOM] Only SVG captures can be cropped.");
-	if (M9(e)) {
-		let r = (P9(e).match(/<svg\b[^>]*>/i) || [])[0] || "", i = parseFloat((r.match(/\bwidth="([\d.]+)/i) || [])[1]), a = parseFloat((r.match(/\bheight="([\d.]+)/i) || [])[1]), o = Number.isFinite(i) && Number.isFinite(a) && i > 0 && a > 0 && Math.min(1, xj / i, xj / a, Math.sqrt(Sj / (i * a))) < 1, s = X5();
+	if (l && !P9(e)) throw RangeError("[SnapDOM] Only SVG captures can be cropped.");
+	if (P9(e)) {
+		let r = (I9(e).match(/<svg\b[^>]*>/i) || [])[0] || "", i = parseFloat((r.match(/\bwidth="([\d.]+)/i) || [])[1]), a = parseFloat((r.match(/\bheight="([\d.]+)/i) || [])[1]), o = Number.isFinite(i) && Number.isFinite(a) && i > 0 && a > 0 && Math.min(1, Cj / i, Cj / a, Math.sqrt(wj / (i * a))) < 1, s = Q5();
 		if (l || o || s) try {
-			let r = !s && F9(e, (e) => K9(l ? k9(e, l, { shiftContent: !1 }) : e, t, n));
+			let r = !s && L9(e, (e) => J9(l ? j9(e, l, { shiftContent: !1 }) : e, t, n));
 			if (r) d = r;
 			else {
-				let r = N9(e);
-				if (l && (r = k9(r, l)), s) {
-					let e = await G9(r);
+				let r = F9(e);
+				if (l && (r = j9(r, l)), s) {
+					let e = await q9(r);
 					r = e.svg, f = e.naturalOnly, p = /@font-face|data:image\//i.test(r);
 				}
-				(o || l) && (r = K9(r, t, n)), d = I9(r);
+				(o || l) && (r = J9(r, t, n)), d = R9(r);
 			}
 		} catch (t) {
 			if (l) throw t;
 			d = e;
 		}
 	}
-	let m = u || Z9(d);
+	let m = u || $9(d);
 	try {
-		u || await $9(m, d);
+		u || await tS(m, d);
 	} catch (e) {
 		if (!m.__snapdomDecodeFrame) throw e;
 		let t = m;
-		m = Z9(d), Q9(t);
+		m = $9(d), eS(t);
 		try {
-			await $9(m, d);
+			await tS(m, d);
 		} catch (e) {
-			throw Q9(m, n.retireDecodeFrame), e;
+			throw eS(m, n.retireDecodeFrame), e;
 		}
 	}
 	try {
-		!u && !X5() && M9(d) && (Z5() ? /.data(?:%3A|:)image(?:%2F|\/)svg/i : /(?:%40|@)font-face/i).test(d) && await new Promise((e) => {
+		!u && !Q5() && P9(d) && ($5() ? /.data(?:%3A|:)image(?:%2F|\/)svg/i : /(?:%40|@)font-face/i).test(d) && await new Promise((e) => {
 			let t = new MessageChannel();
 			t.port1.onmessage = () => {
 				t.port1.close(), t.port2.close(), e();
@@ -51706,38 +51735,38 @@ async function nS(e, t, n = {}) {
 			v = t ? s.vbW : e, y = t ? s.vbH : h;
 		}
 		!b && !x && (v *= a, y *= a);
-		let S = v * o, C = y * o, w = Math.max(S / xj, C / xj, Math.sqrt(S * C / Sj)), T = n.codec === "webp" ? Math.max(S, C) / Cj : 0, E = Math.max(w, T);
+		let S = v * o, C = y * o, w = Math.max(S / Cj, C / Cj, Math.sqrt(S * C / wj)), T = n.codec === "webp" ? Math.max(S, C) / Tj : 0, E = Math.max(w, T);
 		if (E > 1) {
 			let e = w <= 1;
-			Q5(n, "canvas-clamp", `output ${Math.round(S)}x${Math.round(C)}px exceeds ${e ? "WebP" : "canvas"} limits; downscaled`), Q(t, e ? `${Math.round(S)}\xD7${Math.round(C)}px is larger than WebP can encode (${Cj}px per side); scaled down. For full size, export a PNG, an SVG, or crop.` : `${Math.round(S)}\xD7${Math.round(C)}px is larger than a canvas allows; scaled down. For full size, export ${typeof CompressionStream == "function" ? "a PNG or JPEG" : "a JPEG"} blob, an SVG, or crop.`), v /= E, y /= E;
+			e7(n, "canvas-clamp", `output ${Math.round(S)}x${Math.round(C)}px exceeds ${e ? "WebP" : "canvas"} limits; downscaled`), Q(t, e ? `${Math.round(S)}\xD7${Math.round(C)}px is larger than WebP can encode (${Tj}px per side); scaled down. For full size, export a PNG, an SVG, or crop.` : `${Math.round(S)}\xD7${Math.round(C)}px is larger than a canvas allows; scaled down. For full size, export ${typeof CompressionStream == "function" ? "a PNG or JPEG" : "a JPEG"} blob, an SVG, or crop.`), v /= E, y /= E;
 		}
-		let D = zx(t.canvas) && Rx(t.canvas, "canvas") ? t.canvas : document.createElement("canvas");
+		let D = Vx(t.canvas) && Bx(t.canvas, "canvas") ? t.canvas : document.createElement("canvas");
 		D.width = Math.max(1, v * o), D.height = Math.max(1, y * o), D.style.width = `${v}px`, D.style.height = `${y}px`;
 		let O = D.getContext("2d");
 		if (!O) throw Error("[SnapDOM] The canvas you passed has no 2D context (is it already used for WebGL?).");
 		let k = null, A = n.layoutZoom || 1;
-		if (!u && Z5()) {
+		if (!u && $5()) {
 			let e = A * g / (v * o), t = Math.round(v * o * e), n = Math.round(y * o * e);
-			e > 1.01 && t <= xj && n <= xj && t * n <= Sj && (k = {
+			e > 1.01 && t <= Cj && n <= Cj && t * n <= wj && (k = {
 				w: t,
 				h: n
 			});
 		}
-		let j = f && (Math.round(v * o) !== e || Math.round(y * o) !== h), M = j ? e : k ? k.w : v * o, N = j ? h : k ? k.h : y * o, P = X5() && !u ? q9(m, M / Math.max(1, e), N / Math.max(1, h)) : null, F = !1;
-		P && (F = await J9(m, p, P));
+		let j = f && (Math.round(v * o) !== e || Math.round(y * o) !== h), M = j ? e : k ? k.w : v * o, N = j ? h : k ? k.h : y * o, P = Q5() && !u ? Y9(m, M / Math.max(1, e), N / Math.max(1, h)) : null, F = !1;
+		P && (F = await X9(m, p, P));
 		let I = () => {
 			if (O.save(), o !== 1 && O.scale(o, o), c && (O.save(), O.fillStyle = c, O.fillRect(0, 0, v, y), O.restore()), j) {
 				let t = document.createElement("canvas");
-				t.width = e, t.height = h, tS(t.getContext("2d"), m, e, h, d), O.drawImage(t, 0, 0, v, y);
+				t.width = e, t.height = h, rS(t.getContext("2d"), m, e, h, d), O.drawImage(t, 0, 0, v, y);
 			} else {
 				if (O.save(), O.setTransform(1, 0, 0, 1, 0, 0), k) {
 					let e = document.createElement("canvas");
-					for (e.width = k.w, e.height = k.h, tS(e.getContext("2d"), m, k.w, k.h, d); e.width > v * o * 2;) {
+					for (e.width = k.w, e.height = k.h, rS(e.getContext("2d"), m, k.w, k.h, d); e.width > v * o * 2;) {
 						let t = document.createElement("canvas");
 						t.width = Math.ceil(e.width / 2), t.height = Math.ceil(e.height / 2), t.getContext("2d").drawImage(e, 0, 0, t.width, t.height), e = t;
 					}
 					O.imageSmoothingQuality = "high", O.drawImage(e, 0, 0, v * o, y * o);
-				} else tS(O, m, v * o, y * o, d);
+				} else rS(O, m, v * o, y * o, d);
 				O.restore();
 			}
 			O.restore();
@@ -51750,7 +51779,7 @@ async function nS(e, t, n = {}) {
 			if (!e) {
 				let t = performance.now() + 600;
 				do {
-					await wj();
+					await Ej();
 					try {
 						e = P().ink;
 					} catch {
@@ -51762,11 +51791,11 @@ async function nS(e, t, n = {}) {
 		}
 		return D;
 	} finally {
-		Q9(m, n.retireDecodeFrame);
+		eS(m, n.retireDecodeFrame);
 	}
 }
-async function rS(e, t, n = {}) {
-	let r = await nS(e, t, {
+async function aS(e, t, n = {}) {
+	let r = await iS(e, t, {
 		...n,
 		codec: t.format
 	}), i = r.width * r.height <= 2e6 ? r.toDataURL(`image/${t.format}`, t.quality) : await new Promise((e) => {
@@ -51781,22 +51810,22 @@ async function rS(e, t, n = {}) {
 			n();
 		}
 	}), a = new Image();
-	return a.src = i, X5() ? await a.decode() : await new Promise((e, t) => {
+	return a.src = i, Q5() ? await a.decode() : await new Promise((e, t) => {
 		if (a.complete && a.naturalWidth) return e();
 		a.onload = e, a.onerror = t;
 	}), a.style.width = `${r.width / t.dpr}px`, a.style.height = `${r.height / t.dpr}px`, a;
 }
-async function iS(e, t, n = {}) {
+async function oS(e, t, n = {}) {
 	let { scale: r = 1, width: i, height: a, meta: o = {} } = t, s = Number.isFinite(i), c = Number.isFinite(a), l = Number.isFinite(r) && r !== 1 || s || c;
-	if (X5() && l) try {
-		let { svg: t } = await G9(N9(e)), n = (t.match(/<svg\b[^>]*>/i) || [])[0] || "", l = parseFloat((n.match(/\bwidth="([\d.]+)/i) || [])[1]), u = parseFloat((n.match(/\bheight="([\d.]+)/i) || [])[1]);
+	if (Q5() && l) try {
+		let { svg: t } = await q9(F9(e)), n = (t.match(/<svg\b[^>]*>/i) || [])[0] || "", l = parseFloat((n.match(/\bwidth="([\d.]+)/i) || [])[1]), u = parseFloat((n.match(/\bheight="([\d.]+)/i) || [])[1]);
 		if (!Number.isFinite(l) || !Number.isFinite(u)) throw Error("The SVG has no size.");
 		let d = Number.isFinite(o.vbW) ? o.vbW : Number.isFinite(o.w0) ? o.w0 : l, f = Number.isFinite(o.vbH) ? o.vbH : Number.isFinite(o.h0) ? o.h0 : u, p, m;
 		s && c ? (p = i, m = a) : s ? (p = i, m = Math.max(1, Math.round(i / Math.max(1, d) * f))) : c ? (m = a, p = Math.max(1, Math.round(a / Math.max(1, f) * d))) : (p = Math.max(1, Math.round(l * r)), m = Math.max(1, Math.round(u * r)));
-		let h = j9(t, p, m) || t.replace(/width="[^"]*"/, `width="${p}"`).replace(/height="[^"]*"/, `height="${m}"`), g = new Image();
-		return g.decoding = "sync", g.loading = "eager", g.src = I9(h), await g.decode(), g.style.width = `${p}px`, g.style.height = `${m}px`, g;
+		let h = N9(t, p, m) || t.replace(/width="[^"]*"/, `width="${p}"`).replace(/height="[^"]*"/, `height="${m}"`), g = new Image();
+		return g.decoding = "sync", g.loading = "eager", g.src = R9(h), await g.decode(), g.style.width = `${p}px`, g.style.height = `${m}px`, g;
 	} catch (r) {
-		return Q5(n, "safari-png-fallback", "Safari vector toImg failed; using PNG", r), Q(t, "Safari couldn't show the SVG; used a PNG.", r), rS(e, {
+		return e7(n, "safari-png-fallback", "Safari vector toImg failed; using PNG", r), Q(t, "Safari couldn't show the SVG; used a PNG.", r), aS(e, {
 			...t,
 			format: "png",
 			quality: 1,
@@ -51808,11 +51837,11 @@ async function iS(e, t, n = {}) {
 		let t = (e) => {
 			let t = Number((e.match(/\bwidth="([\d.]+)"/i) || [])[1]), n = Number((e.match(/\bheight="([\d.]+)"/i) || [])[1]);
 			return t > 0 && n > 0 ? (d = !0, e.replace(/\bwidth="[^"]*"/i, `width="${Math.max(1, Math.round(t * r))}"`).replace(/\bheight="[^"]*"/i, `height="${Math.max(1, Math.round(n * r))}"`)) : e;
-		}, n = F9(e, t);
+		}, n = L9(e, t);
 		if (n) u = n;
 		else {
-			let n = N9(e), r = (n.match(/<svg\b[^>]*>/i) || [])[0] || "", i = t(r);
-			d && (u = I9(n.replace(r, i)));
+			let n = F9(e), r = (n.match(/<svg\b[^>]*>/i) || [])[0] || "", i = t(r);
+			d && (u = R9(n.replace(r, i)));
 		}
 	} catch {}
 	let f = new Image();
@@ -51841,16 +51870,16 @@ async function iS(e, t, n = {}) {
 	}
 	return f;
 }
-function aS(e, t = /* @__PURE__ */ new Uint8Array()) {
+function sS(e, t = /* @__PURE__ */ new Uint8Array()) {
 	let n = new Uint8Array(t.length + 12), r = new DataView(n.buffer);
 	r.setUint32(0, t.length);
 	for (let t = 0; t < 4; t++) n[t + 4] = e.charCodeAt(t);
 	n.set(t, 8);
 	let i = 0xffffffff;
-	for (let e = 4; e < n.length - 4; e++) i = Uj[(i ^ n[e]) & 255] ^ i >>> 8;
+	for (let e = 4; e < n.length - 4; e++) i = Gj[(i ^ n[e]) & 255] ^ i >>> 8;
 	return r.setUint32(n.length - 4, (i ^ 0xffffffff) >>> 0), n;
 }
-async function oS(e, t, n) {
+async function cS(e, t, n) {
 	if (![e, t].every((e) => Number.isInteger(e) && e > 0 && e <= 0x7fffffff)) throw RangeError("[SnapDOM] PNG dimensions must be integers from 1 to 2147483647");
 	let r = /* @__PURE__ */ new Uint8Array(13), i = new DataView(r.buffer);
 	i.setUint32(0, e), i.setUint32(4, t), r[8] = 8, r[9] = 6;
@@ -51865,14 +51894,14 @@ async function oS(e, t, n) {
 			26,
 			10
 		]),
-		aS("IHDR", r),
-		aS("sRGB", new Uint8Array([0]))
+		sS("IHDR", r),
+		sS("sRGB", new Uint8Array([0]))
 	], o = e * 4, s = Math.max(1, Math.floor(65536 / (o + 1))), c = new Uint8Array(o), l = 0, u = new CompressionStream("deflate"), d = u.writable.getWriter(), f = u.readable.getReader(), p, m = (async () => {
 		try {
 			for (;;) {
 				let { done: e, value: t } = await f.read();
 				if (e) return;
-				a.push(aS("IDAT", t));
+				a.push(sS("IDAT", t));
 			}
 		} catch (e) {
 			p = e, await d.abort(e).catch(() => {});
@@ -51900,23 +51929,23 @@ async function oS(e, t, n) {
 		}
 		if (l !== t) throw RangeError("[SnapDOM] PNG input does not match the declared height");
 		if (await d.close(), await m, p) throw p;
-		return a.push(aS("IEND")), new Blob(a, { type: "image/png" });
+		return a.push(sS("IEND")), new Blob(a, { type: "image/png" });
 	} catch (e) {
 		throw await Promise.allSettled([d.abort(e), f.cancel(e)]), await m, e;
 	} finally {
 		d.releaseLock(), f.releaseLock();
 	}
 }
-function sS(e) {
+function lS(e) {
 	let t = [0, 240];
 	for (let e = 0; e < 16; e++) for (let n = 1; n <= 10; n++) t.push(e << 4 | n);
 	return e.concat(t.filter((t) => !e.includes(t)).sort((e, t) => e - t));
 }
-function cS(e) {
-	for (let t = 0; t < 64; t += 8) lS(e, t, 1);
-	for (let t = 0; t < 8; t++) lS(e, t, 8);
+function uS(e) {
+	for (let t = 0; t < 64; t += 8) dS(e, t, 1);
+	for (let t = 0; t < 8; t++) dS(e, t, 8);
 }
-function lS(e, t, n) {
+function dS(e, t, n) {
 	let r = e[t] + e[t + 7 * n], i = e[t] - e[t + 7 * n], a = e[t + n] + e[t + 6 * n], o = e[t + n] - e[t + 6 * n], s = e[t + 2 * n] + e[t + 5 * n], c = e[t + 2 * n] - e[t + 5 * n], l = e[t + 3 * n] + e[t + 4 * n], u = e[t + 3 * n] - e[t + 4 * n], d = r + l, f = r - l, p = a + s, m = a - s;
 	e[t] = d + p, e[t + 4 * n] = d - p;
 	let h = (m + f) * .707106781;
@@ -51924,13 +51953,13 @@ function lS(e, t, n) {
 	let g = (d - m) * .382683433, _ = .5411961 * d + g, v = 1.306562965 * m + g, y = p * .707106781, b = i + y, x = i - y;
 	e[t + 5 * n] = x + _, e[t + 3 * n] = x - _, e[t + n] = b + v, e[t + 7 * n] = b - v;
 }
-async function uS(e, t, n, r) {
+async function fS(e, t, n, r) {
 	if (![e, t].every((e) => Number.isInteger(e) && e > 0 && e <= 65535)) throw RangeError("[SnapDOM] JPEG dimensions must be integers from 1 to 65535");
-	let i = Math.min(100, Math.max(1, Math.round((typeof r == "number" && r >= 0 && r <= 1 ? r : .92) * 100))), a = i < 50 ? 5e3 / i : 200 - i * 2, o = +(i < 90), s = 8 << o, c = [0], l = [qj, Jj].map((e, t) => {
+	let i = Math.min(100, Math.max(1, Math.round((typeof r == "number" && r >= 0 && r <= 1 ? r : .92) * 100))), a = i < 50 ? 5e3 / i : 200 - i * 2, o = +(i < 90), s = 8 << o, c = [0], l = [Yj, Xj].map((e, t) => {
 		let n = /* @__PURE__ */ new Uint8Array(64), r = /* @__PURE__ */ new Float32Array(64);
 		for (let t = 0; t < 64; t++) {
 			let i = Math.min(255, Math.max(1, Math.floor((e[t] * a + 50) / 100)));
-			n[Kj[t]] = i, r[t] = 1 / (i * Yj[t >> 3] * Yj[t & 7] * 8);
+			n[Jj[t]] = i, r[t] = 1 / (i * Zj[t >> 3] * Zj[t & 7] * 8);
 		}
 		return c.push(...t ? [1] : [], ...n), r;
 	}), u = (e, t) => [
@@ -51976,7 +52005,7 @@ async function uS(e, t, n, r) {
 			17,
 			1
 		]),
-		...u(196, Zj.flatMap(([e, , t, n]) => [
+		...u(196, $j.flatMap(([e, , t, n]) => [
 			e,
 			...t,
 			...n
@@ -52009,9 +52038,9 @@ async function uS(e, t, n, r) {
 	];
 	function x(e, t) {
 		let n = l[t];
-		cS(v);
-		for (let e = 0; e < 64; e++) y[Kj[e]] = Math.round(v[e] * n[e]);
-		let r = Qj[t * 2], i = Qj[t * 2 + 1], a = y[0] - b[e];
+		uS(v);
+		for (let e = 0; e < 64; e++) y[Jj[e]] = Math.round(v[e] * n[e]);
+		let r = eM[t * 2], i = eM[t * 2 + 1], a = y[0] - b[e];
 		b[e] = y[0];
 		let o = a ? 32 - Math.clz32(Math.abs(a)) : 0;
 		_(r[o][0], r[o][1]), o && _((a < 0 ? a - 1 : a) & (1 << o) - 1, o);
@@ -52063,24 +52092,24 @@ async function uS(e, t, n, r) {
 	if (k !== t) throw RangeError("[SnapDOM] JPEG input does not match the declared height");
 	return A && O(A), g && _((1 << 8 - g) - 1, 8 - g), f.push(p.subarray(0, m), new Uint8Array([255, 217])), new Blob(f, { type: "image/jpeg" });
 }
-function dS(e, t, n, r = {}) {
+function pS(e, t, n, r = {}) {
 	if (typeof e != "string" || !e.startsWith("data:image/svg+xml")) return null;
-	let i = P9(e).match(/<svg\b[^>]*>/i)?.[0];
+	let i = I9(e).match(/<svg\b[^>]*>/i)?.[0];
 	if (!i) return null;
-	let a = t.crop ? k9(i, t.crop) : i, o = parseFloat(a.match(/\bwidth="([^"]+)/i)?.[1]), s = parseFloat(a.match(/\bheight="([^"]+)/i)?.[1]), c = (a.match(/\bviewBox="([^"]+)/i)?.[1] || "").trim().split(/[\s,]+/).map(Number);
+	let a = t.crop ? j9(i, t.crop) : i, o = parseFloat(a.match(/\bwidth="([^"]+)/i)?.[1]), s = parseFloat(a.match(/\bheight="([^"]+)/i)?.[1]), c = (a.match(/\bviewBox="([^"]+)/i)?.[1] || "").trim().split(/[\s,]+/).map(Number);
 	if (!(o > 0 && s > 0) || c.length !== 4 || !c.every(Number.isFinite) || !(c[2] > 0 && c[3] > 0)) return null;
 	let l = Number.isFinite(t.width), u = Number.isFinite(t.height), d = t.meta || {}, f = Math.max(1, Math.floor(o)), p = Math.max(1, Math.floor(s)), m = t.crop ? f : Number.isFinite(d.vbW) ? d.vbW : Number.isFinite(d.w0) ? d.w0 : f, h = t.crop ? p : Number.isFinite(d.vbH) ? d.vbH : Number.isFinite(d.h0) ? d.h0 : p, g = t.dpr ?? 1, _ = t.scale ?? 1, v = (l && u ? Math.max(1, t.width) : l ? t.width : u ? t.height * m / Math.max(1, h) : f * _) * g, y = (l && u ? Math.max(1, t.height) : u ? t.height : l ? t.width * h / Math.max(1, m) : p * _) * g;
-	return Math.max(o, s, v, y) <= xj && o * s <= Sj && v * y <= Sj || (n === "png" ? typeof CompressionStream != "function" : Math.max(v, y) >= 65536) ? null : b();
+	return Math.max(o, s, v, y) <= Cj && o * s <= wj && v * y <= wj || (n === "png" ? typeof CompressionStream != "function" : Math.max(v, y) >= 65536) ? null : b();
 	async function b() {
 		let l = Math.max(1, Math.floor(v)), u = Math.max(1, Math.floor(y)), d = e.indexOf(",") + 1, m = encodeURIComponent(i), h = e.lastIndexOf("%3C%2Fsvg%3E"), g;
 		if (e.startsWith(m, d) && h >= d + m.length) g = e.slice(d + m.length, h);
 		else {
-			let t = N9(e);
+			let t = F9(e);
 			g = encodeURIComponent(t.slice(t.indexOf(i) + i.length, t.lastIndexOf("</svg>")));
 		}
 		let _ = a.match(/\bpreserveAspectRatio="([^"]*)"/i)?.[1] || "xMidYMid meet", b = o / c[2], x = s / c[3], S = 0, C = 0;
 		/\bnone\b/.test(_) || (b = x = /\bslice\b/.test(_) ? Math.max(b, x) : Math.min(b, x), S = (o - c[2] * b) * (/xMin/.test(_) ? 0 : /xMax/.test(_) ? 1 : .5), C = (s - c[3] * x) * (/YMin/.test(_) ? 0 : /YMax/.test(_) ? 1 : .5)), S -= c[0] * b, C -= c[1] * x;
-		let w = a.replace(/\s(?:width|height|preserveAspectRatio)="[^"]*"/gi, "").slice(0, -1), T = X5() && /(?:box-shadow|text-shadow)\s*:[^;"}]*px/i.test(N9(e)), E = o / v, D = s / y, O = Math.max(1, Math.min(8192, Math.floor(4194304 / l), T ? Math.floor(2046 / D) : 8192)), k = Math.max(1, Math.min(8192, l, T ? Math.floor(2046 / E) : 8192)), A = n !== "png";
+		let w = a.replace(/\s(?:width|height|preserveAspectRatio)="[^"]*"/gi, "").slice(0, -1), T = Q5() && /(?:box-shadow|text-shadow)\s*:[^;"}]*px/i.test(F9(e)), E = o / v, D = s / y, O = Math.max(1, Math.min(8192, Math.floor(4194304 / l), T ? Math.floor(2046 / D) : 8192)), k = Math.max(1, Math.min(8192, l, T ? Math.floor(2046 / E) : 8192)), A = n !== "png";
 		if (A && t.backgroundColor) {
 			let e = document.createElement("canvas").getContext("2d");
 			e.fillStyle = t.backgroundColor, e.fillRect(0, 0, 1, 1), A = e.getImageData(0, 0, 1, 1).data[3] < 255;
@@ -52089,7 +52118,7 @@ function dS(e, t, n, r = {}) {
 			for (let e = 0; e < u; e += O) {
 				let n = Math.min(O, u - e), i = new Uint8Array(l * n * 4);
 				for (let a = 0; a < l; a += k) {
-					let o = Math.min(k, l - a), s = T ? Math.max(0, Math.floor(a * E) - 1) : a * E, u = T ? Math.max(0, Math.floor(e * D) - 1) : e * D, d = T ? Math.min(f, Math.ceil((a + o) * E) + 1) - s : o, m = T ? Math.min(p, Math.ceil((e + n) * D) + 1) - u : n, h = d / c[2], _ = m / c[3], v = T ? 1 : 1 / E, y = T ? 1 : 1 / D, O = `matrix(${b * v / h},0,0,${x * y / _},${(S - s) * v / h + c[0]},${(C - u) * y / _ + c[1]})`, j = await nS("data:image/svg+xml;charset=utf-8," + encodeURIComponent(`${w} width="${d}" height="${m}" preserveAspectRatio="none"><g style="all:unset!important;transform:${O}!important;transform-origin:0 0!important">`) + g + "%3C%2Fg%3E%3C%2Fsvg%3E", {
+					let o = Math.min(k, l - a), s = T ? Math.max(0, Math.floor(a * E) - 1) : a * E, u = T ? Math.max(0, Math.floor(e * D) - 1) : e * D, d = T ? Math.min(f, Math.ceil((a + o) * E) + 1) - s : o, m = T ? Math.min(p, Math.ceil((e + n) * D) + 1) - u : n, h = d / c[2], _ = m / c[3], v = T ? 1 : 1 / E, y = T ? 1 : 1 / D, O = `matrix(${b * v / h},0,0,${x * y / _},${(S - s) * v / h + c[0]},${(C - u) * y / _ + c[1]})`, j = await iS("data:image/svg+xml;charset=utf-8," + encodeURIComponent(`${w} width="${d}" height="${m}" preserveAspectRatio="none"><g style="all:unset!important;transform:${O}!important;transform-origin:0 0!important">`) + g + "%3C%2Fg%3E%3C%2Fsvg%3E", {
 						width: d,
 						height: m,
 						dpr: 1,
@@ -52115,25 +52144,25 @@ function dS(e, t, n, r = {}) {
 				yield i;
 			}
 		}
-		return n === "png" ? (await Promise.resolve().then(() => (Wj(), Hj))).encodePng(l, u, j()) : (await Promise.resolve().then(() => ($j(), Gj))).encodeJpeg(l, u, j(), t.quality);
+		return n === "png" ? (await Promise.resolve().then(() => (Kj(), Wj))).encodePng(l, u, j()) : (await Promise.resolve().then(() => (tM(), qj))).encodeJpeg(l, u, j(), t.quality);
 	}
 }
-async function fS(e, t, n = {}) {
+async function mS(e, t, n = {}) {
 	let r = t.format || t.type || "svg";
 	if (r === "svg") {
 		if (typeof HTMLCanvasElement < "u" && e instanceof HTMLCanvasElement) throw Error("[SnapDOM] html-in-canvas makes a raster capture, not an SVG; ask for png, jpeg or webp.");
-		let t = Nx(decodeURIComponent(e.split(",")[1]), n.fileSvg);
+		let t = Fx(decodeURIComponent(e.split(",")[1]), n.fileSvg);
 		return new Blob([t], { type: "image/svg+xml" });
 	}
-	let i = r === "jpg" ? "jpeg" : r, a = (i === "png" || i === "jpeg") && dS(e, t, i, n);
+	let i = r === "jpg" ? "jpeg" : r, a = (i === "png" || i === "jpeg") && pS(e, t, i, n);
 	if (a) return a;
-	let o = await nS(e, t, {
+	let o = await iS(e, t, {
 		...n,
 		codec: i
 	});
 	return new Promise((e) => o.toBlob((t) => e(t), `image/${i}`, t.quality));
 }
-async function pS(e, t) {
+async function hS(e, t) {
 	let n = new File([e], t, { type: e.type });
 	if (!navigator.canShare?.({ files: [n] })) return !1;
 	try {
@@ -52146,7 +52175,7 @@ async function pS(e, t) {
 	}
 	return !0;
 }
-async function mS(e, t, n = {}) {
+async function gS(e, t, n = {}) {
 	let r = /* @__PURE__ */ new Set([
 		"png",
 		"jpeg",
@@ -52159,44 +52188,44 @@ async function mS(e, t, n = {}) {
 		type: s
 	};
 	u.dpr = 1;
-	let d = Y5(), f = (s === "png" || s === "jpeg") && dS(e, u, s, n);
+	let d = Z5(), f = (s === "png" || s === "jpeg") && pS(e, u, s, n);
 	if (s === "svg" || f) {
-		let t = f ? await f : await fS(e, {
+		let t = f ? await f : await mS(e, {
 			...u,
 			type: "svg"
 		}, n);
-		if (d && await pS(t, l)) return;
+		if (d && await hS(t, l)) return;
 		let r = URL.createObjectURL(t), i = document.createElement("a");
 		i.href = r, i.download = l, document.body.appendChild(i), i.click(), setTimeout(() => URL.revokeObjectURL(r), 1e3), i.remove();
 		return;
 	}
-	let p = await nS(e, u, {
+	let p = await iS(e, u, {
 		...n,
 		codec: s
 	});
 	if (d) {
 		let e = `image/${s}`, n = await new Promise((n) => p.toBlob(n, e, t?.quality));
-		if (n && await pS(n, l)) return;
+		if (n && await hS(n, l)) return;
 	}
 	let m = document.createElement("a");
 	m.href = p.toDataURL(`image/${s}`, t?.quality), m.download = l, document.body.appendChild(m), m.click(), m.remove();
 }
-function hS(e) {
-	return k7(e).leaksAcrossSubtrees;
+function _S(e) {
+	return j7(e).leaksAcrossSubtrees;
 }
-function gS(e) {
+function vS(e) {
 	let t = e.ownerDocument || document;
-	return e.getRootNode && e.getRootNode() !== t ? null : k7(t).importantProps;
+	return e.getRootNode && e.getRootNode() !== t ? null : j7(t).importantProps;
 }
-function _S(e, t) {
+function yS(e, t) {
 	let n = e.ownerDocument || document, r = e.getRootNode ? e.getRootNode() : n;
-	return r === n ? A7(n, t).universe : t && Vx(r) ? vS(e, r, n, t) : null;
+	return r === n ? M7(n, t).universe : t && Ux(r) ? bS(e, r, n, t) : null;
 }
-function vS(e, t, n, r) {
+function bS(e, t, n, r) {
 	let i = r.shadowUniverse;
 	if (i === null) return null;
 	if (!i) {
-		let e = A7(n, r).universe;
+		let e = M7(n, r).universe;
 		if (!e) return r.shadowUniverse = null;
 		i = r.shadowUniverse = {
 			universe: new Set(e),
@@ -52204,33 +52233,33 @@ function vS(e, t, n, r) {
 		};
 	}
 	let a = (e) => {
-		for (; Vx(e) && !i.roots.has(e); e = e.host.getRootNode()) {
+		for (; Ux(e) && !i.roots.has(e); e = e.host.getRootNode()) {
 			i.roots.add(e);
 			for (let t of [...e.styleSheets, ...e.adoptedStyleSheets || []]) {
-				let e = aM.get(t);
-				if (e && e.epoch === PA || aM.set(t, e = {
-					epoch: PA,
-					props: f5(t)
+				let e = sM.get(t);
+				if (e && e.epoch === IA || sM.set(t, e = {
+					epoch: IA,
+					props: m5(t)
 				}), !e.props) return !1;
 				for (let t of e.props) i.universe.add(t);
 			}
-			d5(e.getAnimations(), i.universe);
+			p5(e.getAnimations(), i.universe);
 		}
 		return !0;
 	}, o = a(t) && (!e.shadowRoot || a(e.shadowRoot));
 	for (let t = e.assignedSlot; o && t; t = t.assignedSlot) o = a(t.getRootNode());
 	return o ? i.universe : r.shadowUniverse = null;
 }
-function yS(e, t) {
+function xS(e, t) {
 	let n = e.ownerDocument || document;
-	return e.getRootNode && e.getRootNode() !== n ? null : A7(n, t).pseudoUniverse;
+	return e.getRootNode && e.getRootNode() !== n ? null : M7(n, t).pseudoUniverse;
 }
-function bS(e) {
+function SS(e) {
 	let t = e.ownerDocument || document;
-	return e.getRootNode && e.getRootNode() !== t ? null : k7(t).svgGeometry;
+	return e.getRootNode && e.getRootNode() !== t ? null : j7(t).svgGeometry;
 }
-function xS(e) {
-	let t = k7(e.ownerDocument || document).svgGeometrySel;
+function CS(e) {
+	let t = j7(e.ownerDocument || document).svgGeometrySel;
 	if (t == null) return !0;
 	if (!t) return !1;
 	try {
@@ -52239,15 +52268,15 @@ function xS(e) {
 		return !0;
 	}
 }
-function SS(e, t) {
+function wS(e, t) {
 	let n = e.style;
 	for (let e = 0; n && e < n.length; e++) {
 		let r = n[e];
-		if (Ok.test(r) && (!t || r.endsWith("-color") && r.startsWith("border") && !Dk.test(n.getPropertyValue(r)))) return !0;
+		if (Ak.test(r) && (!t || r.endsWith("-color") && r.startsWith("border") && !kk.test(n.getPropertyValue(r)))) return !0;
 	}
 	let r = e.ownerDocument || document;
 	if (e.getRootNode && e.getRootNode() !== r) return null;
-	let i = k7(r)[t ? "borderColorGate" : "chromeGate"];
+	let i = j7(r)[t ? "borderColorGate" : "chromeGate"];
 	if (i == null) return null;
 	if (!i) return !1;
 	try {
@@ -52256,17 +52285,17 @@ function SS(e, t) {
 		return null;
 	}
 }
-function CS(e) {
-	let t = e.ownerDocument || document;
-	return e.getRootNode && e.getRootNode() !== t ? null : k7(t).scrollGate;
-}
-function wS(e) {
-	let t = e.ownerDocument || document;
-	return e.getRootNode && e.getRootNode() !== t ? oM : k7(t).pseudoGates;
-}
 function TS(e) {
+	let t = e.ownerDocument || document;
+	return e.getRootNode && e.getRootNode() !== t ? null : j7(t).scrollGate;
+}
+function ES(e) {
+	let t = e.ownerDocument || document;
+	return e.getRootNode && e.getRootNode() !== t ? cM : j7(t).pseudoGates;
+}
+function DS(e) {
 	try {
-		let t = k7(e.ownerDocument || document).shareGate;
+		let t = j7(e.ownerDocument || document).shareGate;
 		if (t === null) return !1;
 		if (!t.length) return !0;
 		let n = /* @__PURE__ */ new Set(), r = (e) => {
@@ -52285,7 +52314,7 @@ function TS(e) {
 		return !1;
 	}
 }
-function ES(e) {
+function OS(e) {
 	let t = e.share;
 	return t ||= e.share = {
 		ids: /* @__PURE__ */ new WeakMap(),
@@ -52295,14 +52324,14 @@ function ES(e) {
 		pass: e
 	}, t;
 }
-function DS(e, t) {
+function kS(e, t) {
 	let n = t.ids.get(e);
 	if (n !== void 0) return n;
 	let r = e.parentElement, i;
 	if (!t.rootSeen) i = e.getRootNode() === (e.ownerDocument || document) ? "R" : -1;
 	else if (r) i = t.ids.get(r), i === void 0 && (i = -1);
 	else {
-		let n = e.getRootNode(), r = n.host, a = r && t.pass.shadowShare?.has(n) && !r.matches(":hover,:focus-within,:active") ? DS(r, t) : -1;
+		let n = e.getRootNode(), r = n.host, a = r && t.pass.shadowShare?.has(n) && !r.matches(":hover,:focus-within,:active") ? kS(r, t) : -1;
 		i = a === -1 ? -1 : a + "~" + t.pass.shadowScopes.get(n);
 	}
 	if (t.rootSeen = !0, i === -1) return t.ids.set(e, -1), -1;
@@ -52318,7 +52347,7 @@ function DS(e, t) {
 	let s = i + "|" + e.tagName + "|" + a;
 	return n = t.intern.get(s), n === void 0 && (n = t.intern.size, t.intern.set(s, n)), t.ids.set(e, n), n;
 }
-function OS(e, t, n) {
+function AS(e, t, n) {
 	let r = e.snap, i = e.snap = { ...r };
 	Object.defineProperty(i, "__needsBgInline", {
 		value: r.__needsBgInline,
@@ -52327,29 +52356,29 @@ function OS(e, t, n) {
 		value: r.__bgClipTextFix,
 		enumerable: !1
 	});
-	let a = k7(t.ownerDocument || document), o = t.getAttribute && t.getAttribute("style") || "", s = o && lM.test(o), c = n.pass.shadowShare?.get(t.getRootNode()), l = c || !!a.marginUnstable || s && /margin/i.test(o), u = c || !!a.paddingUnstable || s && /padding/i.test(o), d = i.display !== void 0 && i.display.includes("grid"), f = i.transform !== void 0 && i.transform !== "none", p = i.position !== "static", m = [];
-	for (let e in i) (sM.test(e) || p && cM.test(e) || d && (e === "grid-template-columns" || e === "grid-template-rows") || f && e === "transform" || l && e.charCodeAt(0) === 109 && e.startsWith("margin-") || u && e.charCodeAt(0) === 112 && e.startsWith("padding-")) && m.push(e);
+	let a = j7(t.ownerDocument || document), o = t.getAttribute && t.getAttribute("style") || "", s = o && dM.test(o), c = n.pass.shadowShare?.get(t.getRootNode()), l = c || !!a.marginUnstable || s && /margin/i.test(o), u = c || !!a.paddingUnstable || s && /padding/i.test(o), d = i.display !== void 0 && i.display.includes("grid"), f = i.transform !== void 0 && i.transform !== "none", p = i.position !== "static", m = [];
+	for (let e in i) (lM.test(e) || p && uM.test(e) || d && (e === "grid-template-columns" || e === "grid-template-rows") || f && e === "transform" || l && e.charCodeAt(0) === 109 && e.startsWith("margin-") || u && e.charCodeAt(0) === 112 && e.startsWith("padding-")) && m.push(e);
 	return e.rr = m, m;
 }
-function kS(e, t, n, r) {
+function jS(e, t, n, r) {
 	let i = r && r.styleShare ? r.share : null, a = i ? i.ids.get(e) : void 0;
-	if (a === void 0 || a === -1 || e.shadowRoot || e.assignedSlot) return H5(n, yS(e, r));
+	if (a === void 0 || a === -1 || e.shadowRoot || e.assignedSlot) return W5(n, xS(e, r));
 	let o = a + t, s = i.pseudo ||= /* @__PURE__ */ new Map(), c = s.get(o);
 	if (c) {
-		let t = { ...c.snap }, r = c.rr || OS(c, e, i);
+		let t = { ...c.snap }, r = c.rr || AS(c, e, i);
 		for (let e = 0; e < r.length; e++) {
 			let i = n.getPropertyValue(r[e]);
 			i ? t[r[e]] = i : delete t[r[e]];
 		}
 		return t;
 	}
-	let l = H5(n, yS(e, r));
+	let l = W5(n, xS(e, r));
 	return s.set(o, {
 		snap: l,
 		rr: null
 	}), l;
 }
-function AS(e, t, n) {
+function MS(e, t, n) {
 	let r = t.getPropertyValue("overflow-x"), i = t.getPropertyValue("overflow-y");
 	if ((r === "visible" || !r) && (i === "visible" || !i) || t.getPropertyValue("box-sizing") === "border-box" || typeof e.clientWidth != "number" || !e.offsetWidth) return;
 	let a = (e) => parseFloat(e) || 0, o = e.offsetWidth - e.clientWidth - a(t.getPropertyValue("border-left-width")) - a(t.getPropertyValue("border-right-width")), s = e.offsetHeight - e.clientHeight - a(t.getPropertyValue("border-top-width")) - a(t.getPropertyValue("border-bottom-width")), c = (e, t) => {
@@ -52360,14 +52389,14 @@ function AS(e, t, n) {
 	};
 	return o >= 2 && (c("width", o), c("inline-size", o)), s >= 2 && (c("height", s), c("block-size", s)), o >= 2 || s >= 2;
 }
-function jS(e, t, n) {
-	if (!dM.some((e) => n[e]?.includes(".")) || t.getPropertyValue("box-sizing") === "border-box" || n.display === "inline") return "";
+function NS(e, t, n) {
+	if (!pM.some((e) => n[e]?.includes(".")) || t.getPropertyValue("box-sizing") === "border-box" || n.display === "inline") return "";
 	for (let e of ["width", "height"]) {
 		let t = n[`min-${e}`], r = n[`max-${e}`];
 		if (t && t !== "0px" && t !== "auto" || r && r !== "none") return "";
 	}
 	let r = (e) => parseFloat(n[e]) || 0, i = n["border-collapse"] === "collapse" && n.display === "table-cell" ? .5 : 1, a = r("padding-left") + r("padding-right") + (r("border-left-width") + r("border-right-width")) * i, o = r("padding-top") + r("padding-bottom") + (r("border-top-width") + r("border-bottom-width")) * i, s = (n["writing-mode"] || "horizontal-tb") !== "horizontal-tb";
-	for (let e of fM) {
+	for (let e of mM) {
 		let t = n[e];
 		t && t.endsWith("px") && (n[e] = `${Math.round((parseFloat(t) + (e === "width" || e === "inline-size" && !s || e === "block-size" && s ? a : o)) * 1e3) / 1e3}px`);
 	}
@@ -52383,24 +52412,24 @@ function jS(e, t, n) {
 	}
 	return c;
 }
-function MS(e, t, n) {
-	if (mM.test(e.getAttribute("style"))) for (let e of pM) t.style.getPropertyValue(e) && n[e] && t.style.setProperty(e, n[e], t.style.getPropertyPriority(e));
+function PS(e, t, n) {
+	if (gM.test(e.getAttribute("style"))) for (let e of hM) t.style.getPropertyValue(e) && n[e] && t.style.setProperty(e, n[e], t.style.getPropertyPriority(e));
 }
-function NS(e) {
+function FS(e) {
 	return e.backgroundImage && e.backgroundImage !== "none" || e.backgroundColor && e.backgroundColor !== "rgba(0, 0, 0, 0)" && e.backgroundColor !== "transparent" || (parseFloat(e.borderTopWidth) || 0) > 0 || (parseFloat(e.borderBottomWidth) || 0) > 0 || (parseFloat(e.paddingTop) || 0) > 0 || (parseFloat(e.paddingBottom) || 0) > 0 ? !0 : (e.overflowBlock || e.overflowY || "visible") !== "visible";
 }
-function PS(e, t, n, r, i) {
-	let a = n["text-wrap-mode"] || n["white-space"] || "", o = a === "nowrap" || a === "pre" || hM === "white-space" && a !== "normal", s = i.oneLine ||= /* @__PURE__ */ new WeakSet();
+function IS(e, t, n, r, i) {
+	let a = n["text-wrap-mode"] || n["white-space"] || "", o = a === "nowrap" || a === "pre" || _M === "white-space" && a !== "normal", s = i.oneLine ||= /* @__PURE__ */ new WeakSet();
 	if (s.has(e.parentElement)) {
-		s.add(e), !o && t.style && t.style.setProperty(hM, "nowrap");
+		s.add(e), !o && t.style && t.style.setProperty(_M, "nowrap");
 		return;
 	}
 	let c = n.display || "";
-	!r && !c.startsWith("inline-") && (n.float || "none") === "none" && n.position !== "absolute" && n.position !== "fixed" || o || (n["writing-mode"] || "horizontal-tb") !== "horizontal-tb" || !t.style || FS(e, n, i) && (s.add(e), t.style.setProperty(hM, "nowrap"));
+	!r && !c.startsWith("inline-") && (n.float || "none") === "none" && n.position !== "absolute" && n.position !== "fixed" || o || (n["writing-mode"] || "horizontal-tb") !== "horizontal-tb" || !t.style || LS(e, n, i) && (s.add(e), t.style.setProperty(_M, "nowrap"));
 }
-function FS(e, t, n) {
+function LS(e, t, n) {
 	let r = e.clientHeight - (parseFloat(t["padding-top"]) || 0) - (parseFloat(t["padding-bottom"]) || 0);
-	if (r > 3 * (parseFloat(t["font-size"]) || 16) || t["word-break"] === "normal" && t["overflow-wrap"] === "normal" && gM.test(e.textContent.trim())) return !1;
+	if (r > 3 * (parseFloat(t["font-size"]) || 16) || t["word-break"] === "normal" && t["overflow-wrap"] === "normal" && vM.test(e.textContent.trim())) return !1;
 	let i = e.ownerDocument || document, a = i.createTreeWalker(e, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT), o = i.createRange(), s = null, c = 0, l = 0, u = 0;
 	for (let e = a.nextNode(); e; e = a.nextNode()) if (e.nodeType === 1) {
 		if (e.shadowRoot || e.localName === "br" || e.localName === "textarea") return !1;
@@ -52413,27 +52442,27 @@ function FS(e, t, n) {
 		}
 	}
 	if (!s) return !1;
-	let d = IS(e, n.axes ||= /* @__PURE__ */ new WeakMap());
-	return d === _M ? l === 1 && u === 1 && !e.childElementCount : r * (d === yM && e.offsetHeight ? e.getBoundingClientRect().height / e.offsetHeight : 1) <= 2 * c;
+	let d = RS(e, n.axes ||= /* @__PURE__ */ new WeakMap());
+	return d === yM ? l === 1 && u === 1 && !e.childElementCount : r * (d === xM && e.offsetHeight ? e.getBoundingClientRect().height / e.offsetHeight : 1) <= 2 * c;
 }
-function IS(e, t) {
+function RS(e, t) {
 	let n = t.get(e);
 	if (n !== void 0) return n;
 	let r = Z(e), i = r.transform, a = i && i !== "none" ? i.slice(i.indexOf("(") + 1, -1).split(",").map(parseFloat) : null;
-	if (r.rotate && r.rotate !== "none" || a && (i.startsWith("matrix3d") ? a[1] || a[4] : a[1] || a[2])) n = _M;
+	if (r.rotate && r.rotate !== "none" || a && (i.startsWith("matrix3d") ? a[1] || a[4] : a[1] || a[2])) n = yM;
 	else {
-		let o = e.parentElement || Hx(e);
-		n = o ? IS(o, t) : vM, n === vM && (r.scale && r.scale !== "none" || r.zoom && r.zoom !== "1" || a && (i.startsWith("matrix3d") ? a[0] !== 1 || a[5] !== 1 : a[0] !== 1 || a[3] !== 1)) && (n = yM);
+		let o = e.parentElement || Wx(e);
+		n = o ? RS(o, t) : bM, n === bM && (r.scale && r.scale !== "none" || r.zoom && r.zoom !== "1" || a && (i.startsWith("matrix3d") ? a[0] !== 1 || a[5] !== 1 : a[0] !== 1 || a[3] !== 1)) && (n = xM);
 	}
 	return t.set(e, n), n;
 }
-function LS(e) {
+function zS(e) {
 	let t = e.parentElement;
 	if (!t) return !1;
 	let n = Z(t).display || "";
 	return n.includes("flex") || n.includes("grid");
 }
-function RS(e) {
+function BS(e) {
 	for (let t = e.firstChild; t; t = t.nextSibling) if (t.nodeType === 3 && /\S/.test(t.nodeValue)) return !0;
 	let t = e.firstElementChild, n = e.lastElementChild;
 	if (t && t.tagName === "BR" || n && n.tagName === "BR") return !0;
@@ -52445,7 +52474,7 @@ function RS(e) {
 	}
 	return !1;
 }
-function zS(e, t) {
+function VS(e, t) {
 	let n = -1 / 0, r = null;
 	for (let t = e.firstChild; t; t = t.nextSibling) {
 		if (t.nodeType === 3) {
@@ -52463,57 +52492,57 @@ function zS(e, t) {
 	}
 	return n === -1 / 0 ? NaN : n - t;
 }
-function BS(e, t) {
+function HS(e, t) {
 	let n;
 	try {
 		n = e.computedStyleMap().get("width").toString();
 	} catch {}
 	t.width = t["inline-size"] = n && n !== "auto" ? n : void 0;
 }
-function VS(e, t) {
+function US(e, t) {
 	let n;
-	for (let [r, i] of xM) if (bM.has(t[r]) && t[i] === t.color) {
-		if (n === void 0 && (n = SS(e, !0) === !0 || !E5(e)), n) return;
+	for (let [r, i] of CM) if (SM.has(t[r]) && t[i] === t.color) {
+		if (n === void 0 && (n = wS(e, !0) === !0 || !O5(e)), n) return;
 		t[i] = "currentcolor";
 	}
 }
-function HS(e, t, n) {
+function WS(e, t, n) {
 	let r = e.localName;
 	if (r === "colgroup" || r === "col") {
-		(r === "colgroup" || e.span > 1) && BS(e, n);
+		(r === "colgroup" || e.span > 1) && HS(e, n);
 		return;
 	}
 	if (r === "table") {
 		e.caption && (n.height = n["block-size"] = void 0);
 		return;
 	}
-	if (CM.test(e.type)) return;
-	let i = T5(e, t.colorScheme);
+	if (TM.test(e.type)) return;
+	let i = D5(e, t.colorScheme);
 	for (let e in i) if (t.getPropertyValue(e) !== i[e]) return;
-	if (!SS(e, !1)) {
-		for (let e in n) Ok.test(e) && (n[e] = void 0);
+	if (!wS(e, !1)) {
+		for (let e in n) Ak.test(e) && (n[e] = void 0);
 		return n.background = n.border = n["border-radius"] = "revert", !0;
 	}
 }
-function US(e, t, n) {
+function GS(e, t, n) {
 	if (!e.tagName) return;
-	if (!wM.has(e.tagName.toLowerCase())) {
+	if (!EM.has(e.tagName.toLowerCase())) {
 		if (n.display !== "block") return;
 		let t = e.lastElementChild;
 		if (!t || Z(t).marginBottom === "0px") return;
 	}
-	if (zx(e) && e.style && e.style.height || t.aspectRatio && t.aspectRatio !== "none" && t.aspectRatio !== "auto") return;
+	if (Vx(e) && e.style && e.style.height || t.aspectRatio && t.aspectRatio !== "none" && t.aspectRatio !== "auto") return;
 	let r = t.display || "";
 	if (r.includes("flex") || r.includes("grid")) return;
 	let i = t.position;
-	if (i === "absolute" || i === "fixed" || i === "sticky" || t.transform !== "none" || NS(t) || LS(e)) return;
+	if (i === "absolute" || i === "fixed" || i === "sticky" || t.transform !== "none" || FS(t) || zS(e)) return;
 	let a = t.overflowX || t.overflow || "visible", o = t.overflowY || t.overflow || "visible";
 	if (a !== "visible" || o !== "visible") return;
 	let s = t.clip;
-	if (s && s !== "auto" && s !== "rect(auto, auto, auto, auto)" || t.visibility === "hidden" || t.opacity === "0" || !RS(e)) return;
-	let c = parseFloat(t.height), l = e.getBoundingClientRect(), u = e.offsetWidth ? l.width / e.offsetWidth : 1, d = zS(e, l.top) / (Math.abs(u - 1) < .01 ? 1 : u);
+	if (s && s !== "auto" && s !== "rect(auto, auto, auto, auto)" || t.visibility === "hidden" || t.opacity === "0" || !BS(e)) return;
+	let c = parseFloat(t.height), l = e.getBoundingClientRect(), u = e.offsetWidth ? l.width / e.offsetWidth : 1, d = VS(e, l.top) / (Math.abs(u - 1) < .01 ? 1 : u);
 	if (!(Number.isFinite(c) && Number.isFinite(d) && Math.abs(c - d) > 2)) {
-		if (e.localName === "details" && Z5()) {
+		if (e.localName === "details" && $5()) {
 			let t = Z(e.lastElementChild).marginBottom;
 			parseFloat(t) > (parseFloat(n["margin-bottom"]) || 0) && (n["margin-bottom"] = t);
 			return;
@@ -52521,16 +52550,16 @@ function US(e, t, n) {
 		n.height = void 0, n["block-size"] = void 0;
 	}
 }
-function WS(e) {
+function KS(e) {
 	if (e && e.nodeType === 1) {
-		u7(), TM.delete(e);
+		f7(), DM.delete(e);
 		try {
 			let t = (e.ownerDocument || document).createTreeWalker(e, NodeFilter.SHOW_ELEMENT);
-			for (; t.nextNode();) TM.delete(t.currentNode);
+			for (; t.nextNode();) DM.delete(t.currentNode);
 		} catch {}
 	}
 }
-function GS(e) {
+function qS(e) {
 	let t = null;
 	for (let n of e) {
 		let e = n.effect?.target;
@@ -52543,42 +52572,42 @@ function GS(e) {
 	}
 	return t;
 }
-function KS(e) {
-	let t = TM.get(e);
-	if (t && oC(t, e)) {
+function JS(e) {
+	let t = DM.get(e);
+	if (t && cC(t, e)) {
 		let e = t.snapshot && t.snapshot.__needsBgInline;
 		if (e !== void 0) return e;
 	}
 	return !0;
 }
-function qS(e) {
-	let t = TM.get(e);
-	if (!t || !oC(t, e)) return null;
+function YS(e) {
+	let t = DM.get(e);
+	if (!t || !cC(t, e)) return null;
 	let n = t.snapshot;
 	return !n || n.__bgClipTextFix ? null : n;
 }
-function JS(e) {
-	let t = OM.get(e);
-	return t && t.size === e.size || OM.set(e, t = {
+function XS(e) {
+	let t = AM.get(e);
+	return t && t.size === e.size || AM.set(e, t = {
 		size: e.size,
-		list: [...e].filter((e) => !O5(e))
+		list: [...e].filter((e) => !A5(e))
 	}), t.list;
 }
-function YS(e, t = {}, n = null, r = null) {
+function ZS(e, t = {}, n = null, r = null) {
 	let i = {}, a = t.excludeStyleProps, o = (t) => {
 		if (a && (a instanceof RegExp && a.test(t) || typeof a == "function" && a(t))) return;
 		let n = e.getPropertyValue(t);
 		n && ((t === "background-image" || t === "content") && n.includes("url(") && !n.includes("data:") && (n = "none"), i[t] = n);
 	}, s = (e) => {
-		i[e] !== void 0 || O5(e) || o(e);
+		i[e] !== void 0 || A5(e) || o(e);
 	};
 	if (r) {
-		let e = JS(r);
+		let e = XS(r);
 		for (let t = 0; t < e.length; t++) o(e[t]);
 		let t = n && n.style;
 		if (t && t.length) for (let e = 0; e < t.length; e++) s(t[e]);
 	} else {
-		let t = V5(e);
+		let t = U5(e);
 		for (let e = 0; e < t.length; e++) o(t[e]);
 	}
 	for (let t of [
@@ -52618,7 +52647,7 @@ function YS(e, t = {}, n = null, r = null) {
 		(i["content-visibility"] || e.getPropertyValue("content-visibility")) === "hidden" && (i["content-visibility"] = "hidden");
 	} catch {}
 	Object.defineProperty(i, "__needsBgInline", {
-		value: eC(e),
+		value: nC(e),
 		enumerable: !1
 	});
 	let c = parseFloat(e.getPropertyValue("border-top-width") || 0) || 0, l = parseFloat(e.getPropertyValue("border-right-width") || 0) || 0, u = parseFloat(e.getPropertyValue("border-bottom-width") || 0) || 0, d = parseFloat(e.getPropertyValue("border-left-width") || 0) || 0;
@@ -52627,23 +52656,23 @@ function YS(e, t = {}, n = null, r = null) {
 		for (let e of /* @__PURE__ */ "border.border-top.border-right.border-bottom.border-left.border-width.border-style.border-color.border-top-width.border-top-style.border-top-color.border-right-width.border-right-style.border-right-color.border-bottom-width.border-bottom-style.border-bottom-color.border-left-width.border-left-style.border-left-color.border-block.border-block-width.border-block-style.border-block-color.border-inline.border-inline-width.border-inline-style.border-inline-color.border-block-start.border-block-start-width.border-block-start-style.border-block-start-color.border-block-end.border-block-end-width.border-block-end-style.border-block-end-color.border-inline-start.border-inline-start-width.border-inline-start-style.border-inline-start-color.border-inline-end.border-inline-end-width.border-inline-end-style.border-inline-end-color".split(".")) delete i[e];
 		n || (i.border = "none");
 	}
-	return XS(i), i;
+	return QS(i), i;
 }
-function XS(e) {
-	if (!Z5()) return;
+function QS(e) {
+	if (!$5()) return;
 	let t = e["background-clip"] || e["-webkit-background-clip"];
 	if (!t || !t.includes("text")) return;
 	let n = (e) => e === "transparent" || e === "rgba(0, 0, 0, 0)", r = e["-webkit-text-fill-color"];
 	if (!n(r === void 0 ? e.color : r)) return;
-	let i = $S(e["background-image"], e["background-color"]);
+	let i = tC(e["background-image"], e["background-color"]);
 	i && (n(e.color) && (e.color = i), r !== void 0 && (e["-webkit-text-fill-color"] = i), e["background-image"] = "none", e["background-color"] = "transparent", delete e["background-clip"], delete e["-webkit-background-clip"], Object.defineProperty(e, "__bgClipTextFix", {
 		value: i,
 		enumerable: !1
 	}));
 }
-function ZS(e, t, n) {
+function $S(e, t, n) {
 	let r = n.textShadow;
-	if (!r || r === "none" || !(parseFloat(n.webkitTextStrokeWidth) > 0) || e.firstElementChild || n.backgroundImage !== "none" || n.boxShadow !== "none" || QS(n.backgroundColor)[3] !== 0 || [
+	if (!r || r === "none" || !(parseFloat(n.webkitTextStrokeWidth) > 0) || e.firstElementChild || n.backgroundImage !== "none" || n.boxShadow !== "none" || eC(n.backgroundColor)[3] !== 0 || [
 		"Top",
 		"Right",
 		"Bottom",
@@ -52654,18 +52683,18 @@ function ZS(e, t, n) {
 	let c = n.filter && n.filter !== "none" ? `${n.filter} ` : "";
 	t.style.setProperty("text-shadow", "none", "important"), t.style.setProperty("filter", `${c}drop-shadow(${a}px ${o}px ${s / 2}px ${i})`, "important");
 }
-function QS(e) {
-	if (!AM) {
+function eC(e) {
+	if (!MM) {
 		let e = document.createElement("canvas");
-		e.width = e.height = 1, AM = e.getContext("2d", { willReadFrequently: !0 });
+		e.width = e.height = 1, MM = e.getContext("2d", { willReadFrequently: !0 });
 	}
-	return AM.clearRect(0, 0, 1, 1), AM.fillStyle = "transparent", AM.fillStyle = e, AM.fillRect(0, 0, 1, 1), AM.getImageData(0, 0, 1, 1).data;
+	return MM.clearRect(0, 0, 1, 1), MM.fillStyle = "transparent", MM.fillStyle = e, MM.fillRect(0, 0, 1, 1), MM.getImageData(0, 0, 1, 1).data;
 }
-function $S(e, t) {
+function tC(e, t) {
 	let n = (e) => {
 		let t = [];
-		for (let n of (e || "").match(kM) || []) {
-			let [e, r, i, a] = QS(n);
+		for (let n of (e || "").match(jM) || []) {
+			let [e, r, i, a] = eC(n);
 			a > 13 && t.push([
 				e,
 				r,
@@ -52683,19 +52712,19 @@ function $S(e, t) {
 	for (let [e, t, n] of r) i[0] += e, i[1] += t, i[2] += n;
 	return `rgb(${i.map((e) => Math.round(e / r.length)).join(", ")})`;
 }
-function eC(e) {
+function nC(e) {
 	let t = e.getPropertyValue("background-image");
 	if (t && t !== "none") return !0;
 	let n = e.getPropertyValue("background-color");
 	if (n && n !== "rgba(0, 0, 0, 0)" && n !== "transparent") return !0;
-	for (let t of DM) {
+	for (let t of kM) {
 		let n = e.getPropertyValue(t);
 		if (n && n !== "none") return !0;
 	}
 	let r = e.getPropertyValue("background");
 	return !!(r && /url\s*\(/i.test(r));
 }
-function tC(e) {
+function rC(e) {
 	for (let t = e.firstChild; t; t = t.nextSibling) {
 		if (t.nodeType === 3 && /\S/.test(t.nodeValue || "")) return !0;
 		if (t.nodeType === 1) {
@@ -52705,20 +52734,20 @@ function tC(e) {
 	}
 	return !1;
 }
-function nC(e, t, n) {
+function iC(e, t, n) {
 	try {
 		if (typeof e.computedStyleMap == "function") {
 			let t = e.computedStyleMap().get("width");
-			if (t != null) return !rC(String(t).trim().toLowerCase());
+			if (t != null) return !aC(String(t).trim().toLowerCase());
 		}
 	} catch {}
 	let r = e.style && (e.style.width || e.style.inlineSize);
-	return r && !rC(String(r).trim().toLowerCase()) ? !0 : iC(e, t) ? n || aC(e, t) : !1;
+	return r && !aC(String(r).trim().toLowerCase()) ? !0 : oC(e, t) ? n || sC(e, t) : !1;
 }
-function rC(e) {
-	return jM.has(e) || e.startsWith("fit-content");
+function aC(e) {
+	return NM.has(e) || e.startsWith("fit-content");
 }
-function iC(e, t) {
+function oC(e, t) {
 	let n = e.getBoundingClientRect().width - (parseFloat(t.paddingLeft) || 0) - (parseFloat(t.paddingRight) || 0) - (parseFloat(t.borderLeftWidth) || 0) - (parseFloat(t.borderRightWidth) || 0);
 	if (!(n > 0)) return !1;
 	let r = 1 / 0, i = -1 / 0, a = null;
@@ -52735,35 +52764,35 @@ function iC(e, t) {
 	}
 	return i !== -1 / 0 && i - r < n - .5;
 }
-function aC(e, t) {
+function sC(e, t) {
 	let n = e.parentElement;
 	if (!n) return !1;
 	let r = Z(n), i = n.getBoundingClientRect().width - (parseFloat(r.paddingLeft) || 0) - (parseFloat(r.paddingRight) || 0) - (parseFloat(r.borderLeftWidth) || 0) - (parseFloat(r.borderRightWidth) || 0) - (parseFloat(t.marginLeft) || 0) - (parseFloat(t.marginRight) || 0);
 	return i > 0 && Math.abs(e.getBoundingClientRect().width - i) > .5;
 }
-function oC(e, t) {
-	return e.v === h7(t, e.hosts);
+function cC(e, t) {
+	return e.v === _7(t, e.hosts);
 }
-function sC(e) {
+function lC(e) {
 	let t = e.split(" ");
 	return t.length === 4 ? e : `${t[0]} ${t[1] ?? t[0]} ${t[2] ?? t[0]} ${t[3] ?? t[1] ?? t[0]}`;
 }
-function cC(e, t) {
+function uC(e, t) {
 	let n = e[t[0]], r = e[t[1]], i = e[t[2]], a = e[t[3]];
 	return n === void 0 || r === void 0 || i === void 0 || a === void 0 ? null : `${n} ${r} ${i} ${a}`;
 }
-function lC(e, t, n, r) {
-	return sC(e.getPropertyValue(n)) === t || `${e.getPropertyValue(r[0])} ${e.getPropertyValue(r[1])} ${e.getPropertyValue(r[2])} ${e.getPropertyValue(r[3])}` === t;
+function dC(e, t, n, r) {
+	return lC(e.getPropertyValue(n)) === t || `${e.getPropertyValue(r[0])} ${e.getPropertyValue(r[1])} ${e.getPropertyValue(r[2])} ${e.getPropertyValue(r[3])}` === t;
 }
-function uC(e, t) {
-	let n = TM.get(e)?.used;
+function fC(e, t) {
+	let n = DM.get(e)?.used;
 	return !n || n.box === !1 || t.getPropertyValue("width") === n.w && t.getPropertyValue("height") === n.h;
 }
-function dC(e, t) {
-	let n = TM.get(e)?.used?.margin;
-	return !n || lC(t, n, "margin", EM);
+function pC(e, t) {
+	let n = DM.get(e)?.used?.margin;
+	return !n || dC(t, n, "margin", OM);
 }
-function fC(e, t, n) {
+function mC(e, t, n) {
 	let r = e.width, i = e.height, a = {
 		w: r,
 		h: i,
@@ -52773,13 +52802,13 @@ function fC(e, t, n) {
 		tracks: null
 	}, o = e.position, s = o === "absolute" || o === "fixed";
 	if (s || o === "relative" || o === "sticky") {
-		let t = cC(e, NM);
-		t && (s || t !== PM) && (a.inset = t);
+		let t = uC(e, FM);
+		t && (s || t !== IM) && (a.inset = t);
 	}
 	let c = typeof t.computedStyleMap == "function";
 	if (s || n || !c) {
-		let t = cC(e, EM);
-		t && (t !== PM || !c) && (a.margin = t);
+		let t = uC(e, OM);
+		t && (t !== IM || !c) && (a.margin = t);
 	}
 	if ((e.display || "").includes("grid")) {
 		let t = e["grid-template-columns"], n = e["grid-template-rows"];
@@ -52787,7 +52816,7 @@ function fC(e, t, n) {
 	}
 	return a;
 }
-function pC(e, t, n) {
+function hC(e, t, n) {
 	if (e.box !== !1) {
 		let r = t.getBoundingClientRect();
 		if (e.box) {
@@ -52797,27 +52826,27 @@ function pC(e, t, n) {
 			e.box = [r.width, r.height];
 		}
 	}
-	return (!e.inset || lC(n, e.inset, "inset", NM)) && (!e.margin || lC(n, e.margin, "margin", EM)) && (!e.tracks || n.getPropertyValue("grid-template-columns") + "/" + n.getPropertyValue("grid-template-rows") === e.tracks);
+	return (!e.inset || dC(n, e.inset, "inset", FM)) && (!e.margin || dC(n, e.margin, "margin", OM)) && (!e.tracks || n.getPropertyValue("grid-template-columns") + "/" + n.getPropertyValue("grid-template-rows") === e.tracks);
 }
-function mC(e, t = null, n = {}, r = null, i = null, a = !1) {
-	let o = TM.get(e), s = !!(n && n.embedFonts), c = n && n.excludeStyleProps || null, l = t || getComputedStyle(e);
-	if (typeof c != "function" && o && oC(o, e) && o.embedFonts === s && o.excludeStyleProps === c && (o.checked === NA || pC(o.used, e, l))) return o.checked = NA, o.snapshot;
+function gC(e, t = null, n = {}, r = null, i = null, a = !1) {
+	let o = DM.get(e), s = !!(n && n.embedFonts), c = n && n.excludeStyleProps || null, l = t || getComputedStyle(e);
+	if (typeof c != "function" && o && cC(o, e) && o.embedFonts === s && o.excludeStyleProps === c && (o.checked === FA || hC(o.used, e, l))) return o.checked = FA, o.snapshot;
 	let u, d = null, f = r && r.st.snaps.get(r.id);
 	if (f) {
-		let t = f.rr || OS(f, e, r.st);
+		let t = f.rr || AS(f, e, r.st);
 		u = Object.create(f.snap), d = [];
 		for (let e = 0; e < t.length; e++) {
 			let n = l.getPropertyValue(t[e]);
 			u[t[e]] = n || void 0, d.push(n);
 		}
-	} else u = YS(l, n, e, _S(e, i)), r && r.st.snaps.set(r.id, {
+	} else u = ZS(l, n, e, yS(e, i)), r && r.st.snaps.set(r.id, {
 		snap: u,
 		rr: null
 	});
-	let p = fC(u, e, a), m = !1;
+	let p = mC(u, e, a), m = !1;
 	if (typeof e.computedStyleMap == "function") {
 		let t = f || (r ? r.st.snaps.get(r.id) : null), n;
-		for (let r of EM) {
+		for (let r of OM) {
 			if (u[r] !== "0px") continue;
 			let i = t?.auto?.[r];
 			if (i === void 0) {
@@ -52831,22 +52860,22 @@ function mC(e, t = null, n = {}, r = null, i = null, a = !1) {
 			i && (u[r] = "auto", m = !0);
 		}
 	}
-	US(e, l, u), VS(e, u);
-	let h = jS(e, l, u), g = AS(e, l, u), _ = SM.has(e.localName) && HS(e, l, u);
-	d !== null && (_ && d.push("\b"), m && d.push("", ...EM.map((e) => u[e])), h && d.push("" + h), g && d.push("\x07" + u.width, u.height), r.tail = d.join("") + (u.height === void 0 ? "" : "") + (u["block-size"] === void 0 ? "" : ""), r.rec = f);
-	let v = g7(e), y = o && o.used;
+	GS(e, l, u), US(e, u);
+	let h = NS(e, l, u), g = MS(e, l, u), _ = wM.has(e.localName) && WS(e, l, u);
+	d !== null && (_ && d.push("\b"), m && d.push("", ...OM.map((e) => u[e])), h && d.push("" + h), g && d.push("\x07" + u.width, u.height), r.tail = d.join("") + (u.height === void 0 ? "" : "") + (u["block-size"] === void 0 ? "" : ""), r.rec = f);
+	let v = v7(e), y = o && o.used;
 	if (y && (y.w !== p.w || y.h !== p.h || y.tracks !== p.tracks)) {
 		let t = (y.w !== p.w || y.h !== p.h) && l.getPropertyValue("container-type"), [n, r] = /^(?:vertical|sideways)/.test(u["writing-mode"]) ? ["h", "w"] : ["w", "h"];
-		if (t && t !== "normal") p7(e);
+		if (t && t !== "normal") h7(e);
 		else if (y[n] !== p[n] || y.tracks !== p.tracks || y[r] === "0px") {
-			f7(e);
-			for (let t = e.firstElementChild; t; t = t.nextElementSibling) if (f7(t), t.localName === "slot") for (let e of t.assignedElements({ flatten: !0 })) f7(e);
+			m7(e);
+			for (let t = e.firstElementChild; t; t = t.nextElementSibling) if (m7(t), t.localName === "slot") for (let e of t.assignedElements({ flatten: !0 })) m7(e);
 		}
 	}
-	let b = (i?.scanEnv ?? IA) === IA ? h7(e, v) : -1;
-	return TM.set(e, {
+	let b = (i?.scanEnv ?? RA) === RA ? _7(e, v) : -1;
+	return DM.set(e, {
 		v: b,
-		checked: NA,
+		checked: FA,
 		hosts: v,
 		snapshot: u,
 		embedFonts: s,
@@ -52854,7 +52883,7 @@ function mC(e, t = null, n = {}, r = null, i = null, a = !1) {
 		used: p
 	}), u;
 }
-function hC(e, t) {
+function _C(e, t) {
 	let n = t.flexOverflow ||= /* @__PURE__ */ new WeakMap(), r = n.get(e);
 	if (r === void 0) {
 		if (r = e.scrollWidth > e.clientWidth, !r) {
@@ -52872,7 +52901,7 @@ function hC(e, t) {
 	}
 	return r;
 }
-function gC(e, t) {
+function vC(e, t) {
 	if (e && e.session) return e;
 	if (e && (e.styleMap || e.styleCache || e.nodeMap)) {
 		let n = e.stylesCtx;
@@ -52890,27 +52919,27 @@ function gC(e, t) {
 		options: e || t || {}
 	};
 }
-function _C(e, t, n, r, i) {
+function yC(e, t, n, r, i) {
 	let a = e.style;
 	if (!a || a.length === 0) return;
-	let o = gS(e), s = o != null && !FM.test(r), c = s && o.size === 0 && !i && !IM(e);
+	let o = vS(e), s = o != null && !LM.test(r), c = s && o.size === 0 && !i && !RM(e);
 	if (c && !/border|\ball\s*:/i.test(r)) return;
 	let l;
 	for (let r = 0, u = a.length; r < u; r++) {
 		let u = a[r], d = u.startsWith("border-") && u.endsWith("-width");
 		if (s && d && l === void 0) {
-			let t = a.borderWidth, r = TM.get(e);
-			if (l = r && oC(r, e) && dM.every((e) => r.snapshot[e] === t) || n.borderWidth === t, l && c) return;
+			let t = a.borderWidth, r = DM.get(e);
+			if (l = r && cC(r, e) && pM.every((e) => r.snapshot[e] === t) || n.borderWidth === t, l && c) return;
 		}
-		if (s && !o.has(u) && !i?.has(u) && (!d || l) && !(u.startsWith("background") && IM(e))) continue;
+		if (s && !o.has(u) && !i?.has(u) && (!d || l) && !(u.startsWith("background") && RM(e))) continue;
 		let f = n.getPropertyValue(u);
 		f && (!d || f !== a.getPropertyValue(u)) && t.style.setProperty(u, f, a.getPropertyPriority(u));
 	}
 }
-function vC(e, t, n, r) {
+function bC(e, t, n, r) {
 	if (e.tagName === "STYLE") return;
-	let i = gC(n, r), a = i.options && i.options.cache || "soft";
-	a !== "disabled" && C7(e.ownerDocument), a === "disabled" && !i.session.bumpedForDisabled && ($5(), i.session.bumpedForDisabled = !0);
+	let i = vC(n, r), a = i.options && i.options.cache || "soft";
+	a !== "disabled" && T7(e.ownerDocument), a === "disabled" && !i.session.bumpedForDisabled && (t7(), i.session.bumpedForDisabled = !0);
 	let { session: o } = i;
 	if (!o.styleCache.has(e)) {
 		let t = null;
@@ -52920,21 +52949,21 @@ function vC(e, t, n, r) {
 		o.styleCache.set(e, t || getComputedStyle((e.ownerDocument || document).documentElement));
 	}
 	let s = o.styleCache.get(e);
-	(LM ??= Z5()) && s.display?.includes("grid") && s.getPropertyValue("grid-template-columns");
+	(zM ??= $5()) && s.display?.includes("grid") && s.getPropertyValue("grid-template-columns");
 	let c = e.getAttribute?.("style");
-	c && _C(e, t, s, c, o.animated?.get(e));
+	c && yC(e, t, s, c, o.animated?.get(e));
 	let l = s.getPropertyValue("animation-name");
 	t && t.style && l && l !== "none" && t.style.setProperty("animation", "none", "important");
 	let u = e.tagName?.toLowerCase() || "div";
-	if (Kk.has(u)) {
+	if (Jk.has(u)) {
 		let n = {};
 		Object.defineProperty(n, "__needsBgInline", {
-			value: eC(s),
+			value: nC(s),
 			enumerable: !1
 		});
-		let r = g7(e);
-		TM.set(e, {
-			v: h7(e, r),
+		let r = v7(e);
+		DM.set(e, {
+			v: _7(e, r),
 			hosts: r,
 			snapshot: n,
 			embedFonts: !!(i.options && i.options.embedFonts),
@@ -52944,55 +52973,55 @@ function vC(e, t, n, r) {
 	}
 	let d = null;
 	if (o.styleShare && o.styleMap) {
-		let t = ES(o), n = DS(e, t), r = e.ownerDocument || document, i = r.activeElement;
-		n === -1 || uM.has(e.tagName) || i && i !== r.body && i !== r.documentElement && i === e || e.shadowRoot || e.assignedSlot || (d = {
+		let t = OS(o), n = kS(e, t), r = e.ownerDocument || document, i = r.activeElement;
+		n === -1 || fM.has(e.tagName) || i && i !== r.body && i !== r.documentElement && i === e || e.shadowRoot || e.assignedSlot || (d = {
 			st: t,
 			id: n
 		});
 	}
-	let f = LS(e), p = mC(e, s, i.options, d, o, f);
+	let f = zS(e), p = gC(e, s, i.options, d, o, f);
 	if (c) for (let e = 0; e < 4; e++) {
-		let n = EM[e];
+		let n = OM[e];
 		p[n] === "auto" && t.style.setProperty(n, "auto", "important");
 	}
-	p.__bgClipTextFix && t && t.style && (t.style.setProperty("background-image", "none", "important"), t.style.setProperty("background-color", "transparent", "important"), t.style.setProperty("color", p.__bgClipTextFix, "important"), t.style.setProperty("-webkit-text-fill-color", p.__bgClipTextFix, "important"), (o.bgClipText ||= []).push([e, t])), i.safari ??= X5(), i.safari && ZS(e, t, s), t.style?.length && p["box-sizing"] === "border-box" && s.getPropertyValue("box-sizing") !== "border-box" && MS(e, t, p), PS(e, t, p, f, o);
+	p.__bgClipTextFix && t && t.style && (t.style.setProperty("background-image", "none", "important"), t.style.setProperty("background-color", "transparent", "important"), t.style.setProperty("color", p.__bgClipTextFix, "important"), t.style.setProperty("-webkit-text-fill-color", p.__bgClipTextFix, "important"), (o.bgClipText ||= []).push([e, t])), i.safari ??= Q5(), i.safari && $S(e, t, s), t.style?.length && p["box-sizing"] === "border-box" && s.getPropertyValue("box-sizing") !== "border-box" && PS(e, t, p), IS(e, t, p, f, o);
 	let m = "";
 	if (f) {
 		let t = s.getPropertyValue("min-width");
 		if (!t || t === "auto" || t === "0px") {
 			m = "0px";
 			let n = s.getPropertyValue("overflow-x"), r = e.parentElement;
-			t === "auto" && (n === "visible" || n === "clip") && r && Z(r).display.includes("flex") && hC(r, o) && (m = p.width), p["min-width"] === m && (m = "");
+			t === "auto" && (n === "visible" || n === "clip") && r && Z(r).display.includes("flex") && _C(r, o) && (m = p.width), p["min-width"] === m && (m = "");
 		}
 	}
 	let h = !0, g = m && "|m" + m;
-	if (A5(u, (p.display || "").toLowerCase())) {
-		h = tC(e), h && j5(u, p, f) && nC(e, s, f) && (h = !1), g += (h ? "|c" : "") + (f ? "|f" : "");
+	if (M5(u, (p.display || "").toLowerCase())) {
+		h = rC(e), h && N5(u, p, f) && iC(e, s, f) && (h = !1), g += (h ? "|c" : "") + (f ? "|f" : "");
 		let t = p["text-wrap-mode"] || p["white-space"] || "";
 		h && t !== "nowrap" && t !== "pre" && (o.reconcileRisk = (o.reconcileRisk || 0) + 1);
 	}
-	let _ = d && d.tail !== void 0 ? d.rec.keys ||= /* @__PURE__ */ new Map() : null, v = _ && d.tail + g, y = _ ? null : MM.get(p), b = _ ? _.get(v) : y && y.flags === g ? y.key : void 0;
-	b === void 0 && (b = P5(p, u, h, f, m, _S(e, o)), _ ? _.set(v, b) : MM.set(p, {
+	let _ = d && d.tail !== void 0 ? d.rec.keys ||= /* @__PURE__ */ new Map() : null, v = _ && d.tail + g, y = _ ? null : PM.get(p), b = _ ? _.get(v) : y && y.flags === g ? y.key : void 0;
+	b === void 0 && (b = I5(p, u, h, f, m, yS(e, o)), _ ? _.set(v, b) : PM.set(p, {
 		flags: g,
 		key: b
 	})), o.styleMap.set(t, b);
 }
-function yC(e) {
-	let t = s7();
-	return t !== VM && (BM = /* @__PURE__ */ new WeakMap(), VM = t), bC(e);
+function xC(e) {
+	let t = l7();
+	return t !== UM && (HM = /* @__PURE__ */ new WeakMap(), UM = t), SC(e);
 }
-function bC(e) {
-	let t = BM.get(e);
+function SC(e) {
+	let t = HM.get(e);
 	if (t !== void 0) return t;
 	let n;
-	if (e.namespaceURI === "http://www.w3.org/2000/svg" && (zM.has(e.localName) ? n = !1 : RM.has(e.localName) && (n = !0)), n === void 0) {
+	if (e.namespaceURI === "http://www.w3.org/2000/svg" && (VM.has(e.localName) ? n = !1 : BM.has(e.localName) && (n = !0)), n === void 0) {
 		let t = e.parentNode;
-		n = !!(t && t.nodeType === 1) && bC(t);
+		n = !!(t && t.nodeType === 1) && SC(t);
 	}
-	return BM.set(e, n), n;
+	return HM.set(e, n), n;
 }
-function xC(e, t) {
-	if (e?.nodeType !== 1 || t?.nodeType !== 1 || yC(e)) return;
+function CC(e, t) {
+	if (e?.nodeType !== 1 || t?.nodeType !== 1 || xC(e)) return;
 	let n = e.getAttribute?.("style"), r = !!(n && n.includes("var("));
 	if (!r && e.attributes?.length) {
 		let t = e.attributes;
@@ -53037,10 +53066,10 @@ function xC(e, t) {
 		}
 	}
 }
-function SC(e) {
+function wC(e) {
 	return !!(!e || e.startsWith("data:") || e.startsWith("blob:"));
 }
-function CC(e, t) {
+function TC(e, t) {
 	if (!e) return null;
 	let n = 0;
 	try {
@@ -53062,71 +53091,71 @@ function CC(e, t) {
 	let i = window.devicePixelRatio || 1;
 	return (r.find((e) => e.d >= i) || r[r.length - 1]).url;
 }
-function wC(e, t) {
+function EC(e, t) {
 	let n = e.currentSrc || "";
-	if (n && !SC(n)) return n;
+	if (n && !wC(n)) return n;
 	let r = t.querySelectorAll("source[srcset]"), i = null;
 	for (let t of r) {
 		let n = t.getAttribute("srcset");
-		if (!n || SC(n)) continue;
+		if (!n || wC(n)) continue;
 		let r = t.getAttribute("type");
-		if (r && !uk.test(r.trim())) continue;
+		if (r && !fk.test(r.trim())) continue;
 		let a = t.getAttribute("media");
 		if (a) try {
-			if (window.matchMedia(a).matches) return CC(n, e);
+			if (window.matchMedia(a).matches) return TC(n, e);
 		} catch {}
-		i ||= CC(n, e);
+		i ||= TC(n, e);
 	}
 	return i;
 }
-function TC(e) {
+function DC(e) {
 	let t = [
 		e.getAttribute("data-src"),
 		e.getAttribute("data-lazy-src"),
 		e.getAttribute("data-original"),
 		e.getAttribute("data-hi-res-src")
 	];
-	for (let e of t) if (e && !SC(e)) return e;
+	for (let e of t) if (e && !wC(e)) return e;
 	let n = e.getAttribute("data-srcset") || e.getAttribute("data-lazy-srcset");
 	if (n) {
 		let e = n.split(",")[0].trim().split(/\s+/)[0];
-		if (e && !SC(e)) return e;
+		if (e && !wC(e)) return e;
 	}
 	return null;
 }
-function EC(e, t) {
+function OC(e, t) {
 	if (e = e.trim(), !e) return e;
 	let n = t ? `[data-sd-slotted~="${t}"]` : "[data-sd-slotted]";
 	return e.endsWith(":not([data-sd-slotted])") || e.endsWith(`:not(${n})`) ? e : `${e}:not(${n})`;
 }
-function DC(e, t, n = !0, r) {
-	return m5(e, ",").map((e) => e.trim()).filter(Boolean).map((e) => {
+function kC(e, t, n = !0, r) {
+	return g5(e, ",").map((e) => e.trim()).filter(Boolean).map((e) => {
 		if (e.startsWith(":where(") && e.includes("data-sd")) return e;
-		let i = e.match(HM);
-		if (i && i[0][1] !== ":" && e[i.index - 1] === "\\" && (i = null), i && UM.test(i[0])) return ":not(*)";
+		let i = e.match(WM);
+		if (i && i[0][1] !== ":" && e[i.index - 1] === "\\" && (i = null), i && GM.test(i[0])) return ":not(*)";
 		let a = i ? e.slice(0, i.index).trim() : e;
-		return `:where(${t} ${n ? EC(a, r) : a})${i ? i[0] : ""}`;
+		return `:where(${t} ${n ? OC(a, r) : a})${i ? i[0] : ""}`;
 	}).join(", ");
 }
-function OC(e, t, n) {
-	return e ? (e = e.replace(/:host-context\(([^)]+)\)/g, (e, n) => `:where(:where(${n.trim()}) ${t})`), e = e.replace(/:host\(([^)]+)\)/g, (e, n) => `:where(${t}:is(${n.trim()}))`), e = e.replace(/:host\b/g, `:where(${t})`), e = e.replace(/::slotted\(([^)]+)\)/g, (e, n) => `:where(${t} ${n.trim()})`), e = e.replace(/(^|})(\s*)([^@}{]+){/g, (e, r, i, a) => `${r}${i}${DC(a, t, !0, n)}{`), e = e.replace(/(^|})(\s*@(?:supports|container|layer|scope|media)\b[^{};]*{\s*)([^@}{;]+){/g, (e, r, i, a) => `${r}${i}${DC(a, t, !0, n)}{`), e) : "";
+function AC(e, t, n) {
+	return e ? (e = e.replace(/:host-context\(([^)]+)\)/g, (e, n) => `:where(:where(${n.trim()}) ${t})`), e = e.replace(/:host\(([^)]+)\)/g, (e, n) => `:where(${t}:is(${n.trim()}))`), e = e.replace(/:host\b/g, `:where(${t})`), e = e.replace(/::slotted\(([^)]+)\)/g, (e, n) => `:where(${t} ${n.trim()})`), e = e.replace(/(^|})(\s*)([^@}{]+){/g, (e, r, i, a) => `${r}${i}${kC(a, t, !0, n)}{`), e = e.replace(/(^|})(\s*@(?:supports|container|layer|scope|media)\b[^{};]*{\s*)([^@}{;]+){/g, (e, r, i, a) => `${r}${i}${kC(a, t, !0, n)}{`), e) : "";
 }
-function kC(e) {
+function jC(e) {
 	let t = "";
 	for (let n of e) if (n.media && n.cssRules) {
 		let e = !1;
 		try {
 			e = window.matchMedia(n.conditionText || n.media.mediaText).matches;
 		} catch {}
-		e && (t += kC(n.cssRules));
-	} else if (n.constructor?.name === "CSSSupportsRule") t += `@supports ${n.conditionText}{${kC(n.cssRules)}}`;
+		e && (t += jC(n.cssRules));
+	} else if (n.constructor?.name === "CSSSupportsRule") t += `@supports ${n.conditionText}{${jC(n.cssRules)}}`;
 	else if (n.cssRules && n.cssRules.length && /@media/i.test(n.cssText)) {
 		let e = n.cssText.slice(0, n.cssText.indexOf("{") + 1);
-		t += e + (n.style ? n.style.cssText : "") + kC(n.cssRules) + "}";
+		t += e + (n.style ? n.style.cssText : "") + jC(n.cssRules) + "}";
 	} else t += n.cssText + "\n";
 	return t;
 }
-function AC(e, t) {
+function MC(e, t) {
 	let n = "";
 	try {
 		e.querySelectorAll("style").forEach((e) => {
@@ -53134,45 +53163,45 @@ function AC(e, t) {
 			try {
 				t = e.sheet && e.sheet.cssRules;
 			} catch {}
-			n += (t ? kC(t) : e.textContent || "") + "\n";
+			n += (t ? jC(t) : e.textContent || "") + "\n";
 		});
 		let r = e.adoptedStyleSheets || [];
 		for (let e of r) try {
 			let r = t.get(e);
-			r === void 0 && t.set(e, r = e.cssRules ? kC(e.cssRules) : ""), n += r;
+			r === void 0 && t.set(e, r = e.cssRules ? jC(e.cssRules) : ""), n += r;
 		} catch {}
 	} catch {}
 	return n;
 }
-function jC(e, t, n) {
+function NC(e, t, n) {
 	if (!t) return;
 	let r = document.createElement("style");
 	r.setAttribute("data-sd", n), r.textContent = t, e.insertBefore(r, e.firstChild || null);
 }
-function MC(e, t, n = {}) {
+function PC(e, t, n = {}) {
 	try {
 		let r = null, i = Z(e).content;
 		if (i && i.includes("url(")) {
 			let e = i.match(/url\(["']?([^"')]+)["']?\)/);
 			e && (r = e[1]);
 		}
-		let a = e.closest?.("picture"), o = e.getAttribute("src") || "", s = e.getAttribute("srcset") || "", c = r || (a ? wC(e, a) : !s.trim() && o.startsWith("data:") ? o : e.currentSrc) || CC(s, e) || e.src || "";
-		if ((!c || SC(c)) && n.resolvePicturePlaceholders !== !1) {
-			let t = TC(e);
+		let a = e.closest?.("picture"), o = e.getAttribute("src") || "", s = e.getAttribute("srcset") || "", c = r || (a ? EC(e, a) : !s.trim() && o.startsWith("data:") ? o : e.currentSrc) || TC(s, e) || e.src || "";
+		if ((!c || wC(c)) && n.resolvePicturePlaceholders !== !1) {
+			let t = DC(e);
 			t && (c = t);
 		}
 		if (!c) return;
 		t.getAttribute("src") !== c && t.setAttribute("src", c), t.removeAttribute("srcset"), t.removeAttribute("sizes"), t.loading = "eager", t.decoding = "sync";
 	} catch {}
 }
-function NC(e) {
+function FC(e) {
 	let t = /* @__PURE__ */ new Set();
 	if (!e) return t;
 	let n = /var\(\s*(--[A-Za-z0-9_-]+)\b/g, r;
 	for (; r = n.exec(e);) t.add(r[1]);
 	return t;
 }
-function PC(e, t, n) {
+function IC(e, t, n) {
 	let r = [];
 	for (let n of t) {
 		let t = "";
@@ -53184,7 +53213,7 @@ function PC(e, t, n) {
 	return r.length ? `${n}{${r.join("")}}
 ` : "";
 }
-function FC(e, t) {
+function LC(e, t) {
 	if (!e) return;
 	let n = (e) => {
 		let n = e.getAttribute("data-sd-slotted") || "";
@@ -53192,18 +53221,18 @@ function FC(e, t) {
 	};
 	e.nodeType === Node.ELEMENT_NODE && n(e), e.querySelectorAll?.("*").forEach(n);
 }
-function IC(e) {
+function RC(e) {
 	let t = e.offsetWidth > 0 ? e.offsetWidth : 0, n = e.offsetHeight > 0 ? e.offsetHeight : 0;
 	if (!t || !n) {
 		let r = getComputedStyle(e);
-		t ||= WM(r.width) || WM(e.getAttribute("width")) || WM(e.naturalWidth), n ||= WM(r.height) || WM(e.getAttribute("height")) || WM(e.naturalHeight);
+		t ||= KM(r.width) || KM(e.getAttribute("width")) || KM(e.naturalWidth), n ||= KM(r.height) || KM(e.getAttribute("height")) || KM(e.naturalHeight);
 	}
 	return {
 		width: t,
 		height: n
 	};
 }
-function LC(e, t, n) {
+function zC(e, t, n) {
 	let r = e.defaultView, i = r ? r.scrollX : 0, a = r ? r.scrollY : 0, o = e.body ? e.body.scrollLeft : 0, s = e.body ? e.body.scrollTop : 0, c = e.documentElement ? e.documentElement.scrollLeft : 0, l = e.documentElement ? e.documentElement.scrollTop : 0, u = 0, d = 0, f = 0, p = 0;
 	try {
 		let t = r && e.body ? r.getComputedStyle(e.body) : null;
@@ -53211,15 +53240,15 @@ function LC(e, t, n) {
 	} catch {}
 	let m = `html {margin: 0 !important;padding: 0 !important;width: ${t}px !important;height: ${n}px !important;min-width: ${t}px !important;min-height: ${n}px !important;box-sizing: border-box !important;overflow: hidden !important;background-clip: border-box !important;}body {margin: 0 !important;padding: ${u}px ${d}px ${f}px ${p}px !important;width: ${t}px !important;height: ${n}px !important;min-width: ${t}px !important;min-height: ${n}px !important;box-sizing: border-box !important;overflow: hidden !important;background-clip: border-box !important;}`, h;
 	try {
-		let t = GM.get(e);
-		t || GM.set(e, t = new r.CSSStyleSheet()), t.replaceSync(m), e.adoptedStyleSheets = [...e.adoptedStyleSheets, t], h = () => {
+		let t = qM.get(e);
+		t || qM.set(e, t = new r.CSSStyleSheet()), t.replaceSync(m), e.adoptedStyleSheets = [...e.adoptedStyleSheets, t], h = () => {
 			e.adoptedStyleSheets = e.adoptedStyleSheets.filter((e) => e !== t);
 		};
 	} catch {
 		let t = e.createElement("style");
-		t.setAttribute("data-sd-iframe-pin", ""), y5(t), t.textContent = m, (e.head || e.documentElement).appendChild(t), h = () => t.remove();
+		t.setAttribute("data-sd-iframe-pin", ""), x5(t), t.textContent = m, (e.head || e.documentElement).appendChild(t), h = () => t.remove();
 	}
-	if (WS(e.documentElement), i || a) try {
+	if (KS(e.documentElement), i || a) try {
 		e.body && (e.body.scrollLeft = i, e.body.scrollTop = a), e.documentElement && (e.documentElement.scrollLeft || (e.documentElement.scrollLeft = i), e.documentElement.scrollTop || (e.documentElement.scrollTop = a));
 	} catch {}
 	return () => {
@@ -53229,10 +53258,10 @@ function LC(e, t, n) {
 		try {
 			r && typeof r.scrollTo == "function" && r.scrollTo(i, a), e.body && (e.body.scrollLeft = o, e.body.scrollTop = s), e.documentElement && (e.documentElement.scrollLeft = c, e.documentElement.scrollTop = l);
 		} catch {}
-		WS(e.documentElement);
+		KS(e.documentElement);
 	};
 }
-function RC(e) {
+function BC(e) {
 	try {
 		if (e.localName !== "embed") return e.contentDocument || e.contentWindow?.document || null;
 	} catch {
@@ -53244,9 +53273,9 @@ function RC(e) {
 	} catch {}
 	return null;
 }
-async function zC(e, t, n) {
-	let r = RC(e);
-	for (let t = 0; t < 3 && !r?.documentElement; t++) await new Promise((e) => setTimeout(e, 0)), r = RC(e);
+async function VC(e, t, n) {
+	let r = BC(e);
+	for (let t = 0; t < 3 && !r?.documentElement; t++) await new Promise((e) => setTimeout(e, 0)), r = BC(e);
 	if (!r?.documentElement) throw Error("The iframe document isn't ready.");
 	let i = e.getBoundingClientRect(), a = getComputedStyle(e), o = (e) => parseFloat(a[`border${e}Width`]) || 0, s = Math.max(0, Math.round(i.width - (o("Left") + o("Right")))), c = Math.max(0, Math.round(i.height - (o("Top") + o("Bottom")))), l = n?.snap;
 	if (!l || typeof l.toPng != "function") throw Error("Iframes are only captured through snapdom(el).");
@@ -53256,7 +53285,7 @@ async function zC(e, t, n) {
 		clip: null,
 		__pinned: !0,
 		__styleShare: t.styleShare
-	}, d = LC(r, s, c), f;
+	}, d = zC(r, s, c), f;
 	try {
 		f = await l.toPng(r.documentElement, u);
 	} finally {
@@ -53264,15 +53293,15 @@ async function zC(e, t, n) {
 	}
 	f.style.display = "block", f.style.width = `${s}px`, f.style.height = `${c}px`;
 	let p = document.createElement("div");
-	t.nodeMap.set(p, e), vC(e, p, t, n), p.style.overflow = "hidden", Z(e).display === "inline" && (p.style.display = "inline-block");
+	t.nodeMap.set(p, e), bC(e, p, t, n), p.style.overflow = "hidden", Z(e).display === "inline" && (p.style.display = "inline-block");
 	let m = Z(e);
 	return p.style.width || (p.style.width = m.width), p.style.height || (p.style.height = m.height), p.appendChild(f), p;
 }
-function BC(e) {
-	return e && !Z5() && !X5() ? {
+function HC(e) {
+	return e && !$5() && !Q5() ? {
 		fill: "#99c8ff",
 		mark: "Field"
-	} : !WC("AccentColor") || !WC("AccentColorText") ? {
+	} : !KC("AccentColor") || !KC("AccentColorText") ? {
 		fill: "#0a6ed1",
 		mark: "white"
 	} : {
@@ -53280,18 +53309,18 @@ function BC(e) {
 		mark: "AccentColorText"
 	};
 }
-function VC(e) {
+function UC(e) {
 	try {
 		let t = (e) => {
 			let t = e / 255;
 			return t <= .04045 ? t / 12.92 : ((t + .055) / 1.055) ** 2.4;
-		}, [n, r, i] = QS(e);
+		}, [n, r, i] = eC(e);
 		return 1.05 / (.2126 * t(n) + .7152 * t(r) + .0722 * t(i) + .05) < 2.4 ? "black" : "white";
 	} catch {
 		return "white";
 	}
 }
-function HC(e) {
+function WC(e) {
 	try {
 		let t = e && e.colorScheme || "";
 		return t && t !== "normal" || (t = document.querySelector("meta[name=\"color-scheme\"]")?.content || ""), /\bdark\b/.test(t) ? !/\blight\b/.test(t) || matchMedia("(prefers-color-scheme: dark)").matches : !1;
@@ -53299,34 +53328,34 @@ function HC(e) {
 		return !1;
 	}
 }
-function UC(e) {
-	return `;color-scheme:${HC(e) ? "dark" : "light"}`;
+function GC(e) {
+	return `;color-scheme:${WC(e) ? "dark" : "light"}`;
 }
-function WC(e) {
+function KC(e) {
 	try {
 		return CSS.supports("color", e);
 	} catch {
 		return !1;
 	}
 }
-function GC(e) {
+function qC(e) {
 	let t = "", n = "";
 	try {
 		t = e && e.accentColor || "", n = e && e.color || "";
 	} catch {}
 	let { fill: r, mark: i } = t && t !== "auto" && t !== "none" ? {
 		fill: t,
-		mark: VC(t)
-	} : BC(HC(e));
+		mark: UC(t)
+	} : HC(WC(e));
 	return {
 		fill: r,
 		mark: i,
-		rim: Z5() && WC("ButtonBorder") ? "ButtonBorder" : n || r,
+		rim: $5() && KC("ButtonBorder") ? "ButtonBorder" : n || r,
 		text: n || r
 	};
 }
-function KC(e) {
-	let { width: t, height: n } = IC(e), r = e.getBoundingClientRect(), i;
+function JC(e) {
+	let { width: t, height: n } = RC(e), r = e.getBoundingClientRect(), i;
 	try {
 		i = window.getComputedStyle(e);
 	} catch {}
@@ -53337,9 +53366,9 @@ function KC(e) {
 	let h = document.createElement("div");
 	h.setAttribute("data-snapdom-input-replacement", "range"), h.style.cssText = `display:inline-block;width:${s}px;height:${c}px;vertical-align:${m};flex-shrink:0;line-height:0;`;
 	let g = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-	g.setAttribute("width", String(s)), g.setAttribute("height", String(c)), g.setAttribute("viewBox", `0 0 ${s} ${c}`), g.style.cssText = `width:${s}px;height:${c}px;overflow:visible${UC(i)}`, h.appendChild(g);
+	g.setAttribute("width", String(s)), g.setAttribute("height", String(c)), g.setAttribute("viewBox", `0 0 ${s} ${c}`), g.style.cssText = `width:${s}px;height:${c}px;overflow:visible${GC(i)}`, h.appendChild(g);
 	function _() {
-		let t = GC(i).fill, n = !!e.disabled, r = Math.max(2, Math.min(4, c)), a = (c - r) / 2, o = Math.max(10, Math.min(14, Math.max(c, 10))), l = o / 2, u = l + p * Math.max(0, s - o);
+		let t = qC(i).fill, n = !!e.disabled, r = Math.max(2, Math.min(4, c)), a = (c - r) / 2, o = Math.max(10, Math.min(14, Math.max(c, 10))), l = o / 2, u = l + p * Math.max(0, s - o);
 		g.innerHTML = "";
 		let d = (e, t, n, i) => {
 			let o = document.createElementNS("http://www.w3.org/2000/svg", "rect");
@@ -53348,7 +53377,7 @@ function KC(e) {
 		d(0, s, "#808080", "0.4"), d(0, u, t);
 		let f = document.createElementNS("http://www.w3.org/2000/svg", "circle");
 		f.setAttribute("cx", String(u)), f.setAttribute("cy", String(c / 2));
-		let m = Z5();
+		let m = $5();
 		f.setAttribute("r", String(m ? l - 1 : l)), f.setAttribute("fill", m ? "#676774" : t), m && (f.setAttribute("stroke", "white"), f.setAttribute("stroke-width", "2")), g.appendChild(f), n && g.setAttribute("opacity", "0.5"), h.style.setProperty("width", `${s}px`, "important"), h.style.setProperty("height", `${c}px`, "important"), h.style.setProperty("min-width", `${s}px`, "important"), h.style.setProperty("min-height", `${c}px`, "important");
 	}
 	return _(), {
@@ -53356,8 +53385,8 @@ function KC(e) {
 		applyVisual: _
 	};
 }
-function qC(e) {
-	let { width: t, height: n } = IC(e), r = e.getBoundingClientRect(), i;
+function YC(e) {
+	let { width: t, height: n } = RC(e), r = e.getBoundingClientRect(), i;
 	try {
 		i = window.getComputedStyle(e);
 	} catch {}
@@ -53368,14 +53397,14 @@ function qC(e) {
 	let v = document.createElement("div");
 	v.setAttribute("data-snapdom-input-replacement", e.type || "checkbox"), v.style.cssText = `display:inline-block;width:${h}px;height:${g}px;vertical-align:${_};flex-shrink:0;line-height:0;`;
 	let y = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-	y.setAttribute("width", String(h)), y.setAttribute("height", String(g)), y.setAttribute("viewBox", `0 0 ${m} ${m}`), y.style.cssText = `width:${h}px;height:${g}px${UC(i)}`, v.appendChild(y);
+	y.setAttribute("width", String(h)), y.setAttribute("height", String(g)), y.setAttribute("viewBox", `0 0 ${m} ${m}`), y.style.cssText = `width:${h}px;height:${g}px${GC(i)}`, v.appendChild(y);
 	function b() {
-		let t = GC(i), n = e.matches(":disabled"), r = n ? t.text : t.fill, a = n ? "white" : t.mark, o = (e, t) => {
+		let t = qC(i), n = e.matches(":disabled"), r = n ? t.text : t.fill, a = n ? "white" : t.mark, o = (e, t) => {
 			let n = document.createElementNS("http://www.w3.org/2000/svg", e);
 			for (let e in t) n.setAttribute(e, String(t[e]));
 			y.appendChild(n);
 		}, s = p || f, c = s ? 0 : .5, l = s ? { fill: r } : {
-			fill: WC("Field") ? "Field" : "none",
+			fill: KC("Field") ? "Field" : "none",
 			stroke: t.rim,
 			"stroke-width": 1
 		};
@@ -53397,7 +53426,7 @@ function qC(e) {
 				"stroke-linejoin": "round"
 			});
 			else if (f) {
-				let e = m * (Z5() ? .82 : .6), t = Z5() ? Math.max(1, m / 16) : Math.max(2, m / 8);
+				let e = m * ($5() ? .82 : .6), t = $5() ? Math.max(1, m / 16) : Math.max(2, m / 8);
 				o("rect", {
 					x: (m - e) / 2,
 					y: (m - t) / 2,
@@ -53426,26 +53455,26 @@ function qC(e) {
 		applyVisual: b
 	};
 }
-async function JC(e) {
-	if (ck.resource?.has(e)) return ck.resource.get(e);
-	if (KM.has(e)) return KM.get(e);
+async function XC(e) {
+	if (uk.resource?.has(e)) return uk.resource.get(e);
+	if (JM.has(e)) return JM.get(e);
 	let t = (async () => {
-		let t = await e5(e, { as: "dataURL" });
+		let t = await n5(e, { as: "dataURL" });
 		if (!t.ok || typeof t.data != "string") throw Error(`Couldn't read ${e}`);
-		return ck.resource?.set(e, t.data), t.data;
+		return uk.resource?.set(e, t.data), t.data;
 	})();
-	KM.set(e, t);
+	JM.set(e, t);
 	try {
 		let n = await t;
-		return KM.set(e, n), n;
+		return JM.set(e, n), n;
 	} catch (t) {
-		throw KM.delete(e), t;
+		throw JM.delete(e), t;
 	}
 }
-function YC(e) {
+function ZC(e) {
 	return typeof e == "string" && e.startsWith("blob:");
 }
-function XC(e) {
+function QC(e) {
 	return (e || "").split(",").map((e) => e.trim()).filter(Boolean).map((e) => {
 		let t = e.match(/^(\S+)(\s+.+)?$/);
 		return t ? {
@@ -53454,14 +53483,14 @@ function XC(e) {
 		} : null;
 	}).filter(Boolean);
 }
-function ZC(e) {
+function $C(e) {
 	return e.map((e) => e.desc ? `${e.url} ${e.desc.trim()}` : e.url).join(", ");
 }
-function QC(e, t) {
+function ew(e, t) {
 	let n = e.querySelectorAll ? Array.from(e.querySelectorAll(t)) : [];
 	return e.matches?.(t) && n.unshift(e), n;
 }
-async function $C(e, t = null) {
+async function tw(e, t = null) {
 	if (!e) return;
 	let n = /* @__PURE__ */ new Set(), r = [], i = /* @__PURE__ */ new Map(), a = (e, t, a, o) => {
 		n.add(a), r.push(() => {
@@ -53469,46 +53498,46 @@ async function $C(e, t = null) {
 		});
 	}, o = (e, t) => {
 		if (!e || !e.includes("blob:")) return;
-		let a = e.match(qM) || [];
+		let a = e.match(YM) || [];
 		if (a.length) {
 			for (let e of a) n.add(e);
 			r.push(() => {
-				let n = e.replace(qM, (e) => i.get(e) || e);
+				let n = e.replace(YM, (e) => i.get(e) || e);
 				n !== e && t(n);
 			});
 		}
 	};
-	for (let t of QC(e, "img")) {
+	for (let t of ew(e, "img")) {
 		let e = t.getAttribute("src") || t.currentSrc || "";
-		YC(e) && a(t, "src", e);
+		ZC(e) && a(t, "src", e);
 		let o = t.getAttribute("srcset");
 		if (o && o.includes("blob:")) {
-			let e = XC(o);
-			for (let t of e) YC(t.url) && n.add(t.url);
+			let e = QC(o);
+			for (let t of e) ZC(t.url) && n.add(t.url);
 			r.push(() => {
 				let n = !1;
 				for (let t of e) i.has(t.url) && (t.url = i.get(t.url), n = !0);
-				n && t.setAttribute("srcset", ZC(e));
+				n && t.setAttribute("srcset", $C(e));
 			});
 		}
 	}
 	let s = "http://www.w3.org/1999/xlink";
-	for (let t of QC(e, "image")) {
+	for (let t of ew(e, "image")) {
 		let e = t.getAttribute("href") || t.getAttributeNS?.(s, "href");
-		YC(e) && a(t, "href", e, () => t.removeAttributeNS?.(s, "href"));
+		ZC(e) && a(t, "href", e, () => t.removeAttributeNS?.(s, "href"));
 	}
-	for (let t of QC(e, "[style*='blob:']")) o(t.getAttribute("style"), (e) => t.setAttribute("style", e));
-	for (let t of QC(e, "style")) o(t.textContent || "", (e) => {
+	for (let t of ew(e, "[style*='blob:']")) o(t.getAttribute("style"), (e) => t.setAttribute("style", e));
+	for (let t of ew(e, "style")) o(t.textContent || "", (e) => {
 		t.textContent = e;
 	});
-	for (let t of QC(e, "[poster^='blob:']")) a(t, "poster", t.getAttribute("poster"));
+	for (let t of ew(e, "[poster^='blob:']")) a(t, "poster", t.getAttribute("poster"));
 	if (!n.size) return;
 	let c = [...n], l = 0;
 	await Promise.all(Array.from({ length: Math.min(4, c.length) }, async () => {
 		for (; l < c.length;) {
 			let e = c[l++];
 			try {
-				i.set(e, await JC(e));
+				i.set(e, await XC(e));
 			} catch (e) {
 				Q(t, "Couldn't read a blob: URL; kept it as is.", e);
 			}
@@ -53516,19 +53545,19 @@ async function $C(e, t = null) {
 	}));
 	for (let e of r) e();
 }
-function ew(e, t = document) {
+function nw(e, t = document) {
 	let n = t.defaultView || window;
-	if (!Z5() || !t.body || !(n.visualViewport?.scale < 1 || n.screen.width < t.documentElement.clientWidth)) return;
-	let r = y5(t.createElement("div"));
+	if (!$5() || !t.body || !(n.visualViewport?.scale < 1 || n.screen.width < t.documentElement.clientWidth)) return;
+	let r = x5(t.createElement("div"));
 	r.style.cssText = "position:absolute;left:0;top:0;width:0;height:0;overflow:hidden;visibility:hidden";
 	let i = [];
 	for (let [a, o] of e) {
 		if (a.nodeType !== 1 || o.nodeType !== 1) continue;
-		let e = n.getComputedStyle(o), s = o.localName === "textarea" || o.localName === "input" && YM.has(o.type) ? rw(o, e, t) : nw(o, e.textAlign === "justify" || e.textAlignLast === "justify");
+		let e = n.getComputedStyle(o), s = o.localName === "textarea" || o.localName === "input" && ZM.has(o.type) ? aw(o, e, t) : iw(o, e.textAlign === "justify" || e.textAlignLast === "justify");
 		if (!s) continue;
 		let c = o.getBoundingClientRect(), l = o.offsetWidth && c.width ? c.width / o.offsetWidth : 1, u = t.createElement("span");
 		u.style.whiteSpace = "pre";
-		for (let t of JM) u.style.setProperty(t, e.getPropertyValue(t));
+		for (let t of XM) u.style.setProperty(t, e.getPropertyValue(t));
 		u.textContent = s.word, r.appendChild(u), i.push({
 			clone: a,
 			cs: e,
@@ -53544,7 +53573,7 @@ function ew(e, t = document) {
 			for (let { clone: e, cs: n, span: r, live: a, centers: o, height: s } of i) {
 				let i = r.firstChild, c = (parseFloat(n.letterSpacing) || 0) * (o ? i.length - 1 : i.length), l = s ? t.createRange() : null;
 				l && l.selectNodeContents(r);
-				let u = s ? l.getBoundingClientRect().height : o ? Math.abs(tw(i, i.length - 1) - tw(i, 0)) : r.getBoundingClientRect().width, d = (a - (s ? 0 : c)) / (u - (s ? 0 : c));
+				let u = s ? l.getBoundingClientRect().height : o ? Math.abs(rw(i, i.length - 1) - rw(i, 0)) : r.getBoundingClientRect().width, d = (a - (s ? 0 : c)) / (u - (s ? 0 : c));
 				if (d > 1.005 && Number.isFinite(d)) {
 					if (s) {
 						let e = [];
@@ -53568,13 +53597,13 @@ function ew(e, t = document) {
 		}
 	}
 }
-function tw(e, t) {
+function rw(e, t) {
 	let n = e.ownerDocument.createRange();
 	n.setStart(e, t), n.setEnd(e, t + 1);
 	let r = n.getBoundingClientRect();
 	return r.left + r.width / 2;
 }
-function nw(e, t = !1) {
+function iw(e, t = !1) {
 	for (let n = e.firstChild; n; n = n.nextSibling) {
 		if (n.nodeType !== 3) continue;
 		let r = /\S+/.exec(n.data);
@@ -53591,8 +53620,8 @@ function nw(e, t = !1) {
 	}
 	return null;
 }
-function rw(e, t, n) {
-	let r = XM.exec(e.value.split("\n")[0]);
+function aw(e, t, n) {
+	let r = QM.exec(e.value.split("\n")[0]);
 	if (!r || e.scrollLeft || e.scrollTop || !n.caretPositionFromPoint) return null;
 	let i = e.getBoundingClientRect(), a = e.localName === "textarea" ? i.top + (parseFloat(t.borderTopWidth) || 0) + (parseFloat(t.paddingTop) || 0) + 3 : i.top + i.height / 2, o = (t) => {
 		let r = n.caretPositionFromPoint(t, a);
@@ -53614,7 +53643,7 @@ function rw(e, t, n) {
 		centers: !0
 	} : null;
 }
-function iw(e) {
+function ow(e) {
 	let t = (e.ownerDocument || document).getSelection?.();
 	if (!t || t.isCollapsed || t.rangeCount === 0) return null;
 	let n = [];
@@ -53629,20 +53658,20 @@ function iw(e) {
 		styles: /* @__PURE__ */ new Map()
 	} : null;
 }
-function aw(e, t) {
+function sw(e, t) {
 	if (t.styles.has(e)) return t.styles.get(e);
 	let n;
 	try {
 		let r = getComputedStyle(e);
 		if (r.userSelect === "none" || r.webkitUserSelect === "none" || r.getPropertyValue("-webkit-user-select") === "none") return t.styles.set(e, null), null;
-		let i = getComputedStyle(e, "::selection"), a = [], o = i.backgroundColor, s = o && !ZM.has(o) && o !== r.backgroundColor;
-		a.push(`background-color:${s ? o : QM}`), i.color && i.color !== r.color && a.push(`color:${i.color}`, `-webkit-text-fill-color:${i.color}`), i.textShadow && i.textShadow !== r.textShadow && a.push(`text-shadow:${i.textShadow}`), i.textDecorationLine && i.textDecorationLine !== "none" && i.textDecorationLine !== r.textDecorationLine && a.push(`text-decoration:${i.textDecorationLine} ${i.textDecorationStyle || "solid"} ${i.textDecorationColor || "currentcolor"}`), n = a.join(";");
+		let i = getComputedStyle(e, "::selection"), a = [], o = i.backgroundColor, s = o && !$M.has(o) && o !== r.backgroundColor;
+		a.push(`background-color:${s ? o : eN}`), i.color && i.color !== r.color && a.push(`color:${i.color}`, `-webkit-text-fill-color:${i.color}`), i.textShadow && i.textShadow !== r.textShadow && a.push(`text-shadow:${i.textShadow}`), i.textDecorationLine && i.textDecorationLine !== "none" && i.textDecorationLine !== r.textDecorationLine && a.push(`text-decoration:${i.textDecorationLine} ${i.textDecorationStyle || "solid"} ${i.textDecorationColor || "currentcolor"}`), n = a.join(";");
 	} catch {
-		n = `background-color:${QM}`;
+		n = `background-color:${eN}`;
 	}
 	return t.styles.set(e, n), n;
 }
-function ow(e, t) {
+function cw(e, t) {
 	let n = e.data;
 	if (!n) return null;
 	let r = e.parentElement;
@@ -53658,7 +53687,7 @@ function ow(e, t) {
 		o > a && i.push([a, o]);
 	}
 	if (i.length === 0) return null;
-	let a = aw(r, t);
+	let a = sw(r, t);
 	if (!a) return null;
 	i.sort((e, t) => e[0] - t[0]);
 	let o = e.ownerDocument || document, s = o.createDocumentFragment(), c = 0;
@@ -53669,14 +53698,14 @@ function ow(e, t) {
 	}
 	return c < n.length && s.append(o.createTextNode(n.slice(c))), s;
 }
-function sw(e, t) {
+function lw(e, t) {
 	try {
 		let n = getComputedStyle(e, "::selection").backgroundColor;
-		if (n && !ZM.has(n) && n !== t.backgroundColor) return n;
+		if (n && !$M.has(n) && n !== t.backgroundColor) return n;
 	} catch {}
-	return QM;
+	return eN;
 }
-function cw(e, t) {
+function uw(e, t) {
 	let n = e.ownerDocument || document;
 	if (n.activeElement !== e) return;
 	let r = null, i = null;
@@ -53688,9 +53717,9 @@ function cw(e, t) {
 	if (r == null || i == null || r === i) return;
 	let a = e.value || "";
 	if (e.localName === "input" && e.type === "password" && (a = "•".repeat(a.length)), !a) return;
-	let o = getComputedStyle(e), s = e.localName === "textarea", c = $M(o.paddingLeft), l = $M(o.paddingTop), u = e.clientWidth - c - $M(o.paddingRight), d = e.clientHeight - l - $M(o.paddingBottom), f = n.createElement("div");
+	let o = getComputedStyle(e), s = e.localName === "textarea", c = tN(o.paddingLeft), l = tN(o.paddingTop), u = e.clientWidth - c - tN(o.paddingRight), d = e.clientHeight - l - tN(o.paddingBottom), f = n.createElement("div");
 	f.style.cssText = "position:absolute;top:0;left:-99999px;visibility:hidden;margin:0;border:0;padding:0;box-sizing:content-box;";
-	for (let e of eN) f.style.setProperty(e, o.getPropertyValue(e));
+	for (let e of nN) f.style.setProperty(e, o.getPropertyValue(e));
 	s ? (f.style.whiteSpace = "pre-wrap", f.style.overflowWrap = "break-word", f.style.width = `${Math.max(0, u)}px`) : f.style.whiteSpace = "pre";
 	let p = n.createElement("span");
 	p.textContent = a.slice(r, i), f.append(n.createTextNode(a.slice(0, r)), p, n.createTextNode(a.slice(i))), n.body.appendChild(f);
@@ -53714,7 +53743,7 @@ function cw(e, t) {
 		f.remove();
 	}
 	if (m.length === 0) return;
-	let h = sw(e, o);
+	let h = lw(e, o);
 	t.__snapdomFieldSelection = {
 		images: m.map(() => `linear-gradient(${h},${h})`),
 		positions: m.map((e) => `${e.x}px ${e.y}px`),
@@ -53732,7 +53761,7 @@ function cw(e, t) {
 		}
 	};
 }
-function lw(e) {
+function dw(e) {
 	for (let t of e.keys()) {
 		let e = t.__snapdomFieldSelection;
 		if (!e) continue;
@@ -53741,23 +53770,23 @@ function lw(e) {
 		l && l !== "none" ? (n.push(l), r.push(t.style.backgroundPosition || c.position), i.push(t.style.backgroundSize || c.size), a.push(t.style.backgroundRepeat || c.repeat), o.push(t.style.backgroundOrigin || c.origin), s.push(t.style.backgroundClip || c.clip)) : (n.push("linear-gradient(transparent,transparent)"), r.push("0% 0%"), i.push("auto"), a.push("repeat"), o.push(c.origin || "padding-box"), s.push(c.clip || "border-box")), t.style.backgroundImage = n.join(","), t.style.backgroundPosition = r.join(","), t.style.backgroundSize = i.join(","), t.style.backgroundRepeat = a.join(","), t.style.backgroundOrigin = o.join(","), t.style.backgroundClip = s.join(",");
 	}
 }
-function uw(e) {
-	let t = e.localName, n = nN[t];
+function fw(e) {
+	let t = e.localName, n = iN[t];
 	if (!n) return null;
-	let r = bS(e);
-	if (r && (r.size === 0 || !xS(e))) return null;
-	let i = r ? aN.get(r) : oN;
-	i || aN.set(r, i = /* @__PURE__ */ new Map());
+	let r = SS(e);
+	if (r && (r.size === 0 || !CS(e))) return null;
+	let i = r ? sN.get(r) : cN;
+	i || sN.set(r, i = /* @__PURE__ */ new Map());
 	let a = i.get(t);
-	return a || (a = [...n, ...tN].filter((e) => !r || r.has(e)), i.set(t, a)), a.length ? a : null;
+	return a || (a = [...n, ...rN].filter((e) => !r || r.has(e)), i.set(t, a)), a.length ? a : null;
 }
-function dw(e, t) {
+function pw(e, t) {
 	let n = e.trim();
-	if (!sN.test(n) || !sN.test(t)) return !1;
+	if (!lN.test(n) || !lN.test(t)) return !1;
 	let r = parseFloat(n);
 	return Math.abs(r - parseFloat(t)) <= 1e-4 * Math.max(1, Math.abs(r));
 }
-function fw(e) {
+function mw(e) {
 	let t = e.transform?.baseVal;
 	if (!t?.numberOfItems) return null;
 	let n = new DOMMatrix();
@@ -53774,8 +53803,8 @@ function fw(e) {
 	}
 	return n;
 }
-function pw(e, t) {
-	let n = fw(e), r = t === "none" ? [
+function hw(e, t) {
+	let n = mw(e), r = t === "none" ? [
 		1,
 		0,
 		0,
@@ -53796,21 +53825,21 @@ function pw(e, t) {
 	for (let e = 0; e < 6; e++) if (Math.abs(i[e] - r[e]) > 1e-4 * Math.max(1, Math.abs(i[e]))) return !1;
 	return !0;
 }
-function mw(e, t, n, r) {
+function gw(e, t, n, r) {
 	let i = !1;
 	for (let a of r) {
 		if (!i && (a === "transform-origin" || a === "transform-box") && !e.hasAttribute("transform")) continue;
 		let r = n.getPropertyValue(a);
 		if (!r) continue;
-		iN.has(a) && r !== "none" && (i = !0);
-		let o = iN.has(a) && a !== "transform" ? null : e.getAttribute(a);
+		oN.has(a) && r !== "none" && (i = !0);
+		let o = oN.has(a) && a !== "transform" ? null : e.getAttribute(a);
 		if (o != null) {
-			if (r === o || r === o + "px" || a === "d" || a === "transform" && (r === "none" || pw(e, r)) || dw(o, r)) continue;
-		} else if (r === rN[a]) continue;
+			if (r === o || r === o + "px" || a === "d" || a === "transform" && (r === "none" || hw(e, r)) || pw(o, r)) continue;
+		} else if (r === aN[a]) continue;
 		t.style.setProperty(a, r);
 	}
 }
-function hw(e) {
+function _w(e) {
 	let t = Z(e), n = t.display;
 	if (n === "none" || t.position === "absolute" || t.position === "fixed") return null;
 	let r = /^(block|inline-block|flow-root|flex|inline-flex|grid|inline-grid|list-item)$/.test(n), i = (e) => parseFloat(e) || 0, a = (e, n, i, a, o) => {
@@ -53832,7 +53861,7 @@ function hw(e) {
 		0
 	], u = a(t.width, i(t.paddingLeft) + i(t.paddingRight), i(t.borderLeftWidth) + i(t.borderRightWidth), o, s), d = a(t.height, i(t.paddingTop) + i(t.paddingBottom), i(t.borderTopWidth) + i(t.borderBottomWidth), c, l);
 	if (u === null || d === null) {
-		let { width: t, height: n } = IC(e), r = t, i = n;
+		let { width: t, height: n } = RC(e), r = t, i = n;
 		if (u === null && !r || d === null && !i) {
 			let t = e.getBoundingClientRect();
 			r ||= t.width || 0, i ||= t.height || 0;
@@ -53842,21 +53871,21 @@ function hw(e) {
 	let f = document.createElement("div"), p = t.float === "none" ? "" : `float:${t.float};clear:${t.clear};margin:${t.margin};`;
 	return f.style.cssText = `display:${n === "inline" ? "inline-block" : n};box-sizing:border-box;width:${u}px;height:${d}px;visibility:hidden;${p}`, f;
 }
-function gw(e) {
+function vw(e) {
 	let t = 0;
 	for (let n of e.matchAll(/-?[\d.]+px/g)) t += Math.abs(parseFloat(n[0]));
 	return t;
 }
-function _w(e) {
+function yw(e) {
 	let t = e.filter;
-	return !t || t === "none" ? 0 : t.includes("url(") ? lN : 3 * gw(t);
+	return !t || t === "none" ? 0 : t.includes("url(") ? dN : 3 * vw(t);
 }
-function vw(e, t) {
+function bw(e, t) {
 	if (!e) return 0;
 	let n = t.filterReach ||= /* @__PURE__ */ new WeakMap(), r = n.get(e);
-	return r === void 0 && (r = _w(Z(e)) + (e === t.root ? 0 : vw(e.parentElement, t)), n.set(e, r)), r;
+	return r === void 0 && (r = yw(Z(e)) + (e === t.root ? 0 : bw(e.parentElement, t)), n.set(e, r)), r;
 }
-function yw(e, t, n) {
+function xw(e, t, n) {
 	try {
 		if (!t || !e.matches(t)) return !1;
 	} catch {
@@ -53865,65 +53894,65 @@ function yw(e, t, n) {
 	let r = Z(e, n).content;
 	return !!r && r !== "none" && r !== "normal";
 }
-function bw(e, t, n) {
-	let { before: r, after: i } = wS(e);
-	if (r === null || i === null || yw(e, r, "::before") || yw(e, i, "::after") || t.borderImageSource && t.borderImageSource !== "none" || t.webkitBoxReflect && t.webkitBoxReflect !== "none") return lN;
-	let a = parseFloat(t.fontSize) || 16, o = t.outlineStyle === "none" ? 0 : gw(t.outlineWidth) + gw(t.outlineOffset);
-	return Math.max(a * (t.display === "list-item" ? 3 : 1), o, gw(t.boxShadow), gw(t.textShadow), _w(t)) + vw(e.parentElement, n);
+function Sw(e, t, n) {
+	let { before: r, after: i } = ES(e);
+	if (r === null || i === null || xw(e, r, "::before") || xw(e, i, "::after") || t.borderImageSource && t.borderImageSource !== "none" || t.webkitBoxReflect && t.webkitBoxReflect !== "none") return dN;
+	let a = parseFloat(t.fontSize) || 16, o = t.outlineStyle === "none" ? 0 : vw(t.outlineWidth) + vw(t.outlineOffset);
+	return Math.max(a * (t.display === "list-item" ? 3 : 1), o, vw(t.boxShadow), vw(t.textShadow), yw(t)) + bw(e.parentElement, n);
 }
-function xw(e, t, n, r) {
+function Cw(e, t, n, r) {
 	let i = r.rect, a = Math.max(i.left - n.right, n.left - i.right, i.top - n.bottom, n.top - i.bottom);
 	if (a <= 0) return !0;
-	if (a > lN) return !1;
+	if (a > dN) return !1;
 	let o = r.inkReach ||= /* @__PURE__ */ new WeakMap(), s = o.get(e);
-	return s === void 0 && o.set(e, s = bw(e, t || Z(e), r)), a <= s;
+	return s === void 0 && o.set(e, s = Sw(e, t || Z(e), r)), a <= s;
 }
-function Sw(e, t) {
+function ww(e, t) {
 	if (e === t.root) return !1;
 	let n = e.getBoundingClientRect();
 	if (n.width === 0 && n.height === 0) return !1;
 	let r = Z(e);
-	if (r.display === "inline" && !uN.has((e.localName || "").toLowerCase())) return !1;
+	if (r.display === "inline" && !fN.has((e.localName || "").toLowerCase())) return !1;
 	let i = e.scrollWidth || 0, a = e.scrollHeight || 0, o = {
 		left: r.direction === "rtl" ? Math.min(n.left, n.right - i) : n.left,
 		top: n.top,
 		right: Math.max(n.right, n.left + i),
 		bottom: Math.max(n.bottom, n.top + a)
 	}, s = r.writingMode || "";
-	if ((s.startsWith("vertical") || s.startsWith("sideways")) && (o.top = Math.min(n.top, n.bottom - a), o.left = Math.min(o.left, n.right - i)), xw(e, r, o, t)) return !1;
+	if ((s.startsWith("vertical") || s.startsWith("sideways")) && (o.top = Math.min(n.top, n.bottom - a), o.left = Math.min(o.left, n.right - i)), Cw(e, r, o, t)) return !1;
 	let c = (e.ownerDocument || document).createTreeWalker(e, NodeFilter.SHOW_ELEMENT);
 	for (; c.nextNode();) {
 		let e = c.currentNode, n = e.getBoundingClientRect();
-		if ((n.width > 0 || n.height > 0) && xw(e, null, n, t)) return !1;
+		if ((n.width > 0 || n.height > 0) && Cw(e, null, n, t)) return !1;
 	}
 	return !0;
 }
-function Cw(e, t) {
+function Tw(e, t) {
 	let n = e.cloneNode(!1);
 	return e.tagName === "IMG" && (n.removeAttribute("src"), n.removeAttribute("srcset"), n.removeAttribute("sizes")), t.husks ||= /* @__PURE__ */ new Map(), t.husks.set(n, e), n;
 }
-function ww(e) {
+function Ew(e) {
 	if (!e) return !1;
 	let t = Z(e);
-	return dN.test(t.display) && t.writingMode === "horizontal-tb" && t.columnCount === "auto" && t.columnWidth === "auto";
+	return pN.test(t.display) && t.writingMode === "horizontal-tb" && t.columnCount === "auto" && t.columnWidth === "auto";
 }
-function Tw(e) {
+function Dw(e) {
 	if (e.localName === "summary" || e.localName === "legend") return !1;
 	let t = Z(e);
-	return fN.test(t.display) && t.float === "none" && t.clear === "none" && (t.position === "static" || t.position === "relative") && t.counterReset === "none" && t.counterIncrement === "none" && (t.counterSet || "none") === "none";
+	return mN.test(t.display) && t.float === "none" && t.clear === "none" && (t.position === "static" || t.position === "relative") && t.counterReset === "none" && t.counterIncrement === "none" && (t.counterSet || "none") === "none";
 }
-function Ew(e, t) {
+function Ow(e, t) {
 	let n = Z(e);
 	return n.display !== "contents" && (n.position === "static" || n.position === "relative" && n.top === "0px") && (n.transform === "none" || n.transform === "matrix(1, 0, 0, 1, 0, 0)") && (n.translate || "none") === "none" && (n.rotate || "none") === "none" && (n.scale || "none") === "none" && Math.abs(t.width - e.offsetWidth) < 1 && Math.abs(t.height - e.offsetHeight) < 1;
 }
-function Dw(e, t) {
+function kw(e, t) {
 	for (let n = e.nextElementSibling; n; n = n.nextElementSibling) {
 		if (n === t) return !0;
 		if (Z(n).display !== "none") return !1;
 	}
 	return !1;
 }
-function Ow(e, t, n) {
+function Aw(e, t, n) {
 	let r = n < 0 ? e.previousSibling : e.nextSibling;
 	for (; r; r = n < 0 ? r.previousSibling : r.nextSibling) {
 		if (r.nodeType === 3 && !/^[ \t\n\r\f]*$/.test(r.data)) return null;
@@ -53936,33 +53965,33 @@ function Ow(e, t, n) {
 	}
 	if (!r) return null;
 	let i = r.getBoundingClientRect();
-	if (!Ew(r, i)) return null;
+	if (!Ow(r, i)) return null;
 	let a = n < 0 ? t.top - i.bottom : i.top - t.bottom;
 	return a >= 0 ? a : null;
 }
-function kw(e, t, n, r) {
+function jw(e, t, n, r) {
 	let i = [...e.childNodes];
 	for (let e = 0; e < i.length; e++) {
 		let a = t.get(i[e]);
-		if (!a || !ww(a.parentElement) || !Tw(a)) continue;
+		if (!a || !Ew(a.parentElement) || !Dw(a)) continue;
 		let o = [i[e]], s = e, c = a;
 		for (let n = e + 1; n < i.length; n++) {
 			let e = t.get(i[n]);
 			if (e) {
-				if (!Tw(e) || !Dw(c, e)) break;
+				if (!Dw(e) || !kw(c, e)) break;
 				o.push(i[n]), c = e, s = n;
 			} else if (i[n].nodeType !== 8 && (i[n].nodeType !== 3 || !/^[ \t\n\r\f]*$/.test(i[n].data))) break;
 		}
 		if (o.length < 2) continue;
 		let l = a.getBoundingClientRect(), u = c.getBoundingClientRect();
-		if (Ew(a, l) && Ew(c, u)) {
+		if (Ow(a, l) && Ow(c, u)) {
 			let d = 0;
 			for (let e of o) {
 				let n = t.get(e), r = Z(n);
 				d = Math.max(d, n.offsetWidth + (parseFloat(r.marginLeft) || 0) + (parseFloat(r.marginRight) || 0)), t.delete(e);
 			}
 			r.set(a, o[0]).set(c, o[0]);
-			let f = u.bottom - l.top, p = Ow(a, l, -1) ?? (parseFloat(Z(a).marginTop) || 0), m = Ow(c, u, 1) ?? (parseFloat(Z(c).marginBottom) || 0);
+			let f = u.bottom - l.top, p = Aw(a, l, -1) ?? (parseFloat(Z(a).marginTop) || 0), m = Aw(c, u, 1) ?? (parseFloat(Z(c).marginBottom) || 0);
 			o[0].style.cssText = `display:block;position:static;float:none;box-sizing:border-box;padding:0;border:0;width:${d}px;min-width:${d}px;max-width:${d}px;height:${f}px;min-height:${f}px;max-height:${f}px;margin:${p}px 0 ${m}px;overflow:visible;contain:none;clear:none;visibility:hidden`;
 			for (let e = 1; e < o.length; e++) n ? o[e].style.cssText = "display:none!important" : o[e].remove();
 			for (let t = e + 1; t < s; t++) i[t].nodeType !== 1 && i[t].remove();
@@ -53970,87 +53999,87 @@ function kw(e, t, n, r) {
 		e = s;
 	}
 }
-function Aw(e, t, n) {
+function Mw(e, t, n) {
 	let r = t.clip?.husks;
 	if (!r) return null;
 	let i = !!e?.querySelector?.("style"), a = /* @__PURE__ */ new Map(), o = /* @__PURE__ */ new Set();
 	for (let e of r.keys()) e.parentNode && o.add(e.parentNode);
-	for (let e of o) kw(e, r, i, a);
-	for (let [e, i] of r) jw(e, i, t, n), a.set(i, e);
+	for (let e of o) jw(e, r, i, a);
+	for (let [e, i] of r) Nw(e, i, t, n), a.set(i, e);
 	return r.clear(), a;
 }
-function jw(e, t, n, r) {
+function Nw(e, t, n, r) {
 	let i = Z(t);
-	if (!Bx(t) && t.localName !== "legend" && pN.test(i.display) && i.float === "none" && i.clear === "none" && i.position !== "absolute" && i.position !== "fixed" && i.writingMode === "horizontal-tb" && i.counterReset === "none" && i.counterIncrement === "none" && (i.counterSet || "none") === "none" && (i.anchorName || "none") === "none" && (i.zoom || "1") === "1") {
+	if (!Hx(t) && t.localName !== "legend" && hN.test(i.display) && i.float === "none" && i.clear === "none" && i.position !== "absolute" && i.position !== "fixed" && i.writingMode === "horizontal-tb" && i.counterReset === "none" && i.counterIncrement === "none" && (i.counterSet || "none") === "none" && (i.anchorName || "none") === "none" && (i.zoom || "1") === "1") {
 		let t = `display:${i.display};width:0;height:0;margin:${i.marginTop} ${i.marginRight} ${i.marginBottom} ${i.marginLeft};padding:0;border:0;`;
 		(i.overflowX !== "visible" || i.overflowY !== "visible") && (t += `overflow:${i.overflowX} ${i.overflowY};`), i.contain !== "none" && (t += `contain:${i.contain};`), (i.columnCount !== "auto" || i.columnWidth !== "auto") && (t += `columns:${i.columnWidth} ${i.columnCount};`), i.verticalAlign !== "baseline" && (t += `vertical-align:${i.verticalAlign};`), i.order !== "0" && (t += `order:${i.order};`), i.alignSelf !== "auto" && (t += `align-self:${i.alignSelf};`), i.justifySelf !== "auto" && (t += `justify-self:${i.justifySelf};`);
 		let n = `${i.gridRowStart} / ${i.gridColumnStart} / ${i.gridRowEnd} / ${i.gridColumnEnd}`;
 		n !== "auto / auto / auto / auto" && (t += `grid-area:${n};`), e.style.cssText = t;
-	} else vC(t, e, n, r);
-	let { width: a, height: o } = IC(t);
+	} else bC(t, e, n, r);
+	let { width: a, height: o } = RC(t);
 	a > 0 && (e.style.width = `${a}px`, e.style.minWidth = `${a}px`, e.style.maxWidth = `${a}px`), o > 0 && (e.style.height = `${o}px`, e.style.minHeight = `${o}px`, e.style.maxHeight = `${o}px`), e.style.visibility = "hidden";
 	let s = t.parentElement ? Z(t.parentElement).display : "";
 	if (!/flex|grid|table/.test(s) && !i.display.startsWith("inline") && i.float === "none" && (i.position === "static" || i.position === "relative")) {
-		let n = t.getBoundingClientRect(), r = Ow(t, n, -1);
+		let n = t.getBoundingClientRect(), r = Aw(t, n, -1);
 		r !== null && (e.style.marginTop = `${r}px`);
-		let i = Ow(t, n, 1);
+		let i = Aw(t, n, 1);
 		i !== null && (e.style.marginBottom = `${i}px`);
 	}
 	e.style.boxSizing = "border-box";
 }
-async function Mw(e, t, n) {
+async function Pw(e, t, n) {
 	if (!e) throw Error("[SnapDOM] The element cannot be null or undefined.");
 	for (; t.slicer?.due();) await t.slicer.pause();
 	let r = null, i = null;
 	if (e.nodeType === Node.ELEMENT_NODE) {
-		let r = (e.localName || e.tagName || "").toLowerCase(), i = b5(e);
-		if (i && (e.id === "snapdom-sandbox" || e.hasAttribute("data-snapdom-sandbox")) || e !== n.element && i || Gk.has(r)) return null;
+		let r = (e.localName || e.tagName || "").toLowerCase(), i = S5(e);
+		if (i && (e.id === "snapdom-sandbox" || e.hasAttribute("data-snapdom-sandbox")) || e !== n.element && i || qk.has(r)) return null;
 		if (r === "foreignobject" && e.parentElement?.closest?.("foreignObject")) return Q(t, "Skipped a nested <foreignObject>; it can't be captured."), null;
 		if (r === "source" && e.parentElement?.localName === "picture") return null;
 	}
 	if (e.nodeType === Node.TEXT_NODE) {
 		if (t.selection) {
-			let n = ow(e, t.selection);
+			let n = cw(e, t.selection);
 			if (n) return n;
 		}
 		return e.cloneNode(!0);
 	}
 	if (e.nodeType !== Node.ELEMENT_NODE) return e.cloneNode(!0);
 	if (e.getAttribute("data-capture") === "exclude") {
-		if (n.excludeMode === "hide") return hw(e);
+		if (n.excludeMode === "hide") return _w(e);
 		if (n.excludeMode === "remove") return null;
 	}
 	if (n.exclude && Array.isArray(n.exclude)) for (let t of n.exclude) try {
 		if (e.matches?.(t)) {
-			if (n.excludeMode === "hide") return hw(e);
+			if (n.excludeMode === "hide") return _w(e);
 			if (n.excludeMode === "remove") return null;
 		}
 	} catch {
 		Q(n, `Invalid exclude selector "${t}"; ignored.`);
 	}
 	if (n.excludePredicates) for (let t of n.excludePredicates) try {
-		if (t(e)) return n.excludeMode === "remove" ? null : hw(e);
+		if (t(e)) return n.excludeMode === "remove" ? null : _w(e);
 	} catch (e) {
 		Q(n, "Your exclude function threw; the element was kept.", e);
 	}
 	if (typeof n.filter == "function") try {
 		if (!n.filter(e)) {
-			if (n.filterMode === "hide") return hw(e);
+			if (n.filterMode === "hide") return _w(e);
 			if (n.filterMode === "remove") return null;
 		}
 	} catch (e) {
 		Q(n, "Your filter function threw; the element was kept.", e);
 	}
-	if (e !== n.element && !cN.has(e.localName) && !Bx(e) && Z(e).display === "none") {
+	if (e !== n.element && !uN.has(e.localName) && !Hx(e) && Z(e).display === "none") {
 		let r = e.cloneNode(!1);
 		e.tagName === "IMG" && (r.removeAttribute("src"), r.removeAttribute("srcset")), r.style.setProperty("display", "none", "important");
 		for (let i of e.querySelectorAll("style")) {
-			let e = await Mw(i, t, n);
+			let e = await Pw(i, t, n);
 			e && r.appendChild(e);
 		}
 		return r;
 	}
-	if (t.clip && Sw(e, t.clip)) return Cw(e, t.clip);
+	if (t.clip && ww(e, t.clip)) return Tw(e, t.clip);
 	if (t.resolveNodeHooks) for (let r of t.resolveNodeHooks) {
 		let i;
 		try {
@@ -54059,27 +54088,27 @@ async function Mw(e, t, n) {
 			Q(t, "A plugin's resolveNode hook threw; ignored it.", e);
 		}
 		if (i === null) return null;
-		if (i?.nodeType) return i.nodeType === Node.ELEMENT_NODE && (t.nodeMap.set(i, e), vC(e, i, t, n)), i;
+		if (i?.nodeType) return i.nodeType === Node.ELEMENT_NODE && (t.nodeMap.set(i, e), bC(e, i, t, n)), i;
 	}
-	let a = hN.get(e.tagName);
+	let a = _N.get(e.tagName);
 	if (a && (e.tagName === "IFRAME" || e.getAttribute("data-capture") !== "placeholder")) {
 		let r = await a(e, t, n);
 		if (r !== void 0) return r;
 	}
 	if (e.getAttribute("data-capture") === "placeholder") {
 		let r = e.cloneNode(!1);
-		t.nodeMap.set(r, e), vC(e, r, t, n);
+		t.nodeMap.set(r, e), bC(e, r, t, n);
 		let i = document.createElement("div");
 		return i.textContent = e.getAttribute("data-placeholder-text") || "", i.style.cssText = "color:#666;font-size:12px;text-align:center;line-height:1.4;padding:0.5em;box-sizing:border-box;", r.appendChild(i), r;
 	}
 	let o;
 	try {
-		if (o = e.cloneNode(!1), xC(e, o), t.nodeMap.set(o, e), e.tagName === "IMG") {
-			MC(e, o, n);
+		if (o = e.cloneNode(!1), CC(e, o), t.nodeMap.set(o, e), e.tagName === "IMG") {
+			PC(e, o, n);
 			try {
 				let t = window.getComputedStyle(e), n = parseFloat(t.width), r = parseFloat(t.height);
 				if (!(n > 0) || !(r > 0)) {
-					let i = IC(e), a = (e) => parseFloat(t.getPropertyValue(e)) || 0, o = t.getPropertyValue("box-sizing") === "border-box";
+					let i = RC(e), a = (e) => parseFloat(t.getPropertyValue(e)) || 0, o = t.getPropertyValue("box-sizing") === "border-box";
 					n > 0 || (n = i.width - (o ? 0 : a("padding-left") + a("padding-right") + a("border-left-width") + a("border-right-width"))), r > 0 || (r = i.height - (o ? 0 : a("padding-top") + a("padding-bottom") + a("border-top-width") + a("border-bottom-width")));
 				}
 				let i = Math.round((n || 0) * 1e3) / 1e3, a = Math.round((r || 0) * 1e3) / 1e3;
@@ -54104,28 +54133,28 @@ async function Mw(e, t, n) {
 	}
 	let s = null, c = e.localName, l = c === "input", u = c === "textarea", d = l || u || c === "select";
 	if (u) {
-		let { width: t, height: n } = IC(e), r = t || e.getBoundingClientRect().width || 0, i = n || e.getBoundingClientRect().height || 0;
+		let { width: t, height: n } = RC(e), r = t || e.getBoundingClientRect().width || 0, i = n || e.getBoundingClientRect().height || 0;
 		r && (o.style.width = `${r}px`), i && (o.style.height = `${i}px`), (r || i) && (o.style.boxSizing = "border-box");
 	}
 	if (l) {
 		let n = (e.type || "text").toLowerCase();
-		if ((n === "checkbox" || n === "radio") && (Z5() || e.indeterminate)) {
-			let { el: n, applyVisual: r } = qC(e);
+		if ((n === "checkbox" || n === "radio") && ($5() || e.indeterminate)) {
+			let { el: n, applyVisual: r } = YC(e);
 			t.nodeMap.set(n, e), s = r, o = n;
-		} else if (n === "range" && (Z5() || X5())) {
-			let { el: n, applyVisual: r } = KC(e);
+		} else if (n === "range" && ($5() || Q5())) {
+			let { el: n, applyVisual: r } = JC(e);
 			t.nodeMap.set(n, e), s = r, o = n;
-		} else if (n === "color" && X5()) {
+		} else if (n === "color" && Q5()) {
 			let t = o, n = e.value || "#000000";
 			s = () => {
 				t.style.setProperty("background-color", n, "important"), t.style.setProperty("color", "transparent", "important"), t.style.setProperty("-webkit-text-fill-color", "transparent", "important"), t.style.setProperty("appearance", "none", "important"), t.style.setProperty("-webkit-appearance", "none", "important");
 			}, t.removeAttribute("value");
-		} else if ((n === "date" || n === "time" || n === "datetime-local") && (Z5() || X5())) {
+		} else if ((n === "date" || n === "time" || n === "datetime-local") && ($5() || Q5())) {
 			o.setAttribute("type", "text");
 			let t = e.value;
 			n === "date" && e.valueAsDate && (t = e.valueAsDate.toLocaleDateString(void 0, { timeZone: "UTC" })), o.value = t, o.setAttribute("value", t);
 		} else {
-			let t = Ix(e) ? Lx(e.value) : e.value;
+			let t = Rx(e) ? zx(e.value) : e.value;
 			(t || e.hasAttribute("value")) && (o.value = t, o.setAttribute("value", t)), e.checked !== void 0 && (o.checked = e.checked, e.checked ? o.setAttribute("checked", "") : o.removeAttribute("checked"), e.indeterminate && (o.indeterminate = e.indeterminate));
 		}
 	}
@@ -54140,12 +54169,12 @@ async function Mw(e, t, n) {
 		let n = e.getAttribute("aria-invalid");
 		n !== null && o.setAttribute("aria-invalid", n);
 	}
-	if (yC(e) || vC(e, o, t, n), s && s(), n.captureSelection && (l || u)) try {
-		cw(e, o);
+	if (xC(e) || bC(e, o, t, n), s && s(), n.captureSelection && (l || u)) try {
+		uw(e, o);
 	} catch (e) {
 		Q(t, "Couldn't copy the selection of a text field.", e);
 	}
-	if (Bx(e) && !yC(e)) {
+	if (Hx(e) && !xC(e)) {
 		let t = [
 			"fill",
 			"stroke",
@@ -54175,39 +54204,39 @@ async function Mw(e, t, n) {
 				t && o.style.setProperty(e, t);
 			}
 			e.localName === "stop" && (o.style.setProperty("stop-color", n.getPropertyValue("stop-color")), o.style.setProperty("stop-opacity", n.getPropertyValue("stop-opacity")));
-			let r = uw(e);
-			r && mw(e, o, n, r);
+			let r = fw(e);
+			r && gw(e, o, n, r);
 		} catch {}
 	}
 	let f = e.shadowRoot, p = null;
 	if (f) {
-		p = /* @__PURE__ */ new Set(), b7(f);
+		p = /* @__PURE__ */ new Set(), S7(f);
 		for (let e of f.querySelectorAll("slot")) for (let t of e.assignedNodes?.() || []) p.add(t);
 		let r = t.shadowScopes ||= /* @__PURE__ */ new WeakMap(), i = 0;
 		for (let t = e; t = t.assignedSlot || t.parentNode || (t.nodeType === 11 ? t.host : null);) t.shadowRoot && r.has(t.shadowRoot) && i++;
-		let a = `s${t.shadowScopeSeq = (t.shadowScopeSeq || 0) + 1}`, s = AC(f, t.shadowSheets ||= /* @__PURE__ */ new WeakMap()), c = (t.shadowGroups ||= [])[i] ||= /* @__PURE__ */ new Map(), l = s && c.get(s), u = "";
+		let a = `s${t.shadowScopeSeq = (t.shadowScopeSeq || 0) + 1}`, s = MC(f, t.shadowSheets ||= /* @__PURE__ */ new WeakMap()), c = (t.shadowGroups ||= [])[i] ||= /* @__PURE__ */ new Map(), l = s && c.get(s), u = "";
 		l || (l = {
 			id: a,
-			vars: NC(s),
-			share: !Bk.test(s),
-			unstable: lM.test(s)
-		}, s && c.set(s, l), !t.shadowPseudo && /::?(?:before|after|first-l|marker)|counter/.test(s) && (t.shadowPseudo = !0), u = OC(s, `[data-sd~="${a}"]`, a));
+			vars: FC(s),
+			share: !Hk.test(s),
+			unstable: dM.test(s)
+		}, s && c.set(s, l), !t.shadowPseudo && /::?(?:before|after|first-l|marker)|counter/.test(s) && (t.shadowPseudo = !0), u = AC(s, `[data-sd~="${a}"]`, a));
 		let d = l.id === a ? a : `${a} ${l.id}`;
 		r.set(f, l.id), l.share && (t.shadowShare ||= /* @__PURE__ */ new WeakMap()).set(f, l.unstable), o.setAttribute("data-sd", d);
-		let m = PC(e, l.vars, `[data-sd="${d}"]`);
-		jC(o, m + u, i);
+		let m = IC(e, l.vars, `[data-sd="${d}"]`);
+		NC(o, m + u, i);
 		let h = [], g = !1;
 		for (let e of Array.from(f.childNodes)) if (e.nodeType !== Node.ELEMENT_NODE || e.tagName !== "STYLE") {
 			if (e.nodeType !== Node.ELEMENT_NODE && (e.nodeType !== Node.TEXT_NODE || !t.selection)) {
 				h.push(e.cloneNode(!0));
 				continue;
 			}
-			h.push(Mw(e, t, n).catch(() => null)), g = !0;
+			h.push(Pw(e, t, n).catch(() => null)), g = !0;
 		}
 		for (let e of g ? await Promise.all(h) : h) e && o.appendChild(e);
 	}
 	if (e.tagName === "SLOT") {
-		let r = t.shadowScopes?.get(e.getRootNode()), i = e.assignedNodes?.() || [], a = i.length ? e.assignedNodes?.({ flatten: !0 }) || i : [], o = a.length ? a : Array.from(e.childNodes), s = document.createDocumentFragment(), c = await Promise.all(o.map((e) => Mw(e, t, n).then((e) => (e && i.length && FC(e, r), e || null)).catch(() => null)));
+		let r = t.shadowScopes?.get(e.getRootNode()), i = e.assignedNodes?.() || [], a = i.length ? e.assignedNodes?.({ flatten: !0 }) || i : [], o = a.length ? a : Array.from(e.childNodes), s = document.createDocumentFragment(), c = await Promise.all(o.map((e) => Pw(e, t, n).then((e) => (e && i.length && LC(e, r), e || null)).catch(() => null)));
 		return s.append(...c.filter((e) => !!e)), s;
 	}
 	let m = [], h = !1;
@@ -54216,10 +54245,10 @@ async function Mw(e, t, n) {
 			m.push(r.cloneNode(!0));
 			continue;
 		}
-		m.push(Mw(r, t, n).catch(() => null)), h = !0;
+		m.push(Pw(r, t, n).catch(() => null)), h = !0;
 	}
 	for (let e of h ? await Promise.all(m) : m) e && o.appendChild(e);
-	if (r && Rx(o, "select")) {
+	if (r && Bx(o, "select")) {
 		let e = !1;
 		for (let n of o.options) {
 			let i = r.has(t.nodeMap.get(n));
@@ -54230,9 +54259,9 @@ async function Mw(e, t, n) {
 			e.hidden = !0, e.style.setProperty("display", "none", "important"), e.setAttribute("selected", ""), e.value = "", o.appendChild(e);
 		}
 	}
-	return i !== null && Rx(o, "textarea") && (o.textContent = i), o;
+	return i !== null && Bx(o, "textarea") && (o.textContent = i), o;
 }
-async function Nw(e, t, n) {
+async function Fw(e, t, n) {
 	let r = !1;
 	try {
 		r = !!(e.contentDocument || e.contentWindow?.document);
@@ -54240,15 +54269,15 @@ async function Nw(e, t, n) {
 		Q(t, "Couldn't tell if an iframe is same-origin; treated it as cross-origin.", e);
 	}
 	if (r) try {
-		return await zC(e, t, n);
+		return await VC(e, t, n);
 	} catch (e) {
-		Q5(t, "iframe-failed", "same-origin iframe failed to rasterize", e), Q(n, "Couldn't capture an iframe, so it was left out.", e);
+		e7(t, "iframe-failed", "same-origin iframe failed to rasterize", e), Q(n, "Couldn't capture an iframe, so it was left out.", e);
 	}
-	r || (Q5(t, "iframe-cross-origin", `cross-origin iframe replaced by ${n.placeholders ? "a placeholder" : "a spacer"}`, e), Q(n, n.placeholders ? "Can't capture a cross-origin iframe; showing a placeholder. Set placeholders: false to hide it." : "Can't capture a cross-origin iframe; left it out.", e));
-	let { width: i, height: a } = IC(e), o = document.createElement("div");
-	return o.style.cssText = n.placeholders ? `width:${i}px;height:${a}px;background-image:repeating-linear-gradient(45deg,#ddd,#ddd 5px,#f9f9f9 5px,#f9f9f9 10px);display:flex;align-items:center;justify-content:center;font-size:12px;color:#555;border:1px solid #aaa;` : `display:inline-block;width:${i}px;height:${a}px;visibility:hidden;`, vC(e, o, t, n), o;
+	r || (e7(t, "iframe-cross-origin", `cross-origin iframe replaced by ${n.placeholders ? "a placeholder" : "a spacer"}`, e), Q(n, n.placeholders ? "Can't capture a cross-origin iframe; showing a placeholder. Set placeholders: false to hide it." : "Can't capture a cross-origin iframe; left it out.", e));
+	let { width: i, height: a } = RC(e), o = document.createElement("div");
+	return o.style.cssText = n.placeholders ? `width:${i}px;height:${a}px;background-image:repeating-linear-gradient(45deg,#ddd,#ddd 5px,#f9f9f9 5px,#f9f9f9 10px);display:flex;align-items:center;justify-content:center;font-size:12px;color:#555;border:1px solid #aaa;` : `display:inline-block;width:${i}px;height:${a}px;visibility:hidden;`, bC(e, o, t, n), o;
 }
-function Pw(e) {
+function Iw(e) {
 	try {
 		let t = Math.max(1, Math.min(32, e.width)), n = Math.max(1, Math.min(32, e.height)), r = document.createElement("canvas");
 		r.width = t, r.height = n;
@@ -54262,7 +54291,7 @@ function Pw(e) {
 		return !1;
 	}
 }
-function Fw(e, t, n) {
+function Lw(e, t, n) {
 	try {
 		let r = e.getImageData(0, 0, t, n).data;
 		for (let e = 3; e < r.length; e += 4) if (r[e] !== 255) return !1;
@@ -54271,7 +54300,7 @@ function Fw(e, t, n) {
 		return !1;
 	}
 }
-function Iw(e) {
+function Rw(e) {
 	try {
 		let t = e.getContext("webgl2") || e.getContext("webgl");
 		return !!t && !t.getContextAttributes()?.preserveDrawingBuffer;
@@ -54279,24 +54308,24 @@ function Iw(e) {
 		return !1;
 	}
 }
-async function Lw(e, t, n) {
+async function zw(e, t, n) {
 	let r = "";
 	try {
-		let t = Pw(e);
-		t ? (await W5(), t = Pw(e)) : Iw(e) && await W5();
+		let t = Iw(e);
+		t ? (await K5(), t = Iw(e)) : Rw(e) && await K5();
 		let n = null;
 		if (!t) {
 			n = e.getContext("2d", { willReadFrequently: !0 });
 			try {
 				n && n.getImageData(0, 0, 1, 1);
 			} catch {}
-			X5() && await W5();
+			Q5() && await K5();
 		}
 		if (r = e.toDataURL("image/png"), !r || r === "data:,") {
 			try {
 				n && n.getImageData(0, 0, 1, 1);
 			} catch {}
-			if (await W5(), r = e.toDataURL("image/png"), !r || r === "data:,") {
+			if (await K5(), r = e.toDataURL("image/png"), !r || r === "data:,") {
 				let t = document.createElement("canvas");
 				t.width = e.width, t.height = e.height;
 				let n = t.getContext("2d");
@@ -54304,17 +54333,17 @@ async function Lw(e, t, n) {
 			}
 		}
 	} catch (n) {
-		Q5(t, "canvas-tainted", "a canvas tainted by cross-origin images cannot be read; it renders blank", e), Q(t, "Couldn't read the pixels of a canvas; used its fallback content.", n);
+		e7(t, "canvas-tainted", "a canvas tainted by cross-origin images cannot be read; it renders blank", e), Q(t, "Couldn't read the pixels of a canvas; used its fallback content.", n);
 	}
-	n && n.debug && r && Pw(e) && Q(t, "Empty canvas; capture after its first frame", e);
+	n && n.debug && r && Iw(e) && Q(t, "Empty canvas; capture after its first frame", e);
 	let i = document.createElement("img");
 	i.decoding = "sync", i.loading = "eager", r && (i.src = r), i.width = e.width, i.height = e.height;
-	let { width: a, height: o } = IC(e);
+	let { width: a, height: o } = RC(e);
 	a > 0 && (i.style.width = `${a}px`), o > 0 && (i.style.height = `${o}px`), i.style.boxSizing = "border-box";
 	let s = Z(e), c = (e) => parseFloat(e) || 0;
-	return i.dataset.snapdomWidth = String(a - c(s.paddingLeft) - c(s.paddingRight) - c(s.borderLeftWidth) - c(s.borderRightWidth)), i.dataset.snapdomHeight = String(o - c(s.paddingTop) - c(s.paddingBottom) - c(s.borderTopWidth) - c(s.borderBottomWidth)), t.nodeMap.set(i, e), vC(e, i, t, n), i;
+	return i.dataset.snapdomWidth = String(a - c(s.paddingLeft) - c(s.paddingRight) - c(s.borderLeftWidth) - c(s.borderRightWidth)), i.dataset.snapdomHeight = String(o - c(s.paddingTop) - c(s.paddingBottom) - c(s.borderTopWidth) - c(s.borderBottomWidth)), t.nodeMap.set(i, e), bC(e, i, t, n), i;
 }
-async function Rw(e, t, n) {
+async function Bw(e, t, n) {
 	let r = "", i = e.poster && e.paused && !e.currentTime && !e.played.length, a = document.createElement("img");
 	try {
 		a.decoding = "sync", a.loading = "eager";
@@ -54323,23 +54352,23 @@ async function Rw(e, t, n) {
 		let t = document.createElement("canvas");
 		t.width = e.videoWidth || e.offsetWidth || 320, t.height = e.videoHeight || e.offsetHeight || 240;
 		let n = t.getContext("2d");
-		n && (n.drawImage(e, 0, 0, t.width, t.height), r = t.toDataURL(Fw(n, t.width, t.height) ? "image/jpeg" : "image/png", mN), r && r !== "data:," || (r = ""));
+		n && (n.drawImage(e, 0, 0, t.width, t.height), r = t.toDataURL(Lw(n, t.width, t.height) ? "image/jpeg" : "image/png", gN), r && r !== "data:," || (r = ""));
 	} catch (e) {
 		Q(t, "Couldn't capture a video frame; used its poster.", e);
 	}
 	r ? a.src = r : e.poster && (a.src = e.poster), a.width = e.videoWidth || e.offsetWidth || 0, a.height = e.videoHeight || e.offsetHeight || 0;
-	let { width: o, height: s } = IC(e);
-	return o > 0 && (a.style.width = `${o}px`), s > 0 && (a.style.height = `${s}px`), a.style.boxSizing = "border-box", a.style.objectFit = "contain", t.nodeMap.set(a, e), vC(e, a, t, n), a;
+	let { width: o, height: s } = RC(e);
+	return o > 0 && (a.style.width = `${o}px`), s > 0 && (a.style.height = `${s}px`), a.style.boxSizing = "border-box", a.style.objectFit = "contain", t.nodeMap.set(a, e), bC(e, a, t, n), a;
 }
-async function zw(e, t, n) {
+async function Vw(e, t, n) {
 	if (!e.controls) return;
-	let { width: r, height: i } = IC(e), a = Math.round(r || e.offsetWidth || 300), o = Math.round(i || e.offsetHeight || 54), s = o / 2, c = Math.max(4, o * .16), l = o * .34, u = a - o * .34, d = l + c + o * .55, f = Math.max(0, u - o * .7 - d), p = Math.max(9, Math.round(o * .24)), m = `<svg xmlns="http://www.w3.org/2000/svg" width="${a}" height="${o}" viewBox="0 0 ${a} ${o}"><rect width="${a}" height="${o}" rx="${Math.min(o / 2, 10)}" fill="#f1f3f4"/><path d="M ${l} ${s - c} L ${l + c} ${s} L ${l} ${s + c} Z" fill="#5f6368"/><rect x="${d}" y="${s - 1.5}" width="${f}" height="3" rx="1.5" fill="#bdc1c6"/><circle cx="${d}" cy="${s}" r="${Math.max(3, o * .09)}" fill="#5f6368"/><text x="${u}" y="${s}" fill="#5f6368" font-family="sans-serif" font-size="${p}" text-anchor="end" dominant-baseline="central">0:00</text></svg>`, h = document.createElement("img");
+	let { width: r, height: i } = RC(e), a = Math.round(r || e.offsetWidth || 300), o = Math.round(i || e.offsetHeight || 54), s = o / 2, c = Math.max(4, o * .16), l = o * .34, u = a - o * .34, d = l + c + o * .55, f = Math.max(0, u - o * .7 - d), p = Math.max(9, Math.round(o * .24)), m = `<svg xmlns="http://www.w3.org/2000/svg" width="${a}" height="${o}" viewBox="0 0 ${a} ${o}"><rect width="${a}" height="${o}" rx="${Math.min(o / 2, 10)}" fill="#f1f3f4"/><path d="M ${l} ${s - c} L ${l + c} ${s} L ${l} ${s + c} Z" fill="#5f6368"/><rect x="${d}" y="${s - 1.5}" width="${f}" height="3" rx="1.5" fill="#bdc1c6"/><circle cx="${d}" cy="${s}" r="${Math.max(3, o * .09)}" fill="#5f6368"/><text x="${u}" y="${s}" fill="#5f6368" font-family="sans-serif" font-size="${p}" text-anchor="end" dominant-baseline="central">0:00</text></svg>`, h = document.createElement("img");
 	try {
 		h.decoding = "sync", h.loading = "eager";
 	} catch {}
-	return h.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(m)}`, h.width = a, h.height = o, h.style.width = `${a}px`, h.style.height = `${o}px`, t.nodeMap.set(h, e), vC(e, h, t, n), h;
+	return h.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(m)}`, h.width = a, h.height = o, h.style.width = `${a}px`, h.style.height = `${o}px`, t.nodeMap.set(h, e), bC(e, h, t, n), h;
 }
-async function Bw(e, t, n) {
+async function Hw(e, t, n) {
 	let r = e.getAttribute("data") || e.getAttribute("src") || "", i = (e.getAttribute("type") || "").toLowerCase(), a = /^image\//.test(i) || /\.(png|jpe?g|gif|webp|avif|bmp|ico|svg)(\?|#|$)/i.test(r);
 	if (r && a) {
 		let i = document.createElement("img");
@@ -54347,16 +54376,16 @@ async function Bw(e, t, n) {
 			i.decoding = "sync", i.loading = "eager";
 		} catch {}
 		i.src = r;
-		let { width: a, height: o } = IC(e);
-		return a > 0 && (i.style.width = `${a}px`), o > 0 && (i.style.height = `${o}px`), i.style.boxSizing = "border-box", t.nodeMap.set(i, e), vC(e, i, t, n), i;
+		let { width: a, height: o } = RC(e);
+		return a > 0 && (i.style.width = `${a}px`), o > 0 && (i.style.height = `${o}px`), i.style.boxSizing = "border-box", t.nodeMap.set(i, e), bC(e, i, t, n), i;
 	}
-	if (RC(e)) try {
-		let r = await zC(e, t, n);
+	if (BC(e)) try {
+		let r = await VC(e, t, n);
 		if (r) return r;
 	} catch {}
-	r && (Q5(t, "embed-fallback", `<${e.localName}> not capturable, using its fallback content: ${r}`), Q(n, `Couldn't capture <${e.localName}>${i ? ` (${i})` : ""}; showing its fallback content.`));
+	r && (e7(t, "embed-fallback", `<${e.localName}> not capturable, using its fallback content: ${r}`), Q(n, `Couldn't capture <${e.localName}>${i ? ` (${i})` : ""}; showing its fallback content.`));
 }
-function Vw(e = {}, t = null) {
+function Uw(e = {}, t = null) {
 	return {
 		styleMap: t ? t.styleMap : /* @__PURE__ */ new Map(),
 		styleCache: t ? t.styleCache : /* @__PURE__ */ new WeakMap(),
@@ -54378,7 +54407,7 @@ function Vw(e = {}, t = null) {
 		artifacts: null
 	};
 }
-function Hw(e, t, n) {
+function Ww(e, t, n) {
 	return {
 		options: t,
 		styleMap: e.styleMap,
@@ -54416,41 +54445,41 @@ function Hw(e, t, n) {
 		reconcileRisk: 0
 	};
 }
-function Uw(e) {
+function Gw(e) {
 	return e.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
-function Ww(e, t) {
+function Kw(e, t) {
 	let n = Array.isArray(e) ? e : e ? [e] : [], r = [];
-	for (let e of n) e instanceof RegExp ? r.push(e.global || e.sticky ? new RegExp(e.source, e.flags.replace(/[gy]/g, "")) : e) : typeof e == "string" ? r.push(new RegExp(Uw(e), "i")) : Q(t, "Ignored an iconFonts entry: use a string or a RegExp.", e);
+	for (let e of n) e instanceof RegExp ? r.push(e.global || e.sticky ? new RegExp(e.source, e.flags.replace(/[gy]/g, "")) : e) : typeof e == "string" ? r.push(new RegExp(Gw(e), "i")) : Q(t, "Ignored an iconFonts entry: use a string or a RegExp.", e);
 	return r;
 }
-function Gw(e, t) {
+function qw(e, t) {
 	let n = typeof e == "string" ? e : "";
-	for (let e of gN) if (e.test(n)) return !0;
+	for (let e of vN) if (e.test(n)) return !0;
 	if (t) {
 		for (let e of t) if (e instanceof RegExp && e.test(n)) return !0;
 	}
 	return !!(/icon/i.test(n) || /glyph/i.test(n) || /symbols/i.test(n) || /feather/i.test(n) || /fontawesome/i.test(n));
 }
-function Kw(e, t) {
+function Jw(e, t) {
 	if (typeof e != "string" || !e) return !1;
 	let n;
 	try {
 		n = new URL(e, typeof location < "u" ? location.href : void 0);
 	} catch {
-		return Gw(e, t);
+		return qw(e, t);
 	}
 	let r = n.searchParams.getAll("family").flatMap((e) => e.split("|")).map((e) => e.split(":")[0].trim()).filter(Boolean);
-	return r.length ? r.every((e) => Gw(e, t)) : Gw(e, t);
+	return r.length ? r.every((e) => qw(e, t)) : qw(e, t);
 }
-async function qw(e, t, n, r = 32, i = "#000", a = "normal") {
+async function Yw(e, t, n, r = 32, i = "#000", a = "normal") {
 	t = t.replace(/^['"]+|['"]+$/g, "");
 	let o = window.devicePixelRatio || 1;
 	try {
-		await G5();
+		await q5();
 	} catch {}
 	let s = document.createElement("span");
-	y5(s), s.textContent = e, s.style.position = "absolute", s.style.visibility = "hidden", s.style.fontFamily = `"${t}"`, s.style.fontWeight = n || "normal", s.style.fontStyle = a || "normal", s.style.fontSize = `${r}px`, s.style.lineHeight = "1", s.style.whiteSpace = "nowrap", s.style.padding = "0", s.style.margin = "0", document.body.appendChild(s);
+	x5(s), s.textContent = e, s.style.position = "absolute", s.style.visibility = "hidden", s.style.fontFamily = `"${t}"`, s.style.fontWeight = n || "normal", s.style.fontStyle = a || "normal", s.style.fontSize = `${r}px`, s.style.lineHeight = "1", s.style.whiteSpace = "nowrap", s.style.padding = "0", s.style.margin = "0", document.body.appendChild(s);
 	let c = s.getBoundingClientRect(), l = Math.ceil(c.width), u = Math.ceil(c.height);
 	document.body.removeChild(s);
 	let d = document.createElement("canvas");
@@ -54468,16 +54497,16 @@ async function qw(e, t, n, r = 32, i = "#000", a = "normal") {
 		descent: Number.isFinite(m) ? m : 0
 	};
 }
-function Jw(e = "") {
+function Xw(e = "") {
 	let t = String(e).toLowerCase();
 	return /\bmaterial\s*icons\b/.test(t) || /\bmaterial\s*symbols\b/.test(t);
 }
-function Yw(e = "") {
+function Zw(e = "") {
 	let t = Object.create(null), n = String(e || ""), r = /['"]?\s*([A-Za-z]{3,4})\s*['"]?\s*([+-]?\d+(?:\.\d+)?)\s*/g, i;
 	for (; i = r.exec(n);) t[i[1].toUpperCase()] = Number(i[2]);
 	return t;
 }
-async function Xw(e, t, n) {
+async function Qw(e, t, n) {
 	let r = String(e || ""), i = r.toLowerCase(), a = String(t || "").toLowerCase();
 	if (/\bmaterial\s*icons\b/.test(i) && !/\bsymbols\b/.test(i) || !/\bmaterial\s*symbols\b/.test(i)) return {
 		familyForMeasure: r,
@@ -54486,32 +54515,32 @@ async function Xw(e, t, n) {
 	let o = n && (n.FILL ?? n.fill), s = "outlined";
 	/\brounded\b/.test(a) || /\bround\b/.test(a) ? s = "rounded" : /\bsharp\b/.test(a) ? s = "sharp" : /\boutlined\b/.test(a) && (s = "outlined");
 	let c = o === 1, l = null;
-	if (c && (s === "outlined" && _N.materialIconsFilled ? l = {
-		url: _N.materialIconsFilled,
+	if (c && (s === "outlined" && yN.materialIconsFilled ? l = {
+		url: yN.materialIconsFilled,
 		alias: "snapdom-mi-filled"
-	} : s === "rounded" && _N.materialIconsRound ? l = {
-		url: _N.materialIconsRound,
+	} : s === "rounded" && yN.materialIconsRound ? l = {
+		url: yN.materialIconsRound,
 		alias: "snapdom-mi-round"
-	} : s === "sharp" && _N.materialIconsSharp && (l = {
-		url: _N.materialIconsSharp,
+	} : s === "sharp" && yN.materialIconsSharp && (l = {
+		url: yN.materialIconsSharp,
 		alias: "snapdom-mi-sharp"
 	})), !l) return {
 		familyForMeasure: r,
 		familyForCanvas: r
 	};
-	if (!vN.has(l.alias)) try {
+	if (!bN.has(l.alias)) try {
 		let e = new FontFace(l.alias, `url(${l.url})`, {
 			style: "normal",
 			weight: "400"
 		});
-		await e.load(), document.fonts.add(e), vN.set(l.alias, !0);
+		await e.load(), document.fonts.add(e), bN.set(l.alias, !0);
 	} catch {
-		return vN.set(l.alias, !1), {
+		return bN.set(l.alias, !1), {
 			familyForMeasure: r,
 			familyForCanvas: r
 		};
 	}
-	if (vN.get(l.alias) === !1) return {
+	if (bN.get(l.alias) === !1) return {
 		familyForMeasure: r,
 		familyForCanvas: r
 	};
@@ -54521,22 +54550,22 @@ async function Xw(e, t, n) {
 		familyForCanvas: u
 	};
 }
-async function Zw(e = "Material Icons", t = 24) {
+async function $w(e = "Material Icons", t = 24) {
 	try {
-		await Promise.all([document.fonts.load(`400 ${t}px "${String(e).replace(/["']/g, "")}"`), G5()]);
+		await Promise.all([document.fonts.load(`400 ${t}px "${String(e).replace(/["']/g, "")}"`), q5()]);
 	} catch {}
 }
-function Qw(e) {
+function eT(e) {
 	let t = e.getPropertyValue("-webkit-text-fill-color")?.trim() || "", n = /^transparent$/i.test(t) || /rgba?\(\s*0\s*,\s*0\s*,\s*0\s*,\s*0\s*\)/i.test(t);
 	if (t && !n && t.toLowerCase() !== "currentcolor") return t;
 	let r = e.color?.trim();
 	return r && r !== "inherit" ? r : "#000";
 }
-async function $w(e, { family: t = "Material Icons", weight: n = "normal", fontSize: r = 32, color: i = "#000", variation: a = "", className: o = "" } = {}) {
-	let s = String(t || "").replace(/^['"]+|['"]+$/g, ""), c = window.devicePixelRatio || 1, { familyForMeasure: l, familyForCanvas: u } = await Xw(s, o, Yw(a));
-	await Zw(u.replace(/^["']+|["']+$/g, ""), r);
+async function tT(e, { family: t = "Material Icons", weight: n = "normal", fontSize: r = 32, color: i = "#000", variation: a = "", className: o = "" } = {}) {
+	let s = String(t || "").replace(/^['"]+|['"]+$/g, ""), c = window.devicePixelRatio || 1, { familyForMeasure: l, familyForCanvas: u } = await Qw(s, o, Zw(a));
+	await $w(u.replace(/^["']+|["']+$/g, ""), r);
 	let d = document.createElement("span");
-	y5(d), d.textContent = e, d.style.position = "absolute", d.style.visibility = "hidden", d.style.left = "-99999px", d.style.whiteSpace = "nowrap", d.style.fontFamily = l, d.style.fontWeight = String(n || "normal"), d.style.fontSize = `${r}px`, d.style.lineHeight = "1", d.style.margin = "0", d.style.padding = "0", d.style.fontFeatureSettings = "'liga' 1", d.style.fontVariantLigatures = "normal", d.style.color = i, document.body.appendChild(d);
+	x5(d), d.textContent = e, d.style.position = "absolute", d.style.visibility = "hidden", d.style.left = "-99999px", d.style.whiteSpace = "nowrap", d.style.fontFamily = l, d.style.fontWeight = String(n || "normal"), d.style.fontSize = `${r}px`, d.style.lineHeight = "1", d.style.margin = "0", d.style.padding = "0", d.style.fontFeatureSettings = "'liga' 1", d.style.fontVariantLigatures = "normal", d.style.color = i, document.body.appendChild(d);
 	let f = d.getBoundingClientRect(), p = Math.max(1, Math.ceil(f.width)), m = Math.max(1, Math.ceil(f.height));
 	document.body.removeChild(d);
 	let h = document.createElement("canvas");
@@ -54552,7 +54581,7 @@ async function $w(e, { family: t = "Material Icons", weight: n = "normal", fontS
 		height: m
 	};
 }
-async function eT(e, t, n = /* @__PURE__ */ new Map()) {
+async function nT(e, t, n = /* @__PURE__ */ new Map()) {
 	if (e?.nodeType !== 1) return 0;
 	let r = ".material-icons, [class*=\"material-symbols\"]", i = Array.from(e.querySelectorAll(r)).filter((e) => e && e.textContent && e.textContent.trim());
 	if (e.matches?.(r) && e.textContent && e.textContent.trim() && i.unshift(e), i.length === 0) return 0;
@@ -54563,14 +54592,14 @@ async function eT(e, t, n = /* @__PURE__ */ new Map()) {
 		let t = i[e], r = n && n.get(t) || a[e] || null;
 		try {
 			let e = getComputedStyle(r || t), n = e.fontFamily || "Material Icons";
-			if (!Jw(n)) continue;
+			if (!Xw(n)) continue;
 			let i = (r || t).textContent.trim();
 			if (!i) continue;
-			let a = parseInt(e.fontSize, 10) || 24, { dataUrl: s, width: c, height: l } = await $w(i, {
+			let a = parseInt(e.fontSize, 10) || 24, { dataUrl: s, width: c, height: l } = await tT(i, {
 				family: n,
 				weight: e.fontWeight && e.fontWeight !== "normal" ? e.fontWeight : "normal",
 				fontSize: a,
-				color: Qw(e),
+				color: eT(e),
 				variation: e.fontVariationSettings && e.fontVariationSettings !== "normal" ? e.fontVariationSettings : "",
 				className: (r || t).className || ""
 			});
@@ -54581,16 +54610,16 @@ async function eT(e, t, n = /* @__PURE__ */ new Map()) {
 	}
 	return o;
 }
-function tT(e, t, n, r) {
+function rT(e, t, n, r) {
 	if (!t?.size) return 0;
 	let i = /* @__PURE__ */ new Map(), a = /* @__PURE__ */ new Map(), o = /* @__PURE__ */ new Map(), s = 0;
 	for (let c of e) {
 		let e = t.get(c);
-		if (!e || c.nodeType !== 1 || bN.has(c.firstChild)) continue;
+		if (!e || c.nodeType !== 1 || SN.has(c.firstChild)) continue;
 		let l = i.get(e);
 		if (l === void 0) {
-			let t = yN.exec(e)?.[1];
-			l = !1, t && (l = a.get(t)) === void 0 && a.set(t, l = Gw(t, r)), i.set(e, l);
+			let t = xN.exec(e)?.[1];
+			l = !1, t && (l = a.get(t)) === void 0 && a.set(t, l = qw(t, r)), i.set(e, l);
 		}
 		if (!l) continue;
 		let u = c.dataset?.snapdomPseudo, d = u ? n.get(c.parentNode) : n.get(c);
@@ -54598,21 +54627,21 @@ function tT(e, t, n, r) {
 		let f = getComputedStyle(d, u || null);
 		if (f.display !== "inline" && f.display !== "inline-block") continue;
 		let p = `${f.fontFamily}|${f.fontSize}|${f.fontWeight}|${f.fontStyle}|${f.fontStretch}|${f.lineHeight}`, m = o.get(p);
-		if (m === void 0 && o.set(p, m = rT(d.ownerDocument, f)), !m) continue;
+		if (m === void 0 && o.set(p, m = aT(d.ownerDocument, f)), !m) continue;
 		let h = c.ownerDocument.createElement("span");
-		bN.add(h), h.style.cssText = `display:inline-block;width:0;height:${m.height}px;vertical-align:${-m.descent}px`, c.style.lineHeight = "0", c.insertBefore(h, c.firstChild), h.nextSibling === null && nT(c, d), s++;
+		SN.add(h), h.style.cssText = `display:inline-block;width:0;height:${m.height}px;vertical-align:${-m.descent}px`, c.style.lineHeight = "0", c.insertBefore(h, c.firstChild), h.nextSibling === null && iT(c, d), s++;
 	}
 	return s;
 }
-function nT(e, t) {
+function iT(e, t) {
 	let n = getComputedStyle(t.parentElement || t).whiteSpace;
 	if (n !== "normal" && n !== "nowrap" && n !== "pre-line") return;
 	let r = e.previousSibling, i = e.nextSibling;
 	r?.nodeType !== 3 || i?.nodeType !== 3 || /[ \t\n]$/.test(r.data) && (i.data = i.data.replace(/^[ \t\n]+/, ""));
 }
-function rT(e, t) {
+function aT(e, t) {
 	let n = e.createElement("div");
-	y5(n), n.style.cssText = `position:absolute;left:-9999px;top:0;visibility:hidden;white-space:nowrap;margin:0;padding:0;border:0;font-family:${t.fontFamily};font-size:${t.fontSize};font-weight:${t.fontWeight};font-style:${t.fontStyle};font-stretch:${t.fontStretch};line-height:${t.lineHeight}`;
+	x5(n), n.style.cssText = `position:absolute;left:-9999px;top:0;visibility:hidden;white-space:nowrap;margin:0;padding:0;border:0;font-family:${t.fontFamily};font-size:${t.fontSize};font-weight:${t.fontWeight};font-style:${t.fontStyle};font-stretch:${t.fontStretch};line-height:${t.lineHeight}`;
 	let r = e.createElement("span");
 	r.style.cssText = "display:inline-block;width:0;height:0;vertical-align:baseline", n.appendChild(r), (e.body || e.documentElement).appendChild(n);
 	try {
@@ -54625,15 +54654,15 @@ function rT(e, t) {
 		n.remove();
 	}
 }
-function iT(e) {
+function oT(e) {
 	return /\bcounter\s*\(|\bcounters\s*\(/.test(e || "");
 }
-function aT(e, t = !1) {
+function sT(e, t = !1) {
 	let n = "", r = Math.max(1, e);
 	for (; r > 0;) r--, n = String.fromCharCode(97 + r % 26) + n, r = Math.floor(r / 26);
 	return t ? n.toUpperCase() : n;
 }
-function oT(e, t = !0) {
+function cT(e, t = !0) {
 	let n = [
 		[1e3, "M"],
 		[900, "CM"],
@@ -54652,7 +54681,7 @@ function oT(e, t = !0) {
 	for (let [e, t] of n) for (; r >= e;) i += t, r -= e;
 	return t ? i : i.toLowerCase();
 }
-function sT(e, t) {
+function lT(e, t) {
 	switch ((t || "decimal").toLowerCase()) {
 		case "decimal": return String(e);
 		case "decimal-leading-zero": {
@@ -54660,11 +54689,11 @@ function sT(e, t) {
 			return (e < 0 ? "-" : "") + (t < 10 ? "0" : "") + String(t);
 		}
 		case "lower-alpha":
-		case "lower-latin": return aT(e, !1);
+		case "lower-latin": return sT(e, !1);
 		case "upper-alpha":
-		case "upper-latin": return aT(e, !0);
-		case "lower-roman": return oT(e, !1);
-		case "upper-roman": return oT(e, !0);
+		case "upper-latin": return sT(e, !0);
+		case "lower-roman": return cT(e, !1);
+		case "upper-roman": return cT(e, !0);
 		case "none": return "";
 		case "disc": return "•";
 		case "circle": return "◦";
@@ -54672,7 +54701,7 @@ function sT(e, t) {
 		default: return String(e);
 	}
 }
-function cT(e, t) {
+function uT(e, t) {
 	let n = (e || "").trim().split(/[\s,]+/).filter(Boolean), r = [];
 	for (let e = 0; e < n.length; e++) {
 		let i = n[e];
@@ -54682,8 +54711,8 @@ function cT(e, t) {
 	}
 	return r;
 }
-function lT(e) {
-	let t = /* @__PURE__ */ new WeakMap(), n = Ux(e) ? e.documentElement : e, r = (e) => e && e.tagName === "LI", i = /* @__PURE__ */ new WeakMap(), a = (e) => {
+function dT(e) {
+	let t = /* @__PURE__ */ new WeakMap(), n = Gx(e) ? e.documentElement : e, r = (e) => e && e.tagName === "LI", i = /* @__PURE__ */ new WeakMap(), a = (e) => {
 		let t = /* @__PURE__ */ new Map();
 		for (let [n, r] of e) t.set(n, r.slice());
 		return t;
@@ -54698,7 +54727,7 @@ function lT(e) {
 		try {
 			c = s?.counterReset;
 		} catch {}
-		if (c && c !== "none") for (let [e, n] of cT(c, 0)) {
+		if (c && c !== "none") for (let [e, n] of uT(c, 0)) {
 			let r = t.get(e);
 			if (r && r.length) {
 				let t = r.slice();
@@ -54709,7 +54738,7 @@ function lT(e) {
 		try {
 			l = s?.counterSet;
 		} catch {}
-		if (l && l !== "none") for (let [e, t] of cT(l, 0)) {
+		if (l && l !== "none") for (let [e, t] of uT(l, 0)) {
 			let n = o.get(e) || [];
 			n.length === 0 && n.push(0), n[n.length - 1] = t, o.set(e, n);
 		}
@@ -54717,7 +54746,7 @@ function lT(e) {
 		try {
 			u = s?.counterIncrement;
 		} catch {}
-		if (u && u !== "none") for (let [e, t] of cT(u, 1)) {
+		if (u && u !== "none") for (let [e, t] of uT(u, 1)) {
 			let n = o.get(e) || [];
 			n.length === 0 && n.push(0), n[n.length - 1] += t, o.set(e, n);
 		}
@@ -54754,40 +54783,40 @@ function lT(e) {
 		}
 	};
 }
-function uT(e, t, n) {
+function fT(e, t, n) {
 	if (!e || e === "none") return e;
 	try {
-		return e.replace(xN, (e, r, i) => {
-			let a = (String(i).match(SN) || []).map((e) => e.trim());
+		return e.replace(CN, (e, r, i) => {
+			let a = (String(i).match(wN) || []).map((e) => e.trim());
 			if (r === "counter") {
 				let e = a[0]?.replace(/^["']|["']$/g, ""), r = (a[1] || "decimal").toLowerCase();
-				return sT(n.get(t, e), r);
+				return lT(n.get(t, e), r);
 			}
 			{
 				let e = a[0]?.replace(/^["']|["']$/g, ""), r = a[1]?.replace(/^["']|["']$/g, "") ?? "", i = (a[2] || "decimal").toLowerCase(), o = n.getStack(t, e);
-				return o.length ? o.map((e) => sT(e, i)).join(r) : "";
+				return o.length ? o.map((e) => lT(e, i)).join(r) : "";
 			}
 		});
 	} catch {
 		return "- ";
 	}
 }
-function dT(e) {
+function pT(e) {
 	let t = e.adoptedStyleSheets;
 	if (!Array.isArray(t)) return;
 	let n = t.length + "/";
 	for (let e of t) n += e.cssRules.length + ",";
-	let r = CN.get(e);
-	CN.set(e, n), r !== void 0 && r !== n && l7();
+	let r = TN.get(e);
+	TN.set(e, n), r !== void 0 && r !== n && d7();
 }
-function fT(e) {
+function mT(e) {
 	let t;
 	return !!((t = e.borderTopStyle) && t !== "none" && t !== "hidden" && parseFloat(e.borderTopWidth) > 0 || (t = e.borderRightStyle) && t !== "none" && t !== "hidden" && parseFloat(e.borderRightWidth) > 0 || (t = e.borderBottomStyle) && t !== "none" && t !== "hidden" && parseFloat(e.borderBottomWidth) > 0 || (t = e.borderLeftStyle) && t !== "none" && t !== "hidden" && parseFloat(e.borderLeftWidth) > 0);
 }
-function pT(e, t) {
+function hT(e, t) {
 	let n = null, r = () => {
 		if (!n) try {
-			n = lT(e);
+			n = dT(e);
 		} catch (e) {
 			Q(t, "Couldn't compute CSS counters; list numbers may be off.", e), n = {
 				get: () => 0,
@@ -54805,7 +54834,7 @@ function pT(e, t) {
 		}
 	};
 }
-function mT(e) {
+function gT(e) {
 	let t = !1;
 	for (let n = 0; n < e.length; n++) {
 		let r = e[n];
@@ -54814,7 +54843,7 @@ function mT(e) {
 	}
 	return e;
 }
-function hT(e) {
+function _T(e) {
 	return e.replace(/\\(?:([0-9a-fA-F]{1,6})[ \t\n]?|([\s\S]))/g, (e, t, n) => {
 		if (t) {
 			let e = parseInt(t, 16);
@@ -54823,17 +54852,17 @@ function hT(e) {
 		return n === "\n" ? "" : n;
 	});
 }
-function gT(e) {
+function vT(e) {
 	if (!e) return "";
 	let t = [], n = /"((?:\\[\s\S]|[^"\\])*)"|'((?:\\[\s\S]|[^'\\])*)'/g, r = 0, i;
 	for (; i = n.exec(e);) {
 		let a = e.slice(r, i.index).trim();
-		a && t.push(a), t.push(hT(i[1] === void 0 ? i[2] : i[1])), r = n.lastIndex;
+		a && t.push(a), t.push(_T(i[1] === void 0 ? i[2] : i[1])), r = n.lastIndex;
 	}
 	let a = e.slice(r).trim();
 	return a && t.push(a), t.join("");
 }
-function _T(e, t, n) {
+function yT(e, t, n) {
 	let r = e.parentElement, i = r && n ? n.get(r) : null;
 	return i ? {
 		get(e, n) {
@@ -54852,8 +54881,8 @@ function _T(e, t, n) {
 		}
 	} : t;
 }
-function vT(e, t, n) {
-	let r = /* @__PURE__ */ new Map(), i = (e, t) => cT(e, t).map(([e, t]) => ({
+function bT(e, t, n) {
+	let r = /* @__PURE__ */ new Map(), i = (e, t) => uT(e, t).map(([e, t]) => ({
 		name: e,
 		num: t
 	})), a = i(t?.counterReset, 0), o = i(t?.counterSet, 0), s = i(t?.counterIncrement, 1);
@@ -54889,7 +54918,7 @@ function vT(e, t, n) {
 		incs: s
 	};
 }
-function yT(e, t, n, r, i, a) {
+function xT(e, t, n, r, i, a) {
 	try {
 		if (r === null) {
 			if (e.getRootNode() !== (e.ownerDocument || document)) return;
@@ -54913,7 +54942,7 @@ function yT(e, t, n, r, i, a) {
 		t.setAttribute(l, ""), n.pseudoCSS = (n.pseudoCSS || "") + `[${l}]${i}{${c}}`;
 	} catch {}
 }
-function bT(e, t) {
+function ST(e, t) {
 	if (!/\b(?:no-)?(?:open|close)-quote\b/.test(e)) return e;
 	let n = "“", r = "”";
 	try {
@@ -54926,28 +54955,28 @@ function bT(e, t) {
 	} catch {}
 	return n = n.replace(/"/g, ""), r = r.replace(/"/g, ""), e.replace(/"[^"]*"|\b(no-open-quote|no-close-quote|open-quote|close-quote)\b/g, (e, t) => t ? t === "open-quote" ? `"${n}"` : t === "close-quote" ? `"${r}"` : "\"\"" : e);
 }
-function xT(e, t, n, r) {
+function CT(e, t, n, r) {
 	let i = t.content;
 	if (!i || i === "none" || i === "normal") return {
 		text: "",
 		incs: []
 	};
-	i = mT(i), i = bT(i, e);
+	i = gT(i), i = ST(i, e);
 	let a = t.counterIncrement;
-	if (!iT(i) && (!a || a === "none")) return {
-		text: gT(i),
+	if (!oT(i) && (!a || a === "none")) return {
+		text: vT(i),
 		incs: []
 	};
-	let o = vT(e, t, _T(e, n, r));
+	let o = bT(e, t, yT(e, n, r));
 	return {
-		text: gT(iT(i) ? uT(i, e, o) : i),
+		text: vT(oT(i) ? fT(i, e, o) : i),
 		incs: o.incs || [],
 		derived: o
 	};
 }
-function ST(e, t) {
+function wT(e, t) {
 	if (t.shadowPseudo) return !1;
-	let n = wS(e), r = [];
+	let n = ES(e), r = [];
 	for (let e of [
 		"before",
 		"after",
@@ -54967,11 +54996,11 @@ function ST(e, t) {
 		return !1;
 	}
 }
-async function CT(e, t, n, r, i = !1) {
-	if (e?.nodeType !== 1 || t?.nodeType !== 1 || (n.slicer?.due() && await n.slicer.pause(), e.tagName === "TEXTAREA") || !i && (E7(), dT(e.ownerDocument || document), ST(e, n))) return;
-	n.siblingCounters ||= /* @__PURE__ */ new WeakMap(), n.counterCtx ||= pT(e.ownerDocument || document, n);
-	let a = n.counterCtx, o = wS(e);
-	o.marker !== "" && yT(e, t, n, o.marker, "::marker", wN), o.firstLine !== "" && yT(e, t, n, o.firstLine, "::first-line", TN);
+async function TT(e, t, n, r, i = !1) {
+	if (e?.nodeType !== 1 || t?.nodeType !== 1 || (n.slicer?.due() && await n.slicer.pause(), e.tagName === "TEXTAREA") || !i && (O7(), pT(e.ownerDocument || document), wT(e, n))) return;
+	n.siblingCounters ||= /* @__PURE__ */ new WeakMap(), n.counterCtx ||= hT(e.ownerDocument || document, n);
+	let a = n.counterCtx, o = ES(e);
+	o.marker !== "" && xT(e, t, n, o.marker, "::marker", EN), o.firstLine !== "" && xT(e, t, n, o.firstLine, "::first-line", DN);
 	for (let i of [
 		"::before",
 		"::after",
@@ -54993,7 +55022,7 @@ async function CT(e, t, n, r, i = !1) {
 			let o = Z(e, i);
 			if (!o) continue;
 			let s = o.content, l = o.display;
-			if (s === "-moz-alt-content" || s === "none" && o.backgroundImage === "none" && (o.backgroundColor === "transparent" || o.backgroundColor === "rgba(0, 0, 0, 0)") && !fT(o) && (!o.transform || o.transform === "none") && l === "inline") continue;
+			if (s === "-moz-alt-content" || s === "none" && o.backgroundImage === "none" && (o.backgroundColor === "transparent" || o.backgroundColor === "rgba(0, 0, 0, 0)") && !mT(o) && (!o.transform || o.transform === "none") && l === "inline") continue;
 			if (l === "none" || i !== "::first-letter" && (s === "none" || s === "normal")) {
 				i === "::before" && t.setAttribute("data-snapdom-has-before", "1"), i === "::after" && t.setAttribute("data-snapdom-has-after", "1");
 				continue;
@@ -55007,13 +55036,13 @@ async function CT(e, t, n, r, i = !1) {
 				if (!d || /[\uD800-\uDFFF]/.test(d)) continue;
 				let p = document.createElement("span");
 				p.textContent = d, p.setAttribute("data-snapdom-pseudo", "::first-letter");
-				let m = yS(e, n), h = P5(H5(o, m), "span", !0, !1, "", m);
+				let m = xS(e, n), h = I5(W5(o, m), "span", !0, !1, "", m);
 				n.styleMap.set(p, h);
 				let g = document.createTextNode(f);
 				t.replaceChild(g, c), t.insertBefore(p, g), l && t.insertBefore(document.createTextNode(l), p);
 				continue;
 			}
-			let u = s ?? "", d = u === "" || u === "none" || u === "normal", { text: f, incs: p, derived: m } = xT(e, o, a, n.siblingCounters), h = o.backgroundImage, g = o.backgroundColor, _ = o.fontFamily, v = parseInt(o.fontSize) || 32, y = parseInt(o.fontWeight) || !1, b = o.fontStyle || "normal", x = o.color || "#000", S = o.transform, C = Gw(_, r?.__iconMatchers), w = !d && f !== "", T = h && h !== "none", E = g && g !== "transparent" && g !== "rgba(0, 0, 0, 0)", D = fT(o), O = S && S !== "none", k = u !== "none" && u !== "normal", A = /^inline-/.test(l || ""), j = k && ((parseFloat(o.width) || 0) > 0 || (parseFloat(o.height) || 0) > 0 || A), M = o.boxShadow, N = o.outlineStyle, P = k && M && M !== "none", F = k && N && N !== "none" && (parseFloat(o.outlineWidth) || 0) > 0;
+			let u = s ?? "", d = u === "" || u === "none" || u === "normal", { text: f, incs: p, derived: m } = CT(e, o, a, n.siblingCounters), h = o.backgroundImage, g = o.backgroundColor, _ = o.fontFamily, v = parseInt(o.fontSize) || 32, y = parseInt(o.fontWeight) || !1, b = o.fontStyle || "normal", x = o.color || "#000", S = o.transform, C = qw(_, r?.__iconMatchers), w = !d && f !== "", T = h && h !== "none", E = g && g !== "transparent" && g !== "rgba(0, 0, 0, 0)", D = mT(o), O = S && S !== "none", k = u !== "none" && u !== "normal", A = /^inline-/.test(l || ""), j = k && ((parseFloat(o.width) || 0) > 0 || (parseFloat(o.height) || 0) > 0 || A), M = o.boxShadow, N = o.outlineStyle, P = k && M && M !== "none", F = k && N && N !== "none" && (parseFloat(o.outlineWidth) || 0) > 0;
 			if (!(w || T || E || D || O || j || P || F)) {
 				if (p && p.length && e.parentElement) {
 					let t = n.siblingCounters.get(e.parentElement) || /* @__PURE__ */ new Map();
@@ -55028,22 +55057,22 @@ async function CT(e, t, n, r, i = !1) {
 				Number.isFinite(i) || (i = r * 1.5), e.getBoundingClientRect().height < i * 1.6 && (t.style.whiteSpace = "nowrap", te = !0);
 			}
 			let L = document.createElement("span");
-			L.setAttribute("data-snapdom-pseudo", i), L.style.pointerEvents = "none", te ? L.style.whiteSpace = "nowrap" : t.style.getPropertyValue(hM) === "nowrap" && L.style.setProperty(hM, "nowrap");
-			let ne = kS(e, i, o, n), R = (Z(e).display || "").toLowerCase(), re = R.includes("flex") || R.includes("grid");
+			L.setAttribute("data-snapdom-pseudo", i), L.style.pointerEvents = "none", te ? L.style.whiteSpace = "nowrap" : t.style.getPropertyValue(_M) === "nowrap" && L.style.setProperty(_M, "nowrap");
+			let ne = jS(e, i, o, n), R = (Z(e).display || "").toLowerCase(), re = R.includes("flex") || R.includes("grid");
 			if (re) {
 				let e = ne["min-width"];
 				e && e !== "auto" && e !== "0px" || (ne["min-width"] = "0px");
 			}
 			let ie = w;
 			ie && !ee && parseFloat(o.height) >= 1.5 * (parseFloat(o.lineHeight) || (parseFloat(o.fontSize) || 16) * 1.2) && (ie = !1, L.style.whiteSpace = o.whiteSpace);
-			let ae = P5(ne, "span", ie, re, "", yS(e, n));
+			let ae = I5(ne, "span", ie, re, "", xS(e, n));
 			if (n.styleMap.set(L, ae), C && f && [...f].length === 1) {
-				let { dataUrl: e, height: t, advance: n, descent: r } = await qw(f, _, y, v, x, b), i = document.createElement("img");
+				let { dataUrl: e, height: t, advance: n, descent: r } = await Yw(f, _, y, v, x, b), i = document.createElement("img");
 				i.src = e, i.style = `height:${v}px;width:${n / t * v}px;object-fit:contain;vertical-align:${-r}px;`, L.appendChild(i);
 			} else if (f && I) {
-				let t = jx(f, typeof devicePixelRatio < "u" && devicePixelRatio || 1) ?? kx(f);
+				let t = Nx(f, typeof devicePixelRatio < "u" && devicePixelRatio || 1) ?? jx(f);
 				if (t?.trim()) try {
-					let e = await e5(Px(t), {
+					let e = await n5(Ix(t), {
 						as: "dataURL",
 						useProxy: r.useProxy,
 						debug: r.debug
@@ -55061,7 +55090,7 @@ async function CT(e, t, n, r, i = !1) {
 				L.style.backgroundClip = o.backgroundClip, T && (L.style.backgroundRepeat = o.backgroundRepeat, L.style.backgroundSize = o.backgroundSize, o.backgroundPositionX && o.backgroundPositionY ? (L.style.backgroundPositionX = o.backgroundPositionX, L.style.backgroundPositionY = o.backgroundPositionY) : L.style.backgroundPosition = o.backgroundPosition, L.style.backgroundOrigin = o.backgroundOrigin, L.style.backgroundAttachment = o.backgroundAttachment, L.style.backgroundBlendMode = o.backgroundBlendMode);
 			} catch {}
 			if (T) try {
-				let e = U5(h), t = await Promise.all(e.map((e) => t5(e, r)));
+				let e = G5(h), t = await Promise.all(e.map((e) => r5(e, r)));
 				L.style.backgroundImage = t.join(", ");
 			} catch (e) {
 				Q(r, `Couldn't load the ${i} background image.`, e);
@@ -55069,7 +55098,7 @@ async function CT(e, t, n, r, i = !1) {
 			E && (L.style.backgroundColor = g);
 			let oe = o.maskImage || o.webkitMaskImage;
 			if (oe && oe !== "none") try {
-				let e = (await Promise.all(U5(oe).map((e) => t5(e, r)))).join(", ");
+				let e = (await Promise.all(G5(oe).map((e) => r5(e, r)))).join(", ");
 				L.style.maskImage = e, L.style.webkitMaskImage = e;
 				for (let e of [
 					"maskSize",
@@ -55096,24 +55125,24 @@ async function CT(e, t, n, r, i = !1) {
 			if (!se) continue;
 			i === "::before" ? (t.setAttribute("data-snapdom-has-before", "1"), t.insertBefore(L, t.firstChild)) : (t.setAttribute("data-snapdom-has-after", "1"), t.appendChild(L));
 		} catch (t) {
-			Q5(n, "pseudo-failed", `${i} could not be copied`, e), Q(r, `Couldn't copy the ${i} of`, [e, t]);
+			e7(n, "pseudo-failed", `${i} could not be copied`, e), Q(r, `Couldn't copy the ${i} of`, [e, t]);
 		}
 	}
 	if (n.nodeMap) for (let e = t.firstElementChild; e; e = e.nextElementSibling) {
 		let t = n.nodeMap.get(e);
-		t?.nodeType === 1 && !e.hasAttribute("data-snapdom-pseudo") && await CT(t, e, n, r, !0);
+		t?.nodeType === 1 && !e.hasAttribute("data-snapdom-pseudo") && await TT(t, e, n, r, !0);
 	}
 	else {
 		let i = Array.from(t.children).filter((e) => !e.hasAttribute("data-snapdom-pseudo")), a = Array.from(e.children);
-		for (let e = 0; e < Math.min(a.length, i.length); e++) await CT(a[e], i[e], n, r, !0);
+		for (let e = 0; e < Math.min(a.length, i.length); e++) await TT(a[e], i[e], n, r, !0);
 	}
 }
-function wT(e) {
+function ET(e) {
 	for (let [t, n] of e) try {
-		TT(t, n);
+		DT(t, n);
 	} catch {}
 }
-function TT(e, t) {
+function DT(e, t) {
 	let n = e.ownerDocument.defaultView, r = n.getComputedStyle(e), i = [...e.getClientRects()];
 	if (!i.length) return;
 	let a = i[0].left + parseFloat(r.borderLeftWidth), o = i[0].top + parseFloat(r.borderTopWidth), s;
@@ -55138,9 +55167,9 @@ function TT(e, t) {
 		top: -1 / 0,
 		bottom: 1 / 0
 	}];
-	let c = t.ownerDocument, l = `sd-bct-${Math.random().toString(36).slice(2, 9)}`, u = DN.map((e) => `${e}:${r.getPropertyValue(e)}`).join(";").replace(/"/g, "'"), d = "";
+	let c = t.ownerDocument, l = `sd-bct-${Math.random().toString(36).slice(2, 9)}`, u = kN.map((e) => `${e}:${r.getPropertyValue(e)}`).join(";").replace(/"/g, "'"), d = "";
 	s.forEach((e, t) => {
-		let n = `<svg xmlns="${EN}" width="${e.w}" height="${e.h}"><foreignObject width="100%" height="100%"><div xmlns="http://www.w3.org/1999/xhtml" style="width:${e.w}px;height:${e.h}px;${u}"></div></foreignObject></svg>`;
+		let n = `<svg xmlns="${ON}" width="${e.w}" height="${e.h}"><foreignObject width="100%" height="100%"><div xmlns="http://www.w3.org/1999/xhtml" style="width:${e.w}px;height:${e.h}px;${u}"></div></foreignObject></svg>`;
 		d += `<pattern id="${l}-${t}" patternUnits="userSpaceOnUse" x="${e.x}" y="${e.y}" width="${e.w}" height="${e.h}"><image width="${e.w}" height="${e.h}" preserveAspectRatio="none" href="data:image/svg+xml;charset=utf-8,${encodeURIComponent(n)}"/></pattern>`;
 	});
 	let f = "", p = c.createElement("canvas").getContext("2d"), m = e.ownerDocument.createTreeWalker(e, NodeFilter.SHOW_TEXT), h = e.ownerDocument.createRange();
@@ -55169,12 +55198,12 @@ function TT(e, t) {
 		});
 	}
 	if (!f) return;
-	let g = c.createElementNS(EN, "svg");
+	let g = c.createElementNS(ON, "svg");
 	g.setAttribute("style", "position:absolute;left:0;top:0;width:1px;height:1px;overflow:visible;pointer-events:none"), g.innerHTML = `<defs>${d}</defs>${f}`, r.position === "static" && t.style.setProperty("position", "relative", "important"), t.style.setProperty("color", "transparent", "important"), t.style.setProperty("-webkit-text-fill-color", "transparent", "important"), t.insertBefore(g, t.firstChild);
 }
-function ET(e, t, n) {
+function OT(e, t, n) {
 	if (!e || e?.nodeType !== 1) return;
-	let r = e.ownerDocument || document, i = t || r, a = Bx(e) && e.localName === "svg" ? [e] : Array.from(e.querySelectorAll("svg")), o = /url\(\s*["']?\s*#([^)"']+)/g, s = [
+	let r = e.ownerDocument || document, i = t || r, a = Hx(e) && e.localName === "svg" ? [e] : Array.from(e.querySelectorAll("svg")), o = /url\(\s*["']?\s*#([^)"']+)/g, s = [
 		"fill",
 		"stroke",
 		"filter",
@@ -55239,7 +55268,7 @@ function ET(e, t, n) {
 			"maskImage",
 			"webkitMaskImage"
 		], r = (e) => {
-			if (Bx(e)) return;
+			if (Hx(e)) return;
 			let t;
 			try {
 				t = getComputedStyle(e);
@@ -55295,8 +55324,8 @@ function ET(e, t, n) {
 		}
 	}
 }
-function DT(e, t) {
-	let n = ON.get(e), r = e.style;
+function kT(e, t) {
+	let n = AN.get(e), r = e.style;
 	if (!n) {
 		let i = r.cssText, a = e.hasAttribute("style");
 		n = {
@@ -55312,27 +55341,27 @@ function DT(e, t) {
 			originalCSS: i,
 			forcedCSS: r.cssText,
 			hadStyle: a
-		}, x5(e, i, n.forcedCSS), ON.set(e, n);
+		}, C5(e, i, n.forcedCSS), AN.set(e, n);
 	}
 	n.users++;
 	let i = !1;
 	return () => {
 		if (!i && (i = !0, !--n.users)) {
-			if (ON.delete(e), r.cssText === n.forcedCSS) r.cssText = n.originalCSS;
+			if (AN.delete(e), r.cssText === n.forcedCSS) r.cssText = n.originalCSS;
 			else for (let e of n.saved) r.getPropertyValue(e.property) !== e.forcedValue || r.getPropertyPriority(e.property) !== "important" || (e.value ? r.setProperty(e.property, e.value, e.priority) : r.removeProperty(e.property));
 			!n.hadStyle && !r.length && (e.getAttribute("style"), e.removeAttribute("style"));
 		}
 	};
 }
-function OT(e, t = null, n = null) {
+function AT(e, t = null, n = null) {
 	let r = [], i = (e) => {
-		if (!zx(e)) return;
-		if (ON.has(e)) {
-			r.push(DT(e, []));
+		if (!Vx(e)) return;
+		if (AN.has(e)) {
+			r.push(kT(e, []));
 			return;
 		}
 		let t = getComputedStyle(e);
-		(t.contentVisibility || t.getPropertyValue("content-visibility") || "") === "auto" && r.push(DT(e, [["content-visibility", "visible"]]));
+		(t.contentVisibility || t.getPropertyValue("content-visibility") || "") === "auto" && r.push(kT(e, [["content-visibility", "visible"]]));
 	};
 	try {
 		if (n) for (let e of n) i(e);
@@ -55361,12 +55390,12 @@ function OT(e, t = null, n = null) {
 		} catch {}
 	};
 }
-function kT(e, t, n, r, i, a) {
+function jT(e, t, n, r, i, a) {
 	let o = a.compressedAssets ||= /* @__PURE__ */ new WeakMap(), s = o.get(e);
 	s || (s = {
-		token: String(++MN),
+		token: String(++PN),
 		properties: []
-	}, o.set(e, s), e.setAttribute(AN, s.token));
+	}, o.set(e, s), e.setAttribute(MN, s.token));
 	let c = s.properties.find((e) => e.kind === t && e.name === n);
 	c ? (c.compressed !== r && (c.original = r), c.compressed = i) : s.properties.push({
 		kind: t,
@@ -55375,33 +55404,33 @@ function kT(e, t, n, r, i, a) {
 		compressed: i
 	});
 }
-function AT(e, t) {
+function MT(e, t) {
 	let n = /* @__PURE__ */ new Map();
 	if (!e || !t) return n;
-	let r = [e, ...e.querySelectorAll(`[${AN}]`)];
+	let r = [e, ...e.querySelectorAll(`[${MN}]`)];
 	for (let e of r) {
 		let r = t.get(e);
-		if (!r || e.getAttribute(AN) !== r.token) continue;
-		let i = r.properties.filter((t) => NN(e, t) === t.compressed).map((e) => Object.freeze({ ...e }));
+		if (!r || e.getAttribute(MN) !== r.token) continue;
+		let i = r.properties.filter((t) => FN(e, t) === t.compressed).map((e) => Object.freeze({ ...e }));
 		i.length && n.set(r.token, Object.freeze(i));
 	}
 	return n;
 }
-function jT(e, t) {
+function NT(e, t) {
 	if (!e || !t) return;
 	let n = 0;
-	for (let r of [e, ...e.querySelectorAll(`[${AN}]`)]) {
+	for (let r of [e, ...e.querySelectorAll(`[${MN}]`)]) {
 		let e = t.get(r);
-		e && (e.token = String(++n), r.setAttribute(AN, e.token));
+		e && (e.token = String(++n), r.setAttribute(MN, e.token));
 	}
 }
-async function MT(e, t) {
+async function PT(e, t) {
 	if (!t?.size || typeof e != "string" || !e.startsWith("data:image/svg+xml")) return e;
 	let n = e.indexOf(","), r = new DOMParser().parseFromString(decodeURIComponent(e.slice(n + 1)), "image/svg+xml");
 	if (r.querySelector("parsererror")) return e;
 	let i = !1;
-	for (let e of r.querySelectorAll(`[${AN}]`)) for (let n of t.get(e.getAttribute(AN)) || []) {
-		if (NN(e, n) !== n.compressed) continue;
+	for (let e of r.querySelectorAll(`[${MN}]`)) for (let n of t.get(e.getAttribute(MN)) || []) {
+		if (FN(e, n) !== n.compressed) continue;
 		let t = await n.original;
 		if (t != null) {
 			if (typeof t != "string") {
@@ -55411,17 +55440,17 @@ async function MT(e, t) {
 					n.onload = () => t(n.result), n.onerror = () => t(null), n.readAsDataURL(e);
 				}), t == null) continue;
 			}
-			n.kind === "style" ? e.style.setProperty(n.name, t, e.style.getPropertyPriority(n.name)) : n.name === "xlink:href" ? e.setAttributeNS(jN, n.name, t) : e.setAttribute(n.name, t), i = !0;
+			n.kind === "style" ? e.style.setProperty(n.name, t, e.style.getPropertyPriority(n.name)) : n.name === "xlink:href" ? e.setAttributeNS(NN, n.name, t) : e.setAttribute(n.name, t), i = !0;
 		}
 	}
 	return i ? `data:image/svg+xml;charset=utf-8,${encodeURIComponent(new XMLSerializer().serializeToString(r))}` : e;
 }
-function NT(e) {
+function FT(e) {
 	if (e.is2D === !1) return 1 / 0;
 	let t = e.a * e.a + e.b * e.b + e.c * e.c + e.d * e.d, n = e.a * e.d - e.b * e.c;
 	return Math.sqrt((t + Math.sqrt(Math.max(0, t * t - 4 * n * n))) / 2);
 }
-function PT(e, t, n) {
+function IT(e, t, n) {
 	let r = t.element || e, i = r.isConnected ? Z(r) : r.style, a = n.clip, o = (e, t) => {
 		try {
 			return e[t]?.baseVal?.value || 0;
@@ -55430,7 +55459,7 @@ function PT(e, t, n) {
 		}
 	}, s = a?.width || r.offsetWidth || parseFloat(i?.width) || o(r, "width"), c = a?.height || r.offsetHeight || parseFloat(i?.height) || o(r, "height"), l = Number.isFinite(t.width), u = Number.isFinite(t.height);
 	if (!a && (l || u) && s && c) try {
-		let e = t.outerTransforms === !1 && n.rootTransform ? n.rootTransform : K7({
+		let e = t.outerTransforms === !1 && n.rootTransform ? n.rootTransform : J7({
 			baseTransform: i?.transform,
 			rotate: i?.rotate,
 			scale: i?.scale,
@@ -55454,7 +55483,7 @@ function PT(e, t, n) {
 		try {
 			t?.perspective && t.perspective !== "none" && (n = 1 / 0);
 			let i = t?.transform;
-			if (i && i !== "none") n *= NT(new DOMMatrix(i));
+			if (i && i !== "none") n *= FT(new DOMMatrix(i));
 			else if (e.transform?.baseVal?.numberOfItems) {
 				let t = new DOMMatrix();
 				for (let n = 0; n < e.transform.baseVal.numberOfItems; n++) {
@@ -55468,7 +55497,7 @@ function PT(e, t, n) {
 						r.f
 					]));
 				}
-				n *= NT(t);
+				n *= FT(t);
 			}
 			if (t?.scale && t.scale !== "none") {
 				let e = t.scale.trim().split(/\s+/).map((e) => parseFloat(e) / (e.endsWith("%") ? 100 : 1));
@@ -55488,17 +55517,17 @@ function PT(e, t, n) {
 		stretch: p
 	};
 }
-async function FT(e) {
+async function LT(e) {
 	let t = new Image();
 	return t.decoding = "sync", t.src = e, typeof t.decode == "function" ? (await t.decode(), t) : (await new Promise((e, n) => {
 		t.onload = () => e(), t.onerror = n;
 	}), t);
 }
-function IT(e) {
+function RT(e) {
 	let t = /^data:([^;,]+)/.exec(e);
 	return t ? t[1] : "";
 }
-function LT(e, t) {
+function zT(e, t) {
 	let n = e.indexOf(",");
 	if (n < 0 || !/;base64/i.test(e.slice(0, n))) return null;
 	let r = Math.ceil(t / 3) * 4, i = e.length - n - 1, a = Math.min(i, r);
@@ -55510,8 +55539,8 @@ function LT(e, t) {
 		return null;
 	}
 }
-function RT(e) {
-	let t = LT(e, 4096);
+function BT(e) {
+	let t = zT(e, 4096);
 	if (!t || t.length < 16) return null;
 	let n = (e) => t[e] << 8 | t[e + 1];
 	if (t[0] === 137 && t[1] === 80 && t.length >= 24) return {
@@ -55560,50 +55589,50 @@ function RT(e) {
 	}
 	return null;
 }
-function zT(e, t, n, r) {
+function VT(e, t, n, r) {
 	let i = Math.min(1, Math.max(n / e, r / t));
 	return !(i > 0) || i >= .95 ? 0 : i;
 }
-function BT() {
-	for (let e of qN.values()) e(void 0);
-	if (qN.clear(), Array.isArray(WN)) for (let e of WN) try {
+function HT() {
+	for (let e of YN.values()) e(void 0);
+	if (YN.clear(), Array.isArray(KN)) for (let e of KN) try {
 		e?.terminate();
 	} catch {}
-	WN = !1;
+	KN = !1;
 }
-function VT() {
+function UT() {
 	let e, t = null;
 	try {
-		e = URL.createObjectURL(new Blob([HN], { type: "text/javascript" })), t = new Worker(e), t.onmessage = (e) => {
-			let t = qN.get(e.data.id);
-			t && (qN.delete(e.data.id), t(e.data.error ? void 0 : e.data.url ?? null));
-		}, t.onerror = BT;
+		e = URL.createObjectURL(new Blob([WN], { type: "text/javascript" })), t = new Worker(e), t.onmessage = (e) => {
+			let t = YN.get(e.data.id);
+			t && (YN.delete(e.data.id), t(e.data.error ? void 0 : e.data.url ?? null));
+		}, t.onerror = HT;
 	} catch {
 		t = null;
 	}
 	return e && URL.revokeObjectURL(e), t;
 }
-function HT() {
-	if (WN === !1) return !1;
-	if (WN === null) {
-		if (typeof Worker > "u" || typeof OffscreenCanvas > "u") return WN = !1;
-		WN = [];
+function WT() {
+	if (KN === !1) return !1;
+	if (KN === null) {
+		if (typeof Worker > "u" || typeof OffscreenCanvas > "u") return KN = !1;
+		KN = [];
 	}
-	let e = GN++ % UN;
-	if (!WN[e]) {
-		let t = VT();
-		if (!t) return BT(), !1;
-		WN[e] = t;
+	let e = qN++ % GN;
+	if (!KN[e]) {
+		let t = UT();
+		if (!t) return HT(), !1;
+		KN[e] = t;
 	}
-	return WN[e];
+	return KN[e];
 }
-function UT(e, t, n, r, i) {
-	let a = HT();
+function GT(e, t, n, r, i) {
+	let a = WT();
 	return a ? new Promise((o) => {
-		let s = ++KN, c = setTimeout(() => {
-			qN.delete(s), o(void 0);
-		}, JN);
-		qN.set(s, (e) => {
+		let s = ++JN, c = setTimeout(() => {
+			YN.delete(s), o(void 0);
+		}, XN);
+		YN.set(s, (e) => {
 			clearTimeout(c), o(e);
 		});
 		try {
@@ -55614,46 +55643,46 @@ function UT(e, t, n, r, i) {
 				srcLength: e.length,
 				targetW: t,
 				targetH: n,
-				resFactor: FN,
-				quality: PN,
+				resFactor: LN,
+				quality: IN,
 				mime: r
 			});
 		} catch {
-			clearTimeout(c), qN.delete(s), o(void 0);
+			clearTimeout(c), YN.delete(s), o(void 0);
 		}
 	}) : Promise.resolve(void 0);
 }
-async function WT(e, t, n, r) {
+async function KT(e, t, n, r) {
 	if (typeof e != "string" || !e.startsWith("data:image") || e.startsWith("data:image/svg")) return null;
 	t = Math.ceil(t), n = Math.ceil(n);
-	let i = e.length + ":" + e.slice(0, 64) + e.slice(-64) + ":" + t + "x" + n, a = ck.compress, o = a.get(i);
-	if (o?.source === e) return o.pass = BN, o.result;
-	let s = zN.get(i);
+	let i = e.length + ":" + e.slice(0, 64) + e.slice(-64) + ":" + t + "x" + n, a = uk.compress, o = a.get(i);
+	if (o?.source === e) return o.pass = HN, o.result;
+	let s = VN.get(i);
 	if (s?.source === e && s.cache === a) return s.promise;
 	let c = (async () => {
-		let i = IT(e), a = i === "image/jpeg" ? "image/jpeg" : i === "image/webp" ? "image/webp" : "image/png", o = RT(e);
-		if (o && o.w > 0 && o.h > 0 && !zT(o.w, o.h, t, n)) return null;
-		if (e.length >= IN) {
-			let i = await UT(e, t, n, a, r);
+		let i = RT(e), a = i === "image/jpeg" ? "image/jpeg" : i === "image/webp" ? "image/webp" : "image/png", o = BT(e);
+		if (o && o.w > 0 && o.h > 0 && !VT(o.w, o.h, t, n)) return null;
+		if (e.length >= RN) {
+			let i = await GT(e, t, n, a, r);
 			if (i !== void 0) return i;
 		}
 		let s;
 		try {
-			s = await FT(e);
+			s = await LT(e);
 		} catch {
 			return null;
 		}
 		let c = s.naturalWidth || s.width, l = s.naturalHeight || s.height;
 		if (!c || !l) return null;
-		let u = zT(c, l, t, n);
+		let u = VT(c, l, t, n);
 		if (!u) return null;
-		let d = u * FN, f = Math.max(1, Math.round(c * d)), p = Math.max(1, Math.round(l * d)), m = document.createElement("canvas");
+		let d = u * LN, f = Math.max(1, Math.round(c * d)), p = Math.max(1, Math.round(l * d)), m = document.createElement("canvas");
 		m.width = f, m.height = p;
 		let h = m.getContext("2d");
 		if (!h) return null;
 		h.imageSmoothingEnabled = !0, h.imageSmoothingQuality = "high", h.drawImage(s, 0, 0, f, p);
 		try {
-			let t = m.toDataURL(a, PN);
+			let t = m.toDataURL(a, IN);
 			if (typeof t == "string" && t.startsWith("data:image") && t.length < e.length) return t;
 		} catch {}
 		return null;
@@ -55662,32 +55691,32 @@ async function WT(e, t, n, r) {
 		promise: c,
 		cache: a
 	};
-	zN.set(i, l);
+	VN.set(i, l);
 	try {
 		let t = await c;
-		return e.length + (t?.length || 0) <= LN && (a.set(i, {
+		return e.length + (t?.length || 0) <= zN && (a.set(i, {
 			source: e,
 			result: t,
-			pass: BN
-		}), VN++), t;
+			pass: HN
+		}), UN++), t;
 	} finally {
-		zN.get(i) === l && zN.delete(i);
+		VN.get(i) === l && VN.delete(i);
 	}
 }
-function GT(e, t) {
+function qT(e, t) {
 	let n = parseFloat(e.dataset.snapdomWidth) || parseFloat(e.style.width) || e.width || 0, r = parseFloat(e.dataset.snapdomHeight) || parseFloat(e.style.height) || e.height || 0;
 	return !n || !r || t?.isConnected && Z(t).objectFit === "none" ? null : {
 		w: n,
 		h: r
 	};
 }
-function KT(e) {
+function JT(e) {
 	let t = /^data:image\/(jpe?g|png|webp)[;,]|\.(jpe?g|png|webp)(?:$|[?#])/i.exec(e);
 	if (!t) return null;
 	let n = (t[1] || t[2]).toLowerCase();
 	return `image/${n === "jpg" ? "jpeg" : n}`;
 }
-async function qT(e, t, n, r) {
+async function YT(e, t, n, r) {
 	if (!t.compress || !n || r.session?.slicer || t.outerTransforms === !1 && (Number.isFinite(t.width) || Number.isFinite(t.height))) return;
 	let i = Array.from(e.querySelectorAll("img"));
 	e.tagName === "IMG" && i.unshift(e);
@@ -55695,22 +55724,22 @@ async function qT(e, t, n, r) {
 	for (let o of i) {
 		let i = n.get(o);
 		if (!i || i.localName !== "img" || !i.complete || !(i.naturalWidth > 0)) continue;
-		let s = i.currentSrc || i.src || "", c = KT(s), l = /^blob:/i.test(s);
+		let s = i.currentSrc || i.src || "", c = JT(s), l = /^blob:/i.test(s);
 		if (!c && !l) continue;
-		let u = GT(o, i);
+		let u = qT(o, i);
 		if (!u) continue;
-		let { w: d, h: f } = u, p = r.value ||= PT(e, t, r), m = p.density * p.stretch(i), h = zT(i.naturalWidth, i.naturalHeight, Math.ceil(d * m), Math.ceil(f * m));
+		let { w: d, h: f } = u, p = r.value ||= IT(e, t, r), m = p.density * p.stretch(i), h = VT(i.naturalWidth, i.naturalHeight, Math.ceil(d * m), Math.ceil(f * m));
 		if (!h || Z(i).content.includes("url(")) continue;
 		if (!/^(?:data|blob):/i.test(s) && i.crossOrigin == null) try {
 			if (new URL(s, i.baseURI).origin !== i.ownerDocument.defaultView.location.origin) continue;
 		} catch {
 			continue;
 		}
-		let g = c ? null : new AbortController(), _ = g && fetch(s, { signal: g.signal }).then((e) => (g.abort(), e.headers), () => null), v = /^data:/i.test(s) ? s : e5(s, {
+		let g = c ? null : new AbortController(), _ = g && fetch(s, { signal: g.signal }).then((e) => (g.abort(), e.headers), () => null), v = /^data:/i.test(s) ? s : n5(s, {
 			as: "blob",
 			useProxy: t.useProxy
 		}).then((e) => e.ok && e.data ? e.data : null), y = document.createElement("canvas");
-		y.width = Math.max(1, Math.round(i.naturalWidth * h * FN)), y.height = Math.max(1, Math.round(i.naturalHeight * h * FN));
+		y.width = Math.max(1, Math.round(i.naturalWidth * h * LN)), y.height = Math.max(1, Math.round(i.naturalHeight * h * LN));
 		let b = y.getContext("2d");
 		if (!b) return;
 		b.imageSmoothingEnabled = !0, b.imageSmoothingQuality = "high", b.drawImage(i, 0, 0, y.width, y.height), a.push({
@@ -55726,19 +55755,19 @@ async function qT(e, t, n, r) {
 		let a = typeof o == "string" ? o.length * .75 : performance.getEntriesByName(s).pop()?.decodedBodySize;
 		if (i) {
 			let e = await i;
-			if (n = KT(`data:${e?.get("content-type")},`), !n) continue;
+			if (n = JT(`data:${e?.get("content-type")},`), !n) continue;
 			a = +e.get("content-length");
 		}
 		let c;
 		try {
-			c = t.toDataURL(n, PN);
+			c = t.toDataURL(n, IN);
 		} catch {
 			continue;
 		}
-		a && c.length * .75 >= a || (e.setAttribute("src", c), kT(e, "attribute", "src", o, c, r.session));
+		a && c.length * .75 >= a || (e.setAttribute("src", c), jT(e, "attribute", "src", o, c, r.session));
 	}
 }
-async function JT(e, t, n = /* @__PURE__ */ new Map(), r = { session: {} }) {
+async function XT(e, t, n = /* @__PURE__ */ new Map(), r = { session: {} }) {
 	if (!t.compress) return {
 		count: 0,
 		before: 0,
@@ -55749,10 +55778,10 @@ async function JT(e, t, n = /* @__PURE__ */ new Map(), r = { session: {} }) {
 	let a = 0, o = 0, s = 0, c = async (i) => {
 		let c = i.getAttribute("src") || "";
 		if (!c.startsWith("data:image") || c.startsWith("data:image/svg")) return;
-		let l = GT(i, n.get(i));
+		let l = qT(i, n.get(i));
 		if (!l) return;
-		let { w: u, h: d } = l, f = r.value ||= PT(e, t, r), p = f.density * f.stretch(n.get(i) || i), m = await WT(c, u * p, d * p, i.__snapdomBlob);
-		m && (a++, o += c.length, s += m.length, i.setAttribute("src", m), kT(i, "attribute", "src", c, m, r.session));
+		let { w: u, h: d } = l, f = r.value ||= IT(e, t, r), p = f.density * f.stretch(n.get(i) || i), m = await KT(c, u * p, d * p, i.__snapdomBlob);
+		m && (a++, o += c.length, s += m.length, i.setAttribute("src", m), jT(i, "attribute", "src", c, m, r.session));
 	};
 	for (let e = 0; e < i.length; e += 6) await Promise.allSettled(i.slice(e, e + 6).map(c));
 	return {
@@ -55761,13 +55790,13 @@ async function JT(e, t, n = /* @__PURE__ */ new Map(), r = { session: {} }) {
 		after: s
 	};
 }
-function YT(e) {
+function ZT(e) {
 	return {
 		w: e.offsetWidth || e.getBoundingClientRect().width || 0,
 		h: e.offsetHeight || e.getBoundingClientRect().height || 0
 	};
 }
-async function XT(e, t, n = /* @__PURE__ */ new Map(), r = { session: {} }) {
+async function QT(e, t, n = /* @__PURE__ */ new Map(), r = { session: {} }) {
 	if (!t.compress) return { count: 0 };
 	let i = [], a = [e, ...e.querySelectorAll("[style*=\"data:image\"]")];
 	for (let e of a) {
@@ -55785,22 +55814,22 @@ async function XT(e, t, n = /* @__PURE__ */ new Map(), r = { session: {} }) {
 		}
 		if ((s.backgroundRepeat || "repeat").toLowerCase().split(",").some((e) => e.trim() !== "no-repeat")) return;
 		let c = (i.style.backgroundSize || s.backgroundSize || "auto").toLowerCase();
-		if (c.split(",").some((e) => !YN.test(e.trim()))) return;
-		let { w: l, h: u } = YT(a);
+		if (c.split(",").some((e) => !ZN.test(e.trim()))) return;
+		let { w: l, h: u } = ZT(a);
 		if (!l || !u) return;
-		let d = Math.max(1, ...(c.match(/\d+(?:\.\d+)?%/g) || []).map((e) => parseFloat(e) / 100)), f = r.value ||= PT(e, t, r), p = f.density * f.stretch(a) * d, m = l * p, h = u * p, g = i.style.backgroundImage, _ = [...g.matchAll(/url\((['"]?)(data:image\/[^)'"]+)\1\)/gi)], v = g;
+		let d = Math.max(1, ...(c.match(/\d+(?:\.\d+)?%/g) || []).map((e) => parseFloat(e) / 100)), f = r.value ||= IT(e, t, r), p = f.density * f.stretch(a) * d, m = l * p, h = u * p, g = i.style.backgroundImage, _ = [...g.matchAll(/url\((['"]?)(data:image\/[^)'"]+)\1\)/gi)], v = g;
 		for (let e of _) {
 			let t = e[2];
 			if (t.startsWith("data:image/svg")) continue;
-			let n = await WT(t, m, h);
+			let n = await KT(t, m, h);
 			n && (v = v.split(t).join(n), o++);
 		}
-		v !== g && (i.style.setProperty("background-image", v, i.style.getPropertyPriority("background-image")), kT(i, "style", "background-image", g, i.style.backgroundImage, r.session));
+		v !== g && (i.style.setProperty("background-image", v, i.style.getPropertyPriority("background-image")), jT(i, "style", "background-image", g, i.style.backgroundImage, r.session));
 	};
 	for (let e = 0; e < i.length; e += 6) await Promise.allSettled(i.slice(e, e + 6).map(s));
 	return { count: o };
 }
-async function ZT(e, t, n = /* @__PURE__ */ new Map(), r = { session: {} }) {
+async function $T(e, t, n = /* @__PURE__ */ new Map(), r = { session: {} }) {
 	if (!t.compress) return { count: 0 };
 	let i = Array.from(e.querySelectorAll("image"));
 	e.localName === "image" && i.unshift(e);
@@ -55819,42 +55848,42 @@ async function ZT(e, t, n = /* @__PURE__ */ new Map(), r = { session: {} }) {
 			}
 		}, f = d("width", s), p = d("height", c);
 		if (!f || !p) return;
-		let m = r.value ||= PT(e, t, r), h = m.density * m.stretch(l || i), g = await WT(o, f * h, p * h);
-		g && (i.setAttribute("href", g), kT(i, "attribute", "href", o, g, r.session), i.hasAttribute("xlink:href") && (i.setAttributeNS(jN, "xlink:href", g), kT(i, "attribute", "xlink:href", o, g, r.session)), a++);
+		let m = r.value ||= IT(e, t, r), h = m.density * m.stretch(l || i), g = await KT(o, f * h, p * h);
+		g && (i.setAttribute("href", g), jT(i, "attribute", "href", o, g, r.session), i.hasAttribute("xlink:href") && (i.setAttributeNS(NN, "xlink:href", g), jT(i, "attribute", "xlink:href", o, g, r.session)), a++);
 	};
 	for (let e = 0; e < i.length; e += 6) await Promise.allSettled(i.slice(e, e + 6).map(o));
 	return { count: a };
 }
-async function QT(e, t, n, r = { session: {} }) {
+async function eE(e, t, n, r = { session: {} }) {
 	if (!t.compress) return;
-	let i = ++BN, a = VN;
-	if (await JT(e, t, n, r), await XT(e, t, n, r), await ZT(e, t, n, r), VN === a) return;
-	let o = ck.compress, s = 0;
+	let i = ++HN, a = UN;
+	if (await XT(e, t, n, r), await QT(e, t, n, r), await $T(e, t, n, r), UN === a) return;
+	let o = uk.compress, s = 0;
 	for (let e of o.values()) s += e.source.length + (e.result?.length || 0);
 	for (let [e, t] of o) {
-		if (s <= LN && o.size <= RN) break;
+		if (s <= zN && o.size <= BN) break;
 		t.pass >= i || (s -= t.source.length + (t.result?.length || 0), o.delete(e));
 	}
 }
-async function $T(e, t = {}, n = Vw(t)) {
-	E7(), T7(e.ownerDocument || document);
-	let r = Hw(n, t, n.nodeMap), i = null, a = null, o = null;
-	if (t.clip && (a = Y7(e, t.clip), a && (r.clip = {
+async function tE(e, t = {}, n = Uw(t)) {
+	O7(), D7(e.ownerDocument || document);
+	let r = Ww(n, t, n.nodeMap), i = null, a = null, o = null;
+	if (t.clip && (a = Z7(e, t.clip), a && (r.clip = {
 		rect: a,
 		root: e
 	})), t.captureSelection) try {
-		r.selection = iw(e);
+		r.selection = ow(e);
 	} catch (e) {
 		Q(r, "Couldn't read the text selection.", e);
 	}
 	let s, c = "", l = "";
-	if (XN.size) {
+	if (QN.size) {
 		let t = (e, t) => {
-			for (let n = t; n; n = n.assignedSlot || n.parentElement || Hx(n)) if (n === e) return !0;
+			for (let n = t; n; n = n.assignedSlot || n.parentElement || Wx(n)) if (n === e) return !0;
 			return !1;
 		};
 		for (;;) {
-			let n = [...XN].filter(({ root: n }) => t(n, e) || t(e, n)).map(({ promise: e }) => e.catch(() => {}));
+			let n = [...QN].filter(({ root: n }) => t(n, e) || t(e, n)).map(({ promise: e }) => e.catch(() => {}));
 			if (!n.length) break;
 			await Promise.all(n);
 		}
@@ -55892,31 +55921,31 @@ async function $T(e, t = {}, n = Vw(t)) {
 						let t = e.parentElement?.getBoundingClientRect(), r = t && t.right > 0 && t.left < n.innerWidth ? Math.max(0, t.left) : 0, i = t && t.bottom > 0 && t.top < n.innerHeight ? Math.max(0, t.top) : 0;
 						o("position", "fixed"), o("left", `${r}px`), o("top", `${i}px`);
 					}
-					await W5(100);
+					await K5(100);
 					let r = Date.now() + 1500, a = () => i.some((e) => {
 						if ([...e.querySelectorAll("path")].some((e) => e.getAttribute("d")?.trim())) return !1;
 						let t = e.getBoundingClientRect();
 						return t.width && t.height && t.right > 0 && t.bottom > 0 && t.left < n.innerWidth && t.top < n.innerHeight;
 					});
 					for (; Date.now() < r && a();) await new Promise((e) => setTimeout(e, 25));
-					await W5(100);
+					await K5(100);
 				} finally {
 					for (let [e, n] of a) t.getPropertyValue(e) !== n.forcedValue || t.getPropertyPriority(e) !== n.forcedPriority || (n.value ? t.setProperty(e, n.value, n.priority) : t.removeProperty(e));
-					!r && !t.length && e.removeAttribute("style"), await W5(100);
+					!r && !t.length && e.removeAttribute("style"), await K5(100);
 				}
 			})(), r = {
 				root: e,
 				promise: t
 			};
-			XN.add(r);
+			QN.add(r);
 			try {
 				await t;
 			} finally {
-				XN.delete(r);
+				QN.delete(r);
 			}
 		}
 	} catch {}
-	let u = OT(e, a);
+	let u = AT(e, a);
 	if (a) {
 		let t = e.getBoundingClientRect(), n = e.offsetWidth || t.width, r = e.offsetHeight || t.height, o = t.width && Math.abs(n - t.width) >= 1 ? n / t.width : 1, s = t.height && Math.abs(r - t.height) >= 1 ? r / t.height : 1;
 		i = {
@@ -55927,32 +55956,32 @@ async function $T(e, t = {}, n = Vw(t)) {
 		};
 	}
 	try {
-		s = await Mw(e, r, t), o = Aw(s, r, t);
+		s = await Pw(e, r, t), o = Mw(s, r, t);
 	} catch (e) {
 		throw Q(r, "Capture failed while copying the element.", e), e;
 	} finally {
-		n && (n.rootBox = e.matches(kN) || e.querySelector(kN) ? [e.offsetWidth, e.offsetHeight] : null), u();
+		n && (n.rootBox = e.matches(jN) || e.querySelector(jN) ? [e.offsetWidth, e.offsetHeight] : null), u();
 	}
-	ew(r.nodeMap, e.ownerDocument || document), r.slicer?.due() && await r.slicer.pause();
+	nw(r.nodeMap, e.ownerDocument || document), r.slicer?.due() && await r.slicer.pause();
 	try {
-		ET(s, void 0, e);
+		OT(s, void 0, e);
 	} catch (e) {
-		Q5(n, "svg-defs-failed", "external <use> references failed to inline", e), Q(r, "Couldn't copy external SVG icons; some may be missing.", e);
+		e7(n, "svg-defs-failed", "external <use> references failed to inline", e), Q(r, "Couldn't copy external SVG icons; some may be missing.", e);
 	}
 	try {
-		await CT(e, s, r, t);
+		await TT(e, s, r, t);
 	} catch (e) {
-		Q5(n, "pseudo-failed", "::before/::after pass failed", e), Q(r, "Couldn't copy ::before/::after content; some decorations may be missing.", e);
+		e7(n, "pseudo-failed", "::before/::after pass failed", e), Q(r, "Couldn't copy ::before/::after content; some decorations may be missing.", e);
 	}
-	r.bgClipText && wT(r.bgClipText), await qT(s, t, r.nodeMap, {
+	r.bgClipText && ET(r.bgClipText), await YT(s, t, r.nodeMap, {
 		session: n,
 		clip: i
-	}), await $C(s, r);
+	}), await tw(s, r);
 	for (let [e, t] of r.nodeMap.entries()) if (t?.tagName === "STYLE" && e?.tagName === "STYLE" && !e.hasAttribute("data-sd")) {
 		let n = e.textContent || "";
 		try {
 			let e = t.sheet && t.sheet.cssRules;
-			e && /@media/i.test(n) && (n = kC(e));
+			e && /@media/i.test(n) && (n = jC(e));
 		} catch {}
 		/@(?:import|namespace)\b/i.test(n) || (n = `@layer{${n}}`), e.textContent = n;
 	}
@@ -55963,13 +55992,13 @@ async function $T(e, t = {}, n = Vw(t)) {
 		Q(r, "Couldn't copy shadow DOM styles.", e);
 	}
 	r.slicer?.due() && await r.slicer.pause();
-	let d = L5(r.styleMap);
+	let d = z5(r.styleMap);
 	c = Array.from(d.entries()).map(([e, t]) => `.${t}{${e}}`).join("");
-	let f = l + "[data-snapdom-has-after]::after,[data-snapdom-has-before]::before{content:none!important;display:none!important}" + (r.usesPlaceholder ? QN : "") + (r.pseudoCSS || "");
+	let f = l + "[data-snapdom-has-after]::after,[data-snapdom-has-before]::before{content:none!important;display:none!important}" + (r.usesPlaceholder ? eP : "") + (r.pseudoCSS || "");
 	c = f + c;
-	for (let [e, t] of r.styleMap.entries()) tE(e, t, d);
+	for (let [e, t] of r.styleMap.entries()) rE(e, t, d);
 	try {
-		eE(e, s, r.nodeMap);
+		nE(e, s, r.nodeMap);
 	} catch (e) {
 		Q(r, "Couldn't bring an open dialog or popover into the capture.", e);
 	}
@@ -55982,11 +56011,11 @@ async function $T(e, t = {}, n = Vw(t)) {
 			x: 0,
 			y: 0
 		};
-		n9(e, s, r.nodeMap, r.styleCache, t);
+		i9(e, s, r.nodeMap, r.styleCache, t);
 	} catch (e) {
 		Q(r, "Couldn't keep fixed-position elements in place.", e);
 	}
-	for (let [t, n] of r.nodeMap.entries()) n === e && e === e.ownerDocument.scrollingElement || nE(t, n, r.nodeMap, r.styleCache);
+	for (let [t, n] of r.nodeMap.entries()) n === e && e === e.ownerDocument.scrollingElement || iE(t, n, r.nodeMap, r.styleCache);
 	let h = e.ownerDocument;
 	if ((e === h.body || e === h.documentElement) && h.documentElement.localName === "html") {
 		let t = r.styleCache.get(h.documentElement) || Z(h.documentElement);
@@ -56000,8 +56029,8 @@ async function $T(e, t = {}, n = Vw(t)) {
 	if (e === r.nodeMap.get(s)) {
 		let t = r.styleCache.get(e) || Z(e);
 		r.styleCache.set(e, t);
-		let n = Mx(t.transform);
-		if (s.style.margin = "0", s.style.top = "auto", s.style.left = "auto", s.style.right = "auto", s.style.bottom = "auto", s.style.animation = "none", s.style.transition = "none", s.style.willChange = "auto", s.style.float = "none", s.style.clear = "none", s.style.placeSelf = "normal", s.style.transform = n || "", s.style.translate = "none", (/^inline-/.test(t.display) || t.display === "inline" && ZN.test(e.tagName)) && (s.style.verticalAlign = "top"), w9(e, s, t), !s.hasAttribute("lang")) {
+		let n = Px(t.transform);
+		if (s.style.margin = "0", s.style.top = "auto", s.style.left = "auto", s.style.right = "auto", s.style.bottom = "auto", s.style.animation = "none", s.style.transition = "none", s.style.willChange = "auto", s.style.float = "none", s.style.clear = "none", s.style.placeSelf = "normal", s.style.transform = n || "", s.style.translate = "none", (/^inline-/.test(t.display) || t.display === "inline" && $N.test(e.tagName)) && (s.style.verticalAlign = "top"), E9(e, s, t), !s.hasAttribute("lang")) {
 			let t = e.closest?.("[lang]")?.getAttribute("lang") ?? e.ownerDocument?.documentElement?.getAttribute("lang");
 			t && s.setAttribute("lang", t);
 		}
@@ -56016,10 +56045,10 @@ async function $T(e, t = {}, n = Vw(t)) {
 		reconcileRisk: r.reconcileRisk || 0,
 		clipWindow: i,
 		standIns: o,
-		universe: _S(e, r)
+		universe: yS(e, r)
 	};
 }
-function eE(e, t, n) {
+function nE(e, t, n) {
 	let r = [];
 	for (let t of [":modal", ":popover-open"]) try {
 		r.push(...e.querySelectorAll(t));
@@ -56042,14 +56071,14 @@ function eE(e, t, n) {
 		}
 	}
 }
-function tE(e, t, n) {
+function rE(e, t, n) {
 	if (e.tagName === "STYLE") return;
 	let r = n.get(t);
 	r && e.classList.add(r);
 	let i = e.style?.backgroundImage;
 	i && i !== "none" && (e.style.backgroundImage = i);
 }
-function nE(e, t, n, r) {
+function iE(e, t, n, r) {
 	let i = t.scrollLeft, a = t.scrollTop;
 	if (!(i || a) || e?.nodeType !== 1 || e.namespaceURI !== "http://www.w3.org/1999/xhtml") return;
 	e.style.overflow = "hidden", e.style.scrollbarWidth = "none", e.style.msOverflowStyle = "none";
@@ -56060,7 +56089,7 @@ function nE(e, t, n, r) {
 			let o = n?.get(e), s = o && (r?.get(o) || Z(o)), c = e.style.position || s?.position;
 			if (c !== "fixed" && c !== "absolute") continue;
 			let l = s && s.position !== "absolute" && c === "absolute", u = null;
-			if (o && !l) for (let e = o.parentElement || Hx(o); e; e = e.parentElement || Hx(e)) {
+			if (o && !l) for (let e = o.parentElement || Wx(o); e; e = e.parentElement || Wx(e)) {
 				let n = r?.get(e) || Z(e);
 				if (c === "absolute" && n.position !== "static" || n.transform && n.transform !== "none" || n.translate && n.translate !== "none" || n.rotate && n.rotate !== "none" || n.scale && n.scale !== "none" || n.filter && n.filter !== "none" || n.backdropFilter && n.backdropFilter !== "none" || n.perspective && n.perspective !== "none" || /transform|perspective|filter/.test(n.willChange || "") || /layout|paint|strict|content/.test(n.contain || "")) {
 					u = e;
@@ -56081,27 +56110,27 @@ function nE(e, t, n, r) {
 	let s = (r?.get(t) || Z(t)).display, c = s.includes("grid") ? "grid" : s.includes("flex") ? "flex" : "";
 	if (c) {
 		e.style.display = s.startsWith("inline") ? "inline-block" : "block", o.style.display = c;
-		for (let e of $N) o.style.setProperty(e, "inherit");
+		for (let e of tP) o.style.setProperty(e, "inherit");
 	} else o.style.display = "inline-block";
 	for (o.style.width = "100%"; e.firstChild;) o.appendChild(e.firstChild);
 	e.appendChild(o);
 }
-function rE(e) {
-	return e.getAttribute("href") || e.getAttribute("xlink:href") || (typeof e.getAttributeNS == "function" ? e.getAttributeNS(eP, "href") : null);
+function aE(e) {
+	return e.getAttribute("href") || e.getAttribute("xlink:href") || (typeof e.getAttributeNS == "function" ? e.getAttributeNS(nP, "href") : null);
 }
-function iE(e) {
+function oE(e) {
 	let t = parseFloat(e.dataset?.snapdomWidth || "") || 0, n = parseFloat(e.dataset?.snapdomHeight || "") || 0, r = parseInt(e.getAttribute("width") || "", 10) || 0, i = parseInt(e.getAttribute("height") || "", 10) || 0, a = parseFloat(e.style?.width || "") || 0, o = parseFloat(e.style?.height || "") || 0;
 	return {
 		width: t || a || r || e.width || e.naturalWidth || 100,
 		height: n || o || i || e.height || e.naturalHeight || 100
 	};
 }
-async function aE(e, t = {}, n = null) {
+async function sE(e, t = {}, n = null) {
 	let r = Array.from(e.querySelectorAll("img"));
 	e.tagName === "IMG" && r.unshift(e);
 	let i = async (e) => {
 		if (!e.getAttribute("src")) {
-			let t = e.currentSrc || e.src || CC(e.getAttribute("srcset"), e) || "";
+			let t = e.currentSrc || e.src || TC(e.getAttribute("srcset"), e) || "";
 			t && e.setAttribute("src", t);
 		}
 		if (e.removeAttribute("srcset"), e.removeAttribute("sizes"), (e.getAttribute("src") || "").startsWith("data:")) {
@@ -56110,21 +56139,21 @@ async function aE(e, t = {}, n = null) {
 		}
 		let r = e.src || "";
 		if (!r) return;
-		let i = ck.image?.get(r);
+		let i = uk.image?.get(r);
 		if (i) {
 			e.src = i, e.width ||= e.naturalWidth || 100, e.height ||= e.naturalHeight || 100;
 			return;
 		}
-		let a = await e5(r, {
+		let a = await n5(r, {
 			as: "dataURL",
 			useProxy: t.useProxy,
 			debug: t.debug
 		});
 		if (a.ok && typeof a.data == "string" && a.data.startsWith("data:")) {
-			ck.image?.set(r, a.data), e.src = a.data, a.blob && (e.__snapdomBlob = a.blob), e.width ||= e.naturalWidth || 100, e.height ||= e.naturalHeight || 100;
+			uk.image?.set(r, a.data), e.src = a.data, a.blob && (e.__snapdomBlob = a.blob), e.width ||= e.naturalWidth || 100, e.height ||= e.naturalHeight || 100;
 			return;
 		}
-		let { width: o, height: s } = iE(e), { fallbackURL: c } = t || {};
+		let { width: o, height: s } = oE(e), { fallbackURL: c } = t || {};
 		if (c) try {
 			let n = typeof c == "function" ? await c({
 				width: o,
@@ -56133,7 +56162,7 @@ async function aE(e, t = {}, n = null) {
 				element: e
 			}) : c;
 			if (n) {
-				let r = await e5(n, {
+				let r = await n5(n, {
 					as: "dataURL",
 					useProxy: t.useProxy,
 					debug: t.debug
@@ -56145,7 +56174,7 @@ async function aE(e, t = {}, n = null) {
 			}
 		} catch {}
 		let l = "";
-		t.placeholders !== !1 && (Q5(n, "image-fallback", `image failed to inline, using placeholder: ${r}`), l = "<rect width=\"100%\" height=\"100%\" fill=\"#ccc\"/><text x=\"50%\" y=\"50%\" fill=\"#666\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"central\">img</text>"), e.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${o}" height="${s}">${l}</svg>`)}`, e.width ||= o, e.height ||= s;
+		t.placeholders !== !1 && (e7(n, "image-fallback", `image failed to inline, using placeholder: ${r}`), l = "<rect width=\"100%\" height=\"100%\" fill=\"#ccc\"/><text x=\"50%\" y=\"50%\" fill=\"#666\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" dominant-baseline=\"central\">img</text>"), e.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${o}" height="${s}">${l}</svg>`)}`, e.width ||= o, e.height ||= s;
 	};
 	for (let e = 0; e < r.length; e += 6) {
 		let t = r.slice(e, e + 6).map(i);
@@ -56154,52 +56183,52 @@ async function aE(e, t = {}, n = null) {
 	let a = Array.from(e.querySelectorAll("image"));
 	e.localName === "image" && a.unshift(e);
 	let o = async (e) => {
-		let n = rE(e);
+		let n = aE(e);
 		if (!n || n.startsWith("data:") || n.startsWith("blob:")) return;
-		let r = await e5(n, {
+		let r = await n5(n, {
 			as: "dataURL",
 			useProxy: t.useProxy,
 			debug: t.debug
 		});
-		r.ok && typeof r.data == "string" && r.data.startsWith("data:") && (e.setAttribute("href", r.data), e.removeAttribute("xlink:href"), typeof e.removeAttributeNS == "function" && e.removeAttributeNS(eP, "href"));
+		r.ok && typeof r.data == "string" && r.data.startsWith("data:") && (e.setAttribute("href", r.data), e.removeAttribute("xlink:href"), typeof e.removeAttributeNS == "function" && e.removeAttributeNS(nP, "href"));
 	};
 	for (let e = 0; e < a.length; e += 6) {
 		let t = a.slice(e, e + 6).map(o);
 		await Promise.allSettled(t);
 	}
 }
-async function oE(e, t, n, r) {
+async function cE(e, t, n, r) {
 	let i = n.get(e) || Z(e);
 	n.has(e) || n.set(e, i);
-	let a = qS(e), o = a ? (e) => e in a ? a[e] : "" : (e) => i.getPropertyValue(e), s = o("border-image"), c = o("border-image-source"), l = s && s !== "none" || c && c !== "none", u = i.getPropertyValue("background-image"), d = o("background-color"), f = u && u !== "none" || d && d !== "rgba(0, 0, 0, 0)" && d !== "transparent" || /url\s*\(|gradient\s*\(/i.test(i.getPropertyValue("background") || ""), p = Z5() && (o("background-clip") || o("-webkit-background-clip") || "").includes("text");
-	if (f && !p) for (let e of rP) {
+	let a = YS(e), o = a ? (e) => e in a ? a[e] : "" : (e) => i.getPropertyValue(e), s = o("border-image"), c = o("border-image-source"), l = s && s !== "none" || c && c !== "none", u = i.getPropertyValue("background-image"), d = o("background-color"), f = u && u !== "none" || d && d !== "rgba(0, 0, 0, 0)" && d !== "transparent" || /url\s*\(|gradient\s*\(/i.test(i.getPropertyValue("background") || ""), p = $5() && (o("background-clip") || o("-webkit-background-clip") || "").includes("text");
+	if (f && !p) for (let e of aP) {
 		let n = o(e);
 		n && t.style.setProperty(e, n);
 	}
-	for (let e of tP) {
+	for (let e of rP) {
 		if (p && e === "background-image") continue;
 		let n = i.getPropertyValue(e);
 		if (e === "background-image" && (!n || n === "none")) {
 			let e = i.getPropertyValue("background");
-			e && /url\s*\(/.test(e) && (n = U5(e).filter((e) => /url\s*\(/.test(e)).join(", ") || n);
+			e && /url\s*\(/.test(e) && (n = G5(e).filter((e) => /url\s*\(/.test(e)).join(", ") || n);
 		}
 		if (!n || n === "none") continue;
-		let a = U5(n), o = await Promise.all(a.map((e) => t5(e, r)));
+		let a = G5(n), o = await Promise.all(a.map((e) => r5(e, r)));
 		o.some((e) => e && e !== "none" && !/^url\(undefined/.test(e)) && t.style.setProperty(e, o.join(", "));
 	}
-	for (let e of nP) {
+	for (let e of iP) {
 		let n = o(e);
 		!n || n === "initial" || t.style.setProperty(e, n);
 	}
-	if (l) for (let e of iP) {
+	if (l) for (let e of oP) {
 		let n = o(e);
 		!n || n === "initial" || t.style.setProperty(e, n);
 	}
 	if (f && /fixed/.test(o("background-attachment") || "")) try {
-		await cE(e, t, i);
+		await uE(e, t, i);
 	} catch {}
 }
-function sE(e, t, n, r, i) {
+function lE(e, t, n, r, i) {
 	let a = (e || "auto").trim();
 	if (a === "cover" || a === "contain") {
 		if (!t || !n) return {
@@ -56224,8 +56253,8 @@ function sE(e, t, n, r, i) {
 		h: d
 	};
 }
-async function cE(e, t, n) {
-	let r = (n.getPropertyValue("background-attachment") || "").split(",").map((e) => e.trim()), i = Y5();
+async function uE(e, t, n) {
+	let r = (n.getPropertyValue("background-attachment") || "").split(",").map((e) => e.trim()), i = Z5();
 	if (!i) for (let t = e.parentElement; t && !i; t = t.parentElement) {
 		let e = Z(t);
 		(e.transform && e.transform !== "none" || e.filter && e.filter !== "none") && (i = !0);
@@ -56234,7 +56263,7 @@ async function cE(e, t, n) {
 		t.style.setProperty("background-attachment", r.map(() => "scroll").join(", "));
 		return;
 	}
-	let a = e.getBoundingClientRect(), o = e.ownerDocument?.defaultView || window, s = o.innerWidth, c = o.innerHeight, l = U5(t.style.backgroundImage || n.getPropertyValue("background-image") || ""), u = (t.style.backgroundSize || n.getPropertyValue("background-size") || "auto").split(",").map((e) => e.trim()), d = (t.style.backgroundPosition || n.getPropertyValue("background-position") || "0% 0%").split(",").map((e) => e.trim()), f = [], p = [];
+	let a = e.getBoundingClientRect(), o = e.ownerDocument?.defaultView || window, s = o.innerWidth, c = o.innerHeight, l = G5(t.style.backgroundImage || n.getPropertyValue("background-image") || ""), u = (t.style.backgroundSize || n.getPropertyValue("background-size") || "auto").split(",").map((e) => e.trim()), d = (t.style.backgroundPosition || n.getPropertyValue("background-position") || "0% 0%").split(",").map((e) => e.trim()), f = [], p = [];
 	for (let e = 0; e < l.length; e++) {
 		let t = r[e % r.length] || "scroll", n = u[e % u.length], i = d[e % d.length];
 		if (t !== "fixed") {
@@ -56249,7 +56278,7 @@ async function cE(e, t, n) {
 			f.push(n), p.push(i);
 			continue;
 		}
-		let g = sE(n, o, m, s, c);
+		let g = lE(n, o, m, s, c);
 		if (!g) {
 			f.push(n), p.push(i);
 			continue;
@@ -56259,17 +56288,17 @@ async function cE(e, t, n) {
 			if (e.endsWith("px")) return parseFloat(e);
 			if (e.endsWith("%")) return (t - n) * parseFloat(e) / 100;
 		}, y = v(_[0] || "0%", s, g.w), b = v(_[1] || _[0] || "0%", c, g.h);
-		y === void 0 || b === void 0 ? (f.push(n), p.push(i)) : (f.push(`${aP(g.w)}px ${aP(g.h)}px`), p.push(`${aP(y - a.left)}px ${aP(b - a.top)}px`));
+		y === void 0 || b === void 0 ? (f.push(n), p.push(i)) : (f.push(`${sP(g.w)}px ${sP(g.h)}px`), p.push(`${sP(y - a.left)}px ${sP(b - a.top)}px`));
 	}
 	t.style.setProperty("background-size", f.join(", ")), t.style.setProperty("background-position", p.join(", ")), t.style.setProperty("background-attachment", r.map(() => "scroll").join(", "));
 }
-async function lE(e, t, n, r = {}, i = /* @__PURE__ */ new Map(), a = !1) {
+async function dE(e, t, n, r = {}, i = /* @__PURE__ */ new Map(), a = !1) {
 	if (!t) return;
 	let o = [], s = (e, t) => {
-		if (KS(e)) {
-			if (a && qS(e)) {
+		if (JS(e)) {
+			if (a && YS(e)) {
 				let t = n.get(e) || Z(e);
-				if (tP.every((e) => (t.getPropertyValue(e) || "none") === "none") && !/url\s*\(/.test(t.getPropertyValue("background") || "")) return;
+				if (rP.every((e) => (t.getPropertyValue(e) || "none") === "none") && !/url\s*\(/.test(t.getPropertyValue("background") || "")) return;
 			}
 			o.push([e, t]);
 		}
@@ -56284,9 +56313,9 @@ async function lE(e, t, n, r = {}, i = /* @__PURE__ */ new Map(), a = !1) {
 			e && s(e, t), c.push(t);
 		}
 	}
-	for (let e = 0; e < o.length; e += 6) await Promise.allSettled(o.slice(e, e + 6).map(([e, t]) => oE(e, t, n, r)));
+	for (let e = 0; e < o.length; e += 6) await Promise.allSettled(o.slice(e, e + 6).map(([e, t]) => cE(e, t, n, r)));
 }
-function uE(e, t, n = /* @__PURE__ */ new Map()) {
+function fE(e, t, n = /* @__PURE__ */ new Map()) {
 	let r = [], i = document.createTreeWalker(t, NodeFilter.SHOW_ELEMENT);
 	for (let e = i.currentNode; e; e = i.nextNode()) {
 		let i = n.get(e);
@@ -56296,15 +56325,15 @@ function uE(e, t, n = /* @__PURE__ */ new Map()) {
 			cloneEl: e,
 			orig: i,
 			bf: o,
-			path: pE(t, e)
+			path: hE(t, e)
 		});
 	}
 	if (!r.length) return;
 	let a = e.getBoundingClientRect(), o = r.length > 1 ? /* @__PURE__ */ new Map() : null, s = r.map((e, i) => {
 		let a = t.cloneNode(!0);
-		fE(a, t, e.orig.getBoundingClientRect(), n, o), hE(mE(a, e.path));
+		mE(a, t, e.orig.getBoundingClientRect(), n, o), _E(gE(a, e.path));
 		for (let e = 0; e < i; e++) {
-			let t = mE(a, r[e].path);
+			let t = gE(a, r[e].path);
 			t && (t.style.setProperty("backdrop-filter", "none", "important"), t.style.setProperty("-webkit-backdrop-filter", "none", "important"));
 		}
 		return {
@@ -56312,9 +56341,9 @@ function uE(e, t, n = /* @__PURE__ */ new Map()) {
 			copy: a
 		};
 	});
-	for (let { cloneEl: e, orig: t, bf: n, copy: r } of s) oP.has(e.tagName) || dE(e, t, n, r, a);
+	for (let { cloneEl: e, orig: t, bf: n, copy: r } of s) cP.has(e.tagName) || pE(e, t, n, r, a);
 }
-function dE(e, t, n, r, i) {
+function pE(e, t, n, r, i) {
 	let a = t.getBoundingClientRect();
 	if (!a.width || !a.height) return;
 	let o = Z(t), s = t.offsetWidth ? a.width / t.offsetWidth : 1, c = Math.abs(s - 1) > .001 ? 1 / s : 1;
@@ -56332,19 +56361,19 @@ function dE(e, t, n, r, i) {
 	]) u.style.setProperty(e, o.getPropertyValue(e));
 	e.style.setProperty("background-color", "transparent", "important"), e.style.setProperty("background-image", "none", "important"), e.style.setProperty("backdrop-filter", "none", "important"), e.style.setProperty("-webkit-backdrop-filter", "none", "important"), o.position === "static" && (e.style.position = "relative"), e.style.isolation = "isolate", e.prepend(u), e.prepend(l);
 }
-function fE(e, t, n, r, i) {
+function mE(e, t, n, r, i) {
 	let a = [[e, t]];
 	for (; a.length;) {
 		let [e, t] = a.pop(), o = r.get(t);
 		if (o?.nodeType === 1) {
 			let t = i?.get(o);
-			t || (t = o.getBoundingClientRect(), i?.set(o, t)), (t.left > n.right + sP || t.right < n.left - sP || t.top > n.bottom + sP || t.bottom < n.top - sP) && (e.tagName === "IMG" && e.setAttribute("src", "data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA="), e.style && (e.style.backgroundImage = "none"));
+			t || (t = o.getBoundingClientRect(), i?.set(o, t)), (t.left > n.right + lP || t.right < n.left - lP || t.top > n.bottom + lP || t.bottom < n.top - lP) && (e.tagName === "IMG" && e.setAttribute("src", "data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA="), e.style && (e.style.backgroundImage = "none"));
 		}
 		let s = e.children, c = t.children;
 		for (let e = 0; e < s.length; e++) a.push([s[e], c[e]]);
 	}
 }
-function pE(e, t) {
+function hE(e, t) {
 	let n = [];
 	for (let r = t; r !== e; r = r.parentElement) {
 		if (!r?.parentElement) return null;
@@ -56352,63 +56381,63 @@ function pE(e, t) {
 	}
 	return n.reverse();
 }
-function mE(e, t) {
+function gE(e, t) {
 	if (!t) return null;
 	let n = e;
 	for (let e of t) if (n = n.children[e], !n) return null;
 	return n;
 }
-function hE(e) {
+function _E(e) {
 	if (e) for (let t = e; t && t.parentNode;) {
 		let n = t.parentNode;
 		for (; t.nextSibling;) t.nextSibling.remove();
 		t === e && t.remove(), t = n;
 	}
 }
-function gE(e) {
+function vE(e) {
 	if (!e) return [];
 	let t = [];
 	for (let n of e.split(",")) {
 		let e = n.trim().replace(/^['"]+|['"]+$/g, "");
-		e && (cP.has(e.toLowerCase()) || t.push(e));
+		e && (uP.has(e.toLowerCase()) || t.push(e));
 	}
 	return t;
 }
-function _E(e) {
+function yE(e) {
 	let t = String(e ?? "400").trim().toLowerCase();
 	if (t === "normal") return 400;
 	if (t === "bold") return 700;
 	let n = parseInt(t, 10);
 	return Number.isFinite(n) ? Math.min(900, Math.max(100, n)) : 400;
 }
-function vE(e) {
+function bE(e) {
 	let t = String(e ?? "normal").trim().toLowerCase();
 	return t.startsWith("italic") ? "italic" : t.startsWith("oblique") ? "oblique" : "normal";
 }
-function yE(e) {
+function xE(e) {
 	let t = String(e ?? "100%").match(/(\d+(?:\.\d+)?)\s*%/);
 	return t ? Math.max(50, Math.min(200, parseFloat(t[1]))) : 100;
 }
-function bE(e) {
+function SE(e) {
 	let t = String(e || "400").trim(), n = t.match(/^(\d{2,3})\s+(\d{2,3})$/);
 	if (n) {
-		let e = _E(n[1]), t = _E(n[2]);
+		let e = yE(n[1]), t = yE(n[2]);
 		return {
 			min: Math.min(e, t),
 			max: Math.max(e, t)
 		};
 	}
-	let r = _E(t);
+	let r = yE(t);
 	return {
 		min: r,
 		max: r
 	};
 }
-function xE(e) {
+function CE(e) {
 	let t = String(e || "normal").trim().toLowerCase();
 	return t === "italic" ? { kind: "italic" } : t.startsWith("oblique") ? { kind: "oblique" } : { kind: "normal" };
 }
-function SE(e) {
+function wE(e) {
 	let t = String(e || "100%").trim(), n = t.match(/(\d+(?:\.\d+)?)\s*%\s+(\d+(?:\.\d+)?)\s*%/);
 	if (n) {
 		let e = parseFloat(n[1]), t = parseFloat(n[2]);
@@ -56423,10 +56452,10 @@ function SE(e) {
 		max: i
 	};
 }
-function CE(e) {
+function TE(e) {
 	return !e || typeof e != "string" ? "" : e.replace(/\s+(variable|vf|v[0-9]+)$/i, "").trim().toLowerCase().replace(/\s+/g, "-");
 }
-function wE(e, t, n = []) {
+function EE(e, t, n = []) {
 	if (!e) return !1;
 	try {
 		let r = new URL(e, location.href);
@@ -56449,9 +56478,9 @@ function wE(e, t, n = []) {
 		}
 		if (a.some((e) => i.endsWith(e)) || n.some((e) => i === e.toLowerCase() || i.endsWith("." + e.toLowerCase()))) return !0;
 		let s = (r.pathname + r.search).toLowerCase();
-		if (/\bfont(s)?\b/.test(s) || /\.woff2?(\b|$)/.test(s) || lP.some((e) => s.includes(e))) return !0;
+		if (/\bfont(s)?\b/.test(s) || /\.woff2?(\b|$)/.test(s) || dP.some((e) => s.includes(e))) return !0;
 		for (let e of t) {
-			let t = e.toLowerCase().replace(/\s+/g, "+"), n = e.toLowerCase().replace(/\s+/g, "-"), r = CE(e);
+			let t = e.toLowerCase().replace(/\s+/g, "+"), n = e.toLowerCase().replace(/\s+/g, "-"), r = TE(e);
 			if (s.includes(t) || s.includes(n) || r && s.includes(r)) return !0;
 		}
 		return !1;
@@ -56459,10 +56488,10 @@ function wE(e, t, n = []) {
 		return !1;
 	}
 }
-function TE(e) {
-	return String(e).split(dP)[0];
+function DE(e) {
+	return String(e).split(pP)[0];
 }
-function EE(e) {
+function OE(e) {
 	let t = /* @__PURE__ */ new Set(), n = /* @__PURE__ */ new Set();
 	try {
 		for (let r of e.fonts) {
@@ -56475,28 +56504,28 @@ function EE(e) {
 		drawn: n
 	};
 }
-function DE(e, t) {
+function kE(e, t) {
 	try {
 		return new URL(e, t || location.href).href;
 	} catch {
 		return e;
 	}
 }
-function OE(e, t) {
+function AE(e, t) {
 	return e && e.replace(/url\(\s*(['"]?)([^)'"]+)\1\s*\)/g, (e, n, r) => {
 		let i = (r || "").trim();
-		return !i || /^data:|^blob:|^https?:|^file:|^about:/i.test(i) ? e : `url("${DE(i, t)}")`;
+		return !i || /^data:|^blob:|^https?:|^file:|^about:/i.test(i) ? e : `url("${kE(i, t)}")`;
 	});
 }
-async function kE(e, t, n, r) {
+async function jE(e, t, n, r) {
 	if (!e) return e;
 	let i = /* @__PURE__ */ new Set();
 	async function a(e, t, o = 0) {
-		if (o > pP) return Q({ debug: r }, `Too many nested @import rules in ${t}; stopped at ${pP} levels.`), e;
-		let s = "", c = 0, l, u = new RegExp(fP.source, "g");
+		if (o > hP) return Q({ debug: r }, `Too many nested @import rules in ${t}; stopped at ${hP} levels.`), e;
+		let s = "", c = 0, l, u = new RegExp(mP.source, "g");
 		for (; l = u.exec(e);) {
 			s += e.slice(c, l.index), c = u.lastIndex;
-			let d = DE((l[2] || l[4] || "").trim(), t);
+			let d = kE((l[2] || l[4] || "").trim(), t);
 			if (i.has(d)) {
 				Q({ debug: r }, `Skipped an @import that loops back: ${d}`);
 				continue;
@@ -56504,26 +56533,26 @@ async function kE(e, t, n, r) {
 			i.add(d);
 			let f = "";
 			try {
-				let e = await e5(d, {
+				let e = await n5(d, {
 					as: "text",
 					useProxy: n
 				});
 				e.ok && typeof e.data == "string" && (f = e.data);
 			} catch {}
-			f ? (f = OE(f, d), f = await a(f, d, o + 1), s += `
+			f ? (f = AE(f, d), f = await a(f, d, o + 1), s += `
 /* inlined: ${d} */
 ${f}
 `) : s += l[0];
 		}
 		return s += e.slice(c), s;
 	}
-	let o = OE(e, t || location.href);
+	let o = AE(e, t || location.href);
 	return o = await a(o, t || location.href, 0), o;
 }
-function AE(e, t, n = "") {
+function ME(e, t, n = "") {
 	return (e.match(RegExp(`${t}\\s*:\\s*([^;}]+)[;}]`, "i"))?.[1] || n).trim();
 }
-function jE(e) {
+function NE(e) {
 	let t = [];
 	for (let n of (e || "").split(",")) {
 		let e = n.trim().match(/^U\+([0-9A-Fa-f?]+)(?:-([0-9A-Fa-f?]+))?$/);
@@ -56533,48 +56562,48 @@ function jE(e) {
 	}
 	return t;
 }
-function ME(e, t) {
+function PE(e, t) {
 	if (!t.length || !e || e.size === 0) return !0;
 	for (let n of e) for (let [e, r] of t) if (n >= e && n <= r) return !0;
 	return !1;
 }
-function NE(e, t) {
+function FE(e, t) {
 	let n = [];
 	if (!e) return n;
-	for (let r of e.matchAll(mP)) {
+	for (let r of e.matchAll(gP)) {
 		let e = (r[2] || "").trim();
-		!e || e.startsWith("data:") || (/^https?:/i.test(e) || (e = DE(e, t)), n.push(e));
+		!e || e.startsWith("data:") || (/^https?:/i.test(e) || (e = kE(e, t)), n.push(e));
 	}
 	return n;
 }
-async function PE(e, t, n) {
-	if (ck.resource?.has(e)) return ck.resource.get(e);
+async function IE(e, t, n) {
+	if (uk.resource?.has(e)) return uk.resource.get(e);
 	try {
-		let n = await e5(e, {
+		let n = await n5(e, {
 			as: "dataURL",
 			useProxy: t
 		});
-		if (n.ok && typeof n.data == "string") return ck.resource?.set(e, n.data), n.data;
+		if (n.ok && typeof n.data == "string") return uk.resource?.set(e, n.data), n.data;
 	} catch {
 		Q({ debug: n }, "Couldn't load font file:", e);
 	}
 	return null;
 }
-async function FE(e, t, n = "", r = !1) {
+async function LE(e, t, n = "", r = !1) {
 	let i = e;
-	for (let a of e.matchAll(mP)) {
-		let e = kx(a[0]);
+	for (let a of e.matchAll(gP)) {
+		let e = jx(a[0]);
 		if (!e) continue;
-		let o = await PE(e.startsWith("http") || e.startsWith("data:") ? e : DE(e, t), n, r);
+		let o = await IE(e.startsWith("http") || e.startsWith("data:") ? e : kE(e, t), n, r);
 		o != null && (i = i.replace(a[0], `url(${o})`));
 	}
 	return i;
 }
-function IE(e) {
+function RE(e) {
 	let t = (t, n) => e.some(([e, r]) => !(r < t || e > n)), n = t(0, 255) || t(305, 305), r = t(256, 591) || t(7680, 7935), i = t(880, 1023), a = t(1024, 1279);
 	return t(7840, 7929) || t(258, 259) || t(416, 417) || t(431, 432) ? "vietnamese" : a ? "cyrillic" : i ? "greek" : r ? "latin-ext" : n ? "latin" : null;
 }
-function LE(e = {}) {
+function zE(e = {}) {
 	let t = new Set((e.families || []).map((e) => String(e).toLowerCase())), n = new Set((e.domains || []).map((e) => String(e).toLowerCase())), r = new Set((e.subsets || []).map((e) => String(e).toLowerCase()));
 	return (e, i) => {
 		if (t.size && t.has(e.family.toLowerCase())) return !0;
@@ -56582,16 +56611,16 @@ function LE(e = {}) {
 			if (n.has(new URL(t).host.toLowerCase())) return !0;
 		} catch {}
 		if (r.size) {
-			let e = IE(i);
+			let e = RE(i);
 			if (e && r.has(e)) return !0;
 		}
 		return !1;
 	};
 }
-function RE(e) {
+function BE(e) {
 	let t = /* @__PURE__ */ new Set(), n = [];
-	for (let r of e.match(hP) || []) {
-		let e = gE(AE(r, "font-family"))[0], i = AE(r, "font-weight", "400"), a = AE(r, "font-style", "normal"), o = AE(r, "font-stretch", "100%"), s = AE(r, "unicode-range"), c = AE(r, "src"), l = NE(c, location.href), u = l.length ? l.map((e) => String(e).toLowerCase()).sort().join("|") : c.toLowerCase(), d = [
+	for (let r of e.match(_P) || []) {
+		let e = vE(ME(r, "font-family"))[0], i = ME(r, "font-weight", "400"), a = ME(r, "font-style", "normal"), o = ME(r, "font-stretch", "100%"), s = ME(r, "unicode-range"), c = ME(r, "src"), l = FE(c, location.href), u = l.length ? l.map((e) => String(e).toLowerCase()).sort().join("|") : c.toLowerCase(), d = [
 			String(e || "").toLowerCase(),
 			i,
 			a,
@@ -56602,13 +56631,13 @@ function RE(e) {
 		t.has(d) || (t.add(d), n.push(r));
 	}
 	let r = 0;
-	return e.replace(hP, () => n[r++] || "");
+	return e.replace(_P, () => n[r++] || "");
 }
-function zE(e) {
-	let t = gP.get(e);
-	return t === void 0 && gP.set(e, t = _P++), t;
+function VE(e) {
+	let t = vP.get(e);
+	return t === void 0 && vP.set(e, t = yP++), t;
 }
-function BE(e, t, n, r, i, a, o, s, c) {
+function HE(e, t, n, r, i, a, o, s, c) {
 	let l = Array.from(e || []).sort().join("|"), u = 0, d = 0;
 	for (let e of o || []) {
 		let t = Math.imul(e, 0x9e3779b1);
@@ -56618,14 +56647,14 @@ function BE(e, t, n, r, i, a, o, s, c) {
 		families: (t.families || []).map((e) => String(e).toLowerCase()).sort(),
 		domains: (t.domains || []).map((e) => String(e).toLowerCase()).sort(),
 		subsets: (t.subsets || []).map((e) => String(e).toLowerCase()).sort()
-	}) : "", p = (n || []).map((e) => `${(e.family || "").toLowerCase()}::${e.weight || "normal"}::${e.style || "normal"}::${e.stretchPct ?? 100}::${e.src || ""}`).sort().join("|"), m = r || "", h = (i || []).map((e) => String(e).toLowerCase()).sort().join("|"), g = zE(a || document), _ = (s || []).map((e) => String(e)).sort().join("|");
+	}) : "", p = (n || []).map((e) => `${(e.family || "").toLowerCase()}::${e.weight || "normal"}::${e.style || "normal"}::${e.stretchPct ?? 100}::${e.src || ""}`).sort().join("|"), m = r || "", h = (i || []).map((e) => String(e).toLowerCase()).sort().join("|"), g = VE(a || document), _ = (s || []).map((e) => String(e)).sort().join("|");
 	return `fonts-embed-css::req=${l}::ex=${f}::lf=${p}::px=${m}::fd=${h}::doc=${g}::cp=${u}::n=${d}::ic=${_}::env=${c}`;
 }
-async function VE({ required: e, usedCodepoints: t, exclude: n = void 0, localFonts: r = [], useProxy: i = "", fontStylesheetDomains: a = [], iconMatchers: o = [], doc: s = document, debug: c = !1 } = {}) {
+async function UE({ required: e, usedCodepoints: t, exclude: n = void 0, localFonts: r = [], useProxy: i = "", fontStylesheetDomains: a = [], iconMatchers: o = [], doc: s = document, debug: c = !1 } = {}) {
 	e instanceof Set || (e = /* @__PURE__ */ new Set()), t instanceof Set || (t = /* @__PURE__ */ new Set());
 	let l = /* @__PURE__ */ new Map();
 	for (let t of e) {
-		let [e, n, r, i] = String(t).split(dP);
+		let [e, n, r, i] = String(t).split(pP);
 		if (!e) continue;
 		let a = e.toLowerCase(), o = l.get(a) || [];
 		o.push({
@@ -56637,13 +56666,13 @@ async function VE({ required: e, usedCodepoints: t, exclude: n = void 0, localFo
 	function u(e, t, n, r) {
 		let i = String(e).toLowerCase();
 		if (!l.has(i)) return null;
-		let a = l.get(i), o = bE(n), s = xE(t), c = SE(r), u = o.min !== o.max, d = o.min, f = (e) => s.kind === "normal" && e === "normal" || s.kind !== "normal" && (e === "italic" || e === "oblique"), p = a.filter((e) => (u ? e.w >= o.min && e.w <= o.max : e.w === d) && f(vE(e.s)) && e.st >= c.min && e.st <= c.max);
+		let a = l.get(i), o = SE(n), s = CE(t), c = wE(r), u = o.min !== o.max, d = o.min, f = (e) => s.kind === "normal" && e === "normal" || s.kind !== "normal" && (e === "italic" || e === "oblique"), p = a.filter((e) => (u ? e.w >= o.min && e.w <= o.max : e.w === d) && f(bE(e.s)) && e.st >= c.min && e.st <= c.max);
 		if (p.length) return {
 			exact: p,
 			near: []
 		};
 		if (!u) {
-			let e = a.filter((e) => Math.abs(d - e.w) <= 300 && f(vE(e.s)) && e.st >= c.min && e.st <= c.max);
+			let e = a.filter((e) => Math.abs(d - e.w) <= 300 && f(bE(e.s)) && e.st >= c.min && e.st <= c.max);
 			if (e.length) return {
 				exact: p,
 				near: e
@@ -56654,23 +56683,23 @@ async function VE({ required: e, usedCodepoints: t, exclude: n = void 0, localFo
 			near: []
 		} : null;
 	}
-	let d = LE(n);
-	o7(s), E7();
-	let f = BE(e, n, r, i, a, s, t, o, o7(s));
-	if (ck.resource?.has(f)) return ck.resource.get(f);
+	let d = zE(n);
+	c7(s), O7();
+	let f = HE(e, n, r, i, a, s, t, o, c7(s));
+	if (uk.resource?.has(f)) return uk.resource.get(f);
 	let p = [];
 	for (let e of s.querySelectorAll("style")) {
 		let t = e.textContent || "";
-		for (let e of t.matchAll(fP)) {
+		for (let e of t.matchAll(mP)) {
 			let t = (e[2] || e[4] || "").trim();
-			t && !Kw(t, o) && (s.querySelector(`link[rel="stylesheet"][href="${t}"]`) || p.push(t));
+			t && !Jw(t, o) && (s.querySelector(`link[rel="stylesheet"][href="${t}"]`) || p.push(t));
 		}
 	}
 	let m = [];
 	p.length && await Promise.all(p.map((e) => new Promise((t) => {
 		if (s.querySelector(`link[rel="stylesheet"][href="${e}"]`)) return t(null);
 		let n = s.createElement("link");
-		n.rel = "stylesheet", n.href = e, y5(n), n.setAttribute("data-snapdom", "injected-import");
+		n.rel = "stylesheet", n.href = e, x5(n), n.setAttribute("data-snapdom", "injected-import");
 		let r = setTimeout(() => t(null), 3e3), i = (e) => {
 			clearTimeout(r), t(e);
 		};
@@ -56687,14 +56716,14 @@ async function VE({ required: e, usedCodepoints: t, exclude: n = void 0, localFo
 		e.remove();
 	} catch {}
 	for (let e of S) try {
-		if (Kw(e.href, o)) continue;
+		if (Jw(e.href, o)) continue;
 		let r = "", f = !1;
 		try {
 			f = new URL(e.href, location.href).origin === location.origin;
 		} catch {}
 		if (!f) {
 			let t = Array.isArray(a) ? a : [];
-			if (!wE(e.href, l.keys(), t)) continue;
+			if (!EE(e.href, l.keys(), t)) continue;
 		}
 		if (f) {
 			let t = Array.from(s.styleSheets).find((t) => t.href === e.href);
@@ -56704,22 +56733,22 @@ async function VE({ required: e, usedCodepoints: t, exclude: n = void 0, localFo
 			} catch {}
 		}
 		if (!r) {
-			let t = await e5(e.href, {
+			let t = await n5(e.href, {
 				as: "text",
 				useProxy: i,
 				debug: c
 			});
 			t?.ok && typeof t.data == "string" && (r = t.data);
 		}
-		r = await kE(r, e.href, i, c);
+		r = await jE(r, e.href, i, c);
 		let p = "";
-		for (let a of r.match(hP) || []) {
-			let r = gE(AE(a, "font-family"))[0];
-			if (!r || Gw(r, o)) continue;
-			let s = AE(a, "font-weight", "400"), f = AE(a, "font-style", "normal"), m = AE(a, "font-stretch", "100%"), h = AE(a, "unicode-range"), y = AE(a, "src"), b = NE(y, e.href), S = u(r, f, s, m);
+		for (let a of r.match(_P) || []) {
+			let r = vE(ME(a, "font-family"))[0];
+			if (!r || qw(r, o)) continue;
+			let s = ME(a, "font-weight", "400"), f = ME(a, "font-style", "normal"), m = ME(a, "font-stretch", "100%"), h = ME(a, "unicode-range"), y = ME(a, "src"), b = FE(y, e.href), S = u(r, f, s, m);
 			if (!S && !l.has(r.toLowerCase())) continue;
-			let C = jE(h);
-			if (!ME(t, C)) continue;
+			let C = NE(h);
+			if (!PE(t, C)) continue;
 			let w = {
 				family: r,
 				weightSpec: s,
@@ -56750,7 +56779,7 @@ async function VE({ required: e, usedCodepoints: t, exclude: n = void 0, localFo
 				continue;
 			}
 			x(S.exact, C), g.add(r.toLowerCase());
-			let E = /url\(/i.test(y) ? await FE(a, e.href, i, c) : a;
+			let E = /url\(/i.test(y) ? await LE(a, e.href, i, c) : a;
 			p += E;
 		}
 		p.trim() && (h += p);
@@ -56768,9 +56797,9 @@ async function VE({ required: e, usedCodepoints: t, exclude: n = void 0, localFo
 			return;
 		}
 		for (let e of p) if (e.type === CSSRule.IMPORT_RULE && e.styleSheet) {
-			let t = e.href ? DE(e.href, r) : r;
-			if (a >= pP) {
-				Q({ debug: c }, `Too many nested @import rules in ${t}; stopped at ${pP} levels.`);
+			let t = e.href ? kE(e.href, r) : r;
+			if (a >= hP) {
+				Q({ debug: c }, `Too many nested @import rules in ${t}; stopped at ${hP} levels.`);
 				continue;
 			}
 			if (t && C.has(t)) {
@@ -56782,15 +56811,15 @@ async function VE({ required: e, usedCodepoints: t, exclude: n = void 0, localFo
 			if (e.type === CSSRule.MEDIA_RULE && !f.matchMedia(e.conditionText).matches || e.type === CSSRule.SUPPORTS_RULE && !f.CSS.supports(e.conditionText)) continue;
 			await w(e, r, a);
 		} else if (e.type === CSSRule.FONT_FACE_RULE) {
-			let a = gE((e.style.getPropertyValue("font-family") || "").trim())[0];
-			if (!a || Gw(a, o)) continue;
-			let s = (e.style.getPropertyValue("font-weight") || "").trim(), f = (e.style.getPropertyValue("font-style") || "").trim(), p = (e.style.getPropertyValue("font-stretch") || "").trim(), m = (e.style.getPropertyValue("font-variation-settings") || "").trim(), y = (e.style.getPropertyValue("src") || "").trim(), b = (e.style.getPropertyValue("unicode-range") || "").trim(), S = s || "400", C = f || "normal", w = p || "100%", T = (f ? `font-style:${f};` : "") + (s ? `font-weight:${s};` : "") + (p ? `font-stretch:${p};` : "") + (m ? `font-variation-settings:${m};` : "") + (b ? `unicode-range:${b};` : "") + uP.map((t) => {
+			let a = vE((e.style.getPropertyValue("font-family") || "").trim())[0];
+			if (!a || qw(a, o)) continue;
+			let s = (e.style.getPropertyValue("font-weight") || "").trim(), f = (e.style.getPropertyValue("font-style") || "").trim(), p = (e.style.getPropertyValue("font-stretch") || "").trim(), m = (e.style.getPropertyValue("font-variation-settings") || "").trim(), y = (e.style.getPropertyValue("src") || "").trim(), b = (e.style.getPropertyValue("unicode-range") || "").trim(), S = s || "400", C = f || "normal", w = p || "100%", T = (f ? `font-style:${f};` : "") + (s ? `font-weight:${s};` : "") + (p ? `font-stretch:${p};` : "") + (m ? `font-variation-settings:${m};` : "") + (b ? `unicode-range:${b};` : "") + fP.map((t) => {
 				let n = e.style.getPropertyValue(t);
 				return n ? `${t}:${n};` : "";
 			}).join(""), E = u(a, C, S, w);
 			if (!E && !l.has(a.toLowerCase())) continue;
-			let D = jE(b);
-			if (!ME(t, D)) continue;
+			let D = NE(b);
+			if (!PE(t, D)) continue;
 			let O = {
 				family: a,
 				weightSpec: S,
@@ -56798,7 +56827,7 @@ async function VE({ required: e, usedCodepoints: t, exclude: n = void 0, localFo
 				stretchSpec: w,
 				unicodeRange: b,
 				srcRaw: y,
-				srcUrls: NE(y, r || location.href),
+				srcUrls: FE(y, r || location.href),
 				href: r || location.href
 			};
 			if (n && d(O, D)) continue;
@@ -56824,7 +56853,7 @@ async function VE({ required: e, usedCodepoints: t, exclude: n = void 0, localFo
 				continue;
 			}
 			if (x(E.exact, D), g.add(a.toLowerCase()), /url\(/i.test(y)) {
-				let e = await FE(y, r || location.href, i, c);
+				let e = await LE(y, r || location.href, i, c);
 				h += `@font-face{font-family:${k};src:${e};${T}}`;
 			} else h += `@font-face{font-family:${k};src:${y};${T}}`;
 		}
@@ -56839,27 +56868,27 @@ async function VE({ required: e, usedCodepoints: t, exclude: n = void 0, localFo
 		if (!r || !t.size) return !0;
 		for (let n of t) if (!r.has(n) && (!e.ranges.length || b(n, e.ranges))) return !0;
 		return !1;
-	}) && (g.add(e.family), h += /url\(/i.test(e.srcRaw) ? await FE(e.block, e.baseHref, i, c) : e.block);
-	for (let e of _) g.has(e.family) || (h += /url\(/i.test(e.srcRaw) ? await FE(e.block, e.baseHref, i, c) : e.block);
+	}) && (g.add(e.family), h += /url\(/i.test(e.srcRaw) ? await LE(e.block, e.baseHref, i, c) : e.block);
+	for (let e of _) g.has(e.family) || (h += /url\(/i.test(e.srcRaw) ? await LE(e.block, e.baseHref, i, c) : e.block);
 	try {
 		for (let e of s.fonts || []) {
 			if (!e || !e.family || e.status !== "loaded" || !e._snapdomSrc) continue;
 			let t = String(e.family).replace(/^['"]+|['"]+$/g, "");
-			if (Gw(t, o) || !l.has(t.toLowerCase()) || n?.families && n.families.some((e) => String(e).toLowerCase() === t.toLowerCase())) continue;
-			let r = String(e._snapdomSrc).startsWith("data:") ? e._snapdomSrc : await PE(e._snapdomSrc, i, c);
+			if (qw(t, o) || !l.has(t.toLowerCase()) || n?.families && n.families.some((e) => String(e).toLowerCase() === t.toLowerCase())) continue;
+			let r = String(e._snapdomSrc).startsWith("data:") ? e._snapdomSrc : await IE(e._snapdomSrc, i, c);
 			r != null && (h += `@font-face{font-family:'${t}';src:url(${r});font-style:${e.style || "normal"};font-weight:${e.weight || "normal"};}`);
 		}
 	} catch {}
 	for (let e of r) {
 		if (!e || typeof e != "object") continue;
 		let t = String(e.family || "").replace(/^['"]+|['"]+$/g, "");
-		if (!t || Gw(t, o) || !l.has(t.toLowerCase()) || n?.families && n.families.some((e) => String(e).toLowerCase() === t.toLowerCase())) continue;
-		let r = e.weight == null ? "normal" : String(e.weight), a = e.style == null ? "normal" : String(e.style), s = e.stretchPct == null ? "100%" : `${e.stretchPct}%`, u = String(e.src || ""), d = u.startsWith("data:") ? u : await PE(u, i, c);
+		if (!t || qw(t, o) || !l.has(t.toLowerCase()) || n?.families && n.families.some((e) => String(e).toLowerCase() === t.toLowerCase())) continue;
+		let r = e.weight == null ? "normal" : String(e.weight), a = e.style == null ? "normal" : String(e.style), s = e.stretchPct == null ? "100%" : `${e.stretchPct}%`, u = String(e.src || ""), d = u.startsWith("data:") ? u : await IE(u, i, c);
 		d != null && (h += `@font-face{font-family:'${t}';src:url(${d});font-style:${a};font-weight:${r};font-stretch:${s};}`);
 	}
-	return h && (h = RE(h), ck.resource?.set(f, h)), h;
+	return h && (h = BE(h), uk.resource?.set(f, h)), h;
 }
-function HE(e, t) {
+function WE(e, t) {
 	let n = /* @__PURE__ */ new Set(), r = /* @__PURE__ */ new Set();
 	if (!e) return {
 		required: n,
@@ -56868,16 +56897,16 @@ function HE(e, t) {
 	let i = (e) => {
 		if (e) for (let t of e) r.add(t.codePointAt(0));
 	}, a = /* @__PURE__ */ new Set(), o = (e) => {
-		let t = e.fontFamily, r = e.fontWeight, i = e.fontStyle, o = e.fontStretch, s = t + dP + r + dP + i + dP + o;
+		let t = e.fontFamily, r = e.fontWeight, i = e.fontStyle, o = e.fontStretch, s = t + pP + r + pP + i + pP + o;
 		if (a.has(s)) return;
 		a.add(s);
-		let c = gE(t);
+		let c = vE(t);
 		if (!c.length) return;
-		let l = dP + _E(r) + dP + vE(i) + dP + yE(o);
+		let l = pP + yE(r) + pP + bE(i) + pP + xE(o);
 		for (let e of c) n.add(e + l);
-	}, s = wS(e), c = e.getRootNode(), l = (e) => {
+	}, s = ES(e), c = e.getRootNode(), l = (e) => {
 		o(Z(e));
-		let t = e.getRootNode() === c ? s : wS(e);
+		let t = e.getRootNode() === c ? s : ES(e);
 		for (let n of ["::before", "::after"]) {
 			let a = n === "::before" ? t.before : t.after;
 			if (a !== null) {
@@ -56913,21 +56942,21 @@ function HE(e, t) {
 		usedCodepoints: r
 	};
 }
-async function UE(e, t, n = document) {
+async function GE(e, t, n = document) {
 	try {
-		await G5(n);
+		await q5(n);
 	} catch {}
 	if (!e.size) return;
 	let r = Array.from(t, (e) => e <= 1114111 ? String.fromCodePoint(e) : "").join(""), i = n.createElement("div");
-	y5(i), i.style.cssText = "position:absolute!important;left:-9999px!important;top:0!important;opacity:0!important;pointer-events:none!important;contain:layout size style;";
+	x5(i), i.style.cssText = "position:absolute!important;left:-9999px!important;top:0!important;opacity:0!important;pointer-events:none!important;contain:layout size style;";
 	for (let t of e) {
-		let [e, a, o, s] = t.split(dP), c = n.createElement("span");
+		let [e, a, o, s] = t.split(pP), c = n.createElement("span");
 		c.textContent = r, c.style.fontFamily = `"${e}"`, c.style.fontWeight = a, c.style.fontStyle = o, c.style.fontStretch = `${s}%`, c.style.fontSize = "32px", c.style.lineHeight = "1", c.style.whiteSpace = "nowrap", c.style.margin = "0", c.style.padding = "0", i.appendChild(c);
 	}
-	n.body.appendChild(i), i.offsetWidth, n.body.removeChild(i), await W5(), await W5();
+	n.body.appendChild(i), i.offsetWidth, n.body.removeChild(i), await K5(), await K5();
 }
-function WE(e, t) {
-	if (!e) return vP;
+function KE(e, t) {
+	if (!e) return bP;
 	let n = [];
 	function r(e) {
 		if (t) {
@@ -56938,57 +56967,57 @@ function WE(e, t) {
 			}
 		}
 		if (e.firstElementChild === null && e.firstChild !== null) {
-			let t = getComputedStyle(e), r = GE(e, t);
-			r !== vP && n.push(r);
-			let i = KE(e, t);
-			i !== vP && n.push(i);
+			let t = getComputedStyle(e), r = qE(e, t);
+			r !== bP && n.push(r);
+			let i = JE(e, t);
+			i !== bP && n.push(i);
 		}
 		for (let t = e.firstElementChild; t; t = t.nextElementSibling) r(t);
 	}
 	return r(e), () => n.forEach((e) => e());
 }
-function GE(e, t) {
-	if (!e) return vP;
+function qE(e, t) {
+	if (!e) return bP;
 	t ||= getComputedStyle(e);
-	let n = $E(t);
-	if (n <= 0 || !nD(e)) return vP;
-	let r = JE(e), i = r.text, a = tD(t);
+	let n = tD(t);
+	if (n <= 0 || !iD(e)) return bP;
+	let r = XE(e), i = r.text, a = rD(t);
 	r.write("X");
 	let o = e.scrollHeight - a;
 	r.restore();
-	let s = o > 0 ? o : eD(t), c = Math.round(s * n + a), l = .5 * (n + 1);
-	if (e.scrollHeight <= c + l) return vP;
+	let s = o > 0 ? o : nD(t), c = Math.round(s * n + a), l = .5 * (n + 1);
+	if (e.scrollHeight <= c + l) return bP;
 	let u = 0, d = i.length, f = -1;
 	for (; u <= d;) {
 		let t = u + d >> 1;
-		r.write(i.slice(0, YE(i, t)) + "…"), e.scrollHeight <= c + l ? (f = t, u = t + 1) : d = t - 1;
+		r.write(i.slice(0, ZE(i, t)) + "…"), e.scrollHeight <= c + l ? (f = t, u = t + 1) : d = t - 1;
 	}
-	let p = (f >= 0 ? i.slice(0, YE(i, f)) : "") + "…";
-	return r.write(p), qE(e, p, r);
+	let p = (f >= 0 ? i.slice(0, ZE(i, f)) : "") + "…";
+	return r.write(p), YE(e, p, r);
 }
-function KE(e, t) {
-	if (!e || (t ||= getComputedStyle(e), t.textOverflow !== "ellipsis") || t.whiteSpace !== "nowrap" && t.whiteSpace !== "pre" || t.overflowX !== "hidden" && t.overflowX !== "clip" || !nD(e) || e.scrollWidth <= e.clientWidth + .5) return vP;
-	let n = JE(e), r = n.text, i = QE(e, t, n.nodes), a = (e) => {
+function JE(e, t) {
+	if (!e || (t ||= getComputedStyle(e), t.textOverflow !== "ellipsis") || t.whiteSpace !== "nowrap" && t.whiteSpace !== "pre" || t.overflowX !== "hidden" && t.overflowX !== "clip" || !iD(e) || e.scrollWidth <= e.clientWidth + .5) return bP;
+	let n = XE(e), r = n.text, i = eD(e, t, n.nodes), a = (e) => {
 		if (!i) {
-			let t = YE(r, e);
-			return r.slice(0, t) + ZE(r, t) + "…";
+			let t = ZE(r, e);
+			return r.slice(0, t) + $E(r, t) + "…";
 		}
-		let t = XE(r, r.length - e);
-		return ZE(r, t) + r.slice(t) + "…";
+		let t = QE(r, r.length - e);
+		return $E(r, t) + r.slice(t) + "…";
 	}, o = 0, s = r.length, c = -1;
 	for (; o <= s;) {
 		let t = o + s >> 1;
 		n.write(a(t)), e.scrollWidth <= e.clientWidth + .5 ? (c = t, o = t + 1) : s = t - 1;
 	}
 	let l = c >= 0 ? a(c) : "…";
-	return n.write(l), qE(e, l, n);
+	return n.write(l), YE(e, l, n);
 }
-function qE(e, t, n) {
+function YE(e, t, n) {
 	return () => {
 		e.textContent === t && n.restore();
 	};
 }
-function JE(e) {
+function XE(e) {
 	let t = [];
 	for (let n = e.firstChild; n; n = n.nextSibling) n.nodeType === Node.TEXT_NODE && t.push(n);
 	let n = t.map((e) => e.data);
@@ -56998,27 +57027,27 @@ function JE(e) {
 		write(e) {
 			t[0].data = e;
 			for (let e = 1; e < t.length; e++) t[e].data = "";
-			for (let e = 0; e < t.length; e++) x5(t[e], n[e], t[e].data);
+			for (let e = 0; e < t.length; e++) C5(t[e], n[e], t[e].data);
 		},
 		restore() {
 			for (let e = 0; e < t.length; e++) t[e].data = n[e];
 		}
 	};
 }
-function YE(e, t) {
+function ZE(e, t) {
 	if (t <= 0 || t >= e.length) return t;
 	let n = e.charCodeAt(t - 1);
 	return n >= 55296 && n <= 56319 ? t - 1 : t;
 }
-function XE(e, t) {
+function QE(e, t) {
 	if (t <= 0 || t >= e.length) return t;
 	let n = e.charCodeAt(t);
 	return n >= 56320 && n <= 57343 ? t - 1 : t;
 }
-function ZE(e, t) {
-	return t > 0 && t < e.length && yP.test(e[t - 1]) && yP.test(e[t]) && !X5() ? "‍" : "";
+function $E(e, t) {
+	return t > 0 && t < e.length && xP.test(e[t - 1]) && xP.test(e[t]) && !Q5() ? "‍" : "";
 }
-function QE(e, t, n) {
+function eD(e, t, n) {
 	let r = null, i = null;
 	for (let e of n) {
 		let t = e.data.search(/\S/);
@@ -57033,63 +57062,63 @@ function QE(e, t, n) {
 	let h = m.left + (parseFloat(t.borderLeftWidth) || 0) + (parseFloat(t.paddingLeft) || 0);
 	return Math.abs(p.left - h) < Math.abs(f.left - h);
 }
-function $E(e) {
+function tD(e) {
 	let t = e.getPropertyValue("-webkit-line-clamp") || e.getPropertyValue("line-clamp");
 	t = (t || "").trim();
 	let n = parseInt(t, 10);
 	return Number.isFinite(n) && n > 0 ? n : 0;
 }
-function eD(e) {
+function nD(e) {
 	let t = (e.lineHeight || "").trim(), n = parseFloat(e.fontSize) || 16;
 	return !t || t === "normal" ? Math.round(n * 1.2) : t.endsWith("px") ? parseFloat(t) : /^\d+(\.\d+)?$/.test(t) ? Math.round(parseFloat(t) * n) : t.endsWith("%") ? Math.round(parseFloat(t) / 100 * n) : Math.round(n * 1.2);
 }
-function tD(e) {
+function rD(e) {
 	return (parseFloat(e.paddingTop) || 0) + (parseFloat(e.paddingBottom) || 0);
 }
-function nD(e) {
+function iD(e) {
 	return e.childElementCount > 0 ? !1 : Array.from(e.childNodes).some((e) => e.nodeType === Node.TEXT_NODE);
 }
-function rD(e) {
+function aD(e) {
 	let t = Array.isArray(e && e.plugins) ? e.plugins : [];
 	if (!t.length) return {
-		stage: SP,
+		stage: wP,
 		loweredBy: []
 	};
 	let n = -1, r = [];
 	for (let e of t) {
 		if (!e || typeof e != "object") continue;
-		let t = e.needs === void 0 ? SP : e.needs;
-		if (!Object.prototype.hasOwnProperty.call(xP, t)) throw Error(`[SnapDOM] Plugin '${e.name || "(unnamed)"}' declares needs: ${JSON.stringify(t)}, expected one of ${bP.join(", ")}.`);
+		let t = e.needs === void 0 ? wP : e.needs;
+		if (!Object.prototype.hasOwnProperty.call(CP, t)) throw Error(`[SnapDOM] Plugin '${e.name || "(unnamed)"}' declares needs: ${JSON.stringify(t)}, expected one of ${SP.join(", ")}.`);
 		r.push({
 			name: e.name || "(unnamed)",
 			needs: t
-		}), n = Math.max(n, xP[t]);
+		}), n = Math.max(n, CP[t]);
 	}
 	if (n < 0) return {
-		stage: SP,
+		stage: wP,
 		loweredBy: []
 	};
-	let i = bP[n];
+	let i = SP[n];
 	return {
 		loweredBy: i === "render" ? [] : r.filter((e) => e.needs === i).map((e) => e.name),
 		stage: i
 	};
 }
-function iD(e, t) {
-	return xP[e] >= xP[t];
+function oD(e, t) {
+	return CP[e] >= CP[t];
 }
-function aD(e, t, n = bP) {
+function sD(e, t, n = SP) {
 	let r = n[n.length - 1];
 	if (t == null) return r;
-	if (!Object.prototype.hasOwnProperty.call(xP, t)) throw Error(`[SnapDOM] ${e}: needs must be one of ${bP.join(", ")}, got ${JSON.stringify(t)}.`);
+	if (!Object.prototype.hasOwnProperty.call(CP, t)) throw Error(`[SnapDOM] ${e}: needs must be one of ${SP.join(", ")}, got ${JSON.stringify(t)}.`);
 	if (!n.includes(t)) throw Error(`[SnapDOM] ${e} cannot run at stage '${t}'; it supports ${n.join(", ")}.`);
 	return t;
 }
-function oD(e, t, n) {
+function cD(e, t, n) {
 	let r = t.length ? t.map((e) => `'${e}'`).join(", ") : "the attached plugins";
 	return /* @__PURE__ */ Error(`[SnapDOM] No ${n}: this capture stopped at '${e}' because ${r} asked for needs: '${e}'. It is not re-captured, since that would be a different instant. Ask the plugin for needs: 'render', or capture without it.`);
 }
-function sD(e) {
+function lD(e) {
 	if (!e) return null;
 	if (Array.isArray(e)) {
 		let [t, n] = e;
@@ -57101,21 +57130,21 @@ function sD(e) {
 	}
 	return typeof e == "function" ? e() : e;
 }
-function cD(...e) {
+function uD(...e) {
 	let t = e.flat();
 	for (let e of t) {
-		let t = sD(e);
+		let t = lD(e);
 		if (t) {
-			if (t.needs !== void 0 && t.needs !== "render") throw Error(`[SnapDOM] '${t.name || "(unnamed)"}' declares needs: ${JSON.stringify(t.needs)}, so it can't be a global plugin (it would stop every capture before '${SP}'). Pass it per capture: snapdom(el, { plugins: [...] }).`);
-			CP.some((e) => e && e.name && t.name && e.name === t.name) || CP.push(t);
+			if (t.needs !== void 0 && t.needs !== "render") throw Error(`[SnapDOM] '${t.name || "(unnamed)"}' declares needs: ${JSON.stringify(t.needs)}, so it can't be a global plugin (it would stop every capture before '${wP}'). Pass it per capture: snapdom(el, { plugins: [...] }).`);
+			TP.some((e) => e && e.name && t.name && e.name === t.name) || TP.push(t);
 		}
 	}
 }
-function lD(e) {
-	return e && Array.isArray(e.plugins) ? e.plugins : CP;
+function dD(e) {
+	return e && Array.isArray(e.plugins) ? e.plugins : TP;
 }
-async function uD(e, t, n) {
-	let r = n, i = lD(t);
+async function fD(e, t, n) {
+	let r = n, i = dD(t);
 	for (let n of i) {
 		let i = n && typeof n[e] == "function" ? n[e] : null;
 		if (!i) continue;
@@ -57124,8 +57153,8 @@ async function uD(e, t, n) {
 	}
 	return r;
 }
-async function dD(e, t, n) {
-	let r = [], i = lD(t);
+async function pD(e, t, n) {
+	let r = [], i = dD(t);
 	for (let a of i) {
 		let i = a && typeof a[e] == "function" ? a[e] : null;
 		if (!i) continue;
@@ -57134,76 +57163,76 @@ async function dD(e, t, n) {
 	}
 	return r;
 }
-function fD() {
-	CP.length = 0;
+function mD() {
+	TP.length = 0;
 }
-function pD(e) {
+function hD(e) {
 	let t = [];
 	if (Array.isArray(e)) for (let n of e) {
-		let e = sD(n);
+		let e = lD(n);
 		if (!e) continue;
-		e.name ||= `anonymous-${++wP}`;
+		e.name ||= `anonymous-${++EP}`;
 		let r = t.findIndex((t) => t && t.name === e.name);
 		r >= 0 && t.splice(r, 1), t.push(e);
 	}
-	for (let e of CP) e && e.name && !t.some((t) => t.name === e.name) && t.push(e);
+	for (let e of TP) e && e.name && !t.some((t) => t.name === e.name) && t.push(e);
 	return Object.freeze(t);
 }
-function mD(e, t, n = !1) {
-	return !e || e.plugins && !n || (e.plugins = pD(t)), e;
+function gD(e, t, n = !1) {
+	return !e || e.plugins && !n || (e.plugins = hD(t)), e;
 }
-function hD() {
-	return CP.slice();
+function _D() {
+	return TP.slice();
 }
-function gD(e) {
+function vD(e) {
 	let t = Array.isArray(e && e.plugins) ? e.plugins : [];
 	for (let e of t) {
-		let t = sD(e);
+		let t = lD(e);
 		if (t && t.pure !== !0) {
-			for (let e of TP) if (typeof t[e] == "function") return !0;
+			for (let e of DP) if (typeof t[e] == "function") return !0;
 		}
 	}
 	return !1;
 }
-function _D(e) {
+function yD(e) {
 	return e === 32 || e === 9 || e === 10 || e === 12 || e === 13 || e === 5760 || e >= 8192 && e <= 8202 && e !== 8199 || e === 8287 || e === 12288;
 }
-function vD(e, t) {
+function bD(e, t) {
 	let n = e.node.data;
-	return _D(n.charCodeAt(t ? 0 : n.length - 1));
+	return yD(n.charCodeAt(t ? 0 : n.length - 1));
 }
-function yD(e, t) {
+function xD(e, t) {
 	return Math.min(e.bottom, t.bottom) - Math.max(e.top, t.top) > Math.min(e.height, t.height) / 2;
 }
-function bD(e, t) {
-	if (!gM.test(e) || t.overflowWrap !== "normal" || t.hyphens === "auto") return !0;
+function SD(e, t) {
+	if (!vM.test(e) || t.overflowWrap !== "normal" || t.hyphens === "auto") return !0;
 	let n = t.wordBreak;
 	return n !== "normal" && n !== "keep-all" || t.lineBreak === "anywhere";
 }
-function xD(e) {
+function CD(e) {
 	if (e.loose === void 0) {
 		let t = e.node.data, n = 0;
-		for (; n < t.length && _D(t.charCodeAt(n));) n++;
+		for (; n < t.length && yD(t.charCodeAt(n));) n++;
 		let r = t.length;
-		for (; r > n && _D(t.charCodeAt(r - 1));) r--;
-		e.loose = bD(t.slice(n, r), e.cs);
+		for (; r > n && yD(t.charCodeAt(r - 1));) r--;
+		e.loose = SD(t.slice(n, r), e.cs);
 	}
 	return e.loose;
 }
-function SD(e) {
+function wD(e) {
 	let t = e.whiteSpaceCollapse;
 	if (!t) {
 		let n = e.whiteSpace;
 		t = n === "normal" || n === "nowrap" ? "collapse" : "";
 	}
 	let n = t === "collapse" && e.wordBreak;
-	return (n === "normal" || n === "keep-all") && e.overflowWrap === "normal" && e.lineBreak !== "anywhere" && e.hyphens !== "auto" && RP.has(e.textTransform || "none") && e.direction === "ltr";
+	return (n === "normal" || n === "keep-all") && e.overflowWrap === "normal" && e.lineBreak !== "anywhere" && e.hyphens !== "auto" && BP.has(e.textTransform || "none") && e.direction === "ltr";
 }
-function CD(e, t) {
+function TD(e, t) {
 	let n = e.data, r = [];
 	for (let e = 0; e < n.length; e++) {
 		let t = n.charCodeAt(e);
-		t >= 56320 && t <= 57343 && e > 0 || _D(t) || r.push(e);
+		t >= 56320 && t <= 57343 && e > 0 || yD(t) || r.push(e);
 	}
 	let i = /* @__PURE__ */ new Map(), a = (a) => {
 		let o = i.get(a);
@@ -57222,7 +57251,7 @@ function CD(e, t) {
 	let s = r.length - 1;
 	for (; s > o && !a(s);) s--;
 	let c = [], l = (e, t) => {
-		if (yD(a(e), a(t))) return;
+		if (xD(a(e), a(t))) return;
 		let n = e + t >> 1, i = n > e ? n : t;
 		for (; i < t && !a(i);) i++;
 		if (i === t) for (i = n - 1; i > e && !a(i);) i--;
@@ -57234,13 +57263,13 @@ function CD(e, t) {
 		end: a(s)
 	};
 }
-function wD(e, t) {
+function ED(e, t) {
 	if (e.rl) return e.rl;
 	t.selectNodeContents(e.live);
 	let n = t.getClientRects(), r = [], i = null;
 	for (let e = 0; e < n.length; e++) {
 		let t = n[e];
-		!t.width || !t.height || (i && yD(i, t) ? (i.left = Math.min(i.left, t.left), i.right = Math.max(i.right, t.right)) : r.push(i = {
+		!t.width || !t.height || (i && xD(i, t) ? (i.left = Math.min(i.left, t.left), i.right = Math.max(i.right, t.right)) : r.push(i = {
 			top: t.top,
 			bottom: t.bottom,
 			height: t.height,
@@ -57250,7 +57279,7 @@ function wD(e, t) {
 	}
 	return e.rl = r;
 }
-function TD(e, t, n, r) {
+function DD(e, t, n, r) {
 	r.setStart(e, t), r.setEnd(e, n);
 	let i = r.getClientRects(), a = null;
 	for (let e = i.length - 1; e >= 0; e--) {
@@ -57263,76 +57292,76 @@ function TD(e, t, n, r) {
 				left: t.left,
 				right: t.right
 			};
-			else if (yD(a, t)) a.left = Math.min(a.left, t.left);
+			else if (xD(a, t)) a.left = Math.min(a.left, t.left);
 			else return null;
 		}
 	}
 	return a;
 }
-function ED(e, t) {
+function OD(e, t) {
 	if (e) {
-		for (let n = 0; n < t.length; n++) if (yD(e, t[n])) return n;
+		for (let n = 0; n < t.length; n++) if (xD(e, t[n])) return n;
 	}
 	return -1;
 }
-function DD(e, t) {
-	for (; t < e.length && !_D(e.charCodeAt(t));) t++;
-	return t;
-}
-function OD(e, t) {
-	let n = DD(e, t);
-	for (let r = t; r < n; r++) if (!IP.test(e[r])) return LP.test(e[r]) ? r + 1 : Math.max(r, t + 1);
-	return n;
-}
 function kD(e, t) {
-	for (t--; t >= 0 && _D(e.charCodeAt(t));) t--;
+	for (; t < e.length && !yD(e.charCodeAt(t));) t++;
 	return t;
 }
 function AD(e, t) {
-	for (; t > 0 && !_D(e.charCodeAt(t - 1));) t--;
-	return t;
+	let n = kD(e, t);
+	for (let r = t; r < n; r++) if (!RP.test(e[r])) return zP.test(e[r]) ? r + 1 : Math.max(r, t + 1);
+	return n;
 }
 function jD(e, t) {
-	return !_D(e.charCodeAt(t)) && _D(e.charCodeAt(t - 1));
+	for (t--; t >= 0 && yD(e.charCodeAt(t));) t--;
+	return t;
 }
-function MD(e, t, n, r) {
+function MD(e, t) {
+	for (; t > 0 && !yD(e.charCodeAt(t - 1));) t--;
+	return t;
+}
+function ND(e, t) {
+	return !yD(e.charCodeAt(t)) && yD(e.charCodeAt(t - 1));
+}
+function PD(e, t, n, r) {
 	t = Math.min(Math.max(t, n + 1), r - 1);
 	for (let i = 0; t - i > n || t + i < r; i++) {
-		if (t + i < r && jD(e, t + i)) return t + i;
-		if (t - i > n && jD(e, t - i)) return t - i;
+		if (t + i < r && ND(e, t + i)) return t + i;
+		if (t - i > n && ND(e, t - i)) return t - i;
 	}
 	return -1;
 }
-function ND(e, t) {
+function FD(e, t) {
 	let n = e.rl, r = e.live, i = r.data, a = 0;
-	for (; a < i.length && _D(i.charCodeAt(a));) a++;
+	for (; a < i.length && yD(i.charCodeAt(a));) a++;
 	let o = i.length;
-	for (; o > a && _D(i.charCodeAt(o - 1));) o--;
+	for (; o > a && yD(i.charCodeAt(o - 1));) o--;
 	let s = 0;
 	for (let e of n) s += e.right - e.left;
 	let c = [], l = [], u = a, d = 0;
 	for (let e = 1; e < n.length; e++) {
 		d += n[e - 1].right - n[e - 1].left;
-		let f = MD(i, a + Math.round((o - a) * d / s), u, o);
+		let f = PD(i, a + Math.round((o - a) * d / s), u, o);
 		if (f < 0) return null;
 		let p = -1, m = -1, h = -1, g = null;
 		for (let a = 0;; a++) {
-			if (a > UP) return null;
-			if (h < 0 && (g = TD(r, f, DD(i, f), t), h = ED(g, n), h === e && g.left - n[e].left < WP)) break;
-			if (m < 0 && (p = kD(i, f), m = ED(TD(r, p, p + 1, t), n)), m < 0 || h < 0) return null;
+			if (a > GP) return null;
+			if (h < 0 && (g = DD(r, f, kD(i, f), t), h = OD(g, n), h === e && g.left - n[e].left < KP)) break;
+			if (m < 0 && (p = jD(i, f), m = OD(DD(r, p, p + 1, t), n)), m < 0 || h < 0) return null;
 			if (m === e - 1 && h === e) break;
 			if (h < e) {
-				let e = DD(i, f), t = e;
-				for (; t < o && _D(i.charCodeAt(t));) t++;
+				let e = kD(i, f), t = e;
+				for (; t < o && yD(i.charCodeAt(t));) t++;
 				if (t >= o) return null;
 				p = e - 1, m = h, f = t, h = -1;
 			} else if (m >= e) {
-				let e = AD(i, p);
+				let e = MD(i, p);
 				if (e <= u) return null;
 				h = m, g = null, f = e, m = -1;
 			} else return null;
 		}
-		if (!g && (g = TD(r, f, DD(i, f), t), ED(g, n) !== e)) return null;
+		if (!g && (g = DD(r, f, kD(i, f), t), OD(g, n) !== e)) return null;
 		c.push(f), l.push(g), u = f;
 	}
 	return {
@@ -57340,9 +57369,9 @@ function ND(e, t) {
 		words: l
 	};
 }
-function PD(e, t) {
-	if (e.found === void 0 && (e.found = ND(e, t), !e.found)) {
-		let n = CD(e.live, t);
+function ID(e, t) {
+	if (e.found === void 0 && (e.found = FD(e, t), !e.found)) {
+		let n = TD(e.live, t);
 		e.found = n && {
 			breaks: n.breaks,
 			words: null
@@ -57350,17 +57379,17 @@ function PD(e, t) {
 	}
 	return e.found;
 }
-function FD(e, t) {
+function LD(e, t) {
 	if (e.start !== void 0) return e.start !== null;
 	if (e.start = e.end = null, e.atom) {
 		let t = e.atom.getBoundingClientRect();
 		return t.height && (e.start = e.end = t), e.start !== null;
 	}
 	if (e.simple) {
-		let n = wD(e, t);
+		let n = ED(e, t);
 		if (!n.length) return !1;
 		if (n.length > 1 && e.wraps) {
-			let n = PD(e, t);
+			let n = ID(e, t);
 			if (!n) return !1;
 			e.breaks = n.breaks;
 		}
@@ -57370,17 +57399,17 @@ function FD(e, t) {
 	let n = t.getClientRects(), r = null, i = null, a = 1;
 	for (let e = 0; e < n.length; e++) {
 		let t = n[e];
-		t.height && (r ? a === 1 && !yD(r, t) && (a = 2) : r = t, i = t);
+		t.height && (r ? a === 1 && !xD(r, t) && (a = 2) : r = t, i = t);
 	}
 	if (!r) return !1;
 	if (a > 1 && e.wraps) {
-		let n = CD(e.live, t);
+		let n = TD(e.live, t);
 		if (!n) return !1;
 		e.breaks = n.breaks, e.start = n.start, e.end = n.end;
 	} else e.start = r, e.end = i;
 	return !0;
 }
-function ID(e, t, n) {
+function RD(e, t, n) {
 	if (!t || t.nodeType !== 1) return null;
 	let r = [];
 	for (let e = t.firstChild; e; e = e.nextSibling) e.nodeType === 3 && r.push(e);
@@ -57391,24 +57420,24 @@ function ID(e, t, n) {
 	}
 	if (i !== r.length) return null;
 	let a = Z(t);
-	return (a.writingMode || "horizontal-tb") !== "horizontal-tb" || LD(t, a, n) === _M ? null : {
+	return (a.writingMode || "horizontal-tb") !== "horizontal-tb" || zD(t, a, n) === yM ? null : {
 		live: r,
 		at: 0,
 		cs: a,
-		wraps: a.textWrapMode !== "nowrap" && e.style?.getPropertyValue(hM) !== "nowrap",
-		plain: SD(a)
+		wraps: a.textWrapMode !== "nowrap" && e.style?.getPropertyValue(_M) !== "nowrap",
+		plain: wD(a)
 	};
 }
-function LD(e, t, n) {
+function zD(e, t, n) {
 	let r = n.get(e);
 	if (r !== void 0) return r;
 	let i = e.parentElement;
-	if (!i || t.display !== "inline") return IS(e, n);
-	r = IS(i, n);
+	if (!i || t.display !== "inline") return RS(e, n);
+	r = RS(i, n);
 	let a = t.zoom;
-	return r === vM && a && a !== "1" && (r = yM), n.set(e, r), r;
+	return r === bM && a && a !== "1" && (r = xM), n.set(e, r), r;
 }
-function RD(e, t = Z5() ? "gecko" : "blink") {
+function BD(e, t = $5() ? "gecko" : "blink") {
 	if (t === "gecko") {
 		let t = 1.1 * (e + 1) / (120 * e), n = 1 / (60 * e) + .01, r = (e) => n + e * t;
 		return {
@@ -57428,7 +57457,7 @@ function RD(e, t = Z5() ? "gecko" : "blink") {
 		pull: null
 	};
 }
-function zD(e, t) {
+function VD(e, t) {
 	let n = t.spaceMemo.get(e);
 	if (n !== void 0) return n;
 	let r = e.font || `${e.fontStyle} ${e.fontWeight} ${e.fontSize} ${e.fontFamily}`, i = `${r}|${e.wordSpacing}|${e.letterSpacing}`;
@@ -57436,7 +57465,7 @@ function zD(e, t) {
 		n = 0;
 		try {
 			let i = t.ctx ||= t.doc.createElement("canvas").getContext("2d");
-			i.font = "1px serif", i.font = r, i.font !== "1px serif" && (n = i.measureText("x x").width - i.measureText("xx").width + GP(e.wordSpacing) + GP(e.letterSpacing), n = Math.max(0, n - .05));
+			i.font = "1px serif", i.font = r, i.font !== "1px serif" && (n = i.measureText("x x").width - i.measureText("xx").width + qP(e.wordSpacing) + qP(e.letterSpacing), n = Math.max(0, n - .05));
 		} catch {
 			n = 0;
 		}
@@ -57444,7 +57473,7 @@ function zD(e, t) {
 	}
 	return t.spaceMemo.set(e, n), n;
 }
-function BD(e, t) {
+function HD(e, t) {
 	let n = t.faces.get(e);
 	if (n === void 0) {
 		let r = e.fontOpticalSizing === "auto" ? e.fontVariationSettings || "" : "opsz";
@@ -57452,25 +57481,25 @@ function BD(e, t) {
 	}
 	return n;
 }
-function VD(e, t) {
-	let n = t.doc, r = /* @__PURE__ */ new Set(), i = HD(n), a = i === null ? null : qP.get(n);
-	i !== null && a?.stamp !== i && qP.set(n, a = {
+function UD(e, t) {
+	let n = t.doc, r = /* @__PURE__ */ new Set(), i = WD(n), a = i === null ? null : YP.get(n);
+	i !== null && a?.stamp !== i && YP.set(n, a = {
 		stamp: i,
 		faces: /* @__PURE__ */ new Map()
 	});
 	let o = /* @__PURE__ */ new Map();
 	for (let n of e) if (!n.why) for (let e of n.items) {
 		if (!e.node) continue;
-		let n = e.cs, i = BD(n, t);
+		let n = e.cs, i = HD(n, t);
 		if (!i) continue;
 		let s = a?.faces.get(i);
 		s === void 0 ? o.has(i) || o.set(i, {
 			cs: n,
-			text: `${KP} ${e.node.data.trim().slice(0, 40).trim()}`
+			text: `${JP} ${e.node.data.trim().slice(0, 40).trim()}`
 		}) : s && r.add(i);
 	}
 	if (!o.size) return r;
-	let s = y5(n.createElement("div"));
+	let s = x5(n.createElement("div"));
 	s.style.cssText = "all:initial;position:absolute!important;left:-99999px!important;top:0!important;visibility:hidden!important;white-space:nowrap!important;pointer-events:none!important;font-size:16px";
 	let c = [];
 	for (let [e, { cs: t, text: r }] of o) {
@@ -57492,7 +57521,7 @@ function VD(e, t) {
 	}
 	return r;
 }
-function HD(e) {
+function WD(e) {
 	let t = e.fonts;
 	if (!t) return "";
 	if (t.status !== "loaded") return null;
@@ -57501,47 +57530,47 @@ function HD(e) {
 		e.status === "loaded" && n++;
 	}), `${t.size}|${n}`;
 }
-function UD(e, t) {
+function GD(e, t) {
 	if (e.why) return e.why;
 	let n = e.root;
 	if (!n) return "root";
 	let r = Z(n), i = r.display || "";
-	if (!zP.has(i) || BP.has(n.localName) || A5(n.localName, i)) return "box";
+	if (!VP.has(i) || HP.has(n.localName) || M5(n.localName, i)) return "box";
 	if ((r.writingMode || "horizontal-tb") !== "horizontal-tb" || r.direction !== "ltr") return "direction";
-	let a = VP[r.textAlign], o = r.textAlignLast;
-	if (a === void 0 || o && o !== "auto" && VP[o] !== a) return "align";
+	let a = UP[r.textAlign], o = r.textAlignLast;
+	if (a === void 0 || o && o !== "auto" && UP[o] !== a) return "align";
 	let s = r.textWrapStyle;
 	if (s === "balance" || s === "pretty") return "balance";
 	let c = r.columnCount, l = r.columnWidth;
 	if (c && c !== "auto" || l && l !== "auto") return "columns";
-	if (a && (GP(r.textIndent) || i === "list-item" && r.listStylePosition === "inside")) return "indent";
-	if (IS(n, t.axes) !== vM) return "scaled";
+	if (a && (qP(r.textIndent) || i === "list-item" && r.listStylePosition === "inside")) return "indent";
+	if (RS(n, t.axes) !== bM) return "scaled";
 	for (let n of e.items) if (n.node) {
 		if (!n.plain || n.wraps && !n.simple) return "text";
-		if (t.optical?.size && t.optical.has(BD(n.cs, t))) return "optical";
+		if (t.optical?.size && t.optical.has(HD(n.cs, t))) return "optical";
 	}
 	let u = n.getClientRects();
 	if (u.length !== 1) return "fragmented";
-	let d = u[0], f = GP(r.borderLeftWidth), p = GP(r.borderRightWidth), m = (e) => e === "visible" || e === "clip";
+	let d = u[0], f = qP(r.borderLeftWidth), p = qP(r.borderRightWidth), m = (e) => e === "visible" || e === "clip";
 	if ((!m(r.overflowX) || !m(r.overflowY)) && (n.scrollLeft || n.offsetWidth - n.clientWidth - f - p >= 2)) return "scrollbar";
-	let h = d.left + f + GP(r.paddingLeft), g = d.right - p - GP(r.paddingRight);
+	let h = d.left + f + qP(r.paddingLeft), g = d.right - p - qP(r.paddingRight);
 	for (let e of t.floats) {
 		if (e === n || e.contains(n)) continue;
 		let r = t.floatBoxes.get(e);
 		if (!r) {
 			let n = e.getBoundingClientRect(), i = Z(e);
 			t.floatBoxes.set(e, r = {
-				top: n.top - GP(i.marginTop),
-				bottom: n.bottom + GP(i.marginBottom),
-				left: n.left - GP(i.marginLeft),
-				right: n.right + GP(i.marginRight)
+				top: n.top - qP(i.marginTop),
+				bottom: n.bottom + qP(i.marginBottom),
+				left: n.left - qP(i.marginLeft),
+				right: n.right + qP(i.marginRight)
 			});
 		}
 		if (r.bottom > d.top && r.top < d.bottom && r.right > d.left && r.left < d.right) return "float";
 	}
 	let _ = t.risk.starts, v = [], y = null, b = [], x = !1, S = null;
 	for (let n of e.items) {
-		if (n === HP) {
+		if (n === WP) {
 			x = !0;
 			continue;
 		}
@@ -57557,18 +57586,18 @@ function UD(e, t) {
 				top: t.top,
 				bottom: t.bottom,
 				height: t.height,
-				left: t.left - GP(n.cs.marginLeft),
-				right: t.right + GP(n.cs.marginRight)
+				left: t.left - qP(n.cs.marginLeft),
+				right: t.right + qP(n.cs.marginRight)
 			}];
 		} else {
-			if (e = wD(n, t.range), !e.length) continue;
-			if (_ && n.wraps && e.length > 1 && !PD(n, t.range)) return "unmeasured";
-			vD(n, !0) && b.push(n.cs);
+			if (e = ED(n, t.range), !e.length) continue;
+			if (_ && n.wraps && e.length > 1 && !ID(n, t.range)) return "unmeasured";
+			bD(n, !0) && b.push(n.cs);
 		}
-		S && S.node && vD(S, !1) && b.push(S.cs);
+		S && S.node && bD(S, !1) && b.push(S.cs);
 		for (let t = 0; t < e.length; t++) {
 			let r = e[t];
-			if (!y || !yD(y, r)) {
+			if (!y || !xD(y, r)) {
 				if (y && r.top < y.top) return "order";
 				v.push(y = {
 					top: r.top,
@@ -57584,7 +57613,7 @@ function UD(e, t) {
 					forced: !t && x
 				});
 			} else y.top = Math.min(y.top, r.top), y.bottom = Math.max(y.bottom, r.bottom), y.height = y.bottom - y.top, y.left = Math.min(y.left, r.left), y.right = Math.max(y.right, r.right);
-			n.atom ? (_ && (y.n += GD(n)), y.edges++) : _ && (y.n += WD(n, t));
+			n.atom ? (_ && (y.n += qD(n)), y.edges++) : _ && (y.n += KD(n, t));
 		}
 		b = [], x = !1, S = n;
 	}
@@ -57593,7 +57622,7 @@ function UD(e, t) {
 		for (let t = 0; t < e.length; t++) e[t].height && (n ||= e[t], r = e[t]);
 		if (n) for (let [e, i] of [[n, 0], [r, 1]]) {
 			if (!(i ? t.end : t.start)) continue;
-			let n = v.find((t) => yD(t, e));
+			let n = v.find((t) => xD(t, e));
 			if (!n) return "order";
 			i ? n.right = Math.max(n.right, e.right + t.mr) : n.left = Math.min(n.left, e.left - t.ml), n.n++, n.edges++;
 		}
@@ -57604,20 +57633,20 @@ function UD(e, t) {
 		let n = v[e], r = v[e + 1];
 		if (r.forced) continue;
 		let i = r.first, a, o, s = !1;
-		if (i.atom) a = i.start.width + GP(i.cs.marginLeft) + GP(i.cs.marginRight), o = GD(i);
+		if (i.atom) a = i.start.width + qP(i.cs.marginLeft) + qP(i.cs.marginRight), o = qD(i);
 		else if (!i.wraps) a = i.rl[r.at].right - i.rl[r.at].left, o = i.node.data.length;
 		else {
 			let e = i.node.data, n, c = null;
 			if (r.at) {
-				let e = PD(i, t.range);
+				let e = ID(i, t.range);
 				if (!e) return "unmeasured";
 				n = e.breaks[r.at - 1], c = e.words ? e.words[r.at - 1] : null;
-			} else for (n = 0; n < e.length && _D(e.charCodeAt(n));) n++;
-			let l = OD(e, n);
-			if (l !== DD(e, n) && (c = null), r.at && !_D(e.charCodeAt(n - 1)) && (s = !0), !c) {
+			} else for (n = 0; n < e.length && yD(e.charCodeAt(n));) n++;
+			let l = AD(e, n);
+			if (l !== kD(e, n) && (c = null), r.at && !yD(e.charCodeAt(n - 1)) && (s = !0), !c) {
 				let a = e.length;
-				for (; a > l && _D(e.charCodeAt(a - 1));) a--;
-				c = !r.at && i.rl.length === 1 && l === a ? i.rl[0] : TD(i.live, n, l, t.range);
+				for (; a > l && yD(e.charCodeAt(a - 1));) a--;
+				c = !r.at && i.rl.length === 1 && l === a ? i.rl[0] : DD(i.live, n, l, t.range);
 			}
 			if (!c) return "unmeasured";
 			a = c.right - c.left, o = l - n;
@@ -57625,62 +57654,62 @@ function UD(e, t) {
 		let c = a - n.room, l = t.risk.pull(n.n + 1 + o, n.edges);
 		if (c >= l) continue;
 		let u = 1 / 0;
-		if (!s) for (let e of r.spaces) u = Math.min(u, zD(e, t));
+		if (!s) for (let e of r.spaces) u = Math.min(u, VD(e, t));
 		if (u === 1 / 0 && (u = 0), u + c < l) return "pull";
 	}
 	return "";
 }
-function WD(e, t) {
-	let n = e.node.data, r = e.found ? e.found.breaks : PP, i = t && r.length >= t ? r[t - 1] : 0, a = t < r.length ? r[t] : n.length;
-	return e.k === void 0 && (e.k = 1 + +!!GP(e.cs.letterSpacing) + +!!GP(e.cs.wordSpacing)), (a - i) * e.k;
-}
-function GD(e) {
-	return e.n === void 0 && (e.n = 2 + (A5(e.atom.localName, e.cs.display || "") ? e.atom.textContent.length : 0)), e.n;
-}
 function KD(e, t) {
-	let n = e.createElementNS(EP, "span");
-	return n.setAttribute("style", DP), n.textContent = t, n;
+	let n = e.node.data, r = e.found ? e.found.breaks : IP, i = t && r.length >= t ? r[t - 1] : 0, a = t < r.length ? r[t] : n.length;
+	return e.k === void 0 && (e.k = 1 + +!!qP(e.cs.letterSpacing) + +!!qP(e.cs.wordSpacing)), (a - i) * e.k;
 }
-function qD(e, t) {
+function qD(e) {
+	return e.n === void 0 && (e.n = 2 + (M5(e.atom.localName, e.cs.display || "") ? e.atom.textContent.length : 0)), e.n;
+}
+function JD(e, t) {
+	let n = e.createElementNS(OP, "span");
+	return n.setAttribute("style", kP), n.textContent = t, n;
+}
+function YD(e, t) {
 	let { breaks: n } = e, r = t.data, i = t.ownerDocument, a = i.createDocumentFragment();
 	for (let t = 0; t <= n.length; t++) {
 		let o = t ? n[t - 1] : 0, s = t < n.length ? n[t] : r.length, c = t === n.length, l = o;
-		for (; l < s && _D(r.charCodeAt(l));) l++;
+		for (; l < s && yD(r.charCodeAt(l));) l++;
 		let u = s;
-		for (; u > l && _D(r.charCodeAt(u - 1));) u--;
+		for (; u > l && yD(r.charCodeAt(u - 1));) u--;
 		!c && u === s && r.charCodeAt(u - 1) === 173 && u--;
 		let d = !t && e.before ? o : l, f = c && e.after ? s : u;
-		if (d > o && a.append(r.slice(o, d)), a.append(KD(i, r.slice(d, f))), f < s) a.append(r.slice(f, s));
+		if (d > o && a.append(r.slice(o, d)), a.append(JD(i, r.slice(d, f))), f < s) a.append(r.slice(f, s));
 		else if (!c) {
 			let t = e.cs.hyphens === "auto" && !/[-\u2010]/.test(r[u - 1]);
-			a.append(t ? "­" : i.createElementNS(EP, "wbr"));
+			a.append(t ? "­" : i.createElementNS(OP, "wbr"));
 		}
 	}
 	let o = a.lastChild;
 	return t.replaceWith(a), o;
 }
-function JD(e) {
-	let t = JP.get(e);
-	return t || JP.set(e, t = e.implementation.createHTMLDocument("")), t;
+function XD(e) {
+	let t = XP.get(e);
+	return t || XP.set(e, t = e.implementation.createHTMLDocument("")), t;
 }
-function YD(e, t, n) {
+function ZD(e, t, n) {
 	let r = /* @__PURE__ */ new Map(), i = e.ownerDocument.createTreeWalker(e, NodeFilter.SHOW_ALL), a = t.ownerDocument.createTreeWalker(t, NodeFilter.SHOW_ALL);
 	for (let o = e, s = t; o && r.size < n.size; o = i.nextNode(), s = a.nextNode()) n.has(o) && r.set(o, s);
 	if (r.size < n.size) throw Error("a node to pin is not in the serialized tree");
 	return r;
 }
-function XD(e, t = e.position) {
+function QD(e, t = e.position) {
 	if (t !== "relative" && t !== "sticky") return !1;
 	for (let t of [
 		e.left,
 		e.right,
 		e.top,
 		e.bottom
-	]) if (t !== "auto" && GP(t)) return !0;
+	]) if (t !== "auto" && qP(t)) return !0;
 	return !1;
 }
-function ZD(e, t, n, r, i = null) {
-	if (hM !== "text-wrap-mode" || !e || !t || !n || !r) return null;
+function $D(e, t, n, r, i = null) {
+	if (_M !== "text-wrap-mode" || !e || !t || !n || !r) return null;
 	let a = r.createRange(), o = /* @__PURE__ */ new WeakMap(), s = /* @__PURE__ */ new Map(), c = /* @__PURE__ */ new Map(), l = [], u = (e) => {
 		let t = s.get(e);
 		return t || s.set(e, t = {
@@ -57699,7 +57728,7 @@ function ZD(e, t, n, r, i = null) {
 	}, f = (e, t) => {
 		let n = e.last;
 		if (n) {
-			let r = e.gap.length || n.wraps && vD(n, !1) || t.wraps && vD(t, !0), i = !r && n.node && t.node && (n.wraps || t.wraps) && !(AP.test(n.node.data[n.node.data.length - 1]) && AP.test(t.node.data[0]));
+			let r = e.gap.length || n.wraps && bD(n, !1) || t.wraps && bD(t, !0), i = !r && n.node && t.node && (n.wraps || t.wraps) && !(MP.test(n.node.data[n.node.data.length - 1]) && MP.test(t.node.data[0]));
 			(r || i || n.atom || t.atom) && e.links.push({
 				prev: n,
 				run: t,
@@ -57710,7 +57739,7 @@ function ZD(e, t, n, r, i = null) {
 		e.last = t, e.items.push(t);
 	}, p = (e, t, n, r) => {
 		let i = n.transform, a = n.translate;
-		(XD(n) || i && i !== "none" || a && a !== "none") && d(e.root, "shifted"), (GP(n.marginLeft) < 0 || GP(n.marginRight) < 0) && d(e.root, "margin"), f(e, {
+		(QD(n) || i && i !== "none" || a && a !== "none") && d(e.root, "shifted"), (qP(n.marginLeft) < 0 || qP(n.marginRight) < 0) && d(e.root, "margin"), f(e, {
 			atom: t,
 			el: r,
 			cs: n,
@@ -57722,9 +57751,9 @@ function ZD(e, t, n, r, i = null) {
 		let e = m.pop(), t = m.pop();
 		if (t.nodeType === 3) {
 			let r = t.parentNode, i = c.get(r);
-			i === void 0 && c.set(r, i = ID(r, n.get(r), o));
+			i === void 0 && c.set(r, i = RD(r, n.get(r), o));
 			let a = t.data, s = 0;
-			for (; s < a.length && _D(a.charCodeAt(s));) s++;
+			for (; s < a.length && yD(a.charCodeAt(s));) s++;
 			if (!i) {
 				s < a.length && d(e, "unpaired");
 				continue;
@@ -57740,9 +57769,9 @@ function ZD(e, t, n, r, i = null) {
 				cs: i.cs,
 				wraps: i.wraps,
 				plain: i.plain,
-				simple: i.plain && FP.test(a),
+				simple: i.plain && LP.test(a),
 				loose: void 0,
-				breaks: PP,
+				breaks: IP,
 				start: void 0,
 				end: null
 			};
@@ -57754,8 +57783,8 @@ function ZD(e, t, n, r, i = null) {
 		if (i) {
 			let n = Z(i), a = n.display || "";
 			if (a === "none") continue;
-			let o = a !== "contents" && (jP.has(a) || a.startsWith("inline") || a === "math"), c = n.position, f = c === "absolute" || c === "fixed", m = o ? "" : n.float;
-			if (m && m !== "none" ? l.push(i) : !o && !f && a !== "contents" && s.has(e) && s.get(e).items.push(HP), i.namespaceURI !== EP || MP.has(i.localName)) {
+			let o = a !== "contents" && (NP.has(a) || a.startsWith("inline") || a === "math"), c = n.position, f = c === "absolute" || c === "fixed", m = o ? "" : n.float;
+			if (m && m !== "none" ? l.push(i) : !o && !f && a !== "contents" && s.has(e) && s.get(e).items.push(WP), i.namespaceURI !== OP || PP.has(i.localName)) {
 				o && p(u(e), i, n, t);
 				continue;
 			}
@@ -57764,15 +57793,15 @@ function ZD(e, t, n, r, i = null) {
 				continue;
 			}
 			if (i.localName === "br") {
-				s.has(e) && s.get(e).items.push(HP);
+				s.has(e) && s.get(e).items.push(WP);
 				continue;
 			}
-			if (jP.has(a)) {
+			if (NP.has(a)) {
 				if (a === "inline") {
-					n.direction !== "ltr" && d(e, "direction"), XD(n, c) && d(e, "shifted");
-					let t = GP(n.marginLeft), r = GP(n.marginRight);
+					n.direction !== "ltr" && d(e, "direction"), QD(n, c) && d(e, "shifted");
+					let t = qP(n.marginLeft), r = qP(n.marginRight);
 					(t < 0 || r < 0) && d(e, "margin");
-					let a = t + GP(n.paddingLeft) + GP(n.borderLeftWidth), o = r + GP(n.paddingRight) + GP(n.borderRightWidth);
+					let a = t + qP(n.paddingLeft) + qP(n.borderLeftWidth), o = r + qP(n.paddingRight) + qP(n.borderRightWidth);
 					(a || o) && ((n.boxDecorationBreak === "clone" || n.webkitBoxDecorationBreak === "clone") && d(e, "clone"), u(e).boxes.push({
 						el: i,
 						start: a > 0,
@@ -57782,11 +57811,11 @@ function ZD(e, t, n, r, i = null) {
 					}));
 				} else a !== "contents" && d(e, "ruby");
 			} else {
-				if (o && p(u(e), i, n, t), !i.childElementCount && A5(i.localName, a) && i.clientHeight - GP(n.paddingTop) - GP(n.paddingBottom) < 1.5 * (GP(n.lineHeight) || 1.2 * GP(n.fontSize))) continue;
+				if (o && p(u(e), i, n, t), !i.childElementCount && M5(i.localName, a) && i.clientHeight - qP(n.paddingTop) - qP(n.paddingBottom) < 1.5 * (qP(n.lineHeight) || 1.2 * qP(n.fontSize))) continue;
 				r = i;
 			}
 		} else {
-			if (NP.has(t.localName)) continue;
+			if (FP.has(t.localName)) continue;
 			{
 				let r = t.getAttribute?.("data-snapdom-pseudo"), i = r && n.get(t.parentNode), a = i ? Z(i, r) : null;
 				(!a || a.position !== "absolute" && a.position !== "fixed") && d(e, r ? "pseudo" : "wrapper");
@@ -57795,7 +57824,7 @@ function ZD(e, t, n, r, i = null) {
 		for (let e = t.lastChild; e; e = e.previousSibling) m.push(e, r);
 	}
 	let h = [];
-	for (let e of s.values()) (e.links.length || e.runs.some(xD)) && h.push(e);
+	for (let e of s.values()) (e.links.length || e.runs.some(CD)) && h.push(e);
 	let g = {
 		risk: i,
 		range: a,
@@ -57808,58 +57837,58 @@ function ZD(e, t, n, r, i = null) {
 		faces: /* @__PURE__ */ new Map(),
 		optical: null
 	};
-	i && i.optical && (g.optical = VD(h, g));
+	i && i.optical && (g.optical = UD(h, g));
 	let _ = [], v = [], y = /* @__PURE__ */ new Set(), b = [];
-	for (let e of h) if (!i || UD(e, g)) {
-		for (let { prev: t, run: n, gap: r, seam: i } of e.links) if (FD(t, a) && FD(n, a) && yD(t.end, n.start)) {
+	for (let e of h) if (!i || GD(e, g)) {
+		for (let { prev: t, run: n, gap: r, seam: i } of e.links) if (LD(t, a) && LD(n, a) && xD(t.end, n.start)) {
 			t.after = !0, n.before = !0;
 			for (let e of r) _.push(e);
 			i && v.push(t), t.atom && y.add(t), n.atom && y.add(n);
 		}
 		for (let t of e.runs) {
 			let e = t.node.data, n = 0;
-			for (; n < e.length && _D(e.charCodeAt(n));) n++;
+			for (; n < e.length && yD(e.charCodeAt(n));) n++;
 			let r = e.length;
-			for (; r > n && _D(e.charCodeAt(r - 1));) r--;
-			!(t.before && n > 0 || t.after && r < e.length) && !xD(t) || FD(t, a) && b.push(t);
+			for (; r > n && yD(e.charCodeAt(r - 1));) r--;
+			!(t.before && n > 0 || t.after && r < e.length) && !CD(t) || LD(t, a) && b.push(t);
 		}
 	}
 	if (!b.length && !_.length && !v.length && !y.size) return null;
-	let x = JD(r), S = x.importNode(e, !0), C = YD(e, S, /* @__PURE__ */ new Set([
+	let x = XD(r), S = x.importNode(e, !0), C = ZD(e, S, /* @__PURE__ */ new Set([
 		...b.map((e) => e.node),
 		..._,
 		...v.map((e) => e.node),
 		...[...y].map((e) => e.el)
 	]));
-	for (let e of b) e.tail = qD(e, C.get(e.node));
+	for (let e of b) e.tail = YD(e, C.get(e.node));
 	for (let e of _) {
 		let t = C.get(e);
-		if (t.nodeType === 1) t.replaceWith(kP);
+		if (t.nodeType === 1) t.replaceWith(jP);
 		else {
-			let e = KD(x, "");
+			let e = JD(x, "");
 			t.replaceWith(e), e.append(t);
 		}
 	}
-	for (let e of v) (e.tail || C.get(e.node)).after(kP);
+	for (let e of v) (e.tail || C.get(e.node)).after(jP);
 	for (let e of y) {
-		let t = C.get(e.el), n = KD(x, "");
+		let t = C.get(e.el), n = JD(x, "");
 		t.replaceWith(n), n.append(t);
-		for (let [n, r] of OP) {
+		for (let [n, r] of AP) {
 			let i = e.cs.getPropertyValue(n);
 			i && i !== r && t.style?.setProperty(n, i);
 		}
 	}
 	return S;
 }
-function QD(e, t, n, r) {
+function eO(e, t, n, r) {
 	return e > t + .5 ? e - n : r - n;
 }
-function $D(e) {
+function tO(e) {
 	let t = (e) => e && e !== "transparent" && !/^rgba\(.*,\s*0\)$/.test(e), n = Z(e.documentElement).backgroundColor, r = t(n) ? n : Z(e.body).backgroundColor;
 	return t(r) ? `;background-color:${r} !important` : "";
 }
-function eO(e, t) {
-	if (X5()) return e;
+function nO(e, t) {
+	if (Q5()) return e;
 	let n = e.indexOf("</style>");
 	if (n === -1) return e;
 	let r = [], i = n;
@@ -57882,7 +57911,7 @@ function eO(e, t) {
 	let c = 0;
 	for (let [e, t] of a) t > 1 && (c += (t - 1) * e.length);
 	if (c < 2048 || e.includes(" data-sdi=")) return e;
-	let l = nO(t, r.some((e) => !e.intern), e.includes("data-snapdom-asset"));
+	let l = iO(t, r.some((e) => !e.intern), e.includes("data-snapdom-asset"));
 	if (l === null) return e;
 	let u = /* @__PURE__ */ new Map(), d = 0, f = [], p = (e, t) => {
 		if ((a.get(t) || 0) < 2 || l.has(t)) return e;
@@ -57892,7 +57921,7 @@ function eO(e, t) {
 	for (let e of r) m += e.intern ? e.text.replace(o, p) : e.text;
 	return e.slice(0, n) + f.join("") + m;
 }
-function tO(e) {
+function rO(e) {
 	if (/@import\b/i.test(e)) return null;
 	let t = [], n = (e) => {
 		for (let r of e) {
@@ -57912,7 +57941,7 @@ function tO(e) {
 	}
 	return t;
 }
-function nO(e, t, n) {
+function iO(e, t, n) {
 	let r = /* @__PURE__ */ new Set();
 	if (!t && !n) return r;
 	if (!e || e.querySelector("[data-sdi]")) return null;
@@ -57924,12 +57953,12 @@ function nO(e, t, n) {
 		let t = [], n = /* @__PURE__ */ new Map();
 		for (let r of [...e.querySelectorAll("style")].slice(1)) {
 			let e = r.textContent || "";
-			n.has(e) || n.set(e, XP.has(e) ? XP.get(e) : tO(e));
+			n.has(e) || n.set(e, QP.has(e) ? QP.get(e) : rO(e));
 			let i = n.get(e);
-			if (!i) return XP = n, null;
+			if (!i) return QP = n, null;
 			for (let e of i) t.push(e);
 		}
-		XP = n;
+		QP = n;
 		let a = [];
 		for (let n of t) /:scope\b/i.test(n) ? e.querySelectorAll(n).forEach(i) : a.push(n);
 		let o = a.join(",");
@@ -57948,7 +57977,7 @@ function nO(e, t, n) {
 	}
 	return a;
 }
-async function rO(e, t) {
+async function aO(e, t) {
 	let { clipWindow: n, outerTransforms: r, outerShadows: i, rootTransform2D: a, fontsCSS: o, universe: s, session: c, signatures: l } = t, u = e.options;
 	if (e !== u) {
 		let { options: t, ...n } = e;
@@ -57958,7 +57987,7 @@ async function rO(e, t) {
 		});
 	}
 	let d, f;
-	C9(e, o, s), await uD("beforeRender", e);
+	T9(e, o, s), await fD("beforeRender", e);
 	let p = Z(e.element), m = e.element.getBoundingClientRect(), h = c?.rootBox, g = Math.max(1, $(h?.[0] || e.element.offsetWidth || parseFloat(p.width) || m.width || 1)), _ = Math.max(1, $(h?.[1] || e.element.offsetHeight || parseFloat(p.height) || m.height || 1)), v = e.element.ownerDocument || document, y = !n && (e.element === v.body || e.element === v.documentElement) && !e.__pinned, b = null, x = null, S = 0;
 	if (y) {
 		let t = Math.max(e.element.scrollHeight || 0, v.documentElement?.scrollHeight || 0, v.body?.scrollHeight || 0), n = Math.max(e.element.scrollWidth || 0, v.documentElement?.scrollWidth || 0, v.body?.scrollWidth || 0), r = Math.max(g, $(n)), a = e.element === v.body, o = a && Z(v.documentElement).direction === "rtl", s = (e) => {
@@ -57977,11 +58006,11 @@ async function rO(e, t) {
 					let e = l?.get(r);
 					if (e) {
 						let n = t.get(e);
-						if (n === void 0 && t.set(e, n = YP.test(e)), !n) continue;
+						if (n === void 0 && t.set(e, n = ZP.test(e)), !n) continue;
 					}
 					n.set(r, i);
 				}
-				let r = B7(e.element, n, e.styleCache, m.width > 0 ? g / m.width : 1, m.height > 0 ? _ / m.height : 1);
+				let r = H7(e.element, n, e.styleCache, m.width > 0 ? g / m.width : 1, m.height > 0 ? _ / m.height : 1);
 				x = {
 					top: Math.min(r.top, s.top),
 					right: Math.min(r.right, s.right),
@@ -57989,25 +58018,25 @@ async function rO(e, t) {
 					left: Math.min(r.left, s.left)
 				};
 			}
-			t = Math.max(e.element.scrollHeight || 0, QD(t, r.height, m.top - r.top, m.bottom - r.top)), n = Math.max(e.element.scrollWidth || 0, o ? QD(n, r.width, r.right - m.right, r.right - m.left) : QD(n, r.width, m.left - r.left, m.right - r.left));
+			t = Math.max(e.element.scrollHeight || 0, eO(t, r.height, m.top - r.top, m.bottom - r.top)), n = Math.max(e.element.scrollWidth || 0, o ? eO(n, r.width, r.right - m.right, r.right - m.left) : eO(n, r.width, m.left - r.left, m.right - r.left));
 		}
 		t > 0 && (_ = Math.max(_, $(t))), s(n);
 		try {
-			let i = (e.scrollbarCSS || "").length + (e.baseCSS || "").length + (e.fontsCSS || "").length + (e.classCSS || "").length, c = ck.measureHints.get(e.element);
+			let i = (e.scrollbarCSS || "").length + (e.baseCSS || "").length + (e.fontsCSS || "").length + (e.classCSS || "").length, c = uk.measureHints.get(e.element);
 			if (c && c.cssLen === i && c.w0 === r && c.docH === t && c.docW === n) c.csh > 0 && (_ = Math.max(_, $(c.csh))), s(c.csw);
 			else {
 				let c = v.createElement("div");
-				y5(c), c.style.cssText = "position:absolute!important;left:-9999px!important;top:0!important;width:" + r + "px!important;overflow:visible!important;visibility:hidden!important;";
+				x5(c), c.style.cssText = "position:absolute!important;left:-9999px!important;top:0!important;width:" + r + "px!important;overflow:visible!important;visibility:hidden!important;";
 				let l = c.attachShadow({ mode: "open" });
-				v9(l, (e.scrollbarCSS || "") + e.baseCSS + "svg{overflow:visible;} foreignObject{overflow:visible;}" + e.classCSS);
-				let u = l.appendChild(_9(e.clone));
+				b9(l, (e.scrollbarCSS || "") + e.baseCSS + "svg{overflow:visible;} foreignObject{overflow:visible;}" + e.classCSS);
+				let u = l.appendChild(y9(e.clone));
 				v.body.appendChild(c);
 				let d = c.scrollHeight, f = c.scrollWidth;
 				if (a) {
 					let e = c.getBoundingClientRect(), t = u.getBoundingClientRect();
-					d = QD(d, e.height, t.top - e.top, t.bottom - e.top), f = o ? QD(f, e.width, e.right - t.right, e.right - t.left) : QD(f, e.width, t.left - e.left, t.right - e.left);
+					d = eO(d, e.height, t.top - e.top, t.bottom - e.top), f = o ? eO(f, e.width, e.right - t.right, e.right - t.left) : eO(f, e.width, t.left - e.left, t.right - e.left);
 				}
-				v.body.removeChild(c), ck.measureHints.set(e.element, {
+				v.body.removeChild(c), uk.measureHints.set(e.element, {
 					cssLen: i,
 					w0: r,
 					docH: t,
@@ -58019,14 +58048,14 @@ async function rO(e, t) {
 		} catch {}
 	}
 	if (e.options?.excludeMode === "remove" || typeof e.options?.filter == "function" && e.options.filterMode === "remove") {
-		let t = g9(e.element, e.options), n = g9(e.element, {}), r = Math.max(2, _ * .15);
+		let t = v9(e.element, e.options), n = v9(e.element, {}), r = Math.max(2, _ * .15);
 		Number.isFinite(n) && n >= _ - r && Number.isFinite(t) && t > 0 && (_ = Math.max(1, Math.min(_, $(t + 1))));
 	}
 	if (e.options?.reconcile) try {
 		let t = (e.scrollbarCSS || "") + e.baseCSS + "svg{overflow:visible;} foreignObject{overflow:visible;}" + e.classCSS;
-		y9(e.element, e.clone, t, e.nodeMap, g, _);
+		x9(e.element, e.clone, t, e.nodeMap, g, _);
 	} catch (t) {
-		Q5(c, "reconcile-failed", "reconcile pass failed", t), Q(e.options, "reconcile couldn't run; captured without it.", t);
+		e7(c, "reconcile-failed", "reconcile pass failed", t), Q(e.options, "reconcile couldn't run; captured without it.", t);
 	}
 	let C = (e, t = NaN) => {
 		let n = typeof e == "string" ? parseFloat(e) : e;
@@ -58036,7 +58065,7 @@ async function rO(e, t) {
 	let N = 0, P = 0, F = g, I = _;
 	if (n) {
 		let t = 0, i = 0;
-		if (q7(e.element)) {
+		if (Y7(e.element)) {
 			let n = null;
 			if (!r && a && Number.isFinite(a.a)) n = {
 				a: a.a,
@@ -58047,7 +58076,7 @@ async function rO(e, t) {
 				f: 0
 			};
 			else {
-				let t = W7(e.element), r = t9(p.transform && p.transform !== "none" ? p.transform : "", t);
+				let t = K7(e.element), r = r9(p.transform && p.transform !== "none" ? p.transform : "", t);
 				r && r.is2D && (n = {
 					a: r.a,
 					b: r.b,
@@ -58058,11 +58087,11 @@ async function rO(e, t) {
 				});
 			}
 			if (n && (n.a !== 1 || n.b !== 0 || n.c !== 0 || n.d !== 1)) {
-				let { ox: e, oy: r } = U7(p, g, _), a = H7(g, _, n, e, r);
+				let { ox: e, oy: r } = G7(p, g, _), a = W7(g, _, n, e, r);
 				t = a.minX, i = a.minY;
 			}
 		}
-		let o = X5() ? 0 : (u.dpr || 1) * (A || j ? O / E : u.scale || 1);
+		let o = Q5() ? 0 : (u.dpr || 1) * (A || j ? O / E : u.scale || 1);
 		N = $(o ? Math.round((n.x + t) * o) / o : n.x + t), P = $(o ? Math.round((n.y + i) * o) / o : n.y + i), F = $(N + n.width), I = $(P + n.height);
 	} else if (!r && a && Number.isFinite(a.a)) {
 		let e = {
@@ -58072,27 +58101,27 @@ async function rO(e, t) {
 			d: a.d || 1,
 			e: 0,
 			f: 0
-		}, t = H7(g, _, e, 0, 0);
+		}, t = W7(g, _, e, 0, 0);
 		N = $(t.minX), P = $(t.minY), F = $(t.maxX), I = $(t.maxY);
-	} else if (r && q7(e.element)) {
-		let t = p.transform && p.transform !== "none" ? p.transform : "", n = W7(e.element), r = K7({
+	} else if (r && Y7(e.element)) {
+		let t = p.transform && p.transform !== "none" ? p.transform : "", n = K7(e.element), r = J7({
 			baseTransform: t,
 			rotate: n.rotate || "0deg",
 			scale: n.scale,
 			translate: n.translate,
 			width: g,
 			height: _
-		}), { ox: i, oy: a } = U7(p, g, _), o = r.is2D ? r : new DOMMatrix(r.toString()), s = {
+		}), { ox: i, oy: a } = G7(p, g, _), o = r.is2D ? r : new DOMMatrix(r.toString()), s = {
 			a: o.a,
 			b: o.b,
 			c: o.c,
 			d: o.d,
 			e: 0,
 			f: 0
-		}, c = H7(g, _, s, i, a);
+		}, c = W7(g, _, s, i, a);
 		N = $(c.minX), P = $(c.minY), F = $(c.maxX), I = $(c.maxY);
 	}
-	let ee = j7(p), te = M7(p), L = P7(p), ne = F7(p), R = I7(p), re = m.width > 0 ? (F - N) / m.width : 1, ie = m.height > 0 ? (I - P) / m.height : 1, ae = i === "subtree" && !n ? B7(e.element, e.nodeMap, e.styleCache, re, ie) : {
+	let ee = N7(p), te = P7(p), L = I7(p), ne = L7(p), R = R7(p), re = m.width > 0 ? (F - N) / m.width : 1, ie = m.height > 0 ? (I - P) / m.height : 1, ae = i === "subtree" && !n ? H7(e.element, e.nodeMap, e.styleCache, re, ie) : {
 		top: 0,
 		right: 0,
 		bottom: 0,
@@ -58124,19 +58153,19 @@ async function rO(e, t) {
 		left: $(L.left + ae.left)
 	};
 	N = $(N - oe.left), P = $(P - oe.top), F = $(F + oe.right), I = $(I + oe.bottom);
-	let se = Math.max(1, $(F - N)), ce = Math.max(1, $(I - P)), z = "http://www.w3.org/2000/svg", B = q7(e.element) ? 2 : 0, le = $(B + +!r), ue = u.__subpixel?.x || 0, de = u.__subpixel?.y || 0, fe = Math.ceil(se + le * 2 + ue), pe = Math.ceil(ce + le * 2 + de), me = $(-($(N) - le)), he = $(-($(P) - le)), ge = v.defaultView || window, _e = !X5() && CSS.supports("zoom", "2"), ve = _e ? iO(ge) : 1, ye = _e ? (Z5() && Number.isInteger(ve) ? 1 : ve) * (e.element.currentCSSZoom || 1) : 1;
+	let se = Math.max(1, $(F - N)), ce = Math.max(1, $(I - P)), z = "http://www.w3.org/2000/svg", B = Y7(e.element) ? 2 : 0, le = $(B + +!r), ue = u.__subpixel?.x || 0, de = u.__subpixel?.y || 0, fe = Math.ceil(se + le * 2 + ue), pe = Math.ceil(ce + le * 2 + de), me = $(-($(N) - le)), he = $(-($(P) - le)), ge = v.defaultView || window, _e = !Q5() && CSS.supports("zoom", "2"), ve = _e ? oO(ge) : 1, ye = _e ? ($5() && Number.isInteger(ve) ? 1 : ve) * (e.element.currentCSSZoom || 1) : 1;
 	c.layoutZoom = ye;
-	let be = n && !X5(), xe = be ? $(me - Math.floor(me * ye + .01) / ye) : 0, Se = be ? $(he - Math.floor(he * ye + .01) / ye) : 0, Ce = Math.min(0, me - xe) - (xe ? 1 / ye : 0), we = Math.min(0, he - Se) - (Se ? 1 / ye : 0), Te = me - xe - Ce + ue, Ee = he - Se - we + de, De = $(fe - Ce), Oe = $(pe - we), ke = document.createElementNS(z, "foreignObject");
+	let be = n && !Q5(), xe = be ? $(me - Math.floor(me * ye + .01) / ye) : 0, Se = be ? $(he - Math.floor(he * ye + .01) / ye) : 0, Ce = Math.min(0, me - xe) - (xe ? 1 / ye : 0), we = Math.min(0, he - Se) - (Se ? 1 / ye : 0), Te = me - xe - Ce + ue, Ee = he - Se - we + de, De = $(fe - Ce), Oe = $(pe - we), ke = document.createElementNS(z, "foreignObject");
 	ke.setAttribute("x", String(Ce * ye)), ke.setAttribute("y", String(we * ye)), ke.setAttribute("width", String(De * ye)), ke.setAttribute("height", String(Oe * ye)), ke.style.overflow = "visible";
 	let Ae = document.createElement("style");
 	Ae.textContent = (e.scrollbarCSS || "") + e.baseCSS + e.fontsCSS + "svg{overflow:visible;} foreignObject{overflow:visible;} foreignObject>div{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!important;}" + e.classCSS, ke.appendChild(Ae);
 	let je = document.createElement("div");
-	je.setAttribute("xmlns", "http://www.w3.org/1999/xhtml"), je.style.cssText = `all:initial;box-sizing:border-box;display:block;overflow:visible;width:${u.__subpixel ? $(Te + m.width) : De}px;height:${Oe}px` + (Te !== 0 || Ee !== 0 ? `;padding:${Ee}px 0 0 ${Te}px !important` : "") + (ye === 1 ? "" : `;zoom:${ye} !important`) + ";direction:ltr !important" + (b ? $D(v) : ""), b && (Te !== b.left || Ee !== b.top) && l && e9(e.element, e.nodeMap, l, e.styleCache, Te - b.left, Ee - b.top), je.appendChild(e.clone), ke.appendChild(je);
+	je.setAttribute("xmlns", "http://www.w3.org/1999/xhtml"), je.style.cssText = `all:initial;box-sizing:border-box;display:block;overflow:visible;width:${u.__subpixel ? $(Te + m.width) : De}px;height:${Oe}px` + (Te !== 0 || Ee !== 0 ? `;padding:${Ee}px 0 0 ${Te}px !important` : "") + (ye === 1 ? "" : `;zoom:${ye} !important`) + ";direction:ltr !important" + (b ? tO(v) : ""), b && (Te !== b.left || Ee !== b.top) && l && n9(e.element, e.nodeMap, l, e.styleCache, Te - b.left, Ee - b.top), je.appendChild(e.clone), ke.appendChild(je);
 	let Me = new XMLSerializer(), Ne = ke;
 	if (!Number.isInteger(ye)) try {
-		Ne = ZD(ke, e.clone, e.nodeMap, v, RD(ye)) || ke;
+		Ne = $D(ke, e.clone, e.nodeMap, v, BD(ye)) || ke;
 	} catch (e) {
-		Q5(c, "line-breaks-failed", "line break pass failed", e);
+		e7(c, "line-breaks-failed", "line break pass failed", e);
 	}
 	let Pe = Me.serializeToString(Ne), Fe = A || j, Ie = Object.freeze({
 		w0: E,
@@ -58160,8 +58189,8 @@ async function rO(e, t) {
 		writable: !1,
 		configurable: !0
 	});
-	let Le = !Fe || X5() ? fe : A ? O : $(k / pe * fe), Re = !Fe || X5() ? pe : j ? k : $(O / fe * pe), ze = parseFloat(Z(v.documentElement)?.fontSize) || 16, Be = [xe || Se ? `translate(${xe} ${Se})` : "", ye === 1 ? "" : `scale(${1 / ye})`].join(" ").trim(), Ve = `<svg xmlns="${z}" width="${Le}" height="${Re}" viewBox="0 0 ${fe} ${pe}" font-size="${ze}px">${Be ? `<g transform="${Be}">` : ""}`, He = Be ? "</g></svg>" : "</svg>";
-	if (f = Ve + eO(Pe, Ne) + He, ye !== 1) {
+	let Le = !Fe || Q5() ? fe : A ? O : $(k / pe * fe), Re = !Fe || Q5() ? pe : j ? k : $(O / fe * pe), ze = parseFloat(Z(v.documentElement)?.fontSize) || 16, Be = [xe || Se ? `translate(${xe} ${Se})` : "", ye === 1 ? "" : `scale(${1 / ye})`].join(" ").trim(), Ve = `<svg xmlns="${z}" width="${Le}" height="${Re}" viewBox="0 0 ${fe} ${pe}" font-size="${ze}px">${Be ? `<g transform="${Be}">` : ""}`, He = Be ? "</g></svg>" : "</svg>";
+	if (f = Ve + nO(Pe, Ne) + He, ye !== 1) {
 		let e = (e) => {
 			let t = Me.serializeToString(e.cloneNode(!1));
 			return t.slice(0, t.indexOf(">") + 1).replace(/\/>$/, ">");
@@ -58188,95 +58217,95 @@ async function rO(e, t) {
 		fontsCSS: e.fontsCSS || "",
 		baseCSS: e.baseCSS || "",
 		scrollbarCSS: e.scrollbarCSS || ""
-	}, await uD("afterRender", e), e.clone = e.nodeMap = e.styleCache = e.svgString = null;
-	let Ue = [...document.querySelectorAll("#snapdom-sandbox")].find(b5);
+	}, await fD("afterRender", e), e.clone = e.nodeMap = e.styleCache = e.svgString = null;
+	let Ue = [...document.querySelectorAll("#snapdom-sandbox")].find(S5);
 	return Ue && Ue.style.position === "absolute" && Ue.remove(), e.dataURL;
 }
-function iO(e) {
+function oO(e) {
 	let t = e.devicePixelRatio || 1;
 	if (t === 1) return 1;
 	let n = e.document, r = t;
 	try {
 		let i = n.createElement("div");
-		y5(i), i.style.cssText = "position:absolute!important;left:-9999px!important;top:0!important;width:0!important;height:0!important;visibility:hidden!important;pointer-events:none!important;border:0 solid transparent!important;border-top-width:0.5px!important", (n.body || n.documentElement).appendChild(i);
+		x5(i), i.style.cssText = "position:absolute!important;left:-9999px!important;top:0!important;width:0!important;height:0!important;visibility:hidden!important;pointer-events:none!important;border:0 solid transparent!important;border-top-width:0.5px!important", (n.body || n.documentElement).appendChild(i);
 		let a = parseFloat(e.getComputedStyle(i).borderTopWidth);
-		i.remove(), a >= 1 && (Z5() || Math.abs(a - 1 / t) > .01) && (r = 1);
+		i.remove(), a >= 1 && ($5() || Math.abs(a - 1 / t) > .01) && (r = 1);
 	} catch {}
 	return r;
 }
-function aO(e) {
-	let t = Array.isArray(e.plugins) ? e.plugins : hD(), n = [];
+function sO(e) {
+	let t = Array.isArray(e.plugins) ? e.plugins : _D(), n = [];
 	for (let e of t) {
-		let t = sD(e);
+		let t = lD(e);
 		t && typeof t.resolveNode == "function" && n.push(t.resolveNode.bind(t));
 	}
 	return n.length ? n : null;
 }
-async function oO(e, t, n = Vw(t)) {
+async function cO(e, t, n = Uw(t)) {
 	if (!e) throw Error("[SnapDOM] The element cannot be null or undefined.");
-	Ox(t.cache), t.__session = n, t.__ownNode = y5, n.resolveNodeHooks = aO(t);
+	Ax(t.cache), t.__session = n, t.__ownNode = x5, n.resolveNodeHooks = sO(t);
 	let r = t;
 	r.element = e, Object.defineProperty(r, "options", {
 		value: r,
 		configurable: !0
 	});
 	let i, a, o, s, c, l, u, d, f, p, m, h = "", g = null, _ = t.needs || "render", v = r.format, y = r.type;
-	await uD("beforeSnap", r);
+	await fD("beforeSnap", r);
 	let b = r.format !== v && /^(?:png|jpe?g|webp|svg)$/i.test(r.format), x = r.type !== y && /^(?:png|jpe?g|webp|svg)$/i.test(r.type);
 	if (b || x) {
 		let e = String(b ? r.format : r.type).toLowerCase();
 		r.format = e === "jpg" ? "jpeg" : e, r.type = r.format, r.__explicitFormat = r.format, /^(?:jpeg|webp)$/.test(r.format) && (r.backgroundColor == null || r.backgroundColor === "transparent") && (r.backgroundColor = "#ffffff");
 	}
-	await uD("beforeClone", r), O7(e.ownerDocument, e.getElementsByTagName("*").length + 1);
-	let S = r.outerTransforms !== !1, C = r.outerShadows === "subtree" ? "subtree" : !!r.outerShadows, w = r.clip ? Y7(r.element, r.clip) : null, T = [];
+	await fD("beforeClone", r), A7(e.ownerDocument, e.getElementsByTagName("*").length + 1);
+	let S = r.outerTransforms !== !1, C = r.outerShadows === "subtree" ? "subtree" : !!r.outerShadows, w = r.clip ? Z7(r.element, r.clip) : null, T = [];
 	try {
 		typeof r.element.getAnimations == "function" && (T = r.element.getAnimations({ subtree: !0 }));
 	} catch {
 		T = null;
 	}
 	let E = new Set(T), D = () => {
-		x7(r.element, E);
-		for (let e of E) WS(e.effect?.target);
+		C7(r.element, E);
+		for (let e of E) KS(e.effect?.target);
 	};
-	D(), n.animated = GS(E);
+	D(), n.animated = qS(E);
 	let O = t.__styleShare;
 	if (O === void 0) try {
-		O = TS(r.element) && T?.length === 0;
+		O = DS(r.element) && T?.length === 0;
 	} catch {
 		O = !1;
 	}
 	n.styleShare = O;
-	let k = K5(t.fast);
+	let k = J5(t.fast);
 	for (;;) {
 		n.slicer = k;
-		let e = WE(r.element, w);
+		let e = KE(r.element, w);
 		try {
-			({clone: i, classCSS: a, classPrefixCSS: o, shadowCSS: s, styleCache: c, nodeMap: l, reconcileRisk: u, clipWindow: d, standIns: f, universe: p} = await $T(r.element, r.options, n)), u > 0 && !t.reconcile && (Q5(n, "reconcile-risk", "text in inline/table-cell elements kept natural width and may re-wrap; pass { reconcile: true } for pixel-exact layout"), t.debug && !ck.warnedReconcile && (ck.warnedReconcile = !0, Q(t, "Some text may wrap differently in the capture. Pass { reconcile: true } to fix it (about 2x slower)."))), !S && i && (g = V7(r.element, i)), !C && i && r9(r.element, i, r.options), i && (m = s9(r.element, i, l, f), i9(r.element, i));
+			({clone: i, classCSS: a, classPrefixCSS: o, shadowCSS: s, styleCache: c, nodeMap: l, reconcileRisk: u, clipWindow: d, standIns: f, universe: p} = await tE(r.element, r.options, n)), u > 0 && !t.reconcile && (e7(n, "reconcile-risk", "text in inline/table-cell elements kept natural width and may re-wrap; pass { reconcile: true } for pixel-exact layout"), t.debug && !uk.warnedReconcile && (uk.warnedReconcile = !0, Q(t, "Some text may wrap differently in the capture. Pass { reconcile: true } to fix it (about 2x slower)."))), !S && i && (g = U7(r.element, i)), !C && i && a9(r.element, i, r.options), i && (m = l9(r.element, i, l, f), o9(r.element, i));
 		} finally {
 			e();
 		}
 		if (!k?.yielded || !n.tornSinceStart?.()) break;
-		k = null, Ox(t.cache), n.styleMap = /* @__PURE__ */ new Map(), n.styleCache = /* @__PURE__ */ new WeakMap(), n.nodeMap = /* @__PURE__ */ new Map(), n.warnings = [];
+		k = null, Ax(t.cache), n.styleMap = /* @__PURE__ */ new Map(), n.styleCache = /* @__PURE__ */ new WeakMap(), n.nodeMap = /* @__PURE__ */ new Map(), n.warnings = [];
 	}
-	if (n.slicer = null, r.clone = i, r.classCSS = a, r.styleCache = c, r.nodeMap = l, await uD("afterClone", r), !iD(_, "render")) return D(), null;
-	if (k?.due() && await k.pause(), l9(r.clone), r.options?.excludeMode === "remove" || typeof r.options?.filter == "function" && r.options.filterMode === "remove") try {
-		p9(r.element, r.clone, r.styleCache, r.nodeMap);
+	if (n.slicer = null, r.clone = i, r.classCSS = a, r.styleCache = c, r.nodeMap = l, await fD("afterClone", r), !oD(_, "render")) return D(), null;
+	if (k?.due() && await k.pause(), d9(r.clone), r.options?.excludeMode === "remove" || typeof r.options?.filter == "function" && r.options.filterMode === "remove") try {
+		h9(r.element, r.clone, r.styleCache, r.nodeMap);
 	} catch (e) {
-		Q5(n, "shrink-failed", "shrink pass failed", e), Q(t, "Couldn't close the gaps left by removed elements.", e);
+		e7(n, "shrink-failed", "shrink pass failed", e), Q(t, "Couldn't close the gaps left by removed elements.", e);
 	}
 	try {
-		await eT(r.clone, r.element, r.nodeMap);
+		await nT(r.clone, r.element, r.nodeMap);
 	} catch {}
 	try {
 		let e = n.styleMap;
-		tT(e.keys(), e, r.nodeMap, r.options.__iconMatchers);
+		rT(e.keys(), e, r.nodeMap, r.options.__iconMatchers);
 	} catch {}
 	let A = (e) => Promise.resolve().then(e), j = !s && r.classCSS === a && !r.clone?.querySelector("style"), M = (async () => {
-		await Promise.all([A(() => aE(r.clone, r.options, n)), A(() => lE(r.element, r.clone, r.styleCache, r.options, r.nodeMap, j))]);
+		await Promise.all([A(() => sE(r.clone, r.options, n)), A(() => dE(r.element, r.clone, r.styleCache, r.options, r.nodeMap, j))]);
 		try {
-			uE(r.element, r.clone, r.nodeMap);
+			fE(r.element, r.clone, r.nodeMap);
 		} catch (e) {
-			Q5(n, "backdrop-filter-failed", "backdrop-filter emulation failed", e), Q(t, "Couldn't reproduce a backdrop-filter; captured without it.", e);
+			e7(n, "backdrop-filter-failed", "backdrop-filter emulation failed", e), Q(t, "Couldn't reproduce a backdrop-filter; captured without it.", e);
 		}
 		if (t.compress) {
 			let e = {
@@ -58284,12 +58313,12 @@ async function oO(e, t, n = Vw(t)) {
 				clip: d,
 				rootTransform: g
 			};
-			await A(() => QT(r.clone, r.options, r.nodeMap, e));
+			await A(() => eE(r.clone, r.options, r.nodeMap, e));
 		}
 		if (t.captureSelection) try {
-			lw(r.nodeMap);
+			dw(r.nodeMap);
 		} catch (e) {
-			Q5(n, "selection-compose-failed", "field selection compose failed", e);
+			e7(n, "selection-compose-failed", "field selection compose failed", e);
 		}
 	})(), N = Promise.resolve();
 	(t.embedFonts === "auto" ? ((r.element.ownerDocument || document).fonts?.size || 0) > 0 : t.embedFonts) && (N = A(async () => {
@@ -58300,13 +58329,13 @@ async function oO(e, t, n = Vw(t)) {
 			} catch {
 				return !0;
 			}
-		} : null, { required: a, usedCodepoints: o } = !w && n.fontUsage || HE(r.element, i), s = a, c = a;
+		} : null, { required: a, usedCodepoints: o } = !w && n.fontUsage || WE(r.element, i), s = a, c = a;
 		if (t.embedFonts === "auto") {
-			let { declared: t, drawn: n } = EE(e), r = (e) => TE(e).toLowerCase();
+			let { declared: t, drawn: n } = OE(e), r = (e) => DE(e).toLowerCase();
 			if (s = new Set(Array.from(a).filter((e) => n.has(r(e)))), !s.size) return;
 			c = new Set(Array.from(a).filter((e) => n.has(r(e)) || !t.has(r(e))));
 		}
-		X5() && await UE(s, o, e), h = await VE({
+		Q5() && await GE(s, o, e), h = await UE({
 			required: c,
 			usedCodepoints: o,
 			exclude: r.options.excludeFonts,
@@ -58320,15 +58349,15 @@ async function oO(e, t, n = Vw(t)) {
 	})), await Promise.all([M, N]), D();
 	let P = (r.options.plugins || []).some((e) => e && (typeof e.beforeRender == "function" || typeof e.afterRender == "function"));
 	if (r.options.engine === "html-in-canvas" && !P) {
-		let { tryCanvasEngine: e } = await Promise.resolve().then(() => (hj(), mj));
-		C9(r, h, p);
+		let { tryCanvasEngine: e } = await Promise.resolve().then(() => (_j(), gj));
+		T9(r, h, p);
 		let t = await e(r, r.options, n);
 		if (t) return t;
 	}
 	k?.due() && await k.pause();
 	let F = r.clone;
-	jT(F, n.compressedAssets);
-	let I = await rO(r, {
+	NT(F, n.compressedAssets);
+	let I = await aO(r, {
 		clipWindow: d,
 		outerTransforms: S,
 		outerShadows: C,
@@ -58338,7 +58367,7 @@ async function oO(e, t, n = Vw(t)) {
 		session: n,
 		signatures: n.styleMap
 	});
-	if (n.compressedSnapshot = AT(F, n.compressedAssets), n.retain) try {
+	if (n.compressedSnapshot = MT(F, n.compressedAssets), n.retain) try {
 		n.retain({
 			clone: i,
 			nodeMap: l,
@@ -58358,10 +58387,10 @@ async function oO(e, t, n = Vw(t)) {
 	} catch {}
 	return I;
 }
-function sO(e = {}) {
-	let t = typeof e.type == "string" && ZP.has(e.type.toLowerCase()) ? e.type.toLowerCase() : null, n = e.format ?? t ?? "png";
+function lO(e = {}) {
+	let t = typeof e.type == "string" && $P.has(e.type.toLowerCase()) ? e.type.toLowerCase() : null, n = e.format ?? t ?? "png";
 	n === "jpg" && (n = "jpeg");
-	let r = e.format == null ? t === "jpg" ? "jpeg" : t : n, i = Dx(e.cache), a = e.exclude == null ? [] : Array.isArray(e.exclude) ? e.exclude : [e.exclude], o = [], s = [];
+	let r = e.format == null ? t === "jpg" ? "jpeg" : t : n, i = kx(e.cache), a = e.exclude == null ? [] : Array.isArray(e.exclude) ? e.exclude : [e.exclude], o = [], s = [];
 	for (let t of a) if (typeof t == "string") try {
 		document.createDocumentFragment().querySelector(t), o.push(t);
 	} catch {
@@ -58392,10 +58421,10 @@ function sO(e = {}) {
 		},
 		placeholders: e.placeholders !== !1,
 		captureSelection: e.captureSelection ?? !1,
-		canvas: Rx(e.canvas, "canvas") ? e.canvas : null,
+		canvas: Bx(e.canvas, "canvas") ? e.canvas : null,
 		embedFonts: e.embedFonts ?? "auto",
 		iconFonts: Array.isArray(e.iconFonts) ? e.iconFonts : e.iconFonts ? [e.iconFonts] : [],
-		__iconMatchers: Ww(e.iconFonts, e),
+		__iconMatchers: Kw(e.iconFonts, e),
 		localFonts: Array.isArray(e.localFonts) ? e.localFonts : [],
 		excludeFonts: e.excludeFonts ?? void 0,
 		fontStylesheetDomains: Array.isArray(e.fontStylesheetDomains) ? e.fontStylesheetDomains : [],
@@ -58428,23 +58457,23 @@ function sO(e = {}) {
 	};
 	return l;
 }
-function cO(e) {
+function uO(e) {
 	try {
 		return e.matches?.("dialog,[popover]") || !!e.querySelector?.("dialog,[popover]");
 	} catch {
 		return !0;
 	}
 }
-function lO(e) {
+function dO(e) {
 	if (e.usesBackdropFilter !== void 0) return e.usesBackdropFilter;
 	let t = !1;
-	for (let n of e.styleMap.values()) if (eF.test(n)) {
+	for (let n of e.styleMap.values()) if (nF.test(n)) {
 		t = !0;
 		break;
 	}
 	return e.usesBackdropFilter = t, t;
 }
-function uO(e, t) {
+function fO(e, t) {
 	let n = t.has("backdrop-filter") || t.has("-webkit-backdrop-filter");
 	if (!n && (n = ((e) => /(?:^|;)\s*(?:-webkit-)?backdrop-filter\s*:/i.test(e.getAttribute?.("style") || ""))(e), !n)) try {
 		n = !!e.querySelector?.("[style*=\"backdrop-filter\" i]");
@@ -58460,28 +58489,28 @@ function uO(e, t) {
 	}
 	return !1;
 }
-function dO(e, t) {
+function pO(e, t) {
 	if (e === t) return !0;
 	if (!e.endsWith("px") || !t.endsWith("px") || t.includes(" ")) return !1;
 	let n = parseFloat(e), r = parseFloat(t);
-	return Number.isFinite(n) && Number.isFinite(r) && Math.abs(n - r) <= tF;
+	return Number.isFinite(n) && Number.isFinite(r) && Math.abs(n - r) <= rF;
 }
-function fO(e) {
-	let t = nF.get(e);
+function mO(e) {
+	let t = iF.get(e);
 	if (t === void 0) {
 		t = null;
-		for (let n of rF) {
+		for (let n of aF) {
 			let r = e.match(RegExp("(?:^|;)" + n + ":([^;]+)"));
 			r && r[1].endsWith("px") && ((t ||= {})[n] = r[1]);
 		}
-		nF.size > 5e3 && nF.clear(), nF.set(e, t);
+		iF.size > 5e3 && iF.clear(), iF.set(e, t);
 	}
 	return t;
 }
-function pO(e) {
+function hO(e) {
 	if (e.classList && e.classList.length) for (let t of Array.from(e.classList)) /^c\d+$/.test(t) && e.classList.remove(t);
 }
-function mO(e, t) {
+function gO(e, t) {
 	let n = [e];
 	for (; n.length;) {
 		let e = n.pop();
@@ -58492,36 +58521,36 @@ function mO(e, t) {
 		for (let t = e.firstChild; t; t = t.nextSibling) n.push(t);
 	}
 }
-function hO(e, t) {
-	t.style.getPropertyValue(hM) === "nowrap" && e.style.getPropertyValue(hM) !== "nowrap" && t.parentElement?.style.getPropertyValue(hM) !== "nowrap" && t.style.removeProperty(hM);
+function _O(e, t) {
+	t.style.getPropertyValue(_M) === "nowrap" && e.style.getPropertyValue(_M) !== "nowrap" && t.parentElement?.style.getPropertyValue(_M) !== "nowrap" && t.style.removeProperty(_M);
 }
-async function gO(e, t, n, r = null) {
-	iF.attempts++;
+async function vO(e, t, n, r = null) {
+	oF.attempts++;
 	let i = t.retained, a = [];
 	if (i?.clone && i.nodeMap) {
-		i.clone.matches(kN) && a.push(e);
-		for (let e of i.clone.querySelectorAll(kN)) {
+		i.clone.matches(jN) && a.push(e);
+		for (let e of i.clone.querySelectorAll(jN)) {
 			let t = i.nodeMap.get(e);
 			t?.isConnected && a.push(t);
 		}
 	}
-	let o = a.length ? OT(e, null, a) : null;
+	let o = a.length ? AT(e, null, a) : null;
 	try {
-		let i = await _O(e, t, n, r);
-		return i && iF.served++, i;
+		let i = await yO(e, t, n, r);
+		return i && oF.served++, i;
 	} catch {
 		return null;
 	} finally {
 		o?.();
 	}
 }
-async function _O(e, t, n, r) {
+async function yO(e, t, n, r) {
 	let i = t.retained;
-	if (!i || !i.clone || !i.styleMap || !i.srcToClone || n.reconcile || n.clip || n.captureSelection || i.clipWindow || e.scrollTop || e.scrollLeft || cO(e) || lO(i) || i.fontsCSS || gD(n)) return null;
+	if (!i || !i.clone || !i.styleMap || !i.srcToClone || n.reconcile || n.clip || n.captureSelection || i.clipWindow || e.scrollTop || e.scrollLeft || uO(e) || dO(i) || i.fontsCSS || vD(n)) return null;
 	for (let e of n.plugins || []) if (e && (typeof e.beforeSnap == "function" || typeof e.beforeClone == "function" || typeof e.resolveNode == "function" || typeof e.afterClone == "function")) return null;
 	if (i.classPrefixCSS && (i.classPrefixCSS.includes("::marker") || i.classPrefixCSS.includes("::first-line")) || n.excludeMode === "remove") return null;
-	let a = e.ownerDocument || document, o = _S(e);
-	if (!o || hS(a)) return null;
+	let a = e.ownerDocument || document, o = yS(e);
+	if (!o || _S(a)) return null;
 	let s = [];
 	e: for (let n of t.dirtyRoots) {
 		if (!n.isConnected || n === e || !e.contains(n)) return null;
@@ -58531,51 +58560,51 @@ async function _O(e, t, n, r) {
 	if (!s.length) return null;
 	let c = i.marginZeroed;
 	if (!c) return null;
-	let l = s.filter((e) => !($P.test(i.styleMap.get(i.srcToClone.get(e)) || "") && /^(?:absolute|fixed)$/.test(getComputedStyle(e).position)));
+	let l = s.filter((e) => !(tF.test(i.styleMap.get(i.srcToClone.get(e)) || "") && /^(?:absolute|fixed)$/.test(getComputedStyle(e).position)));
 	if (l.length) {
 		if (l.some((t) => t.parentElement === e)) return null;
-		let t = s9(e, null);
+		let t = l9(e, null);
 		if (t.length !== c.length || t.some((e, t) => e !== c[t])) return null;
 	}
-	let u = c.indexOf(null), d = Vw(n, i);
+	let u = c.indexOf(null), d = Uw(n, i);
 	d.animated = r;
 	let f = [];
 	for (let e of s) {
-		if (e.matches?.(QP) || e.querySelector?.(QP) || uO(e, o)) return null;
+		if (e.matches?.(eF) || e.querySelector?.(eF) || fO(e, o)) return null;
 		let t = i.srcToClone.get(e);
 		if (!t || !t.parentNode) return null;
-		let r = /* @__PURE__ */ new Map(), a = Hw(d, n, r), s = WE(e, null), l = OT(e), p;
+		let r = /* @__PURE__ */ new Map(), a = Ww(d, n, r), s = KE(e, null), l = AT(e), p;
 		try {
-			p = await Mw(e, a, n);
+			p = await Pw(e, a, n);
 		} finally {
 			l(), s();
 		}
-		if (!p || p.nodeType !== 1 || p.querySelector?.("style[data-sd]") || (await CT(e, p, a, n), a.pseudoCSS) || a.usesPlaceholder && !i.classPrefixCSS?.includes("[data-sd-ph]")) return null;
-		if (await qT(p, n, r, {
+		if (!p || p.nodeType !== 1 || p.querySelector?.("style[data-sd]") || (await TT(e, p, a, n), a.pseudoCSS) || a.usesPlaceholder && !i.classPrefixCSS?.includes("[data-sd-ph]")) return null;
+		if (await YT(p, n, r, {
 			session: d,
 			rootTransform: i.rootTransform2D
-		}), await $C(p, a), c.length > 1) for (let [e, t] of r) {
+		}), await tw(p, a), c.length > 1) for (let [e, t] of r) {
 			let n = c.indexOf(t);
 			n !== -1 && (n < u && (e.style.marginTop = "0px"), c.lastIndexOf(t) > u && (e.style.marginBottom = "0px"));
 		}
-		l9(p);
+		d9(p);
 		try {
-			await eT(p, e, r);
+			await nT(p, e, r);
 		} catch {}
 		try {
-			tT([p, ...p.querySelectorAll("*")], i.styleMap, r, n.__iconMatchers);
+			rT([p, ...p.querySelectorAll("*")], i.styleMap, r, n.__iconMatchers);
 		} catch {}
-		if (await Promise.all([aE(p, n, d), lE(e, p, i.styleCache, n, r, i.plainBg)]), n.compress) try {
-			await QT(p, n, r, {
+		if (await Promise.all([sE(p, n, d), dE(e, p, i.styleCache, n, r, i.plainBg)]), n.compress) try {
+			await eE(p, n, r, {
 				session: d,
 				rootTransform: i.rootTransform2D
 			});
 		} catch {}
-		for (let [e, t] of r.entries()) nE(e, t, r, i.styleCache);
-		t.replaceWith(p), mO(t, i), f.push(p, ...p.querySelectorAll("*"));
+		for (let [e, t] of r.entries()) iE(e, t, r, i.styleCache);
+		t.replaceWith(p), gO(t, i), f.push(p, ...p.querySelectorAll("*"));
 		for (let [e, t] of r.entries()) i.nodeMap.set(e, t), i.srcToClone.set(t, e);
 	}
-	let p = Hw(d, n, d.nodeMap), m = /* @__PURE__ */ new WeakSet(), h = /* @__PURE__ */ new Set(), g = (t) => {
+	let p = Ww(d, n, d.nodeMap), m = /* @__PURE__ */ new WeakSet(), h = /* @__PURE__ */ new Set(), g = (t) => {
 		for (let n = t.parentElement; n && !h.has(n) && (h.add(n), n !== e); n = n.parentElement);
 	};
 	s.forEach(g);
@@ -58584,13 +58613,13 @@ async function _O(e, t, n, r) {
 		if (!r || r.nodeType !== 1 || !r.isConnected) continue;
 		let a = i.styleMap.get(t);
 		if (!a) continue;
-		let o = fO(a);
+		let o = mO(a);
 		if (!o) continue;
 		let s = null, l = !1;
 		for (let e in o) {
 			s ||= getComputedStyle(r);
 			let t = s.getPropertyValue(e);
-			if (e === "min-width" && (t === "auto" || t === "0px" && o[e] !== "0px" && s.display.startsWith("table") && !$P.test(a)) && !m.has(r.parentElement)) {
+			if (e === "min-width" && (t === "auto" || t === "0px" && o[e] !== "0px" && s.display.startsWith("table") && !tF.test(a)) && !m.has(r.parentElement)) {
 				let e = parseFloat(s.width);
 				s.boxSizing !== "border-box" && a.includes("box-sizing:border-box") && (e += [
 					"padding-left",
@@ -58599,16 +58628,16 @@ async function _O(e, t, n, r) {
 					"border-right-width"
 				].reduce((e, t) => e + (parseFloat(s.getPropertyValue(t)) || 0), 0)), t = `${e}px`;
 			}
-			if (!dO(t, o[e])) {
+			if (!pO(t, o[e])) {
 				l = !0;
 				break;
 			}
 		}
-		if (!l && !dC(r, s || getComputedStyle(r)) && (l = !0), l || o.width || o["min-width"] || uC(r, s || getComputedStyle(r)) || (l = !0), l) {
+		if (!l && !pC(r, s || getComputedStyle(r)) && (l = !0), l || o.width || o["min-width"] || fC(r, s || getComputedStyle(r)) || (l = !0), l) {
 			if (d.compressedAssets?.has(t)) return null;
-			m.add(r), h.add(r), g(r), _.add(r), iF.reconciled++;
+			m.add(r), h.add(r), g(r), _.add(r), oF.reconciled++;
 			let i = r === e ? t.style.cssText : null;
-			if (hO(r, t), f.push(t), await vC(r, t, p, n), i !== null && t.style.cssText !== i) return null;
+			if (_O(r, t), f.push(t), await bC(r, t, p, n), i !== null && t.style.cssText !== i) return null;
 			c.includes(r) && (v = !0);
 		}
 	}
@@ -58619,25 +58648,25 @@ async function _O(e, t, n, r) {
 			let e = i.srcToClone.get(n), a = e && !_.has(n) && i.styleMap.get(e);
 			if (!a) continue;
 			t.push(n);
-			let o = !r && fO(a)?.["min-width"];
+			let o = !r && mO(a)?.["min-width"];
 			o && o !== "0px" && getComputedStyle(n).minWidth === "auto" && (r = !0);
 		}
-		if (r !== hC(e, p)) for (let e of t) hO(e, i.srcToClone.get(e)), f.push(i.srcToClone.get(e)), await vC(e, i.srcToClone.get(e), p, n), c.includes(e) && (v = !0);
+		if (r !== _C(e, p)) for (let e of t) _O(e, i.srcToClone.get(e)), f.push(i.srcToClone.get(e)), await bC(e, i.srcToClone.get(e), p, n), c.includes(e) && (v = !0);
 	}
-	v && s9(e, i.clone, i.nodeMap);
+	v && l9(e, i.clone, i.nodeMap);
 	let y = i.keyToClass, b = i.classCSS, x = !y;
 	for (let e = 0; !x && e < f.length; e++) {
 		let t = i.styleMap.get(f[e]);
 		t && !y.has(t) && (x = !0);
 	}
-	x && (y = i.keyToClass = L5(i.styleMap), b = i.classCSS = (i.classPrefixCSS || "") + Array.from(y.entries()).map(([e, t]) => `.${t}{${e}}`).join(""));
+	x && (y = i.keyToClass = z5(i.styleMap), b = i.classCSS = (i.classPrefixCSS || "") + Array.from(y.entries()).map(([e, t]) => `.${t}{${e}}`).join(""));
 	for (let e of x ? i.styleMap.keys() : f) {
 		let t = i.styleMap.get(e);
-		t !== void 0 && (pO(e), tE(e, t, y));
+		t !== void 0 && (hO(e), rE(e, t, y));
 	}
-	if (_S(e) !== o) return null;
-	jT(i.clone, d.compressedAssets);
-	let S = await rO({
+	if (yS(e) !== o) return null;
+	NT(i.clone, d.compressedAssets);
+	let S = await aO({
 		element: e,
 		options: n,
 		plugins: n.plugins,
@@ -58655,14 +58684,14 @@ async function _O(e, t, n, r) {
 		session: d,
 		signatures: null
 	});
-	return d.compressedSnapshot = AT(i.clone, d.compressedAssets), i.compressedAssets = d.compressedAssets, i.compressionDensity = d.compressionDensity, S ? {
+	return d.compressedSnapshot = MT(i.clone, d.compressedAssets), i.compressedAssets = d.compressedAssets, i.compressionDensity = d.compressionDensity, S ? {
 		url: S,
 		session: d
 	} : null;
 }
-function vO(e) {
+function bO(e) {
 	let t = e?.defaultView;
-	return typeof t?.matchMedia == "function" ? fF.map((e) => {
+	return typeof t?.matchMedia == "function" ? mF.map((e) => {
 		try {
 			return t.matchMedia(e).matches ? "1" : "0";
 		} catch {
@@ -58670,7 +58699,7 @@ function vO(e) {
 		}
 	}).join("") : "";
 }
-function yO(e) {
+function xO(e) {
 	let t = [];
 	for (let n = e; n;) {
 		try {
@@ -58679,28 +58708,28 @@ function yO(e) {
 		} catch {
 			t.push("?");
 		}
-		n = n.parentElement ? n.parentElement : Hx(n) || null;
+		n = n.parentElement ? n.parentElement : Wx(n) || null;
 	}
 	return t.join("|");
 }
-function bO(e, t) {
-	if (t.disposed || (uF.delete(e), uF.set(e, t), uF.size <= lF)) return;
-	let [n, r] = uF.entries().next().value;
-	xO(n, r);
+function SO(e, t) {
+	if (t.disposed || (fF.delete(e), fF.set(e, t), fF.size <= dF)) return;
+	let [n, r] = fF.entries().next().value;
+	CO(n, r);
 }
-function xO(e, t) {
-	t.disposed = !0, uF.delete(e), aF.delete(e);
+function CO(e, t) {
+	t.disposed = !0, fF.delete(e), sF.delete(e);
 	for (let e of t.observers) try {
 		e.disconnect();
 	} catch {}
-	for (let n of dF) e.removeEventListener(n, t.onMediaDirty, !0);
-	for (let e of t.trackedShadowRoots.keys()) for (let n of pF) e.removeEventListener(n, t.onMediaDirty, !0);
+	for (let n of pF) e.removeEventListener(n, t.onMediaDirty, !0);
+	for (let e of t.trackedShadowRoots.keys()) for (let n of hF) e.removeEventListener(n, t.onMediaDirty, !0);
 	for (let [e, n] of t.trackedImages) e.removeEventListener("load", n), e.removeEventListener("error", n);
 	t.trackedImages.clear(), t.trackedShadowRoots.clear(), t.images.length = 0, t.controls.length = 0, t.scrollNodes.length = 0, t.observers.length = 0, t.last = null, t.retained = null, t.retainedFrameDriven = !1;
 }
-function SO(e) {
-	if (sF.has(e)) return !1;
-	oF.delete(e);
+function wO(e) {
+	if (lF.has(e)) return !1;
+	cF.delete(e);
 	let t = [e], n = [], r = [];
 	for (let e = 0; e < t.length; e++) {
 		let i = t[e], a = [];
@@ -58711,7 +58740,7 @@ function SO(e) {
 			return !1;
 		}
 		for (let e of a) {
-			if (b5(e)) continue;
+			if (S5(e)) continue;
 			e.shadowRoot && t.push(e.shadowRoot);
 			let i = String(e.localName || e.tagName || "").toLowerCase();
 			if (/^(?:iframe|canvas|video|audio|object|embed|marquee|blink)$/.test(i) || i === "progress" && !e.hasAttribute("value") || /^(?:animate|animatetransform|animatemotion|set)$/.test(i)) return !1;
@@ -58723,25 +58752,25 @@ function SO(e) {
 				} catch {}
 			}
 			/^(?:input|textarea|select|option)$/.test(i) && n.push(e);
-			let o = e.getAttribute?.("style") || "", s = cF.get(e);
+			let o = e.getAttribute?.("style") || "", s = uF.get(e);
 			if (a || o) {
 				if (s && s.src === a && s.style === o || (s = {
 					src: a,
 					style: o,
-					animated: AO(a) || AO(o)
-				}, cF.set(e, s)), s.animated) return !1;
-			} else s && cF.delete(e);
+					animated: MO(a) || MO(o)
+				}, uF.set(e, s)), s.animated) return !1;
+			} else s && uF.delete(e);
 		}
 	}
-	return oF.set(e, {
+	return cF.set(e, {
 		roots: t.slice(1),
 		controls: n,
 		images: r
 	}), !0;
 }
-function CO(e, t) {
+function TO(e, t) {
 	if (!e.querySelectorAll) return !1;
-	let n = oF.get(e), r = new Set(n?.roots || []);
+	let n = cF.get(e), r = new Set(n?.roots || []);
 	if (n && (t.controls = n.controls, t.scannedImages = n.images), !n) {
 		let t = [e];
 		for (let e = 0; e < t.length; e++) {
@@ -58754,7 +58783,7 @@ function CO(e, t) {
 		try {
 			n.disconnect();
 		} catch {}
-		for (let n of pF) e.removeEventListener(n, t.onMediaDirty, !0);
+		for (let n of hF) e.removeEventListener(n, t.onMediaDirty, !0);
 		t.trackedShadowRoots.delete(e);
 		let r = t.observers.indexOf(n);
 		r >= 0 && t.observers.splice(r, 1);
@@ -58769,7 +58798,7 @@ function CO(e, t) {
 			attributeOldValue: !0,
 			characterDataOldValue: !0
 		}), n.__flush = t.markDirty, t.observers.push(n), t.trackedShadowRoots.set(e, n);
-		for (let n of pF) e.addEventListener(n, t.onMediaDirty, {
+		for (let n of hF) e.addEventListener(n, t.onMediaDirty, {
 			capture: !0,
 			passive: !0
 		});
@@ -58777,14 +58806,14 @@ function CO(e, t) {
 	} catch {}
 	return !!n;
 }
-function wO(e, t) {
+function EO(e, t) {
 	return [e, ...t.trackedShadowRoots.keys()];
 }
-function TO(e, t) {
+function DO(e, t) {
 	let n = t.scannedImages;
 	if (t.scannedImages = null, !n) {
 		n = [], e.tagName === "IMG" && n.push(e);
-		for (let r of wO(e, t)) r.querySelectorAll && n.push(...r.querySelectorAll("img"));
+		for (let r of EO(e, t)) r.querySelectorAll && n.push(...r.querySelectorAll("img"));
 	}
 	if (t.images = n, t.trackedImages.size) {
 		let e = new Set(n);
@@ -58798,9 +58827,9 @@ function TO(e, t) {
 		t.trackedImages.set(e, n), e.addEventListener("load", n), e.addEventListener("error", n);
 	}
 }
-function EO(e) {
+function OO(e) {
 	let t = /* @__PURE__ */ new Map(), n = /* @__PURE__ */ new Map(), r = /* @__PURE__ */ new Map();
-	for (let i of e) if (n7(i)) {
+	for (let i of e) if (i7(i)) {
 		if (i.type === "attributes") {
 			let e = t.get(i.target);
 			e || t.set(i.target, e = /* @__PURE__ */ new Map()), e.has(i.attributeName) || e.set(i.attributeName, i.oldValue);
@@ -58823,7 +58852,7 @@ function EO(e) {
 	for (let e of r.values()) for (let t of e.values()) if (t !== 0) return !0;
 	return !1;
 }
-function DO(e, t = 131072) {
+function kO(e, t = 131072) {
 	if (e = String(e || "").trim(), !/^data:/i.test(e)) return "";
 	let n = e.indexOf(",");
 	if (n < 0) return "";
@@ -58838,34 +58867,34 @@ function DO(e, t = 131072) {
 		return "";
 	}
 }
-function OO(e) {
+function AO(e) {
 	let t = (e.match(/^data:([^;,]+)/i)?.[1] || "").toLowerCase();
 	if (t === "image/gif" || t === "image/apng") return !0;
 	if (!/image\/(?:png|webp|avif|svg\+xml)/.test(t)) return !1;
-	let n = DO(e);
+	let n = kO(e);
 	return t === "image/png" ? n.includes("acTL") : t === "image/webp" ? n.includes("ANIM") || n.includes("ANMF") || n.includes("VP8X") && !!(n.charCodeAt(n.indexOf("VP8X") + 8) & 2) : t === "image/avif" ? n.includes("avis") : /<(?:animate|animateTransform|animateMotion|set)\b|@keyframes\b|animation(?:-name)?\s*:/i.test(n);
 }
-function kO(e) {
+function jO(e) {
 	let t = String(e || "").trim();
 	if (!t) return !1;
 	let n = /^data:[^,]*;base64,/i.exec(t);
-	return mF.test(n ? n[0] : t) ? !0 : /^data:/i.test(t) ? OO(t) : !1;
+	return gF.test(n ? n[0] : t) ? !0 : /^data:/i.test(t) ? AO(t) : !1;
 }
-function AO(e) {
+function MO(e) {
 	if (!e) return !1;
 	let t = String(e);
-	if (kO(t)) return !0;
+	if (jO(t)) return !0;
 	if (/^\s*data:[^,]*;base64,/i.test(t) || !/url\(/i.test(t)) return !1;
-	for (let e of t.matchAll(/url\(\s*(?:"((?:\\.|[^"\\])*)"|'((?:\\.|[^'\\])*)'|([^)]*))\s*\)/gi)) if (kO(e[1] ?? e[2] ?? e[3])) return !0;
+	for (let e of t.matchAll(/url\(\s*(?:"((?:\\.|[^"\\])*)"|'((?:\\.|[^'\\])*)'|([^)]*))\s*\)/gi)) if (jO(e[1] ?? e[2] ?? e[3])) return !0;
 	return !1;
 }
-function jO(e, t = null) {
+function NO(e, t = null) {
 	let n = e && e.clone;
 	if (!n) return !1;
 	let r = t ? t.map((t) => e.srcToClone?.get(t)).filter(Boolean) : [n], i = /* @__PURE__ */ new Set(), a = (t) => {
-		if (AO(t.getAttribute?.("src")) || AO(t.getAttribute?.("href")) || AO(t.getAttribute?.("style"))) return !0;
+		if (MO(t.getAttribute?.("src")) || MO(t.getAttribute?.("href")) || MO(t.getAttribute?.("style"))) return !0;
 		let n = e.styleMap?.get(t);
-		return !n || i.has(n) ? !1 : (i.add(n), AO(n));
+		return !n || i.has(n) ? !1 : (i.add(n), MO(n));
 	};
 	for (let e of r) {
 		if (e.nodeType === 1 && a(e)) return !0;
@@ -58879,31 +58908,31 @@ function jO(e, t = null) {
 	}
 	return !1;
 }
-function MO(e, t) {
+function PO(e, t) {
 	let n = [], r = /* @__PURE__ */ new Set(), i = (e) => {
 		e && !r.has(e) && (r.add(e), n.push(e));
 	};
 	e.matches?.("input,textarea,select,option") && i(e);
-	for (let n of wO(e, t)) try {
+	for (let n of EO(e, t)) try {
 		for (let e of n.querySelectorAll("input,textarea,select,option")) i(e);
 	} catch {}
 	t.controls = n;
 }
-function NO(e, t) {
-	let n = [], r = t.retained, i = wO(e, t), a = i.length === 1 ? CS(e) : null, o = !r && !a && !Z5() && !X5(), s = (e, t = !1) => {
+function FO(e, t) {
+	let n = [], r = t.retained, i = EO(e, t), a = i.length === 1 ? TS(e) : null, o = !r && !a && !$5() && !Q5(), s = (e, t = !1) => {
 		try {
 			if (t) {
 				n.push(e);
 				return;
 			}
-			let i = gF.test(e.tagName);
+			let i = vF.test(e.tagName);
 			if (r && !i) {
 				let t = r.styleMap.get(r.srcToClone.get(e));
-				if (t !== void 0 && !vF.test(t)) return;
+				if (t !== void 0 && !bF.test(t)) return;
 			}
-			if (o && !Ak.has(e.localName)) {
+			if (o && !Mk.has(e.localName)) {
 				let t = getComputedStyle(e);
-				if (_F.test(t.overflowX) && _F.test(t.overflowY)) return;
+				if (yF.test(t.overflowX) && yF.test(t.overflowY)) return;
 			}
 			if (e.scrollLeft || e.scrollTop) {
 				n.push(e);
@@ -58911,7 +58940,7 @@ function NO(e, t) {
 			}
 			if ((e.scrollWidth > e.clientWidth || e.scrollHeight > e.clientHeight) && (e.clientWidth || e.clientHeight || getComputedStyle(e).display !== "inline")) {
 				let t = i ? null : getComputedStyle(e);
-				t && _F.test(t.overflowX) && _F.test(t.overflowY) || n.push(e);
+				t && yF.test(t.overflowX) && yF.test(t.overflowY) || n.push(e);
 			}
 		} catch {}
 	};
@@ -58921,27 +58950,27 @@ function NO(e, t) {
 	} catch {}
 	t.scrollNodes = n;
 }
-function PO(e, t) {
+function IO(e, t) {
 	let n = e.ownerDocument || document, r = n.defaultView, i = [
 		r?.location?.hash || "",
-		vO(n),
+		bO(n),
 		r?.innerWidth || 0,
 		r?.innerHeight || 0,
 		r?.devicePixelRatio || 1,
 		r?.screen?.orientation?.type || ""
 	];
 	try {
-		i.push(...[...n.adoptedStyleSheets || []].map(hF));
+		i.push(...[...n.adoptedStyleSheets || []].map(_F));
 	} catch {}
 	for (let e of t.trackedShadowRoots.keys()) try {
-		i.push("#shadow", ...[...e.adoptedStyleSheets || []].map(hF));
+		i.push("#shadow", ...[...e.adoptedStyleSheets || []].map(_F));
 	} catch {}
 	let a = n.activeElement, o = n.fullscreenElement;
-	(a?.contains(e) || e.contains(a)) && i.push(hF(a)), (o?.contains(e) || e.contains(o)) && i.push(hF(o));
+	(a?.contains(e) || e.contains(a)) && i.push(_F(a)), (o?.contains(e) || e.contains(o)) && i.push(_F(o));
 	let s = [r?.scrollX || 0, r?.scrollY || 0];
 	for (let e of t.scrollNodes) s.push(e.scrollLeft || 0, e.scrollTop || 0);
 	let c = [];
-	for (let e of t.controls) FO(e, c);
+	for (let e of t.controls) LO(e, c);
 	let l = [];
 	for (let e of t.images) {
 		let t = "";
@@ -58958,18 +58987,18 @@ function PO(e, t) {
 		frameDriven: t.retainedFrameDriven
 	};
 }
-function FO(e, t) {
+function LO(e, t) {
 	let n = String(e.localName || "").toLowerCase();
-	n === "input" ? t.push(e.type, Ix(e) ? e.value.length : e.value, +!!e.checked, +!!e.indeterminate) : n === "textarea" ? t.push(e.value) : n === "select" ? t.push(e.selectedIndex, e.value) : t.push(+!!e.selected);
+	n === "input" ? t.push(e.type, Rx(e) ? e.value.length : e.value, +!!e.checked, +!!e.indeterminate) : n === "textarea" ? t.push(e.value) : n === "select" ? t.push(e.selectedIndex, e.value) : t.push(+!!e.selected);
 }
-function IO(e) {
+function RO(e) {
 	let t = [];
-	e.matches?.("input,textarea,select,option") && FO(e, t);
-	for (let n of e.querySelectorAll?.("input,textarea,select,option") || []) FO(n, t);
-	let n = yF.get(e);
-	yF.set(e, t), t.length && (!n || n.length !== t.length || n.some((e, n) => e !== t[n])) && WS(e);
+	e.matches?.("input,textarea,select,option") && LO(e, t);
+	for (let n of e.querySelectorAll?.("input,textarea,select,option") || []) LO(n, t);
+	let n = xF.get(e);
+	xF.set(e, t), t.length && (!n || n.length !== t.length || n.some((e, n) => e !== t[n])) && KS(e);
 }
-function LO(e, t, n) {
+function zO(e, t, n) {
 	if (!e) return !1;
 	let r = e[n], i = t[n];
 	if (r === i) return !0;
@@ -58977,29 +59006,29 @@ function LO(e, t, n) {
 	for (let e = 0; e < r.length; e++) if (r[e] !== i[e]) return !1;
 	return !0;
 }
-function RO(e, t) {
+function BO(e, t) {
 	let n = /* @__PURE__ */ new Set();
-	for (let r of wO(e, t)) try {
+	for (let r of EO(e, t)) try {
 		let e = r.getAnimations?.(r.nodeType === 1 ? { subtree: !0 } : void 0) || [];
 		for (let t of e) n.add(t);
 	} catch {}
 	return [...n];
 }
-function zO(e) {
+function VO(e) {
 	return e.map((e) => [
-		hF(e),
+		_F(e),
 		e.playState,
 		Math.round((Number(e.currentTime) || 0) * 10),
 		e.playbackRate
 	].join(":")).join("|");
 }
-function BO(e, t, n) {
+function HO(e, t, n) {
 	if (!n || n.nodeType !== 1) return null;
 	if (n === e || e.contains(n)) return e;
 	for (let e of t.trackedShadowRoots.keys()) if (e.contains(n)) return e;
 	return null;
 }
-function VO(e) {
+function UO(e) {
 	let t = {
 		dirty: !0,
 		pending: [],
@@ -59018,10 +59047,10 @@ function VO(e) {
 		scannedImages: null,
 		scrollNodes: [],
 		controls: [],
-		envEpoch: o7(),
-		styleEpoch: s7(),
-		styleStamp: c7(e),
-		outsideMutations: i7(e),
+		envEpoch: c7(),
+		styleEpoch: l7(),
+		styleStamp: u7(e),
+		outsideMutations: o7(e),
 		geometry: null,
 		renderState: null
 	}, n = () => {
@@ -59032,7 +59061,7 @@ function VO(e) {
 		!r || r === e || !e.contains(r) || t.dirtyRoots.size >= 12 ? t.dirtyRoots = null : t.dirtyRoots.add(r);
 	}, i = (e) => {
 		if (t.capturing) for (let n of e) t.pending.push(n);
-		else for (let n of e) n7(n) && (t.dirty = !0, r(n.target));
+		else for (let n of e) i7(n) && (t.dirty = !0, r(n.target));
 	}, a = () => {
 		t.capturing ? t.torn = !0 : n();
 	};
@@ -59050,43 +59079,43 @@ function VO(e) {
 	} catch {}
 	t.markDirty = i, t.onMediaDirty = a;
 	try {
-		for (let t of dF) e.addEventListener(t, a, {
+		for (let t of pF) e.addEventListener(t, a, {
 			capture: !0,
 			passive: !0
 		});
 	} catch {}
-	return CO(e, t) || MO(e, t), NO(e, t), TO(e, t), t;
+	return TO(e, t) || PO(e, t), FO(e, t), DO(e, t), t;
 }
-function HO(e) {
-	let t = xF.get(e);
-	return t || (t = "@" + ++bF, xF.set(e, t)), t;
+function WO(e) {
+	let t = CF.get(e);
+	return t || (t = "@" + ++SF, CF.set(e, t)), t;
 }
-function UO(e, t) {
+function GO(e, t) {
 	let n = typeof e;
 	if (n === "undefined") return null;
 	if (e === null || n === "boolean" || n === "number" || n === "string") return JSON.stringify(e);
-	if (n === "function" || n === "symbol") return n === "symbol" ? null : JSON.stringify(HO(e));
+	if (n === "function" || n === "symbol") return n === "symbol" ? null : JSON.stringify(WO(e));
 	if (n !== "object") return null;
-	if (typeof e.nodeType == "number") return JSON.stringify(HO(e));
+	if (typeof e.nodeType == "number") return JSON.stringify(WO(e));
 	if (t.has(e)) return null;
 	t.add(e);
 	try {
 		if (Array.isArray(e)) {
 			let n = [];
 			for (let r of e) {
-				let e = UO(r, t);
+				let e = GO(r, t);
 				if (e === null) return null;
 				n.push(e);
 			}
 			return "[" + n.join(",") + "]";
 		}
 		let n = Object.getPrototypeOf(e);
-		if (n !== Object.prototype && n !== null) return JSON.stringify(HO(e));
+		if (n !== Object.prototype && n !== null) return JSON.stringify(WO(e));
 		let r = [];
 		for (let n of Object.keys(e).sort()) {
 			let i = e[n];
 			if (i === void 0) continue;
-			let a = UO(i, t);
+			let a = GO(i, t);
 			if (a === null) return null;
 			r.push(JSON.stringify(n) + ":" + a);
 		}
@@ -59095,41 +59124,41 @@ function UO(e, t) {
 		t.delete(e);
 	}
 }
-function WO(e, t) {
+function KO(e, t) {
 	let { burst: n, invalidate: r, ...i } = e || {};
 	try {
-		let e = UO(i, /* @__PURE__ */ new Set());
-		return e === null ? null : `${(t || []).map(hF).join(",")}:${e}`;
+		let e = GO(i, /* @__PURE__ */ new Set());
+		return e === null ? null : `${(t || []).map(_F).join(",")}:${e}`;
 	} catch {
 		return null;
 	}
 }
-function GO(e, t, n, r, i = null) {
-	let a = aF.get(e);
-	a || (a = VO(e), a.baselineSignature = WO(t, n.plugins), aF.set(e, a));
-	let o = WO(t, n.plugins), s = async () => {
-		if (await J5(), a.disposed) return r();
+function qO(e, t, n, r, i = null) {
+	let a = sF.get(e);
+	a || (a = UO(e), a.baselineSignature = KO(t, n.plugins), sF.set(e, a));
+	let o = KO(t, n.plugins), s = async () => {
+		if (await X5(), a.disposed) return r();
 		let t = o === null || o !== a.baselineSignature;
-		t && o !== null ? a.pendingSig === o ? (a.baselineSignature = o, a.last = null, a.dirty = !0, a.dirtyRoots = null, a.pendingSig = null, t = !1) : a.pendingSig = o : a.pendingSig = null, CO(e, a), oF.delete(e), TO(e, a);
+		t && o !== null ? a.pendingSig === o ? (a.baselineSignature = o, a.last = null, a.dirty = !0, a.dirtyRoots = null, a.pendingSig = null, t = !1) : a.pendingSig = o : a.pendingSig = null, TO(e, a), cF.delete(e), DO(e, a);
 		for (let e of a.observers) e.__flush(e.takeRecords());
-		E7();
-		let s = i7(e);
+		O7();
+		let s = o7(e);
 		a.dirty && a.outsideMutations !== s && a.dirtyAll(), a.outsideMutations = s;
 		let c = e.getRootNode?.(), l = [...a.trackedShadowRoots.keys()];
-		c?.nodeType === 11 && !l.includes(c) && l.push(c), T7(e.ownerDocument || document, l);
-		let u = c7(e);
+		c?.nodeType === 11 && !l.includes(c) && l.push(c), D7(e.ownerDocument || document, l);
+		let u = u7(e);
 		a.styleStamp !== u && (a.styleStamp = u, a.dirty || a.dirtyAll());
-		let d = PO(e, a), f = RO(e, a);
-		d.animation = zO(f), a.renderState && (!LO(a.renderState, d, "style") && (l7(), a.dirtyAll()), LO(a.renderState, d, "scroll") || a.dirtyAll(), LO(a.renderState, d, "controls") || (WS(e), a.dirtyAll()), !LO(a.renderState, d, "images") && !a.dirty && a.dirtyAll());
-		let p = o7();
+		let d = IO(e, a), f = BO(e, a);
+		d.animation = VO(f), a.renderState && (!zO(a.renderState, d, "style") && (d7(), a.dirtyAll()), zO(a.renderState, d, "scroll") || a.dirtyAll(), zO(a.renderState, d, "controls") || (KS(e), a.dirtyAll()), !zO(a.renderState, d, "images") && !a.dirty && a.dirtyAll());
+		let p = c7();
 		a.envEpoch !== p && (a.dirtyAll(), a.envEpoch = p);
-		let m = s7();
+		let m = l7();
 		if (a.styleEpoch !== m && (a.styleEpoch = m, !a.dirty)) {
-			let t = yO(e);
-			a.geometry !== null && t !== a.geometry && (WS(e), a.dirtyAll()), a.geometry = t;
+			let t = xO(e);
+			a.geometry !== null && t !== a.geometry && (KS(e), a.dirtyAll()), a.geometry = t;
 		}
 		n.invalidate && a.dirtyAll();
-		let h = !1, g = null, _ = !!a.renderState && !LO(a.renderState, d, "animation");
+		let h = !1, g = null, _ = !!a.renderState && !zO(a.renderState, d, "animation");
 		try {
 			let t = /* @__PURE__ */ new Set();
 			_ && f.length === 0 && (t = null);
@@ -59138,7 +59167,7 @@ function GO(e, t, n, r, i = null) {
 				if (!r && !_) continue;
 				r && (h = !0), _ = !0;
 				let i = n.effect?.target;
-				if (BO(e, a, i) === e) t.add(i);
+				if (HO(e, a, i) === e) t.add(i);
 				else {
 					t = null;
 					break;
@@ -59146,21 +59175,21 @@ function GO(e, t, n, r, i = null) {
 			}
 			if (_ && t && t.size && a.retained) {
 				a.dirty = !0, g = t;
-				for (let e of t) a.dirtyRoots && a.dirtyRoots.add(e), WS(e);
+				for (let e of t) a.dirtyRoots && a.dirtyRoots.add(e), KS(e);
 			} else _ && !t && a.dirtyAll();
 		} catch {}
 		let v = d.frameDriven, y = h || v;
-		if (y && (a.last = null), v && a.dirtyAll(), !t && !y && !a.dirty && a.last) return bO(e, a), a.last;
+		if (y && (a.last = null), v && a.dirtyAll(), !t && !y && !a.dirty && a.last) return SO(e, a), a.last;
 		a.capturing = !0;
 		let b = null, x = null;
 		try {
 			let o = null, c = !1, l = null;
 			if (!t && a.dirty && a.retained && a.dirtyRoots && a.dirtyRoots.size && i) {
 				l = [...a.dirtyRoots];
-				let t = await gO(e, a, n, GS(f));
+				let t = await vO(e, a, n, qS(f));
 				t && (o = await i(t.url, t.session), c = !0);
 			}
-			if (o ||= (x = Vw(n), t || (x.retain = (e) => {
+			if (o ||= (x = Uw(n), t || (x.retain = (e) => {
 				let t = /* @__PURE__ */ new Map();
 				for (let [n, r] of e.nodeMap.entries()) t.set(r, n);
 				b = {
@@ -59170,15 +59199,15 @@ function GO(e, t, n, r, i = null) {
 				};
 			}), x.tornSinceStart = () => {
 				for (let e of a.observers) for (let t of e.takeRecords()) a.pending.push(t);
-				return E7(), a.torn || EO(a.pending) || i7(e) !== s;
+				return O7(), a.torn || OO(a.pending) || o7(e) !== s;
 			}, await r(x)), !t && !a.disposed) {
-				if (a.dirty = !1, a.dirtyRoots = /* @__PURE__ */ new Set(), b) a.retained = b, a.retainedFrameDriven = jO(b), MO(e, a), NO(e, a);
+				if (a.dirty = !1, a.dirtyRoots = /* @__PURE__ */ new Set(), b) a.retained = b, a.retainedFrameDriven = NO(b), PO(e, a), FO(e, a);
 				else if (c) {
-					a.retainedFrameDriven ||= jO(a.retained, l), MO(e, a), NO(e, a);
-					for (let e of g || []) WS(e);
+					a.retainedFrameDriven ||= NO(a.retained, l), PO(e, a), FO(e, a);
+					for (let e of g || []) KS(e);
 				}
-				let t = PO(e, a);
-				t.animation = zO(RO(e, a));
+				let t = IO(e, a);
+				t.animation = VO(BO(e, a));
 				let n = [
 					"style",
 					"scroll",
@@ -59186,84 +59215,84 @@ function GO(e, t, n, r, i = null) {
 					"images"
 				];
 				h || n.push("animation");
-				let r = n.every((e) => LO(d, t, e));
-				a.renderState = t, a.styleEpoch = s7(), a.styleStamp = c7(e), a.geometry = yO(e), a.renderState.frameDriven ? (sF.add(e), xO(e, a)) : r ? !y && !a.renderState.frameDriven && (a.last = o, bO(e, a)) : (a.dirtyAll(), a.last = null);
+				let r = n.every((e) => zO(d, t, e));
+				a.renderState = t, a.styleEpoch = l7(), a.styleStamp = u7(e), a.geometry = xO(e), a.renderState.frameDriven ? (lF.add(e), CO(e, a)) : r ? !y && !a.renderState.frameDriven && (a.last = o, SO(e, a)) : (a.dirtyAll(), a.last = null);
 			}
 			return o;
 		} finally {
 			x && (x.retain = null, x.tornSinceStart = null);
 			for (let e of a.observers) for (let t of e.takeRecords()) a.pending.push(t);
-			E7();
-			let t = i7(e);
-			(a.torn || EO(a.pending) || t !== s) && (a.dirtyAll(), a.last = null), a.outsideMutations = t, a.styleEpoch = s7(), a.styleStamp = c7(e), a.pending.length = 0, a.torn = !1, a.capturing = !1, a.disposed || TO(e, a);
+			O7();
+			let t = o7(e);
+			(a.torn || OO(a.pending) || t !== s) && (a.dirtyAll(), a.last = null), a.outsideMutations = t, a.styleEpoch = l7(), a.styleStamp = u7(e), a.pending.length = 0, a.torn = !1, a.capturing = !1, a.disposed || DO(e, a);
 		}
 	}, c = a.inflight.then(s, s);
 	return a.inflight = c.catch(() => {}), c;
 }
-function KO(e) {
-	SF = e;
+function JO(e) {
+	wF = e;
 }
-function qO(e, t) {
-	!wF || !TF || t && t.burst === !1 || EF.set(TF.control, {
+function YO(e, t) {
+	!EF || !DF || t && t.burst === !1 || OF.set(DF.control, {
 		element: e,
 		options: t && typeof t == "object" ? { ...t } : t
 	});
 }
-function JO(e) {
+function XO(e) {
 	let t = { control: e };
-	TF = t, setTimeout(() => {
-		TF === t && (TF = null);
+	DF = t, setTimeout(() => {
+		DF === t && (DF = null);
 	}, 0);
 }
-function YO(e) {
-	let t = e.target, n = t && (t.nodeType === 1 ? t : t.parentElement);
-	return n && n.closest ? n.closest(CF) : null;
-}
-function XO(e) {
-	if (e.type === "keydown" && e.key !== "Enter" && e.key !== " ") return;
-	let t = YO(e);
-	t && (JO(t), QO(e, !1));
-}
 function ZO(e) {
-	let t = YO(e);
-	t && JO(t);
+	let t = e.target, n = t && (t.nodeType === 1 ? t : t.parentElement);
+	return n && n.closest ? n.closest(TF) : null;
 }
-function QO(e, t = !0) {
-	if (!SF || document.visibilityState === "hidden") return;
-	let n = YO(e);
+function QO(e) {
+	if (e.type === "keydown" && e.key !== "Enter" && e.key !== " ") return;
+	let t = ZO(e);
+	t && (XO(t), ek(e, !1));
+}
+function $O(e) {
+	let t = ZO(e);
+	t && XO(t);
+}
+function ek(e, t = !0) {
+	if (!wF || document.visibilityState === "hidden") return;
+	let n = ZO(e);
 	if (!n || e.type === "pointerenter" && e.target !== n) return;
-	let r = EF.get(n);
+	let r = OF.get(n);
 	if (r) {
 		if (!r.element.isConnected) {
-			EF.delete(n);
+			OF.delete(n);
 			return;
 		}
-		SF(r.element, r.options).catch(() => {});
-	} else t && !DF && (DF = !0, SF(document.body, {
+		wF(r.element, r.options).catch(() => {});
+	} else t && !kF && (kF = !0, wF(document.body, {
 		clip: "viewport",
 		burst: !1
 	}).catch(() => {}));
 }
-function $O() {
-	if (wF || typeof document > "u" || typeof document.addEventListener != "function") return;
-	wF = !0;
+function tk() {
+	if (EF || typeof document > "u" || typeof document.addEventListener != "function") return;
+	EF = !0;
 	let e = {
 		capture: !0,
 		passive: !0
 	};
-	document.addEventListener("pointerdown", XO, e), document.addEventListener("keydown", XO, e), document.addEventListener("click", ZO, e), document.addEventListener("pointerenter", QO, e), document.addEventListener("focusin", QO, e);
+	document.addEventListener("pointerdown", QO, e), document.addEventListener("keydown", QO, e), document.addEventListener("click", $O, e), document.addEventListener("pointerenter", ek, e), document.addEventListener("focusin", ek, e);
 }
-function ek(...e) {
-	return cD(...e), OF;
+function nk(...e) {
+	return uD(...e), AF;
 }
-async function tk(e, t) {
+async function rk(e, t) {
 	if (typeof e != "string" || !e.trim()) throw Error("[SnapDOM] fromString() needs an HTML string.");
 	let n = document.createElement("div");
-	y5(n), n.style.cssText = "position:fixed;left:-99999px;top:0;pointer-events:none;", n.innerHTML = e, document.body.appendChild(n);
+	x5(n), n.style.cssText = "position:fixed;left:-99999px;top:0;pointer-events:none;", n.innerHTML = e, document.body.appendChild(n);
 	try {
-		await W5();
+		await K5();
 		let e = Array.from(n.childNodes).some((e) => e.nodeType === 3 && e.textContent.trim());
-		return await nk(n.children.length === 1 && !e ? n.firstElementChild : n, {
+		return await ik(n.children.length === 1 && !e ? n.firstElementChild : n, {
 			...t || {},
 			burst: !1
 		});
@@ -59271,27 +59300,27 @@ async function tk(e, t) {
 		n.remove();
 	}
 }
-async function nk(e, t) {
+async function ik(e, t) {
 	if (!e) throw Error("[SnapDOM] The element cannot be null or undefined.");
-	let n = sO(t);
-	n.element = e, n.invalidate && l7(), mD(n, t && t.plugins);
-	let { stage: r, loweredBy: i } = rD(n);
+	let n = lO(t);
+	n.element = e, n.invalidate && d7(), gD(n, t && t.plugins);
+	let { stage: r, loweredBy: i } = aD(n);
 	n.needs = r, n.__needsLoweredBy = i;
-	let a = iD(r, "render"), o = n.burst === !0 || !gD(n), s = typeof n.filter == "function" || !!n.excludePredicates || typeof n.excludeStyleProps == "function" || typeof n.fallbackURL == "function", c = a && !n.captureSelection && n.burst !== !1 && o && !s && SO(e);
-	return c && qO(e, t), n.snap ||= {
-		toPng: (e, t) => OF.toPng(e, t),
-		toSvg: (e, t) => OF.toSvg(e, t)
-	}, c ? GO(e, t, n, (t) => OF.capture(e, n, kF, t), (e, t) => rk(e, n, t)) : (await J5(), IO(e), OF.capture(e, n, kF));
+	let a = oD(r, "render"), o = n.burst === !0 || !vD(n), s = typeof n.filter == "function" || !!n.excludePredicates || typeof n.excludeStyleProps == "function" || typeof n.fallbackURL == "function", c = a && !n.captureSelection && n.burst !== !1 && o && !s && wO(e);
+	return c && YO(e, t), n.snap ||= {
+		toPng: (e, t) => AF.toPng(e, t),
+		toSvg: (e, t) => AF.toSvg(e, t)
+	}, c ? qO(e, t, n, (t) => AF.capture(e, n, jF, t), (e, t) => ak(e, n, t)) : (await X5(), RO(e), AF.capture(e, n, jF));
 }
-async function rk(e, t, n) {
-	let r = t.needs || "render", i = iD(r, "render"), a = (e) => oD(r, t.__needsLoweredBy || [], e), o = typeof HTMLCanvasElement < "u" && e instanceof HTMLCanvasElement ? e : null, s = o ? null : e, c = () => s ??= o.toDataURL(), l = o || e;
+async function ak(e, t, n) {
+	let r = t.needs || "render", i = oD(r, "render"), a = (e) => cD(r, t.__needsLoweredBy || [], e), o = typeof HTMLCanvasElement < "u" && e instanceof HTMLCanvasElement ? e : null, s = o ? null : e, c = () => s ??= o.toDataURL(), l = o || e;
 	o && (e = "");
 	let u = n.compressedSnapshot, d = n.compressionDensity;
 	n.compressedAssets = null;
-	let f, p = t.meta || {}, m = (Number.isFinite(t.width) || Number.isFinite(t.height)) && !X5(), h = m ? Number.isFinite(t.width) ? p.targetW / p.vbW : p.targetH / p.vbH : 1, g = m ? Number.isFinite(t.height) ? p.targetH / p.vbH : p.targetW / p.vbW : 1, _ = async (e) => {
-		let t = await v(e), n = e[jF];
+	let f, p = t.meta || {}, m = (Number.isFinite(t.width) || Number.isFinite(t.height)) && !Q5(), h = m ? Number.isFinite(t.width) ? p.targetW / p.vbW : p.targetH / p.vbH : 1, g = m ? Number.isFinite(t.height) ? p.targetH / p.vbH : p.targetW / p.vbW : 1, _ = async (e) => {
+		let t = await v(e), n = e[NF];
 		if (typeof n != "function" || typeof t != "string") return t;
-		let { isSvgDataURL: r, decodeSvgFromDataURL: i, encodeSvgToDataURL: a } = await Promise.resolve().then(() => (_j(), gj));
+		let { isSvgDataURL: r, decodeSvgFromDataURL: i, encodeSvgToDataURL: a } = await Promise.resolve().then(() => (yj(), vj));
 		if (!r(t)) return t;
 		let o = await n(i(t));
 		return typeof o == "string" && o ? a(o) : t;
@@ -59300,13 +59329,13 @@ async function rk(e, t, n) {
 		let t = p.vbW, n = p.vbH, r = e.crop;
 		r && (t = Math.max(1, Math.min(t, r.x + r.width) - Math.max(0, r.x)), n = Math.max(1, Math.min(n, r.y + r.height) - Math.max(0, r.y)));
 		let i = Number.isFinite(e.width), a = Number.isFinite(e.height);
-		return (i && a ? Math.max(e.width / t, e.height / n) : i ? e.width / t * (r ? Math.max(1, g / h) : 1) : a ? e.height / n * (r ? Math.max(1, h / g) : 1) : (e.scale || 1) * Math.max(h, g)) * (e.dpr || 1) <= d ? l : f ??= MT(c(), u);
+		return (i && a ? Math.max(e.width / t, e.height / n) : i ? e.width / t * (r ? Math.max(1, g / h) : 1) : a ? e.height / n * (r ? Math.max(1, h / g) : 1) : (e.scale || 1) * Math.max(h, g)) * (e.dpr || 1) <= d ? l : f ??= PT(c(), u);
 	}, y = {
 		warnings: n.warnings,
 		layoutZoom: n.layoutZoom,
 		fileSvg: n.fileSvg
 	}, b = n.artifacts, x = async (e, t) => {
-		let { rasterize: n } = await Promise.resolve().then(() => (zj(), Rj));
+		let { rasterize: n } = await Promise.resolve().then(() => (Vj(), Bj));
 		return n(l, {
 			...e,
 			...t || {},
@@ -59316,7 +59345,7 @@ async function rk(e, t, n) {
 		if (!i) throw a("svgString");
 		if (o) throw Error("[SnapDOM] html-in-canvas makes a raster capture; there is no SVG string.");
 		let t = e.indexOf(",");
-		return t >= 0 ? Nx(decodeURIComponent(e.slice(t + 1)), y.fileSvg) : "";
+		return t >= 0 ? Fx(decodeURIComponent(e.slice(t + 1)), y.fileSvg) : "";
 	}, C = (e) => Object.defineProperty({
 		...e || {},
 		svgString: S
@@ -59332,7 +59361,7 @@ async function rk(e, t, n) {
 	}), w = {
 		img: async (e, t) => {
 			if (o) return x(e, t);
-			let { toImg: n } = await Promise.resolve().then(() => (Vj(), Bj)), r = {
+			let { toImg: n } = await Promise.resolve().then(() => (Uj(), Hj)), r = {
 				...e,
 				...t || {}
 			};
@@ -59340,28 +59369,28 @@ async function rk(e, t, n) {
 		},
 		svg: async (e, t) => {
 			if (o) return x(e, t);
-			let { toSvg: n } = await Promise.resolve().then(() => (Vj(), Bj)), r = {
+			let { toSvg: n } = await Promise.resolve().then(() => (Uj(), Hj)), r = {
 				...e,
 				...t || {}
 			};
 			return n(await _(r), r, y);
 		},
 		canvas: async (e, t) => {
-			let { toCanvas: n } = await Promise.resolve().then(() => (Lj(), bj)), r = {
+			let { toCanvas: n } = await Promise.resolve().then(() => (zj(), Sj)), r = {
 				...e,
 				...t || {}
 			};
 			return n(await _(r), r, y);
 		},
 		blob: async (e, t) => {
-			let { toBlob: n } = await Promise.resolve().then(() => (nM(), tM)), r = {
+			let { toBlob: n } = await Promise.resolve().then(() => (iM(), rM)), r = {
 				...e,
 				...t || {}
 			};
 			return n(await _(r), r, y);
 		},
 		png: async (e, t) => {
-			let { rasterize: n } = await Promise.resolve().then(() => (zj(), Rj)), r = {
+			let { rasterize: n } = await Promise.resolve().then(() => (Vj(), Bj)), r = {
 				...e,
 				...t || {},
 				format: "png"
@@ -59369,7 +59398,7 @@ async function rk(e, t, n) {
 			return n(await _(r), r, y);
 		},
 		jpeg: async (e, t) => {
-			let { rasterize: n } = await Promise.resolve().then(() => (zj(), Rj)), r = {
+			let { rasterize: n } = await Promise.resolve().then(() => (Vj(), Bj)), r = {
 				...e,
 				...t || {},
 				format: "jpeg"
@@ -59377,7 +59406,7 @@ async function rk(e, t, n) {
 			return n(await _(r), r, y);
 		},
 		webp: async (e, t) => {
-			let { rasterize: n } = await Promise.resolve().then(() => (zj(), Rj)), r = {
+			let { rasterize: n } = await Promise.resolve().then(() => (Vj(), Bj)), r = {
 				...e,
 				...t || {},
 				format: "webp"
@@ -59385,7 +59414,7 @@ async function rk(e, t, n) {
 			return n(await _(r), r, y);
 		},
 		download: async (e, t) => {
-			let { download: n } = await Promise.resolve().then(() => (iM(), rM)), r = {
+			let { download: n } = await Promise.resolve().then(() => (oM(), aM)), r = {
 				...e,
 				...t || {}
 			};
@@ -59409,7 +59438,7 @@ async function rk(e, t, n) {
 		"webp"
 	]) T[e] = async (n) => {
 		let r = A(e, n || {});
-		return delete r.editSvg, typeof n?.editSvg == "function" && (r[jF] = n.editSvg), w[e](t, r);
+		return delete r.editSvg, typeof n?.editSvg == "function" && (r[NF] = n.editSvg), w[e](t, r);
 	};
 	T.jpg = T.jpeg, Object.defineProperty(T, "editSvg", { value: !0 });
 	let E = (e) => Object.defineProperty({
@@ -59418,7 +59447,7 @@ async function rk(e, t, n) {
 	}, "options", {
 		value: t,
 		configurable: !0
-	}), D = await dD("defineExports", E({
+	}), D = await pD("defineExports", E({
 		artifacts: b,
 		export: C(),
 		exports: T
@@ -59431,7 +59460,7 @@ async function rk(e, t, n) {
 		let r = n || {}, i = {
 			...t,
 			...r
-		}, a = typeof r.type == "string" ? r.type.toLowerCase() : "", s = typeof r.format == "string" ? r.format.toLowerCase() : AF.has(a) ? a : "";
+		}, a = typeof r.type == "string" ? r.type.toLowerCase() : "", s = typeof r.format == "string" ? r.format.toLowerCase() : MF.has(a) ? a : "";
 		return s && (i.format = s === "jpg" ? "jpeg" : s), i.__explicitFormat = s ? i.format : t.__explicitFormat ?? null, e === "blob" && !i.__explicitFormat && (i.format = o ? "png" : "svg"), i.type = i.format, [
 			e,
 			i.format,
@@ -59451,18 +59480,18 @@ async function rk(e, t, n) {
 					requestedOptions: r
 				})
 			}), o = i.format, s = i.type;
-			await dD("beforeExport", a, {
+			await pD("beforeExport", a, {
 				format: e,
 				options: i
 			});
 			let c = i.format === o ? i.type === s ? "" : i.type : i.format, l = typeof c == "string" ? c.toLowerCase() : "";
-			AF.has(l) && (i.format = l === "jpg" ? "jpeg" : l, i.type = i.format, i.__explicitFormat = i.format, /^(?:jpeg|webp)$/.test(i.format) && (i.backgroundColor == null || i.backgroundColor === "transparent") && (i.backgroundColor = "#ffffff"));
+			MF.has(l) && (i.format = l === "jpg" ? "jpeg" : l, i.type = i.format, i.__explicitFormat = i.format, /^(?:jpeg|webp)$/.test(i.format) && (i.backgroundColor == null || i.backgroundColor === "transparent") && (i.backgroundColor = "#ffffff"));
 			let u = await n(a, i);
-			return await dD("afterExport", a, {
+			return await pD("afterExport", a, {
 				format: e,
 				options: i,
 				result: u
-			}), j || (j = !0, await uD("afterSnap", t)), u;
+			}), j || (j = !0, await fD("afterSnap", t)), u;
 		});
 		return M = i.catch(() => {}), i;
 	}
@@ -59510,21 +59539,21 @@ async function rk(e, t, n) {
 	}
 	return P;
 }
-var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, Ck, wk, Tk, Ek, Dk, Ok, kk, Ak, jk, Mk, Nk, Pk, Fk, Ik, Lk, Rk, zk, Bk, Vk, Hk, Uk, Wk, Gk, Kk, qk, Jk, Yk, Xk, Zk, Qk, $k, eA, tA, nA, rA, iA, aA, oA, sA, cA, lA, uA, dA, fA, pA, mA, hA, gA, _A, vA, yA, bA, xA, SA, CA, wA, TA, EA, DA, OA, kA, AA, jA, MA, NA, PA, FA, IA, LA, RA, zA, BA, VA, HA, UA, WA, GA, KA, qA, JA, YA, XA, ZA, QA, $A, ej, tj, nj, rj, ij, aj, oj, sj, cj, $, lj, uj, dj, fj, pj, mj, hj, gj, _j, vj, yj, bj, xj, Sj, Cj, wj, Tj, Ej, Dj, Oj, kj, Aj, jj, Mj, Nj, Pj, Fj, Ij, Lj, Rj, zj, Bj, Vj, Hj, Uj, Wj, Gj, Kj, qj, Jj, Yj, Xj, Zj, Qj, $j, eM, tM, nM, rM, iM, aM, oM, sM, cM, lM, uM, dM, fM, pM, mM, hM, gM, _M, vM, yM, bM, xM, SM, CM, wM, TM, EM, DM, OM, kM, AM, jM, MM, NM, PM, FM, IM, LM, RM, zM, BM, VM, HM, UM, WM, GM, KM, qM, JM, YM, XM, ZM, QM, $M, eN, tN, nN, rN, iN, aN, oN, sN, cN, lN, uN, dN, fN, pN, mN, hN, gN, _N, vN, yN, bN, xN, SN, CN, wN, TN, EN, DN, ON, kN, AN, jN, MN, NN, PN, FN, IN, LN, RN, zN, BN, VN, HN, UN, WN, GN, KN, qN, JN, YN, XN, ZN, QN, $N, eP, tP, nP, rP, iP, aP, oP, sP, cP, lP, uP, dP, fP, pP, mP, hP, gP, _P, vP, yP, bP, xP, SP, CP, wP, TP, EP, DP, OP, kP, AP, jP, MP, NP, PP, FP, IP, LP, RP, zP, BP, VP, HP, UP, WP, GP, KP, qP, JP, YP, XP, ZP, QP, $P, eF, tF, nF, rF, iF, aF, oF, sF, cF, lF, uF, dF, fF, pF, mF, hF, gF, _F, vF, yF, bF, xF, SF, CF, wF, TF, EF, DF, OF, kF, AF, jF, MF = o((() => {
-	ik = Object.defineProperty, ak = (e, t, n) => () => {
+var ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, Ck, wk, Tk, Ek, Dk, Ok, kk, Ak, jk, Mk, Nk, Pk, Fk, Ik, Lk, Rk, zk, Bk, Vk, Hk, Uk, Wk, Gk, Kk, qk, Jk, Yk, Xk, Zk, Qk, $k, eA, tA, nA, rA, iA, aA, oA, sA, cA, lA, uA, dA, fA, pA, mA, hA, gA, _A, vA, yA, bA, xA, SA, CA, wA, TA, EA, DA, OA, kA, AA, jA, MA, NA, PA, FA, IA, LA, RA, zA, BA, VA, HA, UA, WA, GA, KA, qA, JA, YA, XA, ZA, QA, $A, ej, tj, nj, rj, ij, aj, oj, sj, cj, lj, uj, $, dj, fj, pj, mj, hj, gj, _j, vj, yj, bj, xj, Sj, Cj, wj, Tj, Ej, Dj, Oj, kj, Aj, jj, Mj, Nj, Pj, Fj, Ij, Lj, Rj, zj, Bj, Vj, Hj, Uj, Wj, Gj, Kj, qj, Jj, Yj, Xj, Zj, Qj, $j, eM, tM, nM, rM, iM, aM, oM, sM, cM, lM, uM, dM, fM, pM, mM, hM, gM, _M, vM, yM, bM, xM, SM, CM, wM, TM, EM, DM, OM, kM, AM, jM, MM, NM, PM, FM, IM, LM, RM, zM, BM, VM, HM, UM, WM, GM, KM, qM, JM, YM, XM, ZM, QM, $M, eN, tN, nN, rN, iN, aN, oN, sN, cN, lN, uN, dN, fN, pN, mN, hN, gN, _N, vN, yN, bN, xN, SN, CN, wN, TN, EN, DN, ON, kN, AN, jN, MN, NN, PN, FN, IN, LN, RN, zN, BN, VN, HN, UN, WN, GN, KN, qN, JN, YN, XN, ZN, QN, $N, eP, tP, nP, rP, iP, aP, oP, sP, cP, lP, uP, dP, fP, pP, mP, hP, gP, _P, vP, yP, bP, xP, SP, CP, wP, TP, EP, DP, OP, kP, AP, jP, MP, NP, PP, FP, IP, LP, RP, zP, BP, VP, HP, UP, WP, GP, KP, qP, JP, YP, XP, ZP, QP, $P, eF, tF, nF, rF, iF, aF, oF, sF, cF, lF, uF, dF, fF, pF, mF, hF, gF, _F, vF, yF, bF, xF, SF, CF, wF, TF, EF, DF, OF, kF, AF, jF, MF, NF, PF = o((() => {
+	ok = Object.defineProperty, sk = (e, t, n) => () => {
 		if (n) throw n[0];
 		try {
 			return e && (t = e(e = 0)), t;
 		} catch (e) {
 			throw n = [e], e;
 		}
-	}, ok = (e, t) => {
-		for (var n in t) ik(e, n, {
+	}, ck = (e, t) => {
+		for (var n in t) ok(e, n, {
 			get: t[n],
 			enumerable: !0
 		});
-	}, lk = ak(() => {
-		sk = class extends Map {
+	}, dk = sk(() => {
+		lk = class extends Map {
 			constructor(e = 100, ...t) {
 				super(...t), this._maxSize = e;
 			}
@@ -59535,28 +59564,28 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 				}
 				return super.set(e, t);
 			}
-		}, ck = {
-			image: new sk(100),
-			background: new sk(100),
-			resource: new sk(150),
-			defaultStyle: new sk(64),
-			baseStyle: new sk(50),
+		}, uk = {
+			image: new lk(100),
+			background: new lk(100),
+			resource: new lk(150),
+			defaultStyle: new lk(64),
+			baseStyle: new lk(50),
 			compress: /* @__PURE__ */ new Map(),
 			computedStyle: /* @__PURE__ */ new WeakMap(),
 			measureHints: /* @__PURE__ */ new WeakMap(),
 			warnedReconcile: !1
 		};
-	}), mk = ak(() => {
-		uk = /^image\/(jpeg|jpg|png|gif|webp|avif|apng|svg\+xml|bmp|x-icon|vnd\.microsoft\.icon)\s*(;|$)/i, dk = uk, fk = "http://www.w3.org/1999/xhtml", pk = "http://www.w3.org/2000/svg";
-	}), yk = ak(() => {
-		mk(), hk = Wx("[SnapDOM]", {
+	}), gk = sk(() => {
+		fk = /^image\/(jpeg|jpg|png|gif|webp|avif|apng|svg\+xml|bmp|x-icon|vnd\.microsoft\.icon)\s*(;|$)/i, pk = fk, mk = "http://www.w3.org/1999/xhtml", hk = "http://www.w3.org/2000/svg";
+	}), xk = sk(() => {
+		gk(), _k = Kx("[SnapDOM]", {
 			ttlMs: 18e4,
 			maxEntries: 10
-		}), gk = /* @__PURE__ */ new Map(), _k = 50, vk = /* @__PURE__ */ new Map();
-	}), bk = ak(() => {
-		lk(), mk(), yk();
-	}), Vk = ak(() => {
-		xk = /* @__PURE__ */ new Set([
+		}), vk = /* @__PURE__ */ new Map(), yk = 50, bk = /* @__PURE__ */ new Map();
+	}), Sk = sk(() => {
+		dk(), gk(), xk();
+	}), Uk = sk(() => {
+		Ck = /* @__PURE__ */ new Set([
 			"r",
 			"cx",
 			"cy",
@@ -59574,20 +59603,20 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 			"transform-origin",
 			"transform-box",
 			"vector-effect"
-		]), Sk = /^(?:animation|transition)/, Ck = /* @__PURE__ */ "display.position.top.right.bottom.left.float.clear.z-index.box-sizing.width.height.min-width.min-height.max-width.max-height.margin-top.margin-right.margin-bottom.margin-left.padding-top.padding-right.padding-bottom.padding-left.overflow-x.overflow-y.visibility.opacity.content-visibility.vertical-align.border-top-width.border-right-width.border-bottom-width.border-left-width.border-top-style.border-right-style.border-bottom-style.border-left-style.border-top-color.border-right-color.border-bottom-color.border-left-color.border-top-left-radius.border-top-right-radius.border-bottom-right-radius.border-bottom-left-radius.flex-direction.flex-wrap.flex-grow.flex-shrink.flex-basis.order.align-items.align-self.align-content.justify-content.justify-items.justify-self.row-gap.column-gap.grid-template-columns.grid-template-rows.grid-auto-flow.grid-auto-columns.grid-auto-rows.grid-column-start.grid-column-end.grid-row-start.grid-row-end.color.font-family.font-size.font-weight.font-style.font-stretch.line-height.letter-spacing.word-spacing.white-space.text-align.text-transform.text-indent.text-overflow.text-shadow.direction.unicode-bidi.writing-mode.text-orientation.word-break.overflow-wrap.tab-size.list-style-type.list-style-position.list-style-image.counter-reset.counter-increment.counter-set.background-color.background-image.background-size.background-position.background-repeat.background-clip.background-origin.background-attachment.box-shadow.outline-width.outline-style.outline-color.outline-offset.transform.transform-origin.rotate.scale.translate.filter.mix-blend-mode.clip-path.object-fit.object-position.border-collapse.border-spacing.table-layout.caption-side.empty-cells".split("."), wk = /* @__PURE__ */ "color.font-family.font-size.font-weight.font-style.font-stretch.font-variant.font-kerning.font-feature-settings.font-variation-settings.line-height.letter-spacing.word-spacing.white-space.text-align.text-align-last.text-indent.text-transform.text-shadow.text-rendering.direction.unicode-bidi.word-break.overflow-wrap.writing-mode.text-orientation.hyphens.tab-size.visibility.list-style-type.list-style-position.list-style-image.border-collapse.border-spacing.caption-side.empty-cells.quotes.color-scheme.-webkit-text-fill-color.-webkit-font-smoothing.image-rendering".split("."), Tk = [
+		]), wk = /^(?:animation|transition)/, Tk = /* @__PURE__ */ "display.position.top.right.bottom.left.float.clear.z-index.box-sizing.width.height.min-width.min-height.max-width.max-height.margin-top.margin-right.margin-bottom.margin-left.padding-top.padding-right.padding-bottom.padding-left.overflow-x.overflow-y.visibility.opacity.content-visibility.vertical-align.border-top-width.border-right-width.border-bottom-width.border-left-width.border-top-style.border-right-style.border-bottom-style.border-left-style.border-top-color.border-right-color.border-bottom-color.border-left-color.border-top-left-radius.border-top-right-radius.border-bottom-right-radius.border-bottom-left-radius.flex-direction.flex-wrap.flex-grow.flex-shrink.flex-basis.order.align-items.align-self.align-content.justify-content.justify-items.justify-self.row-gap.column-gap.grid-template-columns.grid-template-rows.grid-auto-flow.grid-auto-columns.grid-auto-rows.grid-column-start.grid-column-end.grid-row-start.grid-row-end.color.font-family.font-size.font-weight.font-style.font-stretch.line-height.letter-spacing.word-spacing.white-space.text-align.text-transform.text-indent.text-overflow.text-shadow.direction.unicode-bidi.writing-mode.text-orientation.word-break.overflow-wrap.tab-size.list-style-type.list-style-position.list-style-image.counter-reset.counter-increment.counter-set.background-color.background-image.background-size.background-position.background-repeat.background-clip.background-origin.background-attachment.box-shadow.outline-width.outline-style.outline-color.outline-offset.transform.transform-origin.rotate.scale.translate.filter.mix-blend-mode.clip-path.object-fit.object-position.border-collapse.border-spacing.table-layout.caption-side.empty-cells".split("."), Ek = /* @__PURE__ */ "color.font-family.font-size.font-weight.font-style.font-stretch.font-variant.font-kerning.font-feature-settings.font-variation-settings.line-height.letter-spacing.word-spacing.white-space.text-align.text-align-last.text-indent.text-transform.text-shadow.text-rendering.direction.unicode-bidi.word-break.overflow-wrap.writing-mode.text-orientation.hyphens.tab-size.visibility.list-style-type.list-style-position.list-style-image.border-collapse.border-spacing.caption-side.empty-cells.quotes.color-scheme.-webkit-text-fill-color.-webkit-font-smoothing.image-rendering".split("."), Dk = [
 			"display",
 			"width",
 			"height",
 			"min-width",
 			"min-height"
-		], Ek = /(?:^|[^\\])::?(?:before|after|first-letter|first-line|marker)/, Dk = /^(?:currentcolor|initial|unset|revert|revert-layer)?$/i, Ok = /^(?:background|border)(?:$|-(?!collapse|spacing))/, kk = /* @__PURE__ */ new Set([
+		], Ok = /(?:^|[^\\])::?(?:before|after|first-letter|first-line|marker)/, kk = /^(?:currentcolor|initial|unset|revert|revert-layer)?$/i, Ak = /^(?:background|border)(?:$|-(?!collapse|spacing))/, jk = /* @__PURE__ */ new Set([
 			"overflow",
 			"overflow-x",
 			"overflow-y",
 			"overflow-block",
 			"overflow-inline",
 			"all"
-		]), Ak = /* @__PURE__ */ new Set([
+		]), Mk = /* @__PURE__ */ new Set([
 			"input",
 			"textarea",
 			"select",
@@ -59595,31 +59624,31 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 			"foreignObject",
 			"body",
 			"marquee"
-		]), jk = [
-			...Ak,
+		]), Nk = [
+			...Mk,
 			"[popover]",
 			"[overflow]",
 			"[style*=\"overflow\" i]",
 			"[style*=\"all\" i]"
-		], Mk = 2e4, Nk = /%|\bauto\b|calc\(|var\(/i, Pk = {
+		], Pk = 2e4, Fk = /%|\bauto\b|calc\(|var\(/i, Ik = {
 			before: /(?:^|[^\\])::?before\b/,
 			after: /(?:^|[^\\])::?after\b/,
 			firstLetter: /(?:^|[^\\])::?first-letter\b/,
 			marker: /(?:^|[^\\])::marker\b/,
 			firstLine: /(?:^|[^\\])::?first-line\b/
-		}, Fk = /(\\.)|::?(?:before|after|first-letter|first-line|marker)\b/g, Ik = /^(?:content|all|(?:animation|transition)(?:-.*)?)$/, Lk = /[+~]|:has\(|:nth-(?:last-)?child\([^)]*\bof\b/i, Rk = 64, zk = /:(nth-|first-child|last-child|only-|first-of-type|last-of-type|empty|hover|focus|active|target|checked|indeterminate|disabled|enabled|read-only|read-write|placeholder-shown|autofill|valid|invalid|user-valid|user-invalid|in-range|out-of-range|required|optional|default|link|any-link|scope|defined|modal|fullscreen|picture-in-picture|playing|paused|muted|seeking|buffering|stalled|volume-locked|open|popover-open|state\(|dir\(|lang\(|has\()/, Bk = RegExp(zk.source.replace("hover|focus|active|", "") + "|[+~]|@container|container-|\\dcq[whibm]|:host(?:-context)?\\(|::slotted\\(|sibling-|random\\(");
-	}), Wk = ak(() => {
-		Hk = /* @__PURE__ */ new WeakSet(), Uk = /* @__PURE__ */ new WeakMap();
-	}), xA = ak(() => {
-		lk(), Vk(), Wk(), Gk = /* @__PURE__ */ new Set([
+		}, Lk = /(\\.)|::?(?:before|after|first-letter|first-line|marker)\b/g, Rk = /^(?:content|all|(?:animation|transition)(?:-.*)?)$/, zk = /[+~]|:has\(|:nth-(?:last-)?child\([^)]*\bof\b/i, Bk = 64, Vk = /:(nth-|first-child|last-child|only-|first-of-type|last-of-type|empty|hover|focus|active|target|checked|indeterminate|disabled|enabled|read-only|read-write|placeholder-shown|autofill|valid|invalid|user-valid|user-invalid|in-range|out-of-range|required|optional|default|link|any-link|scope|defined|modal|fullscreen|picture-in-picture|playing|paused|muted|seeking|buffering|stalled|volume-locked|open|popover-open|state\(|dir\(|lang\(|has\()/, Hk = RegExp(Vk.source.replace("hover|focus|active|", "") + "|[+~]|@container|container-|\\dcq[whibm]|:host(?:-context)?\\(|::slotted\\(|sibling-|random\\(");
+	}), Kk = sk(() => {
+		Wk = /* @__PURE__ */ new WeakSet(), Gk = /* @__PURE__ */ new WeakMap();
+	}), CA = sk(() => {
+		dk(), Uk(), Kk(), qk = /* @__PURE__ */ new Set([
 			"meta",
 			"script",
 			"noscript",
 			"title",
 			"link",
 			"template"
-		]), Kk = /* @__PURE__ */ new Set(/* @__PURE__ */ "meta.link.style.title.noscript.script.template.g.defs.use.marker.mask.clipPath.pattern.symbol.path.polygon.polyline.line.circle.ellipse.rect.filter.lineargradient.radialgradient.stop".split(".")), qk = /* @__PURE__ */ new WeakMap(), Jk = null, Yk = [
-			...Ck,
+		]), Jk = /* @__PURE__ */ new Set(/* @__PURE__ */ "meta.link.style.title.noscript.script.template.g.defs.use.marker.mask.clipPath.pattern.symbol.path.polygon.polyline.line.circle.ellipse.rect.filter.lineargradient.radialgradient.stop".split(".")), Yk = /* @__PURE__ */ new WeakMap(), Xk = null, Zk = [
+			...Tk,
 			"text-decoration-line",
 			"text-decoration-color",
 			"text-decoration-style",
@@ -59638,7 +59667,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 			"font-optical-sizing",
 			"-webkit-text-fill-color",
 			"text-wrap-mode"
-		], Xk = /(?:^|-)(animation|transition)(?:-|$)/i, Zk = /^(--.+|view-timeline|scroll-timeline|animation-trigger|offset-|position-try|app-region|interactivity|overlay|view-transition|-webkit-locale|-webkit-user-(?:drag|modify)|-webkit-tap-highlight-color|-webkit-text-security)$/i, Qk = /* @__PURE__ */ new Set([
+		], Qk = /(?:^|-)(animation|transition)(?:-|$)/i, $k = /^(--.+|view-timeline|scroll-timeline|animation-trigger|offset-|position-try|app-region|interactivity|overlay|view-transition|-webkit-locale|-webkit-user-(?:drag|modify)|-webkit-tap-highlight-color|-webkit-text-security)$/i, eA = /* @__PURE__ */ new Set([
 			"cursor",
 			"pointer-events",
 			"touch-action",
@@ -59653,7 +59682,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 			"container-type",
 			"timeline-scope",
 			"stroke-color"
-		]), $k = /* @__PURE__ */ new Map(), eA = /* @__PURE__ */ new Set([
+		]), tA = /* @__PURE__ */ new Map(), nA = /* @__PURE__ */ new Set([
 			"span",
 			"small",
 			"em",
@@ -59667,7 +59696,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 			"mark",
 			"sub",
 			"sup"
-		]), tA = /* @__PURE__ */ new Set([
+		]), rA = /* @__PURE__ */ new Set([
 			"table",
 			"thead",
 			"tbody",
@@ -59675,7 +59704,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 			"tr",
 			"td",
 			"th"
-		]), nA = /* @__PURE__ */ new Set([
+		]), iA = /* @__PURE__ */ new Set([
 			"img",
 			"video",
 			"canvas",
@@ -59686,18 +59715,18 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 			"input",
 			"textarea",
 			"select"
-		]), rA = /* @__PURE__ */ new Set([
+		]), aA = /* @__PURE__ */ new Set([
 			"width",
 			"max-width",
 			"inline-size",
 			"max-inline-size"
-		]), iA = /* @__PURE__ */ new Set([
+		]), oA = /* @__PURE__ */ new Set([
 			"mi",
 			"mn",
 			"mo",
 			"ms",
 			"mtext"
-		]), aA = /* @__PURE__ */ new Set(["min-width", "min-inline-size"]), oA = new Map(Object.entries({
+		]), sA = /* @__PURE__ */ new Set(["min-width", "min-inline-size"]), cA = new Map(Object.entries({
 			"block-size": "height",
 			"inline-size": "width",
 			"min-block-size": "min-height",
@@ -59738,70 +59767,70 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 			"overscroll-behavior-inline": "overscroll-behavior-x",
 			"contain-intrinsic-block-size": "contain-intrinsic-height",
 			"contain-intrinsic-inline-size": "contain-intrinsic-width"
-		})), sA = .001, cA = /* @__PURE__ */ new Set([
+		})), lA = .001, uA = /* @__PURE__ */ new Set([
 			"inline-block",
 			"inline-flex",
 			"inline-grid",
 			"inline-table",
 			"inline-flow-root",
 			"table"
-		]), lA = 1, uA = 2, dA = 4, fA = 8, pA = 16, mA = 32, hA = 63, gA = /* @__PURE__ */ new Map(), _A = [], vA = [], yA = [
+		]), dA = 1, fA = 2, pA = 4, mA = 8, hA = 16, gA = 32, _A = 63, vA = /* @__PURE__ */ new Map(), yA = [], bA = [], xA = [
 			"top",
 			"right",
 			"bottom",
 			"left"
-		], bA = null;
-	}), kA = ak(() => {
-		SA = 16, CA = 40, wA = -1;
-	}), jA = ak(() => {
-		AA = 50;
-	}), MA = ak(() => {
-		bk(), xA(), kA(), mk(), jA();
-	}), ZA = ak(() => {
-		MA(), Vk(), Wk(), yk(), NA = 0, PA = 0, FA = /* @__PURE__ */ new WeakMap(), IA = 0, LA = /* @__PURE__ */ new WeakMap(), RA = 0, zA = /* @__PURE__ */ new WeakMap(), BA = /* @__PURE__ */ new WeakSet(), VA = [], HA = /* @__PURE__ */ new WeakSet(), UA = null, WA = [], GA = /* @__PURE__ */ new WeakMap(), KA = /* @__PURE__ */ new WeakMap(), qA = /* @__PURE__ */ new Map(), JA = 12, YA = 10, XA = /* @__PURE__ */ new WeakMap();
-	}), $A = ak(() => {
-		pj(), xA(), Wk(), QA = null;
-	}), pj = ak(() => {
-		MA(), lk(), ZA(), Wk(), Vk(), $A(), ej = /* @__PURE__ */ new WeakSet(), tj = /(?:^|;)position:(absolute|fixed)(?:;|$)/, nj = /* @__PURE__ */ new Set(["xml", "xlink"]), rj = /^[A-Za-z_:][\w.:-]*$/, ij = /[\uD800-\uDBFF][\uDC00-\uDFFF]|[\x00-\x08\x0B\x0C\x0E-\x1F\uD800-\uDFFF\uFFFE\uFFFF]/g, aj = /[\x00-\x08\x0B\x0C\x0E-\x1F\uD800-\uDFFF\uFFFE\uFFFF]/, oj = (e) => e.replace(ij, (e) => e.length === 2 ? e : ""), sj = /^data:[^,]{0,120};base64,/, cj = /* @__PURE__ */ new Set([
+		], SA = null;
+	}), jA = sk(() => {
+		wA = 16, TA = 40, EA = -1;
+	}), NA = sk(() => {
+		MA = 50;
+	}), PA = sk(() => {
+		Sk(), CA(), jA(), gk(), NA();
+	}), $A = sk(() => {
+		PA(), Uk(), Kk(), xk(), FA = 0, IA = 0, LA = /* @__PURE__ */ new WeakMap(), RA = 0, zA = /* @__PURE__ */ new WeakMap(), BA = 0, VA = /* @__PURE__ */ new WeakMap(), HA = /* @__PURE__ */ new WeakSet(), UA = [], WA = /* @__PURE__ */ new WeakSet(), GA = null, KA = [], qA = /* @__PURE__ */ new WeakMap(), JA = /* @__PURE__ */ new WeakMap(), YA = /* @__PURE__ */ new Map(), XA = 12, ZA = 10, QA = /* @__PURE__ */ new WeakMap();
+	}), tj = sk(() => {
+		hj(), CA(), Kk(), ej = null;
+	}), hj = sk(() => {
+		PA(), dk(), $A(), Kk(), Uk(), tj(), nj = /* @__PURE__ */ new WeakSet(), rj = /(?:^|;)position:(absolute|fixed)(?:;|$)/, ij = /* @__PURE__ */ new Set(["xml", "xlink"]), aj = /^[A-Za-z_:][\w.:-]*$/, oj = /[\uD800-\uDBFF][\uDC00-\uDFFF]|[\x00-\x08\x0B\x0C\x0E-\x1F\uD800-\uDFFF\uFFFE\uFFFF]/g, sj = /[\x00-\x08\x0B\x0C\x0E-\x1F\uD800-\uDFFF\uFFFE\uFFFF]/, cj = (e) => e.replace(oj, (e) => e.length === 2 ? e : ""), lj = /^data:[^,]{0,120};base64,/, uj = /* @__PURE__ */ new Set([
 			"img",
 			"canvas",
 			"video",
 			"iframe",
 			"object",
 			"embed"
-		]), $ = (e, t = 3) => Number.isFinite(e) ? Math.round(e * 10 ** t) / 10 ** t : e, lj = .75, uj = /::-(?:webkit-(?:scrollbar|meter|progress|slider)|moz-(?:meter|progress))/i, dj = /* @__PURE__ */ new WeakMap(), fj = [
+		]), $ = (e, t = 3) => Number.isFinite(e) ? Math.round(e * 10 ** t) / 10 ** t : e, dj = .75, fj = /::-(?:webkit-(?:scrollbar|meter|progress|slider)|moz-(?:meter|progress))/i, pj = /* @__PURE__ */ new WeakMap(), mj = [
 			["max-width", "x"],
 			["min-width", "x"],
 			["max-height", "y"],
 			["min-height", "y"]
 		];
-	}), mj = {}, ok(mj, {
-		detectDrawApi: () => E9,
-		tryCanvasEngine: () => O9
-	}), hj = ak(() => {
-		jA(), Wk(), pj();
-	}), gj = {}, ok(gj, {
-		cropSvgText: () => k9,
-		decodeSvgFromDataURL: () => N9,
-		encodeSvgToDataURL: () => I9,
-		isSvgDataURL: () => M9,
-		patchSvgHeader: () => F9,
-		peekSvgHeader: () => P9,
-		zoomSvgText: () => j9
-	}), _j = ak(() => {
-		kA();
-	}), yj = ak(() => {
-		vj = null;
-	}), bj = {}, ok(bj, {
-		MAX_RASTER_AREA: () => Sj,
-		MAX_RASTER_SIDE: () => xj,
-		WEBP_MAX_SIDE: () => Cj,
-		__setDecodeFrameIdleMs: () => X9,
-		toCanvas: () => nS
-	}), Lj = ak(() => {
-		kA(), jA(), mk(), Wk(), _j(), yj(), xj = X5() ? 16384 : 32767, Sj = 268435456, Cj = 16383, wj = () => new Promise((e) => {
+	}), gj = {}, ck(gj, {
+		detectDrawApi: () => O9,
+		tryCanvasEngine: () => A9
+	}), _j = sk(() => {
+		NA(), Kk(), hj();
+	}), vj = {}, ck(vj, {
+		cropSvgText: () => j9,
+		decodeSvgFromDataURL: () => F9,
+		encodeSvgToDataURL: () => R9,
+		isSvgDataURL: () => P9,
+		patchSvgHeader: () => L9,
+		peekSvgHeader: () => I9,
+		zoomSvgText: () => N9
+	}), yj = sk(() => {
+		jA();
+	}), xj = sk(() => {
+		bj = null;
+	}), Sj = {}, ck(Sj, {
+		MAX_RASTER_AREA: () => wj,
+		MAX_RASTER_SIDE: () => Cj,
+		WEBP_MAX_SIDE: () => Tj,
+		__setDecodeFrameIdleMs: () => Q9,
+		toCanvas: () => iS
+	}), zj = sk(() => {
+		jA(), NA(), gk(), Kk(), yj(), xj(), Cj = Q5() ? 16384 : 32767, wj = 268435456, Tj = 16383, Ej = () => new Promise((e) => {
 			requestAnimationFrame(e), setTimeout(e, 50);
-		}), Tj = 25165824, Ej = 5e3, Dj = null, Oj = 0, kj = 0, Aj = !1, jj = Ej, Mj = 0, Nj = 4e6, Pj = 2e6, Fj = 8, Ij = [
+		}), Dj = 25165824, Oj = 5e3, kj = null, Aj = 0, jj = 0, Mj = !1, Nj = Oj, Pj = 0, Fj = 4e6, Ij = 2e6, Lj = 8, Rj = [
 			"%3C",
 			"%3E",
 			"%20",
@@ -59809,22 +59838,22 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 			"%7D",
 			"%3B"
 		];
-	}), Rj = {}, ok(Rj, { rasterize: () => rS }), zj = ak(() => {
-		Lj(), kA();
-	}), Bj = {}, ok(Bj, {
-		toImg: () => iS,
-		toSvg: () => iS
-	}), Vj = ak(() => {
-		MA(), jA(), zj(), _j(), yj();
-	}), Hj = {}, ok(Hj, { encodePng: () => oS }), Wj = ak(() => {
-		Uj = /* @__PURE__ */ new Uint32Array(256);
+	}), Bj = {}, ck(Bj, { rasterize: () => aS }), Vj = sk(() => {
+		zj(), jA();
+	}), Hj = {}, ck(Hj, {
+		toImg: () => oS,
+		toSvg: () => oS
+	}), Uj = sk(() => {
+		PA(), NA(), Vj(), yj(), xj();
+	}), Wj = {}, ck(Wj, { encodePng: () => cS }), Kj = sk(() => {
+		Gj = /* @__PURE__ */ new Uint32Array(256);
 		for (let e = 0; e < 256; e++) {
 			let t = e;
 			for (let e = 0; e < 8; e++) t = t & 1 ? 0xedb88320 ^ t >>> 1 : t >>> 1;
-			Uj[e] = t;
+			Gj[e] = t;
 		}
-	}), Gj = {}, ok(Gj, { encodeJpeg: () => uS }), $j = ak(() => {
-		Kj = [
+	}), qj = {}, ck(qj, { encodeJpeg: () => fS }), tM = sk(() => {
+		Jj = [
 			0,
 			1,
 			5,
@@ -59889,7 +59918,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 			58,
 			62,
 			63
-		], qj = [
+		], Yj = [
 			16,
 			11,
 			10,
@@ -59954,7 +59983,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 			100,
 			103,
 			99
-		], Jj = Array.from({ length: 64 }, (e, t) => (t & 7) < 4 && t < 32 ? [
+		], Xj = Array.from({ length: 64 }, (e, t) => (t & 7) < 4 && t < 32 ? [
 			17,
 			18,
 			24,
@@ -59971,7 +60000,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 			66,
 			99,
 			99
-		][(t >> 3) * 4 + (t & 7)] : 99), Yj = [
+		][(t >> 3) * 4 + (t & 7)] : 99), Zj = [
 			1,
 			1.387039845,
 			1.306562965,
@@ -59980,7 +60009,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 			.785694958,
 			.5411961,
 			.275899379
-		], Xj = [
+		], Qj = [
 			0,
 			1,
 			2,
@@ -59993,7 +60022,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 			9,
 			10,
 			11
-		], Zj = [
+		], $j = [
 			[
 				0,
 				0,
@@ -60015,7 +60044,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 					0,
 					0
 				],
-				Xj
+				Qj
 			],
 			[
 				16,
@@ -60038,7 +60067,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 					1,
 					125
 				],
-				sS([
+				lS([
 					1,
 					2,
 					3,
@@ -60099,7 +60128,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 					0,
 					0
 				],
-				Xj
+				Qj
 			],
 			[
 				17,
@@ -60122,7 +60151,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 					2,
 					119
 				],
-				sS([
+				lS([
 					0,
 					1,
 					2,
@@ -60168,24 +60197,24 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 					241
 				])
 			]
-		], Qj = Zj.map(([, , e, t]) => {
+		], eM = $j.map(([, , e, t]) => {
 			let n = [], r = 0, i = 0;
 			for (let a = 1; a <= 16; a++, r <<= 1) for (let o = 0; o < e[a - 1]; o++) n[t[i++]] = [r++, a];
 			return n;
 		});
-	}), eM = ak(() => {
-		Lj(), _j(), kA();
-	}), tM = {}, ok(tM, { toBlob: () => fS }), nM = ak(() => {
-		Lj(), eM(), mk();
-	}), rM = {}, ok(rM, { download: () => mS }), iM = ak(() => {
-		nM(), Lj(), eM(), kA();
-	}), MA(), MA(), kA(), ZA(), MA(), Vk(), ZA(), aM = /* @__PURE__ */ new WeakMap(), oM = {
+	}), nM = sk(() => {
+		zj(), yj(), jA();
+	}), rM = {}, ck(rM, { toBlob: () => mS }), iM = sk(() => {
+		zj(), nM(), gk();
+	}), aM = {}, ck(aM, { download: () => gS }), oM = sk(() => {
+		iM(), zj(), nM(), jA();
+	}), PA(), PA(), jA(), $A(), PA(), Uk(), $A(), sM = /* @__PURE__ */ new WeakMap(), cM = {
 		before: null,
 		after: null,
 		firstLetter: null,
 		marker: null,
 		firstLine: null
-	}, MA(), ZA(), sM = /^(width|height|inline-size|block-size|transform-origin|perspective-origin)$/, cM = /^(top|right|bottom|left)$|^inset-/, lM = /(margin|padding)[a-z-]*\s*:[^;]*(%|\bauto\b|calc\(|var\()/i, uM = /* @__PURE__ */ new Set([
+	}, PA(), $A(), lM = /^(width|height|inline-size|block-size|transform-origin|perspective-origin)$/, uM = /^(top|right|bottom|left)$|^inset-/, dM = /(margin|padding)[a-z-]*\s*:[^;]*(%|\bauto\b|calc\(|var\()/i, fM = /* @__PURE__ */ new Set([
 		"INPUT",
 		"TEXTAREA",
 		"SELECT",
@@ -60195,32 +60224,32 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"METER",
 		"BUTTON",
 		"DATALIST"
-	]), MA(), kA(), Vk(), dM = [
+	]), PA(), jA(), Uk(), pM = [
 		"border-top-width",
 		"border-right-width",
 		"border-bottom-width",
 		"border-left-width"
-	], fM = [
+	], mM = [
 		"width",
 		"inline-size",
 		"height",
 		"block-size"
-	], pM = [
+	], hM = [
 		"box-sizing",
-		...fM,
+		...mM,
 		"overflow-x",
 		"overflow-y"
-	], mM = /(?:box-sizing|width|height|inline-size|block-size|overflow(?:-[xy])?)\s*:/i, hM = typeof CSS < "u" && CSS.supports?.("text-wrap-mode", "nowrap") ? "text-wrap-mode" : "white-space", gM = /^[\w\u00C0-\u024F.,:;!?'"()%]*$/, _M = 0, vM = 1, yM = 2, bM = /* @__PURE__ */ new Set([
+	], gM = /(?:box-sizing|width|height|inline-size|block-size|overflow(?:-[xy])?)\s*:/i, _M = typeof CSS < "u" && CSS.supports?.("text-wrap-mode", "nowrap") ? "text-wrap-mode" : "white-space", vM = /^[\w\u00C0-\u024F.,:;!?'"()%]*$/, yM = 0, bM = 1, xM = 2, SM = /* @__PURE__ */ new Set([
 		"inset",
 		"outset",
 		"ridge",
 		"groove"
-	]), xM = [
+	]), CM = [
 		"top",
 		"right",
 		"bottom",
 		"left"
-	].map((e) => [`border-${e}-style`, `border-${e}-color`]), SM = /* @__PURE__ */ new Set([
+	].map((e) => [`border-${e}-style`, `border-${e}-color`]), wM = /* @__PURE__ */ new Set([
 		"col",
 		"colgroup",
 		"table",
@@ -60230,7 +60259,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"textarea",
 		"progress",
 		"meter"
-	]), CM = /^(?:checkbox|radio|range|color|hidden|image)$/, wM = /* @__PURE__ */ new Set([
+	]), TM = /^(?:checkbox|radio|range|color|hidden|image)$/, EM = /* @__PURE__ */ new Set([
 		"div",
 		"section",
 		"article",
@@ -60239,7 +60268,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"header",
 		"footer",
 		"nav"
-	]), TM = /* @__PURE__ */ new WeakMap(), EM = [
+	]), DM = /* @__PURE__ */ new WeakMap(), OM = [
 		"margin-top",
 		"margin-right",
 		"margin-bottom",
@@ -60248,7 +60277,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"margin-block-end",
 		"margin-inline-start",
 		"margin-inline-end"
-	], DM = [
+	], kM = [
 		"mask",
 		"mask-image",
 		"-webkit-mask",
@@ -60259,19 +60288,19 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"-webkit-mask-box-image-source",
 		"border-image",
 		"border-image-source"
-	], OM = /* @__PURE__ */ new WeakMap(), kM = /(?:rgba?|hsla?|oklch|oklab|lab|lch|color)\([^()]*\)/g, jM = /* @__PURE__ */ new Set([
+	], AM = /* @__PURE__ */ new WeakMap(), jM = /(?:rgba?|hsla?|oklch|oklab|lab|lch|color)\([^()]*\)/g, NM = /* @__PURE__ */ new Set([
 		"auto",
 		"min-content",
 		"max-content",
 		"stretch",
 		"fill-available",
 		"-webkit-fill-available"
-	]), MM = /* @__PURE__ */ new WeakMap(), NM = [
+	]), PM = /* @__PURE__ */ new WeakMap(), FM = [
 		"top",
 		"right",
 		"bottom",
 		"left"
-	], PM = "0px 0px 0px 0px", FM = /%|[\d.](?:em|rem|ex|ch|cap|ic|lh|rlh|v[whib]|vmin|vmax|cq[whbi]|cqmin|cqmax)\b|\b(?:calc|var|min|max|clamp|env|attr)\(|\b(?:auto|inherit|initial|unset|revert|currentcolor|-webkit-fill-available|fit-content|min-content|max-content)\b/i, IM = (e) => e.tagName === "INPUT" || e.tagName === "TEXTAREA", ZA(), Vk(), xA(), ZA(), RM = /* @__PURE__ */ new Set(["symbol", "defs"]), zM = /* @__PURE__ */ new Set([
+	], IM = "0px 0px 0px 0px", LM = /%|[\d.](?:em|rem|ex|ch|cap|ic|lh|rlh|v[whib]|vmin|vmax|cq[whbi]|cqmin|cqmax)\b|\b(?:calc|var|min|max|clamp|env|attr)\(|\b(?:auto|inherit|initial|unset|revert|currentcolor|-webkit-fill-available|fit-content|min-content|max-content)\b/i, RM = (e) => e.tagName === "INPUT" || e.tagName === "TEXTAREA", $A(), Uk(), CA(), $A(), BM = /* @__PURE__ */ new Set(["symbol", "defs"]), VM = /* @__PURE__ */ new Set([
 		"mask",
 		"clipPath",
 		"linearGradient",
@@ -60279,7 +60308,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"pattern",
 		"marker",
 		"filter"
-	]), BM = /* @__PURE__ */ new WeakMap(), VM = -1, MA(), MA(), lk(), yk(), Vk(), mk(), Wk(), kA(), HM = /::[a-zA-Z-]+(?:\([^)]*\))?$|:(?:before|after|first-letter|first-line)$/, UM = /^::?(?:before|after|first-letter)$/, WM = (e) => (e = parseFloat(e)) > 0 ? e : 0, GM = /* @__PURE__ */ new WeakMap(), KM = new sk(80), qM = /\bblob:[^)"'\s]+/g, JM = [
+	]), HM = /* @__PURE__ */ new WeakMap(), UM = -1, PA(), PA(), dk(), xk(), Uk(), gk(), Kk(), jA(), WM = /::[a-zA-Z-]+(?:\([^)]*\))?$|:(?:before|after|first-letter|first-line)$/, GM = /^::?(?:before|after|first-letter)$/, KM = (e) => (e = parseFloat(e)) > 0 ? e : 0, qM = /* @__PURE__ */ new WeakMap(), JM = new lk(80), YM = /\bblob:[^)"'\s]+/g, XM = [
 		"font-family",
 		"font-size",
 		"font-style",
@@ -60291,7 +60320,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"font-kerning",
 		"letter-spacing",
 		"text-transform"
-	], YM = /* @__PURE__ */ new Set([
+	], ZM = /* @__PURE__ */ new Set([
 		"text",
 		"search",
 		"email",
@@ -60301,7 +60330,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"submit",
 		"reset",
 		"button"
-	]), XM = /[^\s\uD800-\uDFFF]{2,}/, kA(), ZM = /* @__PURE__ */ new Set(["rgba(0, 0, 0, 0)", "transparent"]), QM = "Highlight", $M = (e) => Number.parseFloat(e) || 0, eN = [
+	]), QM = /[^\s\uD800-\uDFFF]{2,}/, jA(), $M = /* @__PURE__ */ new Set(["rgba(0, 0, 0, 0)", "transparent"]), eN = "Highlight", tN = (e) => Number.parseFloat(e) || 0, nN = [
 		"font-family",
 		"font-size",
 		"font-weight",
@@ -60316,14 +60345,14 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"line-height",
 		"tab-size",
 		"direction"
-	], Wk(), jA(), tN = [
+	], Kk(), NA(), rN = [
 		"transform",
 		"translate",
 		"rotate",
 		"scale",
 		"transform-origin",
 		"transform-box"
-	], nN = {
+	], iN = {
 		circle: [
 			"cx",
 			"cy",
@@ -60359,7 +60388,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		],
 		g: [],
 		clipPath: []
-	}, rN = {
+	}, aN = {
 		r: "0px",
 		cx: "0px",
 		cy: "0px",
@@ -60377,30 +60406,30 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		scale: "none",
 		"transform-origin": "0px 0px",
 		"transform-box": "view-box"
-	}, iN = /* @__PURE__ */ new Set([
+	}, oN = /* @__PURE__ */ new Set([
 		"transform",
 		"translate",
 		"rotate",
 		"scale"
-	]), aN = /* @__PURE__ */ new WeakMap(), oN = /* @__PURE__ */ new Map(), sN = /^-?(?:\d+\.?\d*|\.\d+)(?:e[+-]?\d+)?(?:px)?$/i, cN = /* @__PURE__ */ new Set([
+	]), sN = /* @__PURE__ */ new WeakMap(), cN = /* @__PURE__ */ new Map(), lN = /^-?(?:\d+\.?\d*|\.\d+)(?:e[+-]?\d+)?(?:px)?$/i, uN = /* @__PURE__ */ new Set([
 		"style",
 		"option",
 		"optgroup"
-	]), lN = 200, uN = /* @__PURE__ */ new Set([
+	]), dN = 200, fN = /* @__PURE__ */ new Set([
 		"img",
 		"canvas",
 		"video",
 		"iframe",
 		"object",
 		"embed"
-	]), dN = /^(block|flow-root|list-item|inline-block)$/, fN = /^(block|flow-root|flex|grid|table)$/, pN = /^(block|flow-root|list-item|flex|grid|inline-block|inline-flex|inline-grid|inline)$/, mN = .95, hN = /* @__PURE__ */ new Map([
-		["IFRAME", Nw],
-		["CANVAS", Lw],
-		["VIDEO", Rw],
-		["AUDIO", zw],
-		["OBJECT", Bw],
-		["EMBED", Bw]
-	]), jA(), MA(), Wk(), kA(), jA(), gN = [
+	]), pN = /^(block|flow-root|list-item|inline-block)$/, mN = /^(block|flow-root|flex|grid|table)$/, hN = /^(block|flow-root|list-item|flex|grid|inline-block|inline-flex|inline-grid|inline)$/, gN = .95, _N = /* @__PURE__ */ new Map([
+		["IFRAME", Fw],
+		["CANVAS", zw],
+		["VIDEO", Bw],
+		["AUDIO", Vw],
+		["OBJECT", Hw],
+		["EMBED", Hw]
+	]), NA(), PA(), Kk(), jA(), NA(), vN = [
 		/font\s*awesome/i,
 		/material\s*icons/i,
 		/ionicons/i,
@@ -60411,12 +60440,12 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		/heroicons/i,
 		/layui/i,
 		/lucide/i
-	], _N = Object.assign({
+	], yN = Object.assign({
 		materialIconsFilled: "https://fonts.gstatic.com/s/materialicons/v48/flUhRq6tzZclQEJ-Vdg-IuiaDsNcIhQ8tQ.woff2",
 		materialIconsOutlined: "https://fonts.gstatic.com/s/materialiconsoutlined/v110/gok-H7zzDkdnRel8-DQ6KAXJ69wP1tGnf4ZGhUcel5euIg.woff2",
 		materialIconsRound: "https://fonts.gstatic.com/s/materialiconsround/v109/LDItaoyNOAY6Uewc665JcIzCKsKc_M9flwmPq_HTTw.woff2",
 		materialIconsSharp: "https://fonts.gstatic.com/s/materialiconssharp/v110/oPWQ_lt5nv4pWNJpghLP75WiFR4kLh3kvmvRImcycg.woff2"
-	}, typeof window < "u" && window.__SNAPDOM_ICON_FONTS__ || {}), vN = /* @__PURE__ */ new Map(), yN = /(?:^|;)font-family:([^;]*)/, bN = /* @__PURE__ */ new WeakSet(), jA(), mk(), xN = /\b(counter|counters)\s*\(((?:"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|[^)"'])+)\)/g, SN = /(?:"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|[^,"'])+/g, yk(), ZA(), CN = /* @__PURE__ */ new WeakMap(), wN = [
+	}, typeof window < "u" && window.__SNAPDOM_ICON_FONTS__ || {}), bN = /* @__PURE__ */ new Map(), xN = /(?:^|;)font-family:([^;]*)/, SN = /* @__PURE__ */ new WeakSet(), NA(), gk(), CN = /\b(counter|counters)\s*\(((?:"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|[^)"'])+)\)/g, wN = /(?:"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|[^,"'])+/g, xk(), $A(), TN = /* @__PURE__ */ new WeakMap(), EN = [
 		"color",
 		"-webkit-text-fill-color",
 		"font-family",
@@ -60425,7 +60454,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"font-style",
 		"letter-spacing",
 		"line-height"
-	], TN = [
+	], DN = [
 		"color",
 		"-webkit-text-fill-color",
 		"font-family",
@@ -60442,14 +60471,14 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"line-height",
 		"background-color",
 		"vertical-align"
-	], EN = "http://www.w3.org/2000/svg", DN = [
+	], ON = "http://www.w3.org/2000/svg", kN = [
 		"background-color",
 		"background-image",
 		"background-size",
 		"background-position",
 		"background-repeat",
 		"background-origin"
-	], ZA(), mk(), mk(), Wk(), ON = /* @__PURE__ */ new WeakMap(), kN = "[style*=\"content-visibility\"]", pj(), kA(), lk(), xA(), yk(), $A(), AN = "data-snapdom-asset", jN = "http://www.w3.org/1999/xlink", MN = 0, NN = (e, t) => t.kind === "style" ? e.style?.getPropertyValue(t.name) : e.getAttribute(t.name), PN = .92, FN = 1, IN = 65536, LN = 33554432, RN = 50, zN = /* @__PURE__ */ new Map(), BN = 0, VN = 0, HN = "self.onmessage = async (e) => {\n  const { id, dataURL, blob: given, srcLength, targetW, targetH, resFactor, quality, mime } = e.data\n  try {\n    const blob = given || await (await fetch(dataURL)).blob()\n    const bmp = await createImageBitmap(blob)\n    const nw = bmp.width, nh = bmp.height\n    if (!nw || !nh) { bmp.close(); self.postMessage({ id, url: null }); return }\n    const raw = Math.min(1, Math.max(targetW / nw, targetH / nh))\n    if (!(raw > 0) || raw >= 0.95) { bmp.close(); self.postMessage({ id, url: null }); return }\n    const factor = raw * resFactor\n    const ow = Math.max(1, Math.round(nw * factor))\n    const oh = Math.max(1, Math.round(nh * factor))\n    const canvas = new OffscreenCanvas(ow, oh)\n    const ctx = canvas.getContext('2d')\n    ctx.imageSmoothingEnabled = true\n    ctx.imageSmoothingQuality = 'high'\n    ctx.drawImage(bmp, 0, 0, ow, oh)\n    bmp.close()\n    const out = await canvas.convertToBlob({ type: mime, quality })\n    const url = new FileReaderSync().readAsDataURL(out)\n    self.postMessage({ id, url: (url && url.length < srcLength) ? url : null })\n  } catch (err) {\n    self.postMessage({ id, error: String(err) })\n  }\n}", UN = Math.max(1, Math.min(4, (typeof navigator < "u" && navigator.hardwareConcurrency || 2) - 1)), WN = null, GN = 0, KN = 0, qN = /* @__PURE__ */ new Map(), JN = 5e3, YN = /^(cover|contain|(\d+(\.\d+)?%(\s+\d+(\.\d+)?%)?))$/, XN = /* @__PURE__ */ new Set(), ZN = /^(?:IMG|VIDEO|CANVAS|IFRAME|EMBED|OBJECT|SVG|svg|INPUT|SELECT|TEXTAREA|BUTTON)$/, QN = "[data-sd-ph]::placeholder{color:var(--sd-ph)!important;opacity:var(--sd-ph-o)!important;-webkit-text-fill-color:var(--sd-ph)!important}", $N = [
+	], $A(), gk(), gk(), Kk(), AN = /* @__PURE__ */ new WeakMap(), jN = "[style*=\"content-visibility\"]", hj(), jA(), dk(), CA(), xk(), tj(), MN = "data-snapdom-asset", NN = "http://www.w3.org/1999/xlink", PN = 0, FN = (e, t) => t.kind === "style" ? e.style?.getPropertyValue(t.name) : e.getAttribute(t.name), IN = .92, LN = 1, RN = 65536, zN = 33554432, BN = 50, VN = /* @__PURE__ */ new Map(), HN = 0, UN = 0, WN = "self.onmessage = async (e) => {\n  const { id, dataURL, blob: given, srcLength, targetW, targetH, resFactor, quality, mime } = e.data\n  try {\n    const blob = given || await (await fetch(dataURL)).blob()\n    const bmp = await createImageBitmap(blob)\n    const nw = bmp.width, nh = bmp.height\n    if (!nw || !nh) { bmp.close(); self.postMessage({ id, url: null }); return }\n    const raw = Math.min(1, Math.max(targetW / nw, targetH / nh))\n    if (!(raw > 0) || raw >= 0.95) { bmp.close(); self.postMessage({ id, url: null }); return }\n    const factor = raw * resFactor\n    const ow = Math.max(1, Math.round(nw * factor))\n    const oh = Math.max(1, Math.round(nh * factor))\n    const canvas = new OffscreenCanvas(ow, oh)\n    const ctx = canvas.getContext('2d')\n    ctx.imageSmoothingEnabled = true\n    ctx.imageSmoothingQuality = 'high'\n    ctx.drawImage(bmp, 0, 0, ow, oh)\n    bmp.close()\n    const out = await canvas.convertToBlob({ type: mime, quality })\n    const url = new FileReaderSync().readAsDataURL(out)\n    self.postMessage({ id, url: (url && url.length < srcLength) ? url : null })\n  } catch (err) {\n    self.postMessage({ id, error: String(err) })\n  }\n}", GN = Math.max(1, Math.min(4, (typeof navigator < "u" && navigator.hardwareConcurrency || 2) - 1)), KN = null, qN = 0, JN = 0, YN = /* @__PURE__ */ new Map(), XN = 5e3, ZN = /^(cover|contain|(\d+(\.\d+)?%(\s+\d+(\.\d+)?%)?))$/, QN = /* @__PURE__ */ new Set(), $N = /^(?:IMG|VIDEO|CANVAS|IFRAME|EMBED|OBJECT|SVG|svg|INPUT|SELECT|TEXTAREA|BUTTON)$/, eP = "[data-sd-ph]::placeholder{color:var(--sd-ph)!important;opacity:var(--sd-ph-o)!important;-webkit-text-fill-color:var(--sd-ph)!important}", tP = [
 		"grid-template-columns",
 		"grid-template-rows",
 		"grid-template-areas",
@@ -60464,7 +60493,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"justify-content",
 		"flex-direction",
 		"flex-wrap"
-	], yk(), jA(), lk(), eP = "http://www.w3.org/1999/xlink", kA(), MA(), tP = [
+	], xk(), NA(), dk(), nP = "http://www.w3.org/1999/xlink", jA(), PA(), rP = [
 		"background-image",
 		"mask",
 		"mask-image",
@@ -60476,7 +60505,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"-webkit-mask-box-image-source",
 		"border-image",
 		"border-image-source"
-	], nP = [
+	], iP = [
 		"mask-position",
 		"mask-size",
 		"mask-repeat",
@@ -60492,7 +60521,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"-webkit-mask-clip",
 		"-webkit-mask-position-x",
 		"-webkit-mask-position-y"
-	], rP = [
+	], aP = [
 		"background-position",
 		"background-position-x",
 		"background-position-y",
@@ -60502,12 +60531,12 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"background-clip",
 		"background-attachment",
 		"background-blend-mode"
-	], iP = [
+	], oP = [
 		"border-image-slice",
 		"border-image-width",
 		"border-image-outset",
 		"border-image-repeat"
-	], aP = (e) => Math.round(e * 100) / 100, MA(), oP = /* @__PURE__ */ new Set([
+	], sP = (e) => Math.round(e * 100) / 100, PA(), cP = /* @__PURE__ */ new Set([
 		"IMG",
 		"INPUT",
 		"TEXTAREA",
@@ -60522,7 +60551,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"METER",
 		"HR",
 		"BR"
-	]), sP = 128, MA(), kA(), mk(), xA(), lk(), yk(), ZA(), kA(), Wk(), jA(), cP = /* @__PURE__ */ new Set([
+	]), lP = 128, PA(), jA(), gk(), CA(), dk(), xk(), $A(), jA(), Kk(), NA(), uP = /* @__PURE__ */ new Set([
 		"serif",
 		"sans-serif",
 		"monospace",
@@ -60536,36 +60565,36 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"ui-sans-serif",
 		"ui-monospace",
 		"ui-rounded"
-	]), lP = [
+	]), dP = [
 		"katex",
 		"mathjax",
 		"mathml"
-	], uP = [
+	], fP = [
 		"size-adjust",
 		"ascent-override",
 		"descent-override",
 		"line-gap-override"
-	], dP = "", fP = /@import\s+(?:url\(\s*(['"]?)([^)"']+)\1\s*\)|(['"])([^"']+)\3)([^;]*);/g, pP = 4, mP = /url\((["']?)([^"')]+)\1\)/g, hP = /@font-face[^{}]*\{[^}]*\}/g, gP = /* @__PURE__ */ new WeakMap(), _P = 0, lk(), jA(), kA(), Wk(), vP = () => {}, yP = /[\u0600-\u08FF\u1800-\u18AF\uFB50-\uFDFF\uFE70-\uFEFF]/, bP = ["clone", "render"], xP = {
+	], pP = "", mP = /@import\s+(?:url\(\s*(['"]?)([^)"']+)\1\s*\)|(['"])([^"']+)\3)([^;]*);/g, hP = 4, gP = /url\((["']?)([^"')]+)\1\)/g, _P = /@font-face[^{}]*\{[^}]*\}/g, vP = /* @__PURE__ */ new WeakMap(), yP = 0, dk(), NA(), jA(), Kk(), bP = () => {}, xP = /[\u0600-\u08FF\u1800-\u18AF\uFB50-\uFDFF\uFE70-\uFEFF]/, SP = ["clone", "render"], CP = {
 		clone: 0,
 		render: 1
-	}, SP = "render", CP = [], wP = 0, TP = [
+	}, wP = "render", TP = [], EP = 0, DP = [
 		"resolveNode",
 		"beforeSnap",
 		"beforeClone",
 		"afterClone",
 		"beforeRender",
 		"afterRender"
-	], ZA(), Wk(), MA(), kA(), lk(), jA(), Wk(), MA(), kA(), Wk(), EP = "http://www.w3.org/1999/xhtml", DP = `all:unset;${hM}:nowrap;word-break:normal;line-break:auto`, OP = [
-		[hM, "nowrap"],
+	], $A(), Kk(), PA(), jA(), dk(), NA(), Kk(), PA(), jA(), Kk(), OP = "http://www.w3.org/1999/xhtml", kP = `all:unset;${_M}:nowrap;word-break:normal;line-break:auto`, AP = [
+		[_M, "nowrap"],
 		["word-break", "normal"],
 		["line-break", "auto"]
-	], kP = "⁠", AP = /[\w\u00C0-\u024F]/, jP = /* @__PURE__ */ new Set([
+	], jP = "⁠", MP = /[\w\u00C0-\u024F]/, NP = /* @__PURE__ */ new Set([
 		"inline",
 		"contents",
 		"ruby",
 		"ruby-base",
 		"ruby-base-container"
-	]), MP = /* @__PURE__ */ new Set([
+	]), PP = /* @__PURE__ */ new Set([
 		"img",
 		"picture",
 		"video",
@@ -60582,31 +60611,31 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"template",
 		"noscript",
 		"title"
-	]), NP = /* @__PURE__ */ new Set([
+	]), FP = /* @__PURE__ */ new Set([
 		"script",
 		"style",
 		"template",
 		"noscript",
 		"title"
-	]), PP = Object.freeze([]), FP = /^[ \t\n\r\f!-~\u00A0-\u00AC\u00AE-\u024F\u0370-\u03FF\u0400-\u04FF\u1E00-\u1EFF\u2010-\u2027\u2030-\u205E\u20A0-\u20CF\u2100-\u22FF\u25A0-\u25FC\u2713-\u2717]*$/, IP = /[0-9A-Za-z_'\u00C0-\u024F\u0370-\u03FF\u0400-\u04FF\u1E00-\u1EFF\u2019]/, LP = /[-/,.:;!?)\]}%\u2010\u2013\u201D]/, RP = /* @__PURE__ */ new Set([
+	]), IP = Object.freeze([]), LP = /^[ \t\n\r\f!-~\u00A0-\u00AC\u00AE-\u024F\u0370-\u03FF\u0400-\u04FF\u1E00-\u1EFF\u2010-\u2027\u2030-\u205E\u20A0-\u20CF\u2100-\u22FF\u25A0-\u25FC\u2713-\u2717]*$/, RP = /[0-9A-Za-z_'\u00C0-\u024F\u0370-\u03FF\u0400-\u04FF\u1E00-\u1EFF\u2019]/, zP = /[-/,.:;!?)\]}%\u2010\u2013\u201D]/, BP = /* @__PURE__ */ new Set([
 		"none",
 		"uppercase",
 		"lowercase",
 		"capitalize"
-	]), zP = /* @__PURE__ */ new Set([
+	]), VP = /* @__PURE__ */ new Set([
 		"block",
 		"inline-block",
 		"list-item",
 		"flow-root",
 		"table-caption"
-	]), BP = /* @__PURE__ */ new Set([
+	]), HP = /* @__PURE__ */ new Set([
 		"button",
 		"fieldset",
 		"legend",
 		"details",
 		"summary",
 		"marquee"
-	]), VP = {
+	]), UP = {
 		start: 0,
 		left: 0,
 		"-webkit-left": 0,
@@ -60618,13 +60647,13 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		right: 2,
 		"-webkit-right": 2,
 		"-moz-right": 2
-	}, HP = { forced: !0 }, UP = 6, WP = .25, GP = (e) => parseFloat(e) || 0, KP = "Hamburgefonstiv 0123456789", qP = /* @__PURE__ */ new WeakMap(), JP = /* @__PURE__ */ new WeakMap(), pj(), $A(), YP = /(?:^|;)(?:box-shadow|text-shadow|outline-style|filter|-webkit-filter):/, XP = /* @__PURE__ */ new Map(), pj(), $A(), lk(), mk(), jA(), ZP = /* @__PURE__ */ new Set([
+	}, WP = { forced: !0 }, GP = 6, KP = .25, qP = (e) => parseFloat(e) || 0, JP = "Hamburgefonstiv 0123456789", YP = /* @__PURE__ */ new WeakMap(), XP = /* @__PURE__ */ new WeakMap(), hj(), tj(), ZP = /(?:^|;)(?:box-shadow|text-shadow|outline-style|filter|-webkit-filter):/, QP = /* @__PURE__ */ new Map(), hj(), tj(), dk(), gk(), NA(), $P = /* @__PURE__ */ new Set([
 		"png",
 		"jpeg",
 		"jpg",
 		"webp",
 		"svg"
-	]), kA(), jA(), ZA(), ZA(), Vk(), MA(), xA(), pj(), QP = "svg,iframe,canvas,video,audio,object,embed,slot,template,picture,style", $P = /(?:^|;)position:(?:absolute|fixed)(?:;|$)/, eF = /(?:^|;)\s*(?:-webkit-)?backdrop-filter:\s*(?!none(?:\s*!important)?(?:;|$))[^;]+/i, tF = 2 * sA, nF = /* @__PURE__ */ new Map(), rF = [
+	]), jA(), NA(), $A(), $A(), Uk(), PA(), CA(), hj(), eF = "svg,iframe,canvas,video,audio,object,embed,slot,template,picture,style", tF = /(?:^|;)position:(?:absolute|fixed)(?:;|$)/, nF = /(?:^|;)\s*(?:-webkit-)?backdrop-filter:\s*(?!none(?:\s*!important)?(?:;|$))[^;]+/i, rF = 2 * lA, iF = /* @__PURE__ */ new Map(), aF = [
 		"width",
 		"height",
 		"min-width",
@@ -60639,11 +60668,11 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"margin-left",
 		"grid-template-columns",
 		"grid-template-rows"
-	], iF = {
+	], oF = {
 		attempts: 0,
 		served: 0,
 		reconciled: 0
-	}, mk(), kA(), Wk(), aF = /* @__PURE__ */ new WeakMap(), oF = /* @__PURE__ */ new WeakMap(), sF = /* @__PURE__ */ new WeakSet(), cF = /* @__PURE__ */ new WeakMap(), lF = 64, uF = /* @__PURE__ */ new Map(), dF = [
+	}, gk(), jA(), Kk(), sF = /* @__PURE__ */ new WeakMap(), cF = /* @__PURE__ */ new WeakMap(), lF = /* @__PURE__ */ new WeakSet(), uF = /* @__PURE__ */ new WeakMap(), dF = 64, fF = /* @__PURE__ */ new Map(), pF = [
 		"scroll",
 		"input",
 		"change",
@@ -60656,7 +60685,7 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"keyup",
 		"beforetoggle",
 		"toggle"
-	], fF = [
+	], mF = [
 		"(prefers-color-scheme: dark)",
 		"(prefers-reduced-motion: reduce)",
 		"(prefers-contrast: more)",
@@ -60669,62 +60698,62 @@ var ik, ak, ok, sk, ck, lk, uk, dk, fk, pk, mk, hk, gk, _k, vk, yk, bk, xk, Sk, 
 		"(any-pointer: coarse)",
 		"(color-gamut: p3)",
 		"(dynamic-range: high)"
-	], pF = [
+	], hF = [
 		"scroll",
 		"change",
 		"beforetoggle",
 		"toggle"
-	], mF = /(?:^data:image\/(?:gif|apng)|\.(?:gif|apng)(?=[?#)'"\s;]|$))/i, hF = (e) => e && (typeof e == "object" || typeof e == "function") ? HO(e) : "-", gF = /^(?:INPUT|TEXTAREA|SELECT)$/, _F = /^(?:visible|clip)$/, vF = /(?:^|;)overflow(?:-[xy])?:(?!visible|clip)/, yF = /* @__PURE__ */ new WeakMap(), bF = 0, xF = /* @__PURE__ */ new WeakMap(), SF = null, CF = "button, a[href], [role=\"button\"], input, select, summary, label, [tabindex]", wF = !1, TF = null, EF = /* @__PURE__ */ new WeakMap(), DF = !1, Wk(), mk(), OF = Object.assign(nk, {
-		plugins: ek,
-		fromString: tk,
+	], gF = /(?:^data:image\/(?:gif|apng)|\.(?:gif|apng)(?=[?#)'"\s;]|$))/i, _F = (e) => e && (typeof e == "object" || typeof e == "function") ? WO(e) : "-", vF = /^(?:INPUT|TEXTAREA|SELECT)$/, yF = /^(?:visible|clip)$/, bF = /(?:^|;)overflow(?:-[xy])?:(?!visible|clip)/, xF = /* @__PURE__ */ new WeakMap(), SF = 0, CF = /* @__PURE__ */ new WeakMap(), wF = null, TF = "button, a[href], [role=\"button\"], input, select, summary, label, [tabindex]", EF = !1, DF = null, OF = /* @__PURE__ */ new WeakMap(), kF = !1, Kk(), gk(), AF = Object.assign(ik, {
+		plugins: nk,
+		fromString: rk,
 		version: "3.8.3",
-		preCapture: $O
-	}), KO(nk), kF = Symbol("snapdom.internal"), AF = /* @__PURE__ */ new Set([
+		preCapture: tk
+	}), JO(ik), jF = Symbol("snapdom.internal"), MF = /* @__PURE__ */ new Set([
 		"png",
 		"jpeg",
 		"jpg",
 		"webp",
 		"svg"
-	]), OF.capture = async (e, t, n, r = Vw(t)) => {
-		if (n !== kF) throw Error("[SnapDOM] snapdom.capture() is internal; use snapdom(el).");
-		if (iD(t.needs || "render", "render") && X5()) {
+	]), AF.capture = async (e, t, n, r = Uw(t)) => {
+		if (n !== jF) throw Error("[SnapDOM] snapdom.capture() is internal; use snapdom(el).");
+		if (oD(t.needs || "render", "render") && Q5()) {
 			if (t.embedFonts) try {
 				let n = e.ownerDocument || document, i = null;
-				if (t.embedFonts === "auto" && (e.getBoundingClientRect(), i = EE(n).drawn, i.size === 0)) throw null;
-				let a = HE(e);
+				if (t.embedFonts === "auto" && (e.getBoundingClientRect(), i = OE(n).drawn, i.size === 0)) throw null;
+				let a = WE(e);
 				t.clip || (r.fontUsage = a);
 				let o = a.required;
-				if (i && (o = new Set([...o].filter((e) => i.has(TE(e).toLowerCase()))), o.size === 0)) throw null;
-				await UE(o, a.usedCodepoints, n);
+				if (i && (o = new Set([...o].filter((e) => i.has(DE(e).toLowerCase()))), o.size === 0)) throw null;
+				await GE(o, a.usedCodepoints, n);
 			} catch {}
 			let n = Array.from(e.querySelectorAll("canvas"));
 			e.tagName === "CANVAS" && n.unshift(e);
 			for (let e of n) try {
-				if (Pw(e)) continue;
+				if (Iw(e)) continue;
 				let t = e.getContext("2d", { willReadFrequently: !0 });
 				t && t.getImageData(0, 0, 1, 1);
 			} catch (e) {
 				Q(t, "Couldn't prepare canvases for Safari.", e);
 			}
 		}
-		return rk(await oO(e, t, r), t, r);
-	}, jF = Symbol("editSvg"), OF.toRaw = (e, t) => OF(e, t).then((e) => e.toRaw()), OF.toImg = (e, t) => OF(e, t).then((e) => e.toImg()), OF.toSvg = (e, t) => OF(e, t).then((e) => e.toSvg()), OF.toCanvas = (e, t) => OF(e, t).then((e) => e.toCanvas()), OF.toBlob = (e, t) => OF(e, t).then((e) => e.toBlob()), OF.toPng = (e, t) => OF(e, {
+		return ak(await cO(e, t, r), t, r);
+	}, NF = Symbol("editSvg"), AF.toRaw = (e, t) => AF(e, t).then((e) => e.toRaw()), AF.toImg = (e, t) => AF(e, t).then((e) => e.toImg()), AF.toSvg = (e, t) => AF(e, t).then((e) => e.toSvg()), AF.toCanvas = (e, t) => AF(e, t).then((e) => e.toCanvas()), AF.toBlob = (e, t) => AF(e, t).then((e) => e.toBlob()), AF.toPng = (e, t) => AF(e, {
 		...t,
 		format: "png"
-	}).then((e) => e.toPng()), OF.toJpg = (e, t) => OF(e, {
+	}).then((e) => e.toPng()), AF.toJpg = (e, t) => AF(e, {
 		...t,
 		format: "jpeg"
-	}).then((e) => e.toJpg()), OF.toWebp = (e, t) => OF(e, {
+	}).then((e) => e.toJpg()), AF.toWebp = (e, t) => AF(e, {
 		...t,
 		format: "webp"
-	}).then((e) => e.toWebp()), OF.download = (e, t) => OF(e, t).then((e) => e.download());
-})), NF = "[data-peach-feedback], [data-modal-motion]:has([data-feedback-surface]), [data-copy-editor], [data-copy-bar], input:not([type=checkbox], [type=radio], [type=range], [type=button], [type=submit], [type=reset]), textarea, [contenteditable=true], video, iframe", PF = 4096, FF = "peach:feedback-capture:", IF = "peach:feedback-capture-reply";
-function LF() {
+	}).then((e) => e.toWebp()), AF.download = (e, t) => AF(e, t).then((e) => e.download());
+})), FF = "[data-peach-feedback], [data-modal-motion]:has([data-feedback-surface]), [data-copy-editor], [data-copy-bar], input:not([type=checkbox], [type=radio], [type=range], [type=button], [type=submit], [type=reset]), textarea, [contenteditable=true], video, iframe", IF = 4096, LF = "peach:feedback-capture:", RF = "peach:feedback-capture-reply";
+function zF() {
 	let e = window;
 	if (!e.peachDesktopFeedbackCapture) return;
 	let t = e.chrome?.webview, n = e.webkit?.messageHandlers?.peachFeedbackCapture;
 	if (!t && !n) return;
-	let r = t ?? window, i = t ? "message" : IF;
+	let r = t ?? window, i = t ? "message" : RF;
 	return {
 		send: (e) => (t ?? n).postMessage(e),
 		listen(e) {
@@ -60733,33 +60762,33 @@ function LF() {
 		}
 	};
 }
-function RF(e, t, n) {
+function BF(e, t, n) {
 	return new Promise((r) => e.toBlob(r, t, n));
 }
-async function zF(e, t) {
-	let n = t ? await RF(e, "image/png") : null;
-	if ((!n?.size || n.size > 4194304) && (n = await RF(e, "image/jpeg", .92)), n && n.size > 4194304 && (n = await RF(e, "image/jpeg", .8)), !n?.size || n.size > 4194304) throw Error();
+async function VF(e, t) {
+	let n = t ? await BF(e, "image/png") : null;
+	if ((!n?.size || n.size > 4194304) && (n = await BF(e, "image/jpeg", .92)), n && n.size > 4194304 && (n = await BF(e, "image/jpeg", .8)), !n?.size || n.size > 4194304) throw Error();
 	return {
 		blob: n,
 		width: e.width,
 		height: e.height
 	};
 }
-function BF(e, t, n) {
+function HF(e, t, n) {
 	if (!t || !n) throw Error();
-	let r = Math.min(1, PF / Math.max(t, n)), i = document.createElement("canvas");
+	let r = Math.min(1, IF / Math.max(t, n)), i = document.createElement("canvas");
 	i.width = Math.max(1, Math.round(t * r)), i.height = Math.max(1, Math.round(n * r));
 	let a = i.getContext("2d", { alpha: !1 });
 	if (!a) throw Error();
 	return a.fillStyle = "white", a.fillRect(0, 0, i.width, i.height), a.drawImage(e, 0, 0, i.width, i.height), i;
 }
-var VF = class extends Error {}, HF;
-function UF() {
+var UF = class extends Error {}, WF;
+function GF() {
 	let e = navigator.mediaDevices;
 	return typeof e?.getDisplayMedia == "function" && typeof e.setCaptureHandleConfig == "function" && typeof MediaStreamTrack.prototype.getCaptureHandle == "function" && typeof HTMLVideoElement.prototype.requestVideoFrameCallback == "function";
 }
-async function WF(e, t, n) {
-	let r = navigator.mediaDevices, i = F2(), a = window.visualViewport, o = window.devicePixelRatio * (a?.scale ?? 1), s = (a?.width ?? innerWidth) * o, c = (a?.height ?? innerHeight) * o, l = Math.min(1, PF / Math.max(s, c)), u = Math.round(s * l), d = Math.round(c * l), f = {
+async function KF(e, t, n) {
+	let r = navigator.mediaDevices, i = F2(), a = window.visualViewport, o = window.devicePixelRatio * (a?.scale ?? 1), s = (a?.width ?? innerWidth) * o, c = (a?.height ?? innerHeight) * o, l = Math.min(1, IF / Math.max(s, c)), u = Math.round(s * l), d = Math.round(c * l), f = {
 		audio: !1,
 		video: {
 			displaySurface: "browser",
@@ -60775,7 +60804,7 @@ async function WF(e, t, n) {
 	r.setCaptureHandleConfig({
 		handle: i,
 		permittedOrigins: [location.origin]
-	}), HF = i, e.addEventListener("abort", g, { once: !0 });
+	}), WF = i, e.addEventListener("abort", g, { once: !0 });
 	try {
 		m = await r.getDisplayMedia(f), e.throwIfAborted();
 		let a = m.getVideoTracks()[0];
@@ -60802,28 +60831,28 @@ async function WF(e, t, n) {
 					n = p.requestVideoFrameCallback(a);
 				});
 			});
-		}), e.throwIfAborted(), a?.getCaptureHandle?.()?.handle !== i)) throw new VF();
-		h = BF(p, p.videoWidth, p.videoHeight);
+		}), e.throwIfAborted(), a?.getCaptureHandle?.()?.handle !== i)) throw new UF();
+		h = HF(p, p.videoWidth, p.videoHeight);
 	} finally {
-		e.removeEventListener("abort", g), g(), p.pause(), p.srcObject = null, HF === i && (r.setCaptureHandleConfig({ permittedOrigins: [] }), HF = void 0), e.aborted || n(!1);
+		e.removeEventListener("abort", g), g(), p.pause(), p.srcObject = null, WF === i && (r.setCaptureHandleConfig({ permittedOrigins: [] }), WF = void 0), e.aborted || n(!1);
 	}
-	return zF(h, !0);
+	return VF(h, !0);
 }
-function GF() {
-	!LF() && !UF() && Promise.resolve().then(() => (MF(), Ex)).catch(() => {});
+function qF() {
+	!zF() && !GF() && Promise.resolve().then(() => (PF(), Ox)).catch(() => {});
 }
-async function KF() {
-	let { snapdom: e } = await Promise.resolve().then(() => (MF(), Ex)), t = document.fullscreenElement ?? document.documentElement, n = window.visualViewport, r = Math.max(n?.width ?? window.innerWidth, n?.height ?? window.innerHeight), i = (window.devicePixelRatio || 1) * (n?.scale ?? 1), a = getComputedStyle(t).backgroundColor, o = t === document.documentElement && a === "rgba(0, 0, 0, 0)" ? getComputedStyle(document.body).backgroundColor : a;
-	return zF(await e.toCanvas(t, {
+async function JF() {
+	let { snapdom: e } = await Promise.resolve().then(() => (PF(), Ox)), t = document.fullscreenElement ?? document.documentElement, n = window.visualViewport, r = Math.max(n?.width ?? window.innerWidth, n?.height ?? window.innerHeight), i = (window.devicePixelRatio || 1) * (n?.scale ?? 1), a = getComputedStyle(t).backgroundColor, o = t === document.documentElement && a === "rgba(0, 0, 0, 0)" ? getComputedStyle(document.body).backgroundColor : a;
+	return VF(await e.toCanvas(t, {
 		clip: "viewport",
 		backgroundColor: o,
-		exclude: NF,
-		dpr: Math.min(i, PF / Math.ceil(r)),
+		exclude: FF,
+		dpr: Math.min(i, IF / Math.ceil(r)),
 		fast: !1
 	}), !0);
 }
-async function qF(e, t, n) {
-	let r = `${FF}${F2()}`, i = `${r}:`, a = await new Promise((n, a) => {
+async function YF(e, t, n) {
+	let r = `${LF}${F2()}`, i = `${r}:`, a = await new Promise((n, a) => {
 		function o() {
 			window.clearTimeout(l), window.clearTimeout(u), d();
 		}
@@ -60846,26 +60875,26 @@ async function qF(e, t, n) {
 	for (let e = 0; e < o.length; e++) s[e] = o.charCodeAt(e);
 	let c = new Blob([s], { type: a.startsWith("/9j/") ? "image/jpeg" : "image/png" }), l = await createImageBitmap(c);
 	try {
-		return c.size <= 4194304 && Math.max(l.width, l.height) <= PF ? {
+		return c.size <= 4194304 && Math.max(l.width, l.height) <= IF ? {
 			blob: c,
 			width: l.width,
 			height: l.height
-		} : await zF(BF(l, l.width, l.height), !1);
+		} : await VF(HF(l, l.width, l.height), !1);
 	} finally {
 		l.close();
 	}
 }
-async function JF(e) {
+async function XF(e) {
 	if (e.size > 20971520) throw Error();
 	let t = URL.createObjectURL(e);
 	try {
 		let n = new Image();
-		return n.src = t, await n.decode(), await zF(BF(n, n.naturalWidth, n.naturalHeight), e.type === "image/png");
+		return n.src = t, await n.decode(), await VF(HF(n, n.naturalWidth, n.naturalHeight), e.type === "image/png");
 	} finally {
 		URL.revokeObjectURL(t);
 	}
 }
-function YF(e, t) {
+function ZF(e, t) {
 	return new Promise((n, r) => {
 		let i = new FileReader();
 		i.onload = () => n(String(i.result).split(",", 2)[1]), i.onerror = () => r(i.error), t && (i.onprogress = (e) => {
@@ -60873,7 +60902,7 @@ function YF(e, t) {
 		}), i.readAsDataURL(e);
 	});
 }
-function XF(e) {
+function QF(e) {
 	return {
 		x0: 0,
 		y0: 0,
@@ -60881,7 +60910,7 @@ function XF(e) {
 		y1: e.height
 	};
 }
-function ZF(e) {
+function $F(e) {
 	return {
 		x0: Math.round(e.x0),
 		y0: Math.round(e.y0),
@@ -60889,29 +60918,29 @@ function ZF(e) {
 		y1: Math.round(e.y1)
 	};
 }
-function QF(e) {
+function eI(e) {
 	return !!e && Number.isFinite(e.width) && Number.isFinite(e.height) && e.width > 0 && e.height > 0;
 }
-function $F(e, t) {
-	if (!QF(e)) return {
+function tI(e, t) {
+	if (!eI(e)) return {
 		x0: 0,
 		y0: 0,
 		x1: 0,
 		y1: 0
 	};
-	if (t == null || !(t > 0)) return XF(e);
+	if (t == null || !(t > 0)) return QF(e);
 	let n = e.width, r = n / t;
 	r > e.height && (r = e.height, n = r * t);
 	let i = (e.width - n) / 2, a = (e.height - r) / 2;
-	return ZF({
+	return $F({
 		x0: i,
 		y0: a,
 		x1: i + n,
 		y1: a + r
 	});
 }
-function eI(e, t, n = null, r = "width") {
-	if (!QF(t)) return {
+function nI(e, t, n = null, r = "width") {
+	if (!eI(t)) return {
 		x0: 0,
 		y0: 0,
 		x1: 0,
@@ -60920,46 +60949,46 @@ function eI(e, t, n = null, r = "width") {
 	let i = Math.min(16, t.width, t.height), a = Math.max(i, Math.min(e.x1 - e.x0, t.width)), o = Math.max(i, Math.min(e.y1 - e.y0, t.height));
 	n != null && n > 0 && (r === "width" ? (o = a / n, o > t.height && (o = t.height, a = o * n)) : (a = o * n, a > t.width && (a = t.width, o = a / n)), a > t.width && (a = t.width, o = a / n));
 	let s = Math.max(0, Math.min(e.x0, t.width - a)), c = Math.max(0, Math.min(e.y0, t.height - o));
-	return ZF({
+	return $F({
 		x0: s,
 		y0: c,
 		x1: s + a,
 		y1: c + o
 	});
 }
-function tI(e, t, n, r) {
+function rI(e, t, n, r) {
 	let i = e.x1 - e.x0, a = e.y1 - e.y0, o = Math.max(0, Math.min(e.x0 + t, r.width - i)), s = Math.max(0, Math.min(e.y0 + n, r.height - a));
-	return ZF({
+	return $F({
 		x0: o,
 		y0: s,
 		x1: o + i,
 		y1: s + a
 	});
 }
-function nI(e, t, n, r = null) {
-	if (!QF(n) || !(t > 0)) return e;
+function iI(e, t, n, r = null) {
+	if (!eI(n) || !(t > 0)) return e;
 	let i = (e.x0 + e.x1) / 2, a = (e.y0 + e.y1) / 2, o = (e.x1 - e.x0) * t, s = (e.y1 - e.y0) * t;
-	return eI({
+	return nI({
 		x0: i - o / 2,
 		y0: a - s / 2,
 		x1: i + o / 2,
 		y1: a + s / 2
 	}, n, r);
 }
-function rI(e, t, n, r, i = null) {
+function aI(e, t, n, r, i = null) {
 	let a = {
 		x0: e.x0,
 		y0: e.y0,
 		x1: Math.max(e.x0 + 1, t),
 		y1: Math.max(e.y0 + 1, n)
 	};
-	return eI(a, r, i, (a.x1 - a.x0) / Math.max(1, a.y1 - a.y0) > (i ?? 1) ? "height" : "width");
+	return nI(a, r, i, (a.x1 - a.x0) / Math.max(1, a.y1 - a.y0) > (i ?? 1) ? "height" : "width");
 }
-function iI(e, t, n, r, i) {
+function oI(e, t, n, r, i) {
 	let a = {
 		width: r.width - e.x0,
 		height: r.height - e.y0
-	}, o = eI({
+	}, o = nI({
 		x0: 0,
 		y0: 0,
 		x1: e.x1 - e.x0 + t,
@@ -60971,8 +61000,8 @@ function iI(e, t, n, r, i) {
 		y1: e.y0 + o.y1
 	};
 }
-function aI(e, t) {
-	return QF(t) ? {
+function sI(e, t) {
+	return eI(t) ? {
 		left: e.x0 / t.width * 100,
 		top: e.y0 / t.height * 100,
 		width: (e.x1 - e.x0) / t.width * 100,
@@ -60984,15 +61013,15 @@ function aI(e, t) {
 		height: 0
 	};
 }
-function oI(e, t, n) {
+function cI(e, t, n) {
 	return t > 0 ? e * n / t : 0;
 }
-function sI(e, t) {
+function lI(e, t) {
 	return !t || !(t.width > 0) || !(t.height > 0) ? !1 : Math.min(e.width / 100 * t.width, e.height / 100 * t.height) < 36;
 }
 // src/react/crop/crop-frame.tsx
-var cI = .02, lI = 1.08;
-function uI(e) {
+var uI = .02, dI = 1.08;
+function fI(e) {
 	return V("catalog:cropFrame.dimensions", {
 		width: e.x1 - e.x0,
 		height: e.y1 - e.y0,
@@ -61000,7 +61029,7 @@ function uI(e) {
 		y: e.y0
 	});
 }
-function dI({ src: e, aspect: t, box: n, size: r, onBox: i, onSize: a, label: o, drawSelection: s = !1 }) {
+function pI({ src: e, aspect: t, box: n, size: r, onBox: i, onSize: a, label: o, drawSelection: s = !1 }) {
 	let c = (0, H.useId)(), l = (0, H.useRef)(null), u = (0, H.useRef)(null), d = (0, H.useRef)(null), [f, p] = (0, H.useState)(!1), [m, h] = (0, H.useState)(""), [g, _] = (0, H.useState)(null);
 	(0, H.useEffect)(() => {
 		p(!1);
@@ -61019,8 +61048,8 @@ function dI({ src: e, aspect: t, box: n, size: r, onBox: i, onSize: a, label: o,
 			dx: 0,
 			dy: 0
 		} : {
-			dx: oI(e, n.clientWidth, r.width),
-			dy: oI(t, n.clientHeight, r.height)
+			dx: cI(e, n.clientWidth, r.width),
+			dy: cI(t, n.clientHeight, r.height)
 		};
 	}, [r]);
 	function y(e) {
@@ -61037,7 +61066,7 @@ function dI({ src: e, aspect: t, box: n, size: r, onBox: i, onSize: a, label: o,
 		let n = u.current, a = l.current;
 		if (!n || !a || !r) return;
 		let o = v(e.clientX - n.x, e.clientY - n.y);
-		n.mode === "move" ? i(tI(n.box, o.dx, o.dy, r)) : i(rI(n.box, n.box.x0 + (n.box.x1 - n.box.x0) + o.dx, n.box.y0 + (n.box.y1 - n.box.y0) + o.dy, r, t));
+		n.mode === "move" ? i(rI(n.box, o.dx, o.dy, r)) : i(aI(n.box, n.box.x0 + (n.box.x1 - n.box.x0) + o.dx, n.box.y0 + (n.box.y1 - n.box.y0) + o.dy, r, t));
 	}
 	function x(e) {
 		u.current && (u.current = null, e.currentTarget.hasPointerCapture(e.pointerId) && e.currentTarget.releasePointerCapture(e.pointerId));
@@ -61045,8 +61074,8 @@ function dI({ src: e, aspect: t, box: n, size: r, onBox: i, onSize: a, label: o,
 	function S(e, t) {
 		let { left: n, top: r, width: i, height: a } = e.currentTarget.getBoundingClientRect();
 		return {
-			x: oI(Math.min(i, Math.max(0, e.clientX - n)), i, t.width),
-			y: oI(Math.min(a, Math.max(0, e.clientY - r)), a, t.height)
+			x: cI(Math.min(i, Math.max(0, e.clientX - n)), i, t.width),
+			y: cI(Math.min(a, Math.max(0, e.clientY - r)), a, t.height)
 		};
 	}
 	function C(e) {
@@ -61056,36 +61085,36 @@ function dI({ src: e, aspect: t, box: n, size: r, onBox: i, onSize: a, label: o,
 		let n = d.current;
 		if (!n || !r || !e.currentTarget.hasPointerCapture(e.pointerId)) return;
 		let a = S(e, r);
-		Math.abs(a.x - n.x) < 2 || Math.abs(a.y - n.y) < 2 || i(eI({
+		Math.abs(a.x - n.x) < 2 || Math.abs(a.y - n.y) < 2 || i(nI({
 			x0: Math.min(n.x, a.x),
 			y0: Math.min(n.y, a.y),
 			x1: Math.max(n.x, a.x),
 			y1: Math.max(n.y, a.y)
 		}, r, t));
 	}
-	let T = n && r ? eI(n, r, t) : null;
+	let T = n && r ? nI(n, r, t) : null;
 	function E(e) {
 		return (n) => {
 			if (!T || !r || n.target !== n.currentTarget || n.altKey || n.ctrlKey || n.metaKey) return;
-			let a = Math.max(1, (T.x1 - T.x0) * cI), o = e === "resize" ? Math.max(1, (T.y1 - T.y0) * cI) : a, s = {
+			let a = Math.max(1, (T.x1 - T.x0) * uI), o = e === "resize" ? Math.max(1, (T.y1 - T.y0) * uI) : a, s = {
 				ArrowLeft: [-a, 0],
 				ArrowRight: [a, 0],
 				ArrowUp: [0, -o],
 				ArrowDown: [0, o]
 			}[n.key], c;
-			if (s) c = e === "move" ? tI(T, ...s, r) : iI(T, ...s, r, t);
+			if (s) c = e === "move" ? rI(T, ...s, r) : oI(T, ...s, r, t);
 			else if (e === "move" && [
 				"+",
 				"=",
 				"-"
-			].includes(n.key)) c = nI(T, n.key === "-" ? 1 / lI : lI, r, t);
+			].includes(n.key)) c = iI(T, n.key === "-" ? 1 / dI : dI, r, t);
 			else return;
 			n.preventDefault();
-			let l = eI(c, r, t);
-			i(l), h(uI(l));
+			let l = nI(c, r, t);
+			i(l), h(fI(l));
 		};
 	}
-	let D = T && r ? aI(T, r) : null, O = D ? sI(D, g) : !1, k = D ? {
+	let D = T && r ? sI(T, r) : null, O = D ? lI(D, g) : !1, k = D ? {
 		"--crop-l": `${D.left}%`,
 		"--crop-t": `${D.top}%`,
 		"--crop-w": `${D.width}%`,
@@ -61106,7 +61135,7 @@ function dI({ src: e, aspect: t, box: n, size: r, onBox: i, onSize: a, label: o,
 				tabIndex: s && !n ? 0 : void 0,
 				"aria-label": s && !n ? o : void 0,
 				onKeyDown: s && !n ? (e) => {
-					!r || e.key !== "Enter" && e.key !== " " || (e.preventDefault(), i(nI($F(r, t), .8, r, t)), window.requestAnimationFrame(() => l.current?.parentElement?.querySelector("[data-crop-box]")?.focus()));
+					!r || e.key !== "Enter" && e.key !== " " || (e.preventDefault(), i(iI(tI(r, t), .8, r, t)), window.requestAnimationFrame(() => l.current?.parentElement?.querySelector("[data-crop-box]")?.focus()));
 				} : void 0,
 				onPointerDown: s ? C : void 0,
 				onPointerMove: s ? w : void 0,
@@ -61115,7 +61144,7 @@ function dI({ src: e, aspect: t, box: n, size: r, onBox: i, onSize: a, label: o,
 				} : void 0,
 				onLoad: (e) => {
 					let t = e.currentTarget;
-					QF({
+					eI({
 						width: t.naturalWidth,
 						height: t.naturalHeight
 					}) && a({
@@ -61134,7 +61163,7 @@ function dI({ src: e, aspect: t, box: n, size: r, onBox: i, onSize: a, label: o,
 			f || !D || !T ? null : /* @__PURE__ */ (0, K.jsxs)(K.Fragment, { children: [
 				/* @__PURE__ */ (0, K.jsx)(Il, {
 					id: c,
-					children: uI(T)
+					children: fI(T)
 				}),
 				/* @__PURE__ */ (0, K.jsx)(Il, {
 					id: `${c}-move`,
@@ -61172,7 +61201,7 @@ function dI({ src: e, aspect: t, box: n, size: r, onBox: i, onSize: a, label: o,
 					onPointerCancel: x,
 					onKeyDown: E("move"),
 					onWheel: (e) => {
-						n && r && i(nI(n, e.deltaY > 0 ? lI : 1 / lI, r, t));
+						n && r && i(iI(n, e.deltaY > 0 ? dI : 1 / dI, r, t));
 					},
 					className: "absolute left-(--crop-l) top-(--crop-t) h-(--crop-h) w-(--crop-w) cursor-move touch-none outline-none ring-2 ring-border-focus-ring ring-inset focus-visible:ring-4",
 					children: /* @__PURE__ */ (0, K.jsx)("span", {
@@ -61199,7 +61228,7 @@ function dI({ src: e, aspect: t, box: n, size: r, onBox: i, onSize: a, label: o,
 	});
 }
 // src/react/feedback/image-edit.ts
-function fI(e, t) {
+function mI(e, t) {
 	return e ? {
 		x0: Math.floor(e.x0),
 		y0: Math.floor(e.y0),
@@ -61212,7 +61241,7 @@ function fI(e, t) {
 		y1: t.height
 	};
 }
-function pI(e, { tool: t, points: n }) {
+function hI(e, { tool: t, points: n }) {
 	let r = n[0], i = n[n.length - 1], a = Math.min(r.x, i.x), o = Math.min(r.y, i.y), s = Math.abs(i.x - r.x), c = Math.abs(i.y - r.y);
 	if (t === "redact") {
 		e.fillStyle = "#000";
@@ -61229,27 +61258,27 @@ function pI(e, { tool: t, points: n }) {
 		e.stroke();
 	}
 }
-function mI(e, t, n, r) {
+function gI(e, t, n, r) {
 	let i = e.getContext("2d", { alpha: !1 });
 	if (!i) throw Error("Canvas context unavailable");
 	let { x0: a, y0: o } = n, s = n.x1 - a, c = n.y1 - o;
 	i.setTransform(1, 0, 0, 1, 0, 0), i.fillStyle = "#fff", i.fillRect(0, 0, s, c), i.drawImage(t, a, o, s, c, 0, 0, s, c), i.translate(-a, -o), i.lineWidth = Math.max(3, Math.min(t.naturalWidth, t.naturalHeight) / 150), i.lineCap = "round", i.lineJoin = "round", i.strokeStyle = "#f03828";
-	for (let e of r) e.tool !== "redact" && pI(i, e);
-	for (let e of r) e.tool === "redact" && pI(i, e);
+	for (let e of r) e.tool !== "redact" && hI(i, e);
+	for (let e of r) e.tool === "redact" && hI(i, e);
 }
 // src/react/feedback/image-editor.tsx
-var hI = [
+var _I = [
 	["crop", K1],
 	["arrow", U1],
 	["rectangle", r0],
 	["pen", Q1],
 	["redact", J1]
-], gI = (e) => V(`shell:feedback.editor.${e}`), _I = (e) => /* @__PURE__ */ (0, K.jsx)("span", {
+], vI = (e) => V(`shell:feedback.editor.${e}`), yI = (e) => /* @__PURE__ */ (0, K.jsx)("span", {
 	"data-copy-key": `feedback.editor.${e}`,
-	children: gI(e)
+	children: vI(e)
 });
-function vI({ item: e, label: t, saving: n, onSavingChange: r, onCancel: i, onSave: a }) {
-	let [o, s] = (0, H.useState)(), [c, l] = (0, H.useState)("arrow"), [u, d] = (0, H.useState)(null), [f, p] = (0, H.useState)([]), [m, h] = (0, H.useState)(), [g, _] = (0, H.useState)(""), v = (0, H.useRef)(null), y = (0, H.useRef)(null), b = (0, H.useRef)(null), x = (0, H.useRef)(!1), S = fI(u, e), C = S.x1 - S.x0, w = S.y1 - S.y0, T = !!u || f.length > 0;
+function bI({ item: e, label: t, saving: n, onSavingChange: r, onCancel: i, onSave: a }) {
+	let [o, s] = (0, H.useState)(), [c, l] = (0, H.useState)("arrow"), [u, d] = (0, H.useState)(null), [f, p] = (0, H.useState)([]), [m, h] = (0, H.useState)(), [g, _] = (0, H.useState)(""), v = (0, H.useRef)(null), y = (0, H.useRef)(null), b = (0, H.useRef)(null), x = (0, H.useRef)(!1), S = mI(u, e), C = S.x1 - S.x0, w = S.y1 - S.y0, T = !!u || f.length > 0;
 	(0, H.useEffect)(() => {
 		let e = window.requestAnimationFrame(() => {
 			v.current?.querySelector("input[type=radio]:checked")?.focus({ preventScroll: !0 });
@@ -61266,7 +61295,7 @@ function vI({ item: e, label: t, saving: n, onSavingChange: r, onCancel: i, onSa
 			x.current = !1, URL.revokeObjectURL(t);
 		};
 	}, [e.blob]), (0, H.useLayoutEffect)(() => {
-		o && y.current && mI(y.current, o, S, m ? [...f, m] : f);
+		o && y.current && gI(y.current, o, S, m ? [...f, m] : f);
 	});
 	function E(e) {
 		let t = e.currentTarget.getBoundingClientRect();
@@ -61310,8 +61339,8 @@ function vI({ item: e, label: t, saving: n, onSavingChange: r, onCancel: i, onSa
 			r(!0), _("");
 			try {
 				let e = document.createElement("canvas");
-				e.width = C, e.height = w, mI(e, o, S, f);
-				let t = await zF(e, !0);
+				e.width = C, e.height = w, gI(e, o, S, f);
+				let t = await VF(e, !0);
 				x.current && a(t);
 			} catch {
 				x.current && _("failed");
@@ -61326,7 +61355,7 @@ function vI({ item: e, label: t, saving: n, onSavingChange: r, onCancel: i, onSa
 		"data-feedback-image-editor": "",
 		children: [
 			/* @__PURE__ */ (0, K.jsx)(Gy, {
-				title: _I("title"),
+				title: yI("title"),
 				description: /* @__PURE__ */ (0, K.jsx)("p", {
 					className: "truncate",
 					title: t,
@@ -61353,31 +61382,31 @@ function vI({ item: e, label: t, saving: n, onSavingChange: r, onCancel: i, onSa
 					/* @__PURE__ */ (0, K.jsx)(o3, {
 						className: s3,
 						orientation: "horizontal",
-						"aria-label": gI("tools"),
+						"aria-label": vI("tools"),
 						value: c,
 						isDisabled: n,
 						onChange: (e) => {
 							k(), l(e);
 						},
-						children: hI.map(([e, t]) => /* @__PURE__ */ (0, K.jsxs)(c1, {
+						children: _I.map(([e, t]) => /* @__PURE__ */ (0, K.jsxs)(c1, {
 							value: e,
 							className: c3,
 							children: [/* @__PURE__ */ (0, K.jsx)(t, {
 								"aria-hidden": !0,
 								className: "size-4 shrink-0"
-							}), _I(e)]
+							}), yI(e)]
 						}, e))
 					}),
 					/* @__PURE__ */ (0, K.jsx)("div", {
 						"data-feedback-editor-stage": "",
 						className: "flex min-h-24 items-center justify-center overflow-hidden rounded-xl border border-separator-border bg-background-secondary-default",
-						children: o && (c === "crop" ? /* @__PURE__ */ (0, K.jsx)(dI, {
+						children: o && (c === "crop" ? /* @__PURE__ */ (0, K.jsx)(pI, {
 							src: o.src,
 							drawSelection: !0,
 							size: e,
 							box: u,
 							aspect: null,
-							label: gI("crop"),
+							label: vI("crop"),
 							onSize: () => {},
 							onBox: d
 						}) : /* @__PURE__ */ (0, K.jsx)("canvas", {
@@ -61394,11 +61423,11 @@ function vI({ item: e, label: t, saving: n, onSavingChange: r, onCancel: i, onSa
 					}),
 					/* @__PURE__ */ (0, K.jsx)("p", {
 						className: "text-caption-1-regular text-text-secondary",
-						children: _I(c === "crop" ? "cropHelp" : c === "redact" ? "redactHelp" : "markHelp")
+						children: yI(c === "crop" ? "cropHelp" : c === "redact" ? "redactHelp" : "markHelp")
 					}),
 					g && /* @__PURE__ */ (0, K.jsx)(iy, {
 						tone: "error",
-						children: _I(g)
+						children: yI(g)
 					})
 				]
 			}),
@@ -61414,7 +61443,7 @@ function vI({ item: e, label: t, saving: n, onSavingChange: r, onCancel: i, onSa
 						leadingIcon: V1,
 						disabled: n || !f.length,
 						onClick: () => p((e) => e.slice(0, -1)),
-						children: _I("undo")
+						children: yI("undo")
 					}), /* @__PURE__ */ (0, K.jsx)(q, {
 						type: "button",
 						size: "small",
@@ -61424,7 +61453,7 @@ function vI({ item: e, label: t, saving: n, onSavingChange: r, onCancel: i, onSa
 						onClick: () => {
 							d(null), p([]);
 						},
-						children: _I("reset")
+						children: yI("reset")
 					})]
 				}), /* @__PURE__ */ (0, K.jsxs)("div", {
 					className: "flex flex-wrap items-center gap-2",
@@ -61435,7 +61464,7 @@ function vI({ item: e, label: t, saving: n, onSavingChange: r, onCancel: i, onSa
 						"data-feedback-action": "",
 						onClick: i,
 						disabled: n,
-						children: _I("cancel")
+						children: yI("cancel")
 					}), /* @__PURE__ */ (0, K.jsx)(q, {
 						type: "button",
 						size: "small",
@@ -61445,7 +61474,7 @@ function vI({ item: e, label: t, saving: n, onSavingChange: r, onCancel: i, onSa
 						disabled: !o || !T,
 						"aria-disabled": n,
 						"aria-busy": n,
-						children: _I(n ? "saving" : "save")
+						children: yI(n ? "saving" : "save")
 					})]
 				})]
 			})
@@ -61453,7 +61482,7 @@ function vI({ item: e, label: t, saving: n, onSavingChange: r, onCancel: i, onSa
 	});
 }
 // src/react/feedback/feedback.tsx
-var yI = {
+var xI = {
 	bug: [[
 		"bugDescription",
 		1300,
@@ -61480,7 +61509,7 @@ var yI = {
 			!1
 		]
 	]
-}, bI = [
+}, SI = [
 	[
 		"environmentPeach",
 		100,
@@ -61501,22 +61530,22 @@ var yI = {
 		32,
 		!1
 	]
-], xI = ["bug", "feature"], SI = "https://github.com/peach-mitao/peach/issues", CI = "dialog:modal, [data-modal-surface], [data-settings-panel], [role=dialog][aria-modal=true]", wI = 120, TI = [
+], CI = ["bug", "feature"], wI = "https://github.com/peach-mitao/peach/issues", TI = "dialog:modal, [data-modal-surface], [data-settings-panel], [role=dialog][aria-modal=true]", EI = 120, DI = [
 	"image/png",
 	"image/jpeg",
 	"image/webp"
-], EI = (e) => V(`shell:feedback.${e}`), DI = (e) => /* @__PURE__ */ (0, K.jsx)("span", {
+], OI = (e) => V(`shell:feedback.${e}`), kI = (e) => /* @__PURE__ */ (0, K.jsx)("span", {
 	"data-copy-key": `feedback.${e}`,
-	children: EI(e)
+	children: OI(e)
 });
-function OI(e) {
+function AI(e) {
 	let [t, n] = (0, H.useState)("");
 	return (0, H.useEffect)(() => {
 		let t = URL.createObjectURL(e);
 		return n(t), () => URL.revokeObjectURL(t);
 	}, [e]), t;
 }
-function kI({ image: e }) {
+function jI({ image: e }) {
 	return /* @__PURE__ */ (0, K.jsxs)("span", {
 		className: "whitespace-nowrap text-caption-2-regular tabular-nums text-text-secondary",
 		children: [
@@ -61526,45 +61555,33 @@ function kI({ image: e }) {
 		]
 	});
 }
-function AI(e, t) {
-	return e.name ? e.name : e.screenshot ? EI(e.screenshot === "tab" ? "tabScreenshot" : "screenshot") : V("shell:feedback.imageNumber", { number: t });
+function MI(e, t) {
+	return e.name ? e.name : e.screenshot ? OI(e.screenshot === "tab" ? "tabScreenshot" : "screenshot") : V("shell:feedback.imageNumber", { number: t });
 }
-function jI({ item: e, label: t, disabled: n, publishGithub: r, show: i, remove: a, selectPublic: o }) {
-	let s = OI(e.blob);
+function NI({ item: e, label: t, disabled: n, publishGithub: r, show: i, remove: a, selectPublic: o }) {
+	let s = AI(e.blob);
 	return /* @__PURE__ */ (0, K.jsxs)("li", {
 		className: "flex w-28 min-w-0 shrink-0 flex-col gap-1",
 		"data-feedback-attachment": "",
 		"data-feedback-screenshot": e.screenshot,
 		children: [
-			/* @__PURE__ */ (0, K.jsxs)("div", {
-				className: "relative h-14 overflow-hidden rounded-xl",
-				children: [/* @__PURE__ */ (0, K.jsx)(q, {
-					type: "button",
-					variant: "secondary",
+			/* @__PURE__ */ (0, K.jsx)(H6, {
+				shape: "wide",
+				removeLabel: V("shell:feedback.removeImage", { label: t }),
+				onRemove: a,
+				removeDisabled: n,
+				children: /* @__PURE__ */ (0, K.jsx)(vl, {
 					"data-feedback-action": "",
-					className: "absolute inset-0 size-full",
+					className: "absolute inset-0 size-full cursor-pointer",
 					"aria-label": V("shell:feedback.viewImage", { label: t }),
-					title: t,
-					onClick: (e) => i(e.currentTarget),
+					onPress: (e) => i(e.target),
 					children: s && /* @__PURE__ */ (0, K.jsx)("img", {
 						src: s,
 						alt: "",
+						title: t,
 						className: "absolute inset-0 size-full object-contain"
 					})
-				}), /* @__PURE__ */ (0, K.jsx)("div", {
-					className: "absolute end-0.5 top-0.5 size-6 overflow-hidden rounded-full",
-					children: /* @__PURE__ */ (0, K.jsx)(q, {
-						type: "button",
-						variant: "secondary",
-						size: "xs",
-						iconOnly: !0,
-						leadingIcon: G1,
-						"data-feedback-action": "",
-						disabled: n,
-						onClick: a,
-						"aria-label": V("shell:feedback.removeImage", { label: t })
-					})
-				})]
+				})
 			}),
 			/* @__PURE__ */ (0, K.jsx)("span", {
 				title: t,
@@ -61573,7 +61590,7 @@ function jI({ item: e, label: t, disabled: n, publishGithub: r, show: i, remove:
 			}),
 			/* @__PURE__ */ (0, K.jsxs)("div", {
 				className: "text-center",
-				children: [/* @__PURE__ */ (0, K.jsx)(kI, { image: e }), /* @__PURE__ */ (0, K.jsx)(n8, {
+				children: [/* @__PURE__ */ (0, K.jsx)(jI, { image: e }), /* @__PURE__ */ (0, K.jsx)(i8, {
 					open: r,
 					children: /* @__PURE__ */ (0, K.jsx)("div", {
 						className: "pt-1",
@@ -61584,7 +61601,7 @@ function jI({ item: e, label: t, disabled: n, publishGithub: r, show: i, remove:
 							isSelected: !!e.publicGithub,
 							"aria-label": V("shell:feedback.githubPublishImageLabel", { label: t }),
 							onChange: o,
-							children: DI("githubPublishImage")
+							children: kI("githubPublishImage")
 						})
 					})
 				})]
@@ -61592,8 +61609,8 @@ function jI({ item: e, label: t, disabled: n, publishGithub: r, show: i, remove:
 		]
 	});
 }
-function MI({ image: e, number: t }) {
-	let n = OI(e.blob);
+function PI({ image: e, number: t }) {
+	let n = AI(e.blob);
 	return /* @__PURE__ */ (0, K.jsx)(Ir, {
 		href: n,
 		download: `feedback-${t}.${e.blob.type === "image/png" ? "png" : "jpg"}`,
@@ -61603,11 +61620,11 @@ function MI({ image: e, number: t }) {
 		children: V("shell:feedback.githubDownloadImage", { number: t })
 	});
 }
-function NI(e) {
+function FI(e) {
 	return e instanceof U3 && e.body?.message_code === "api.feedback.accessRequired";
 }
-function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
-	let [a, o] = (0, H.useState)(""), [s, c] = (0, H.useState)({}), [l, u] = (0, H.useState)(() => ({ environmentPeach: e8()?.version })), [d, f] = (0, H.useState)("loading"), [p, m] = (0, H.useState)("bug"), [h, g] = (0, H.useState)(), [_, v] = (0, H.useState)(!0), [y, b] = (0, H.useState)(!1), [x, S] = (0, H.useState)(!1), [C, w] = (0, H.useState)(), [T, E] = (0, H.useState)([]), [D, O] = (0, H.useState)([]), [k, A] = (0, H.useState)(e.capture ? "pending" : "ready"), [j, M] = (0, H.useState)(!!e.frame), [N, P] = (0, H.useState)(!1), [F, I] = (0, H.useState)(), [ee, te] = (0, H.useState)(!1), [L, ne] = (0, H.useState)(null), [R, re] = (0, H.useState)(!1), [ie, ae] = (0, H.useState)(!1), [oe, se] = (0, H.useState)(""), [ce, z] = (0, H.useState)(""), [B, le] = (0, H.useState)(!1), [ue, de] = (0, H.useState)(), [fe, pe] = (0, H.useState)(), [me, he] = (0, H.useState)(!1), [ge, _e] = (0, H.useState)(!1), ve = (0, H.useRef)(null), ye = (0, H.useRef)(!1), be = (0, H.useRef)(null), xe = (0, H.useRef)(!1), Se = (0, H.useRef)(null), Ce = (0, H.useRef)(!1), we = (0, H.useRef)(null);
+function II({ session: e, open: t, close: n, exited: r, startTab: i }) {
+	let [a, o] = (0, H.useState)(""), [s, c] = (0, H.useState)({}), [l, u] = (0, H.useState)(() => ({ environmentPeach: n8()?.version })), [d, f] = (0, H.useState)("loading"), [p, m] = (0, H.useState)("bug"), [h, g] = (0, H.useState)(), [_, v] = (0, H.useState)(!0), [y, b] = (0, H.useState)(!1), [x, S] = (0, H.useState)(!1), [C, w] = (0, H.useState)(), [T, E] = (0, H.useState)([]), [D, O] = (0, H.useState)([]), [k, A] = (0, H.useState)(e.capture ? "pending" : "ready"), [j, M] = (0, H.useState)(!!e.frame), [N, P] = (0, H.useState)(!1), [F, I] = (0, H.useState)(), [ee, te] = (0, H.useState)(!1), [L, ne] = (0, H.useState)(null), [R, re] = (0, H.useState)(!1), [ie, ae] = (0, H.useState)(!1), [oe, se] = (0, H.useState)(""), [ce, z] = (0, H.useState)(""), [B, le] = (0, H.useState)(!1), [ue, de] = (0, H.useState)(), [fe, pe] = (0, H.useState)(), [me, he] = (0, H.useState)(!1), [ge, _e] = (0, H.useState)(!1), ve = (0, H.useRef)(null), ye = (0, H.useRef)(!1), be = (0, H.useRef)(null), xe = (0, H.useRef)(!1), Se = (0, H.useRef)(null), Ce = (0, H.useRef)(!1), we = (0, H.useRef)(null);
 	(0, H.useEffect)(() => () => we.current?.abort(), []), (0, H.useEffect)(() => {
 		let e = new AbortController();
 		return K3("/api/app-feedback/environment", e.signal).then((t) => {
@@ -61621,7 +61638,7 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 				environmentPython: t.python
 			}), f("ready"));
 		}).catch((t) => {
-			e.signal.aborted || (f("failed"), NI(t) && le(!0));
+			e.signal.aborted || (f("failed"), FI(t) && le(!0));
 		}), () => e.abort();
 	}, []), (0, H.useEffect)(() => {
 		if (p !== "bug" || h !== void 0) return;
@@ -61629,7 +61646,7 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 		return K3("/api/app-feedback/diagnostics", e.signal).then((t) => {
 			e.signal.aborted || g(t);
 		}).catch((t) => {
-			e.signal.aborted || (g(null), NI(t) && le(!0));
+			e.signal.aborted || (g(null), FI(t) && le(!0));
 		}), () => e.abort();
 	}, [p, h]), (0, H.useEffect)(() => {
 		e.frame?.then(() => M(!1));
@@ -61674,7 +61691,7 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 	}, Ee = (e) => s[e] ?? Te[e] ?? "", De = (e, t) => c((n) => ({
 		...n,
 		[e]: t
-	})), Oe = p === "bug" ? [...yI.bug, ...bI] : yI.feature, ke = !B && a.trim() !== "" && Oe.every(([e, , t]) => !t || Ee(e).trim() !== ""), Ae = 4 - D.length - Number(k === "pending" || !!F && !D.some((e) => e.screenshot)), je = D.map((e, t) => AI(e, t + 1 - Number(!!D[0].screenshot))), Me = !e.capture, Ne = D.length < 4 || D.some((e) => e.screenshot);
+	})), Oe = p === "bug" ? [...xI.bug, ...SI] : xI.feature, ke = !B && a.trim() !== "" && Oe.every(([e, , t]) => !t || Ee(e).trim() !== ""), Ae = 4 - D.length - Number(k === "pending" || !!F && !D.some((e) => e.screenshot)), je = D.map((e, t) => MI(e, t + 1 - Number(!!D[0].screenshot))), Me = !e.capture, Ne = D.length < 4 || D.some((e) => e.screenshot);
 	function Pe() {
 		we.current?.abort(), n();
 	}
@@ -61684,7 +61701,7 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 		let n = new AbortController(), r = t ? document.title.trim() : e.tabTitle;
 		we.current = n;
 		try {
-			let e = await WF(n.signal, () => I("frame"), (e) => (0, Ks.flushSync)(() => te(e)));
+			let e = await KF(n.signal, () => I("frame"), (e) => (0, Ks.flushSync)(() => te(e)));
 			if (n.signal.aborted) return;
 			Ce.current = !0, O((t) => [{
 				...e,
@@ -61693,7 +61710,7 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 			}, ...t.filter((e) => !e.screenshot)]), A("ready");
 		} catch (e) {
 			if (n.signal.aborted) return;
-			se(e instanceof VF ? "tabCaptureWrongTab" : e instanceof DOMException && e.name === "NotAllowedError" ? "tabCaptureCancelled" : "tabCaptureFailed");
+			se(e instanceof UF ? "tabCaptureWrongTab" : e instanceof DOMException && e.name === "NotAllowedError" ? "tabCaptureCancelled" : "tabCaptureFailed");
 		} finally {
 			we.current === n && (we.current = null), n.signal.aborted || (I(void 0), t && window.requestAnimationFrame(() => t.focus({ preventScroll: !0 })));
 		}
@@ -61708,7 +61725,7 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 		if (!xe.current) {
 			xe.current = !0, se("");
 			try {
-				let n = await mx();
+				let n = await gx();
 				if (!be.current) return;
 				Se.current = t;
 				let r = D.map(({ blob: e }, t) => {
@@ -61717,7 +61734,7 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 						src: n,
 						thumb: n,
 						name: je[t],
-						source: EI("trigger"),
+						source: OI("trigger"),
 						size: e.size
 					};
 				});
@@ -61740,7 +61757,7 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 			else {
 				ye.current = !0, P(!0), se("");
 				try {
-					let t = await e, n = t.slice(0, Ae), r = await Promise.allSettled(n.map(JF)), i = r.flatMap((e, t) => e.status === "fulfilled" ? [{
+					let t = await e, n = t.slice(0, Ae), r = await Promise.allSettled(n.map(XF)), i = r.flatMap((e, t) => e.status === "fulfilled" ? [{
 						...e.value,
 						name: n[t].name
 					}] : []);
@@ -61755,8 +61772,8 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 	}
 	async function ze(e) {
 		if (e.preventDefault(), !ke || R || ye.current || we.current || fe || k === "pending") return;
-		let t = a.trim(), n = yI[p].map(([e]) => e);
-		p === "bug" && n.push(...bI.map(([e]) => e));
+		let t = a.trim(), n = xI[p].map(([e]) => e);
+		p === "bug" && n.push(...SI.map(([e]) => e));
 		let r = Object.fromEntries(n.map((e) => [e, Ee(e).trim()])), i = p === "bug" && _ ? {
 			environmentHealth: Ee("environmentHealth").trim(),
 			logs: Ee("logs").trim()
@@ -61773,7 +61790,7 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 				publishGithub: x,
 				githubImages: e,
 				privateDiagnostics: o,
-				images: await Promise.all(D.map((e) => YF(e.blob)))
+				images: await Promise.all(D.map((e) => ZF(e.blob)))
 			};
 			D.length && ne({
 				loaded: 0,
@@ -61787,7 +61804,7 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 			}
 			ae(!0), O([]);
 		} catch (e) {
-			NI(e) ? le(!0) : z(e instanceof U3 ? e.status === 401 ? EI("signIn") : e.message : EI("sendFailed"));
+			FI(e) ? le(!0) : z(e instanceof U3 ? e.status === 401 ? OI("signIn") : e.message : OI("sendFailed"));
 		} finally {
 			ne(null), re(!1);
 		}
@@ -61799,7 +61816,7 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 		},
 		onExited: r,
 		width: "form",
-		label: EI("title"),
+		label: OI("title"),
 		portalContainer: e.portal,
 		surfaceClassName: "peach-react",
 		surfaceData: {
@@ -61819,15 +61836,15 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 				},
 				onPaste: (e) => {
 					if (e.defaultPrevented || ie || R) return;
-					let t = Array.from(e.clipboardData.files).filter((e) => TI.includes(e.type));
+					let t = Array.from(e.clipboardData.files).filter((e) => DI.includes(e.type));
 					t.length && (e.preventDefault(), Re(t));
 				},
 				children: [
 					/* @__PURE__ */ (0, K.jsx)(Gy, {
 						"data-feedback-head": "",
-						title: DI("title"),
+						title: kI("title"),
 						onClose: Pe,
-						closeLabel: EI("close"),
+						closeLabel: OI("close"),
 						closeDisabled: R
 					}),
 					/* @__PURE__ */ (0, K.jsxs)("div", {
@@ -61847,38 +61864,38 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 								/* @__PURE__ */ (0, K.jsx)("p", {
 									role: "status",
 									className: "text-body-regular text-text-primary",
-									children: DI("sent")
+									children: kI("sent")
 								}),
 								C && C.status !== "published" && /* @__PURE__ */ (0, K.jsx)("p", {
 									role: "status",
 									className: "text-caption-1-regular text-text-secondary",
-									children: DI(C.status === "unconfirmed" ? "githubUnconfirmed" : C.status === "unavailable" ? "githubUnavailable" : "githubFailed")
+									children: kI(C.status === "unconfirmed" ? "githubUnconfirmed" : C.status === "unavailable" ? "githubUnavailable" : "githubFailed")
 								}),
 								C?.status === "published" && /* @__PURE__ */ (0, K.jsx)("div", {
 									className: "flex flex-wrap items-center gap-2",
 									children: /* @__PURE__ */ (0, K.jsx)(Ir, {
-										href: `${SI}/${C.number}`,
+										href: `${wI}/${C.number}`,
 										target: "_blank",
 										rel: "noopener noreferrer",
 										variant: "secondary",
 										"data-feedback-action": "",
 										size: "small",
-										children: DI("githubView")
+										children: kI("githubView")
 									})
 								}),
 								C?.status === "published" && C.images === "attached" && /* @__PURE__ */ (0, K.jsx)("p", {
 									role: "status",
 									className: "text-caption-1-regular text-text-secondary",
-									children: DI("githubImagesAttached")
+									children: kI("githubImagesAttached")
 								}),
 								T.length > 0 && /* @__PURE__ */ (0, K.jsxs)("div", {
 									className: "flex flex-col gap-2",
 									children: [/* @__PURE__ */ (0, K.jsx)("p", {
 										className: "text-caption-1-regular text-text-secondary",
-										children: DI(C?.status === "published" && C.images === "unconfirmed" ? "githubCheckImages" : "githubAddImagesManually")
+										children: kI(C?.status === "published" && C.images === "unconfirmed" ? "githubCheckImages" : "githubAddImagesManually")
 									}), /* @__PURE__ */ (0, K.jsx)("div", {
 										className: "flex flex-wrap gap-2",
-										children: T.map((e, t) => /* @__PURE__ */ (0, K.jsx)(MI, {
+										children: T.map((e, t) => /* @__PURE__ */ (0, K.jsx)(PI, {
 											image: e,
 											number: t + 1
 										}, t))
@@ -61889,33 +61906,33 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 							/* @__PURE__ */ (0, K.jsxs)("div", {
 								className: "flex flex-col gap-3",
 								children: [
-									/* @__PURE__ */ (0, K.jsx)(U6, {
-										"aria-label": EI("category"),
+									/* @__PURE__ */ (0, K.jsx)(G6, {
+										"aria-label": OI("category"),
 										value: p,
 										onChange: (e) => m(e === "feature" ? "feature" : "bug"),
 										isDisabled: R,
 										orientation: "horizontal",
 										children: /* @__PURE__ */ (0, K.jsx)("div", {
 											className: "flex flex-wrap gap-x-4 gap-y-2",
-											children: xI.map((e) => /* @__PURE__ */ (0, K.jsx)(W6, {
+											children: CI.map((e) => /* @__PURE__ */ (0, K.jsx)(K6, {
 												value: e,
 												size: "sm",
-												children: DI(e)
+												children: kI(e)
 											}, e))
 										})
 									}),
 									/* @__PURE__ */ (0, K.jsx)(f0, {
-										label: DI("issueTitle"),
-										placeholder: EI("issueTitlePlaceholder"),
-										maxLength: wI,
+										label: kI("issueTitle"),
+										placeholder: OI("issueTitlePlaceholder"),
+										maxLength: EI,
 										value: a,
 										onChange: o,
 										isDisabled: R,
 										isRequired: !0
 									}),
-									yI[p].map(([e, t, n], r) => /* @__PURE__ */ (0, K.jsx)(J6, {
-										label: DI(e),
-										placeholder: EI(`${e}Placeholder`),
+									xI[p].map(([e, t, n], r) => /* @__PURE__ */ (0, K.jsx)(X6, {
+										label: kI(e),
+										placeholder: OI(`${e}Placeholder`),
 										rows: r === 0 ? 3 : 2,
 										resize: "none",
 										maxLength: t,
@@ -61937,13 +61954,13 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 									children: [
 										/* @__PURE__ */ (0, K.jsx)("legend", {
 											className: "mb-2 text-body-medium text-text-primary",
-											children: DI("environment")
+											children: kI("environment")
 										}),
 										/* @__PURE__ */ (0, K.jsx)("div", {
 											"data-feedback-environment": "",
 											className: "min-w-0 gap-2",
-											children: bI.map(([e, t, n]) => /* @__PURE__ */ (0, K.jsx)(f0, {
-												label: DI(e),
+											children: SI.map(([e, t, n]) => /* @__PURE__ */ (0, K.jsx)(f0, {
+												label: kI(e),
 												maxLength: t,
 												value: Ee(e),
 												isDisabled: R,
@@ -61954,7 +61971,7 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 										!B && d !== "ready" && /* @__PURE__ */ (0, K.jsx)("p", {
 											role: "status",
 											className: "text-caption-1-regular text-text-secondary",
-											children: DI(d === "loading" ? "environmentLoading" : "environmentUnavailable")
+											children: kI(d === "loading" ? "environmentLoading" : "environmentUnavailable")
 										})
 									]
 								}), /* @__PURE__ */ (0, K.jsxs)("fieldset", {
@@ -61962,16 +61979,16 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 									children: [
 										/* @__PURE__ */ (0, K.jsx)("legend", {
 											className: "mb-2 text-body-medium text-text-primary",
-											children: DI("diagnostics")
+											children: kI("diagnostics")
 										}),
 										/* @__PURE__ */ (0, K.jsx)(R1, {
 											isSelected: _,
 											onChange: v,
 											isDisabled: R,
-											children: DI("includeDiagnostics")
+											children: kI("includeDiagnostics")
 										}),
-										/* @__PURE__ */ (0, K.jsx)(J6, {
-											label: DI("environmentHealth"),
+										/* @__PURE__ */ (0, K.jsx)(X6, {
+											label: kI("environmentHealth"),
 											rows: 2,
 											autoResize: !0,
 											maxRows: 5,
@@ -61981,16 +61998,16 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 											value: Ee("environmentHealth"),
 											hint: B ? void 0 : h === void 0 ? /* @__PURE__ */ (0, K.jsx)("span", {
 												role: "status",
-												children: DI("diagnosticsLoading")
+												children: kI("diagnosticsLoading")
 											}) : h === null ? /* @__PURE__ */ (0, K.jsx)("span", {
 												role: "status",
-												children: DI("diagnosticsUnavailable")
+												children: kI("diagnosticsUnavailable")
 											}) : void 0,
 											onChange: (e) => De("environmentHealth", e)
 										}),
-										/* @__PURE__ */ (0, K.jsx)(J6, {
-											label: DI("logs"),
-											placeholder: EI("logsPlaceholder"),
+										/* @__PURE__ */ (0, K.jsx)(X6, {
+											label: kI("logs"),
+											placeholder: OI("logsPlaceholder"),
 											rows: 2,
 											autoResize: !0,
 											maxRows: 3,
@@ -61998,7 +62015,7 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 											maxLength: 550,
 											hint: h && !h.logs ? /* @__PURE__ */ (0, K.jsx)("span", {
 												role: "status",
-												children: DI(h.logs === null ? "diagnosticsLogsUnavailable" : "diagnosticsNoErrors")
+												children: kI(h.logs === null ? "diagnosticsLogsUnavailable" : "diagnosticsNoErrors")
 											}) : void 0,
 											isDisabled: R,
 											value: Ee("logs"),
@@ -62020,13 +62037,13 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 										onChange: S,
 										isDisabled: R,
 										"aria-describedby": "feedback-github-public",
-										children: DI("githubPublish")
+										children: kI("githubPublish")
 									}), /* @__PURE__ */ (0, K.jsx)("p", {
 										id: "feedback-github-public",
 										className: "text-caption-1-regular text-text-secondary",
-										children: DI("githubPublic")
+										children: kI("githubPublic")
 									})]
-								}), /* @__PURE__ */ (0, K.jsx)(n8, {
+								}), /* @__PURE__ */ (0, K.jsx)(i8, {
 									open: x && p === "bug" && _,
 									children: /* @__PURE__ */ (0, K.jsx)("div", {
 										className: "pt-2",
@@ -62034,7 +62051,7 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 											isSelected: y,
 											onChange: b,
 											isDisabled: R,
-											children: DI("diagnosticsPublic")
+											children: kI("diagnosticsPublic")
 										})
 									})
 								})]
@@ -62046,7 +62063,7 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 										className: "flex flex-wrap items-center justify-between gap-2",
 										children: [/* @__PURE__ */ (0, K.jsx)("h3", {
 											className: "text-body-medium text-text-primary",
-											children: DI("images")
+											children: kI("images")
 										}), /* @__PURE__ */ (0, K.jsx)("div", {
 											className: "ms-auto flex flex-wrap justify-end gap-2",
 											children: Me && /* @__PURE__ */ (0, K.jsx)(q, {
@@ -62054,21 +62071,21 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 												variant: "secondary",
 												"data-feedback-action": "",
 												size: "small",
-												leadingIcon: F ? t8 : t0,
+												leadingIcon: F ? r8 : t0,
 												disabled: !Ne || N || R,
 												"aria-disabled": !!F,
 												"aria-busy": !!F,
 												onClick: (e) => {
 													Fe(e.currentTarget);
 												},
-												children: DI("captureTab")
+												children: kI("captureTab")
 											})
 										})]
 									}),
 									D.length > 0 && /* @__PURE__ */ (0, K.jsx)("ul", {
 										className: "m-0 flex list-none flex-wrap gap-x-2 gap-y-3 p-0",
-										"aria-label": EI("images"),
-										children: D.map((e, t) => /* @__PURE__ */ (0, K.jsx)(jI, {
+										"aria-label": OI("images"),
+										children: D.map((e, t) => /* @__PURE__ */ (0, K.jsx)(NI, {
 											item: e,
 											label: je[t],
 											disabled: R,
@@ -62084,21 +62101,21 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 										}, e.screenshot ? "screenshot" : t))
 									}),
 									(Ae > 0 || N) && /* @__PURE__ */ (0, K.jsxs)(z_, {
-										"aria-label": EI("pasteImages"),
+										"aria-label": OI("pasteImages"),
 										isDisabled: R,
 										"data-file-drop": "",
 										className: G("rounded-xl border border-dashed border-border-button-default bg-background-primary-default data-[drop-target]:border-border-focus-ring data-[drop-target]:bg-background-primary-hover focus-within:border-border-focus-ring", "flex flex-wrap items-center gap-x-3 gap-y-2 px-3 py-2 data-[focus-visible]:border-border-focus-ring"),
-										getDropOperation: (e, t) => !ye.current && TI.some((t) => e.has(t)) && t.includes("copy") ? "copy" : "cancel",
+										getDropOperation: (e, t) => !ye.current && DI.some((t) => e.has(t)) && t.includes("copy") ? "copy" : "cancel",
 										onDrop: (e) => {
 											if (ye.current || R) return;
-											let t = e.items.flatMap((e) => e.kind === "file" && TI.includes(e.type) ? [e] : []);
+											let t = e.items.flatMap((e) => e.kind === "file" && DI.includes(e.type) ? [e] : []);
 											t.length > 0 && Re(Promise.all(t.map((e) => e.getFile())));
 										},
 										children: [
 											/* @__PURE__ */ (0, K.jsx)("input", {
 												ref: ve,
 												type: "file",
-												accept: TI.join(","),
+												accept: DI.join(","),
 												multiple: !0,
 												hidden: !0,
 												onChange: (e) => {
@@ -62111,18 +62128,18 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 												variant: "secondary",
 												"data-feedback-action": "",
 												size: "small",
-												leadingIcon: N ? t8 : X1,
+												leadingIcon: N ? r8 : X1,
 												disabled: R,
 												"aria-disabled": N || void 0,
 												"aria-busy": N || void 0,
 												onClick: () => {
 													ye.current || ve.current?.click();
 												},
-												children: DI("addImages")
+												children: kI("addImages")
 											}),
 											/* @__PURE__ */ (0, K.jsx)("span", {
 												className: "text-caption-1-regular text-text-secondary",
-												children: DI("pasteImages")
+												children: kI("pasteImages")
 											})
 										]
 									}),
@@ -62131,7 +62148,7 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 										children: [/* @__PURE__ */ (0, K.jsx)("p", {
 											role: "status",
 											className: "text-caption-1-regular text-text-secondary",
-											children: DI(k === "pending" ? "capturing" : "captureFailed")
+											children: kI(k === "pending" ? "capturing" : "captureFailed")
 										}), k === "pending" && /* @__PURE__ */ (0, K.jsx)(q, {
 											type: "button",
 											variant: "ghost",
@@ -62141,28 +62158,28 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 											},
 											children: /* @__PURE__ */ (0, K.jsx)("span", {
 												className: "text-caption-1-regular",
-												children: DI("skipCapture")
+												children: kI("skipCapture")
 											})
 										})]
 									}),
 									F && /* @__PURE__ */ (0, K.jsx)("p", {
 										role: "status",
 										className: "flex items-center gap-2 text-caption-1-regular text-text-secondary",
-										children: DI(F === "permission" ? "tabWaitingPermission" : "tabCapturing")
+										children: kI(F === "permission" ? "tabWaitingPermission" : "tabCapturing")
 									}),
 									oe && /* @__PURE__ */ (0, K.jsx)("p", {
 										role: "status",
 										className: "text-caption-1-regular text-text-secondary",
-										children: DI(oe)
+										children: kI(oe)
 									}),
 									D.length > 0 && /* @__PURE__ */ (0, K.jsxs)("div", { children: [/* @__PURE__ */ (0, K.jsx)("p", {
 										className: "text-caption-1-regular text-text-secondary",
-										children: DI("imagePrivacy")
-									}), /* @__PURE__ */ (0, K.jsx)(n8, {
+										children: kI("imagePrivacy")
+									}), /* @__PURE__ */ (0, K.jsx)(i8, {
 										open: x && D.some((e) => e.publicGithub),
 										children: /* @__PURE__ */ (0, K.jsx)("p", {
 											className: "pt-2 text-caption-1-regular text-text-secondary",
-											children: DI("githubPublicMedia")
+											children: kI("githubPublicMedia")
 										})
 									})] })
 								]
@@ -62182,19 +62199,19 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 							"data-feedback-action": "",
 							disabled: R,
 							onClick: Pe,
-							children: DI("cancel")
+							children: kI("cancel")
 						}), /* @__PURE__ */ (0, K.jsx)(q, {
 							type: "submit",
-							leadingIcon: R ? t8 : void 0,
+							leadingIcon: R ? r8 : void 0,
 							disabled: !ke || N || !!F || k === "pending",
 							"aria-disabled": R,
 							"aria-busy": R,
-							children: DI(R ? "sending" : "send")
+							children: kI(R ? "sending" : "send")
 						})]
 					})
 				]
 			}),
-			ue && /* @__PURE__ */ (0, K.jsx)(Tx, {
+			ue && /* @__PURE__ */ (0, K.jsx)(Dx, {
 				slides: ue.slides,
 				index: ue.index,
 				Swiper: ue.Swiper,
@@ -62212,10 +62229,10 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 					onClick: () => t(() => {
 						pe({
 							item: ue.attachments[e],
-							label: ue.slides[e].name ?? EI("images")
+							label: ue.slides[e].name ?? OI("images")
 						}), he(!0);
 					}),
-					children: DI("editor.title")
+					children: kI("editor.title")
 				})
 			}),
 			fe && /* @__PURE__ */ (0, K.jsx)(Uy, {
@@ -62227,12 +62244,12 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 					pe(void 0), Ie();
 				},
 				width: "cover-crop",
-				label: EI("editor.title"),
+				label: OI("editor.title"),
 				portalContainer: e.portal,
 				surfaceClassName: "peach-react",
 				surfaceData: { "data-feedback-surface": "" },
 				fitVisualViewport: !0,
-				children: /* @__PURE__ */ (0, K.jsx)(vI, {
+				children: /* @__PURE__ */ (0, K.jsx)(bI, {
 					item: fe.item,
 					label: fe.label,
 					saving: ge,
@@ -62250,7 +62267,7 @@ function PI({ session: e, open: t, close: n, exited: r, startTab: i }) {
 		]
 	});
 }
-function FI(e = LF()) {
+function LI(e = zF()) {
 	let t = document.title.trim(), n, r = e && new Promise((e) => {
 		n = e;
 	}), i, a = new Promise((e) => {
@@ -62258,17 +62275,17 @@ function FI(e = LF()) {
 	});
 	async function o() {
 		if (!await a) throw Error("Feedback closed");
-		return KF();
+		return JF();
 	}
 	return {
-		capture: e ? qF(e, n, a).catch(() => (n(), o())) : o(),
+		capture: e ? YF(e, n, a).catch(() => (n(), o())) : o(),
 		frame: r,
 		formPainted: i,
 		tabTitle: t
 	};
 }
-function II() {
-	let e = $b(), t = (0, H.useSyncExternalStore)(e.subscribe, () => e.value.showFeedbackButton), [n, r] = (0, H.useState)(document.body), [i, a] = (0, H.useState)(), o = (0, H.useRef)(null), s = (0, H.useRef)(null), c = (0, H.useRef)(void 0), l = (0, H.useRef)(null), [u, d] = (0, H.useState)(!1);
+function RI() {
+	let e = t8(), t = (0, H.useSyncExternalStore)(e.subscribe, () => e.value.showFeedbackButton), [n, r] = (0, H.useState)(document.body), [i, a] = (0, H.useState)(), o = (0, H.useRef)(null), s = (0, H.useRef)(null), c = (0, H.useRef)(void 0), l = (0, H.useRef)(null), [u, d] = (0, H.useState)(!1);
 	(0, H.useLayoutEffect)(() => {
 		let e = o.current;
 		if (e && !i && e.isConnected) return e.showPopover?.(), () => {
@@ -62281,7 +62298,7 @@ function II() {
 	]), (0, H.useEffect)(() => {
 		let e = 0, t = () => {
 			window.cancelAnimationFrame(e), e = window.requestAnimationFrame(() => {
-				let e = document.fullscreenElement, t = [...(e ?? document).querySelectorAll(CI)].reverse().filter((e) => !e.closest("[data-feedback-surface], [hidden], [inert]") && e.getClientRects().length), n = t.find((e) => e.matches("dialog:modal"));
+				let e = document.fullscreenElement, t = [...(e ?? document).querySelectorAll(TI)].reverse().filter((e) => !e.closest("[data-feedback-surface], [hidden], [inert]") && e.getClientRects().length), n = t.find((e) => e.matches("dialog:modal"));
 				r(t.find((e) => !n || n.contains(e)) ?? e ?? document.body);
 			});
 		}, n = new MutationObserver(t);
@@ -62305,7 +62322,7 @@ function II() {
 	let p = (e) => {
 		if (i) return;
 		let t = n.closest("dialog:modal, :fullscreen"), r = t?.isConnected ? t6(t) : void 0;
-		if (!LF() && UF()) {
+		if (!zF() && GF()) {
 			(0, Ks.flushSync)(() => {
 				a({
 					tabTitle: document.title.trim(),
@@ -62316,7 +62333,7 @@ function II() {
 		}
 		let o = c.current;
 		c.current = void 0, window.clearTimeout(o?.timer), e || o?.session.formPainted(!1);
-		let s = e && o?.session || FI();
+		let s = e && o?.session || LI();
 		a({
 			...s,
 			portal: r
@@ -62338,14 +62355,14 @@ function II() {
 			size: "small",
 			leadingIcon: W1,
 			onClick: (e) => p(e.detail > 0),
-			onPointerEnter: GF,
-			onFocus: GF,
+			onPointerEnter: qF,
+			onFocus: qF,
 			onPointerDown: (e) => {
 				if (e.button !== 0 || !e.isPrimary || i) return;
-				let t = LF();
+				let t = zF();
 				if (!t) return;
 				f();
-				let n = FI(t);
+				let n = LI(t);
 				n.capture.catch(() => {}), c.current = {
 					session: n,
 					timer: window.setTimeout(f, 450)
@@ -62355,9 +62372,9 @@ function II() {
 			onPointerLeave: f,
 			"aria-disabled": !!i,
 			"aria-haspopup": "dialog",
-			children: DI("trigger")
+			children: kI("trigger")
 		})
-	}), n), i && /* @__PURE__ */ (0, K.jsx)(PI, {
+	}), n), i && /* @__PURE__ */ (0, K.jsx)(II, {
 		session: i,
 		open: u,
 		startTab: l,
@@ -62369,19 +62386,19 @@ function II() {
 		}
 	})] });
 }
-function LI() {
+function zI() {
 	let e = document.createElement("div");
-	e.dataset.peachFeedback = "", document.body.append(e), (0, Kt.createRoot)(e).render(/* @__PURE__ */ (0, K.jsx)(lx, { children: /* @__PURE__ */ (0, K.jsx)(A6, { children: /* @__PURE__ */ (0, K.jsx)(II, {}) }) }));
+	e.dataset.peachFeedback = "", document.body.append(e), (0, Kt.createRoot)(e).render(/* @__PURE__ */ (0, K.jsx)(dx, { children: /* @__PURE__ */ (0, K.jsx)(A6, { children: /* @__PURE__ */ (0, K.jsx)(RI, {}) }) }));
 }
 // src/react/pages/index.tsx
-var RI = {
+var BI = {
 	setup: k6,
 	login: Py,
 	error: Jr,
 	"ai-authorization": Gr
 };
-Lt(), LI();
-var zI = document.getElementById("peach-page"), BI = zI ? RI[zI.dataset.page ?? ""] : void 0;
-zI && BI && (0, Kt.createRoot)(zI).render(/* @__PURE__ */ (0, K.jsx)(A6, { children: /* @__PURE__ */ (0, K.jsx)(BI, { data: { ...zI.dataset } }) }));
+Lt(), zI();
+var VI = document.getElementById("peach-page"), HI = VI ? BI[VI.dataset.page ?? ""] : void 0;
+VI && HI && (0, Kt.createRoot)(VI).render(/* @__PURE__ */ (0, K.jsx)(A6, { children: /* @__PURE__ */ (0, K.jsx)(HI, { data: { ...VI.dataset } }) }));
 
-//# debugId=656fb39e-c280-4d0e-8ea6-a4f9a9dfdfd2
+//# debugId=deaab8f2-5831-4e44-a411-57a9aec226e7

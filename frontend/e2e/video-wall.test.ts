@@ -60,6 +60,10 @@ describe('播放墙的浏览与详情', () => {
       const clear = geometry.left >= geometry.backRight + 8 || geometry.top >= geometry.backBottom + 8;
       assert(clear && geometry.right <= geometry.width, JSON.stringify(geometry));
       assert.equal(geometry.overlap, false);
+      if (!viewport.mobile) {
+        const bar = await page.locator('[data-wall-bar]').boundingBox(); assert.ok(bar);
+        assert.ok(geometry.left > geometry.width / 2 && Math.abs(geometry.right - bar.x - bar.width) < 1, JSON.stringify(geometry));
+      }
       await notice.getByRole('button', { name:'清除筛选', exact:true }).click();
       await notice.waitFor({ state:'detached' });
       await page.getByRole('button', { name:'换一批', exact:true }).waitFor();
@@ -301,7 +305,13 @@ describe('播放墙的浏览与详情', () => {
       await page.waitForFunction(() => !document.querySelector('[data-wall-play][aria-busy="true"]'));
       const pager = focus.locator('[data-wall-pager]');
       assert.equal(await pager.locator('span').textContent(), '2 / 3');
-      assert.ok(await focus.locator('[data-wall-credit] [data-media-avatar]').count() > 0);
+      assert.equal(await focus.locator('#wall-detail-title a').getAttribute('href'), '/assets/21?parts=21');
+      const credit = focus.locator('a[data-wall-credit]').first();
+      assert.match(await credit.getAttribute('href') || '', /^\/performers\//);
+      assert.equal(await credit.locator('[data-media-avatar]').isVisible(), true);
+      const studio = focus.getByRole('link', { name:'Peach Studio' });
+      assert.match(await studio.getAttribute('href') || '', /^\/studios\//);
+      assert.equal(await studio.locator('[data-column-filter-avatar]').isVisible(), true);
       const closeStroke = await focus.locator('[data-wall-focus-close] svg').evaluate(node => getComputedStyle(node).stroke);
       assert.equal(closeStroke, 'none', '关闭叉使用图标自身的轮廓');
       const playRequests: string[] = [];
@@ -321,6 +331,25 @@ describe('播放墙的浏览与详情', () => {
       await focus.getByRole('button', { name:'切换分卷或版本' }).click();
       await focus.locator('[data-wall-source="22"]').waitFor();
       assert.equal(await pager.locator('span').textContent(), '2 / 3');
+    } finally { await opened.close() }
+  });
+  it('桌面自定义光标在指针移动时立即到达新的坐标', async () => {
+    const opened = await openItemPage(browser, '/wall?q=作品', VIEWPORTS[0]!, { ready:'[data-wall-tile]', catalogIds:[21] });
+    const { page } = opened;
+    try {
+      await page.emulateMedia({ reducedMotion:'no-preference' });
+      const tile = page.locator('[data-wall-hit]').first();
+      await tile.hover();
+      const viewport = page.locator('[data-wall-viewport][data-wall-cursor-mode="open"]');
+      await viewport.waitFor();
+      const error = await viewport.evaluate(node => {
+        const hit = node.querySelector('[data-wall-hit]')!.getBoundingClientRect();
+        const x = Math.round(hit.left + hit.width * .65), y = Math.round(hit.top + hit.height / 2);
+        node.dispatchEvent(new PointerEvent('pointermove', { clientX:x, clientY:y, pointerType:'mouse' }));
+        const pointer = node.querySelector('[data-wall-pointer]')!.getBoundingClientRect();
+        return Math.hypot(pointer.left + pointer.width / 2 - x, pointer.top + pointer.height / 2 - y);
+      });
+      assert.ok(error < 1, `光标中心偏差 ${error}px`);
     } finally { await opened.close() }
   });
   it('侧栏打开时可从海报墙选择另一部作品，窄屏回到聚焦详情', async () => {

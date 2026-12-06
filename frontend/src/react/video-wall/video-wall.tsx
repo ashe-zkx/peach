@@ -6,7 +6,7 @@ import { useQuery } from '@tanstack/react-query';
 import { AnimatePresence, motion, useIsPresent, useReducedMotion } from 'motion/react';
 import { FocusScope } from 'react-aria/FocusScope';
 import { cardArtwork, entityAvatar } from '@peach/card-art';
-import { fmtDur, requestErrorMessage } from '@peach/legacy/core';
+import { entityPath, fmtDur, requestErrorMessage } from '@peach/legacy/core';
 import { isOverlayPath, peachHistory } from '@peach/history';
 import { Button } from '@/components/base/buttons/button';
 import { SearchField } from '@/components/base/search-field/search-field';
@@ -15,6 +15,8 @@ import { Note } from '../components/note';
 import { EmptyStateView, type EmptyStateContent } from '../components/empty-state';
 import { WALL_LOAD_MORE } from './wall-empty';
 import { ArtSlot } from '../components/art-slot';
+import { ColumnFilterAvatar } from '../components/column-filter-avatar';
+import { Glyph } from '../entity-hero/glyph';
 import { busyProps } from '../settings/busy-props';
 import { useWallCamera } from './use-wall-camera';
 import { useWallAtmosphere } from './use-wall-atmosphere';
@@ -440,8 +442,8 @@ export function VideoWall({ items, finite, hasMore, busy, loading = false, error
     ? current.performers.map((name, index) => ({ name, ref: current.performer_entities?.[index], kind: 'performer' }))
     : current?.creator ? [{ name: current.creator, ref: current.creator_entity, kind: 'creator' }] : [];
   const facts = current ? [
-    { key: 'released', label: t('catalog:javDetail.releaseDate'), value: current.release_date },
-    { key: 'duration', label: t('catalog:catalogList.duration'), value: current.duration ? fmtDur(current.duration) : '' },
+    { key: 'released', icon: 'calendar', label: t('catalog:javDetail.releaseDate'), value: current.release_date },
+    { key: 'duration', icon: 'clock', label: t('catalog:catalogList.duration'), value: current.duration ? fmtDur(current.duration) : '' },
     { key: 'edition', label: t('catalog:detailQueue.editions'), value: version },
   ].filter(fact => fact.value) : [];
   const focusContent = current ? <WallFocusDialog key="detail" itemId={current.id} playing={!!playing || starting} covered={covered} modal={!sidebar}
@@ -471,12 +473,16 @@ export function VideoWall({ items, finite, hasMore, busy, loading = false, error
             <div key={`wash:${current.id}`} data-wall-detail-wash="" aria-hidden="true"><WallArtwork item={current} image="cover" big /></div>
             <div key={`heading:${current.id}`} data-wall-detail-heading="">
               {playing ? <span data-wall-playing-label="" data-copy-key="videoWall.nowPlaying">{t('catalog:videoWall.nowPlaying')}</span> : null}
-              <h2 id="wall-detail-title">{detailTitle}</h2>
+              <h2 id="wall-detail-title"><a href={`/assets/${current.id}${current.edition_group ? '?editions=' + current.edition_group.seed_id : current.part_group ? '?parts=' + current.part_group.seed_id : ''}`}
+                onClick={event => {
+                  if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+                  event.preventDefault(); details();
+                }}>{detailTitle}</a></h2>
               {credits.length > 0 && <div data-wall-credits="">{credits.map(({ name, ref, kind }, index) =>
-                <span data-wall-credit="" key={`${name}:${index}`}>
+                <a data-wall-credit="" key={`${name}:${index}`} href={entityPath(kind, name, ref?.id)}>
                   <span data-media-avatar="" aria-hidden="true" dangerouslySetInnerHTML={{ __html: entityAvatar(name, ref, kind) }} />
                   <span>{name}</span>
-                </span>)}</div>}
+                </a>)}</div>}
               {current.code ? <b ref={codeTitle} data-wall-code="">{current.code}</b> : null}
             </div>
             <div key={`cover:${current.id}`} data-wall-detail-cover="" aria-hidden="true"><WallArtwork item={current} image="cover" big /></div>
@@ -484,8 +490,15 @@ export function VideoWall({ items, finite, hasMore, busy, loading = false, error
           <div key={current.id} data-wall-detail-body="">
             {queueOpen ? <WallQueue items={tracks} activeId={current.id} kind={group?.kind || 'wall'} label={label} choose={switchTrack} close={() => setQueueOpen(false)} />
               : <>
-                {facts.length ? <dl data-wall-detail-facts="">{facts.map(fact => <div key={fact.key}><dt>{fact.label}</dt><dd>{fact.value}</dd></div>)}</dl> : null}
-                {current.studio ? <dl data-wall-detail-spec=""><dt>{t('catalog:entityHero.studio')}</dt><dd>{current.studio}</dd></dl> : null}
+                {facts.length ? <dl data-wall-detail-facts="">{facts.map(fact => <div key={fact.key}>
+                  <dt>{fact.icon && <Glyph name={fact.icon} />}{fact.label}</dt><dd>{fact.value}</dd>
+                </div>)}</dl> : null}
+                {current.studio ? <dl data-wall-detail-spec=""><dt>{t('catalog:entityHero.studio')}</dt><dd>
+                  <a href={entityPath('studio', current.studio)}>
+                    <ColumnFilterAvatar person={{ name:current.studio }} kind="studio" logo={current.has_studio_logo === false ? '' : current.studio} />
+                    <span>{current.studio}</span>
+                  </a>
+                </dd></dl> : null}
               </>}
             {error ? <div data-wall-play-error=""><Note tone="error">{error}</Note></div> : null}
             {groupRef && groupQuery.error && !group ? <div data-wall-play-error="">
